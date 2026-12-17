@@ -14,7 +14,7 @@ Inputs: discs/iso_saturn_jp/ (the redump set, checked against REDUMP below),
 patched/saturn/ (the build), saturn/VERSION, saturn/RELEASE_NOTES.md (hand-written;
 checked like the PS1's: it must name this version's files and the result
 SHA1s). Output: release/saturn/ - two .xdelta, the .cue, README.txt, and
-release/Snatcher-Saturn-English-v<VER>.zip. xdelta3 comes from lib/xdelta
+release/Snatcher-Saturn-Espanol-v<VER>.zip. xdelta3 comes from lib/xdelta
 (ps1/build/Make-Patch.bat bootstraps it).
 """
 import os, subprocess, sys, tempfile, zipfile
@@ -55,7 +55,7 @@ def run(cmd):
 
 
 def names(ver):
-    tag = f"[T-En by pepa v{ver}]"
+    tag = f"[T-Es v{ver}]"
     out_bins = [f"{BASE} {tag} (Track {n}).bin" for n in (1, 2)]
     patches = [f"{BASE} (Track {n}) {tag}.xdelta" for n in (1, 2)]
     return tag, out_bins, patches
@@ -76,55 +76,43 @@ def readme(ver, tag, out_bins, patches, src_h, dst_h, cue_name):
         f'  xdelta3 -d -s "{TRACKS[i]}" "{patches[k]}" "{out_bins[k]}"' for k, i in enumerate(PATCHED))
     srcs = "\n\n".join(f"    {TRACKS[i]}:\n{block(src_h[i])}" for i in range(3))
     dsts = "\n\n".join(f"    {out_bins[k]}:\n{block(dst_h[k])}" for k in range(2))
-    return f"""Snatcher (Sega Saturn, T-9508G): English translation patch v{ver}
-by pepa
+    return f"""Snatcher para Sega Saturn (T-9508G)
+Parche de traducción al español v{ver}
 
-WHAT YOU NEED
-  - Your own dump of "Snatcher (Japan)" for the Saturn in BIN/CUE form, the
-    redump.org layout: three tracks (1 data, 2 voice data, 3 audio).
-    Hashes of the expected source files:
+CÓMO APLICAR EL PARCHE
 
-{srcs}
+1. Coloca los tres BIN originales en la misma carpeta que los parches.
+2. En macOS o Linux, ejecuta «sh apply.sh» con xdelta3 instalado.
+   En Windows puedes ejecutar «apply.bat».
+3. Abre «{cue_name}» con las dos pistas generadas
+   y «{TRACKS[2]}» en la misma carpeta.
 
-  - xdelta3 (https://github.com/jmacd/xdelta-gpl/releases) or any xdelta
-    front-end: Delta Patcher (Windows), MultiPatch (macOS), xdelta3 (Linux).
-
-APPLY: THE EASY WAY
-  Put your three original .bin files (named as above) in this folder and run
-  apply.bat (Windows: double-click it) or apply.sh (Linux/macOS: sh apply.sh).
-  It checks your dump, applies both patches and checks the results. The .bat
-  downloads xdelta3 by itself if it is missing; on Linux/macOS install it
-  first (apt install xdelta3 / brew install xdelta).
-
-APPLY: BY HAND
-  Two patches, one for track 1 and one for track 2. Track 3 is not changed.
+También puedes usar MultiPatch o Delta Patcher. Aplica cada xdelta a la
+pista japonesa del mismo número. Con xdelta3, los comandos equivalentes son:
 
 {apply_cmds}
 
-  Put the .cue from this zip in the same folder as the two new .bin files
-  and your original "{TRACKS[2]}", and load the .cue:
-    {cue_name}
-  Tested in Beetle Saturn (RetroArch / Mednafen) and on a MiSTer (convert
-  to CHD with chdman createcd). Other emulators and real hardware through
-  an ODE should work but have not been tried.
+HUELLAS DEL VOLCADO DE ORIGEN
 
-  The new track 1 is larger than the original (the translated data is
-  larger than the Japanese); this is expected. Results should hash:
+{srcs}
+
+HUELLAS DE LAS PISTAS PARCHEADAS
 
 {dsts}
 
-  If xdelta3 reports a source mismatch, your dump differs from redump:
-  re-dump or find a matching one. Do not apply to an .iso, a .ccd/.img set
-  or a CHD; convert those to the redump BIN/CUE first.
+CRÉDITOS
 
-NOTES
-  - Script, menus, keyboard puzzles, the memo pages, the diary, the
-    opening's captions and credit roll, and subtitles for the voice acting,
-    in English.
-  - English text is drawn in the X11 "fixed" 7x13 font (public domain).
-  - Report bugs at https://github.com/pepasjc/snatcher-translated/issues
-    with the scene, what was on screen and a save if possible.
-    Downloads: https://github.com/pepasjc/snatcher-translated/releases
+Basado en la traducción inglesa de Snatcher de pepa
+https://github.com/pepasjc/snatcher-translated
+
+La traducción para Mega CD de Joxer, david_82 y su equipo sirvió como
+referencia de terminología y tono durante la revisión.
+
+Adaptación al español asistida por traducción automática. Edición beta.
+Los datos de traducción se distribuyen bajo CC BY-NC-SA 4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Snatcher © Konami. El paquete contiene los parches y el CUE.
 """
 
 
@@ -202,12 +190,12 @@ def main():
     text = readme(ver, tag, out_bins, patches, src_h, dst_h, cue_name)
     with open(os.path.join(OUT_DIR, "README.txt"), "w", encoding="utf-8", newline="\r\n") as f:
         f.write(text)
-    patchscripts.write(OUT_DIR, f"Snatcher (Saturn) English translation v{ver}", [
-        {"label": "English translation", "steps": [
+    patchscripts.write(OUT_DIR, f"Snatcher (Saturn) - Espanol v{ver}", [
+        {"label": "Espanol", "steps": [
             (TRACKS[i], patches[k], out_bins[k], src_h[i]["SHA1"], dst_h[k]["SHA1"]) for k, i in enumerate(PATCHED)]}])
     stamp_notes(out_bins, dst_h)
     rc = check_notes(patches, dst_h)
-    zpath = os.path.join(ROOT, "release", f"Snatcher-Saturn-English-v{ver}.zip")
+    zpath = os.path.join(ROOT, "release", f"Snatcher-Saturn-Espanol-v{ver}.zip")
     if os.path.exists(zpath):
         os.remove(zpath)
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:

@@ -21,16 +21,17 @@
    "b1": 36838,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Hey! No eating and drinking binges on expenses!",
+   "en": "¡No hay comida ni bebida por gastos!",
    "rows": [
-    "Hey! No eating and drinking",
-    "binges on expenses!"
+    "¡No hay comida ni bebida",
+    "por gastos!"
    ],
    "rows_plain": [
-    "Hey! No eating and drinking binges",
-    "on expenses!"
+    "¡No hay comida ni bebida por",
+    "gastos!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Jefe"
   },
   {
    "id": "B070_f2_0",
@@ -43,13 +44,12 @@
    "b1": 31417,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "W-what are you talking about?",
+   "en": "¿De qué estás hablando?",
    "rows": [
-    "W-what are you talking",
-    "about?"
+    "¿De qué estás hablando?"
    ],
    "rows_plain": [
-    "W-what are you talking about?"
+    "¿De qué estás hablando?"
    ],
    "enabled": true
   },
@@ -64,16 +64,17 @@
    "b1": 46010,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Don't play dumb. Metal Gear sends me all the data.",
+   "en": "Metal Gear me envía todos los datos.",
    "rows": [
-    "Don't play dumb. Metal Gear",
-    "sends me all the data."
+    "Metal Gear me envía todos",
+    "los datos."
    ],
    "rows_plain": [
-    "Don't play dumb. Metal Gear sends me",
-    "all the data."
+    "Metal Gear me envía todos los",
+    "datos."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Jefe"
   },
   {
    "id": "B070_f4_0",
@@ -86,12 +87,12 @@
    "b1": 6277,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal?",
+   "en": "¿El metal?",
    "rows": [
-    "Metal?"
+    "¿El metal?"
    ],
    "rows_plain": [
-    "Metal?"
+    "¿El metal?"
    ],
    "enabled": true
   },
@@ -106,12 +107,12 @@
    "b1": 33834,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Th-that's why I warned you.",
+   "en": "Es por eso que te advertí.",
    "rows": [
-    "Th-that's why I warned you."
+    "Es por eso que te advertí."
    ],
    "rows_plain": [
-    "Th-that's why I warned you."
+    "Es por eso que te advertí."
    ],
    "enabled": true
   },
@@ -126,14 +127,16 @@
    "b1": 20299,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Don't let it happen again.",
+   "en": "No dejes que vuelva a ocurrir.",
    "rows": [
-    "Don't let it happen again."
+    "No dejes que vuelva a",
+    "ocurrir."
    ],
    "rows_plain": [
-    "Don't let it happen again."
+    "No dejes que vuelva a ocurrir."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Jefe"
   },
   {
    "id": "B070_008",
@@ -146,14 +149,15 @@
    "b1": 16102,
    "speaker": "Voice",
    "colour": 7,
-   "en": "Who are you?",
+   "en": "¿Quién es usted?",
    "rows": [
-    "Who are you?"
+    "¿Quién es usted?"
    ],
    "rows_plain": [
-    "Who are you?"
+    "¿Quién es usted?"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Voz"
   },
   {
    "id": "B070_009",
@@ -166,13 +170,14 @@
    "b1": 27940,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I know Gibson. I need information.",
+   "en": "Conozco a Gibson, necesito información.",
    "rows": [
-    "I know Gibson. I need",
-    "information."
+    "Conozco a Gibson, necesito",
+    "información."
    ],
    "rows_plain": [
-    "I know Gibson. I need information."
+    "Conozco a Gibson, necesito",
+    "información."
    ],
    "enabled": true
   },
@@ -187,13 +192,12 @@
    "b1": 32856,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "You a cop too? I don't trust you.",
+   "en": "¿También eres policía?",
    "rows": [
-    "You a cop too? I don't trust",
-    "you."
+    "¿También eres policía?"
    ],
    "rows_plain": [
-    "You a cop too? I don't trust you."
+    "¿También eres policía?"
    ],
    "enabled": true
   },
@@ -208,13 +212,13 @@
    "b1": 91167,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "All right, let's try the password.",
+   "en": "Está bien, probemos la contraseña.",
    "rows": [
-    "All right, let's try the",
-    "password."
+    "Está bien, probemos la",
+    "contraseña."
    ],
    "rows_plain": [
-    "All right, let's try the password."
+    "Está bien, probemos la contraseña."
    ],
    "enabled": true
   },
@@ -229,12 +233,12 @@
    "b1": 8019,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Password?",
+   "en": "¿La contraseña?",
    "rows": [
-    "Password?"
+    "¿La contraseña?"
    ],
    "rows_plain": [
-    "Password?"
+    "¿La contraseña?"
    ],
    "enabled": true
   },
@@ -249,12 +253,12 @@
    "b1": 38229,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Oh, Gillian. I was asleep.",
+   "en": "Gillian, estaba durmiendo.",
    "rows": [
-    "Oh, Gillian. I was asleep."
+    "Gillian, estaba durmiendo."
    ],
    "rows_plain": [
-    "Oh, Gillian. I was asleep."
+    "Gillian, estaba durmiendo."
    ],
    "enabled": true
   },
@@ -269,14 +273,13 @@
    "b1": 44906,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Hello, Jamie here. Oh, Gillian. How are you?",
+   "en": "Hola, soy Jamie. ¿Cómo estás?",
    "rows": [
-    "Hello, Jamie here. Oh,",
-    "Gillian. How are you?"
+    "Hola, soy Jamie. ¿Cómo",
+    "estás?"
    ],
    "rows_plain": [
-    "Hello, Jamie here. Oh, Gillian. How",
-    "are you?"
+    "Hola, soy Jamie. ¿Cómo estás?"
    ],
    "enabled": true
   },
@@ -291,37 +294,57 @@
    "b1": 39324,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Surprised? This is a recording.",
+   "en": "¿Sorprendido? Esto es una grabación.",
    "rows": [
-    "Surprised? This is a",
-    "recording."
+    "¿Sorprendido? Esto es una",
+    "grabación."
    ],
    "rows_plain": [
-    "Surprised? This is a recording."
+    "¿Sorprendido? Esto es una grabación."
    ],
    "enabled": true
   },
   {
-   "id": "B070_003",
+   "id": "B070_003_es1",
    "line": 1034,
    "act": 3,
    "sector": 11118,
    "offset": 1334,
    "size": 148920,
    "b0": 0,
+   "b1": 79664,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "En este momento estoy fuera, puede contactarme en el laboratorio",
+   "rows": [
+    "En este momento estoy fuera,",
+    "puede contactarme en el",
+    "laboratorio"
+   ],
+   "rows_plain": [
+    "En este momento estoy fuera, puede",
+    "contactarme en el laboratorio"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B070_003_es2",
+   "line": 1034,
+   "act": 3,
+   "sector": 11118,
+   "offset": 1334,
+   "size": 148920,
+   "b0": 79664,
    "b1": 117600,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I'm out at the moment. You can reach me at Neo Kobe Pharmaceutical Lab, 39-1009.",
+   "en": "farmacéutico Neo Kobe, 39-1009.",
    "rows": [
-    "I'm out at the moment. You",
-    "can reach me at Neo Kobe",
-    "Pharmaceutical Lab, 39-1009."
+    "farmacéutico Neo Kobe,",
+    "39-1009."
    ],
    "rows_plain": [
-    "I'm out at the moment. You can reach",
-    "me at Neo Kobe Pharmaceutical Lab,",
-    "39-1009."
+    "farmacéutico Neo Kobe, 39-1009."
    ],
    "enabled": true
   },
@@ -336,12 +359,13 @@
    "b1": 148920,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Sorry for the surprise. Bye!",
+   "en": "Lo siento por la sorpresa. Adiós.",
    "rows": [
-    "Sorry for the surprise. Bye!"
+    "Lo siento por la sorpresa.",
+    "Adiós."
    ],
    "rows_plain": [
-    "Sorry for the surprise. Bye!"
+    "Lo siento por la sorpresa. Adiós."
    ],
    "enabled": true
   },
@@ -356,14 +380,14 @@
    "b1": 51667,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Hello, Neo Kobe Pharma- Oh, Gillian! What's wrong?",
+   "en": "Hola, Neo Kobe Pharma... Oh, Gillian. ¿Qué pasa?",
    "rows": [
-    "Hello, Neo Kobe Pharma- Oh,",
-    "Gillian! What's wrong?"
+    "Hola, Neo Kobe Pharma... Oh,",
+    "Gillian. ¿Qué pasa?"
    ],
    "rows_plain": [
-    "Hello, Neo Kobe Pharma- Oh, Gillian!",
-    "What's wrong?"
+    "Hola, Neo Kobe Pharma... Oh,",
+    "Gillian. ¿Qué pasa?"
    ],
    "enabled": true
   },
@@ -378,15 +402,15 @@
    "b1": 59166,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Hello, Neo Kobe Pharmaceutical Lab. Oh, it's you, Gillian.",
+   "en": "Hola, Laboratorio Farmacéutico Neo Kobe. Ah, eres tú, Gillian.",
    "rows": [
-    "Hello, Neo Kobe",
-    "Pharmaceutical Lab. Oh, it's",
-    "you, Gillian."
+    "Hola, Laboratorio",
+    "Farmacéutico Neo Kobe. Ah,",
+    "eres tú, Gillian."
    ],
    "rows_plain": [
-    "Hello, Neo Kobe Pharmaceutical Lab.",
-    "Oh, it's you, Gillian."
+    "Hola, Laboratorio Farmacéutico Neo",
+    "Kobe. Ah, eres tú, Gillian."
    ],
    "enabled": true
   },
@@ -401,16 +425,17 @@
    "b1": 44602,
    "speaker": "Voice",
    "colour": 7,
-   "en": "That number is not in service at this time.",
+   "en": "Ese número no está en servicio ahora.",
    "rows": [
-    "That number is not in",
-    "service at this time."
+    "Ese número no está en",
+    "servicio ahora."
    ],
    "rows_plain": [
-    "That number is not in service at",
-    "this time."
+    "Ese número no está en servicio",
+    "ahora."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Voz"
   },
   {
    "id": "B070_006b",
@@ -423,16 +448,17 @@
    "b1": 89203,
    "speaker": "Voice",
    "colour": 7,
-   "en": "Please check the number and dial again.",
+   "en": "Por favor, revise el número y vuelva a marcar.",
    "rows": [
-    "Please check the number and",
-    "dial again."
+    "Por favor, revise el",
+    "número y vuelva a marcar."
    ],
    "rows_plain": [
-    "Please check the number and dial",
-    "again."
+    "Por favor, revise el número y",
+    "vuelva a marcar."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Voz"
   },
   {
    "id": "B070_007",
@@ -445,16 +471,17 @@
    "b1": 54587,
    "speaker": "Voice",
    "colour": 7,
-   "en": "The number you have dialed is not in service.",
+   "en": "El número que llamaste no está en servicio.",
    "rows": [
-    "The number you have dialed",
-    "is not in service."
+    "El número que llamaste no",
+    "está en servicio."
    ],
    "rows_plain": [
-    "The number you have dialed is not in",
-    "service."
+    "El número que llamaste no está en",
+    "servicio."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Voz"
   },
   {
    "id": "B070_007b",
@@ -467,16 +494,18 @@
    "b1": 83798,
    "speaker": "Voice",
    "colour": 7,
-   "en": "Please check the number and try again.",
+   "en": "Por favor, revise el número y vuelva a intentarlo.",
    "rows": [
-    "Please check the number and",
-    "try again."
+    "Por favor, revise el",
+    "número y vuelva a",
+    "intentarlo."
    ],
    "rows_plain": [
-    "Please check the number and try",
-    "again."
+    "Por favor, revise el número y",
+    "vuelva a intentarlo."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Voz"
   },
   {
    "id": "B070_012",
@@ -489,17 +518,18 @@
    "b1": 103234,
    "speaker": "Clerk",
    "colour": 7,
-   "en": "Thank you for calling Joy Division, the store that has everything.",
+   "en": "Gracias por llamar a Joy Division, la tienda que tiene todo.",
    "rows": [
-    "Thank you for calling Joy",
-    "Division, the store that has",
-    "everything."
+    "Gracias por llamar a Joy",
+    "Division, la tienda que",
+    "tiene todo."
    ],
    "rows_plain": [
-    "Thank you for calling Joy Division,",
-    "the store that has everything."
+    "Gracias por llamar a Joy Division,",
+    "la tienda que tiene todo."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Dependiente"
   },
   {
    "id": "B070_jcall_00",
@@ -512,14 +542,14 @@
    "b1": 65475,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, an urgent call from Jamie. I'll connect you.",
+   "en": "Gillian, una llamada urgente de Jamie. La conecto.",
    "rows": [
-    "Gillian, an urgent call from",
-    "Jamie. I'll connect you."
+    "Gillian, una llamada urgente",
+    "de Jamie. La conecto."
    ],
    "rows_plain": [
-    "Gillian, an urgent call from Jamie.",
-    "I'll connect you."
+    "Gillian, una llamada urgente de",
+    "Jamie. La conecto."
    ],
    "enabled": true
   },
@@ -534,12 +564,13 @@
    "b1": 102406,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, my memory's back!",
+   "en": "Gillian, ¡mi memoria ha vuelto!",
    "rows": [
-    "Gillian, my memory's back!"
+    "Gillian, ¡mi memoria ha",
+    "vuelto!"
    ],
    "rows_plain": [
-    "Gillian, my memory's back!"
+    "Gillian, ¡mi memoria ha vuelto!"
    ],
    "enabled": true
   }

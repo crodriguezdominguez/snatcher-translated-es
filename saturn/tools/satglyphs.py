@@ -79,6 +79,15 @@ KANJI_LO = 0x889F                 # SJIS: JIS level-1 kanji start
 CODE_LO, CODE_HI = satfont.TABLE_LO, satfont.TABLE_LO + satfont.TABLE_N
 PS1_TABLE = pairfont.TABLE
 SAT_TABLE = os.path.join(WORK, "saturn", "pair_table_sat.json")
+SPANISH_GLYPHS = "áéíóúüñÁÉÍÓÚÜÑ¡¿"
+
+
+def is_pair_char(ch):
+    return ord(ch) < 0x80 or ch in SPANISH_GLYPHS
+
+
+def needs_slot(pair):
+    return any(ch in SPANISH_GLYPHS for ch in pair)
 
 
 def is_kanji(sjis):
@@ -103,7 +112,7 @@ def text_codes(s):
     """SJIS codes of the non-ASCII characters of an English line (colour codes, ￥, ▽ ...)."""
     out = []
     for ch in s:
-        if ord(ch) >= 0x80:
+        if not is_pair_char(ch):
             c = char_to_code(ch)
             if c is None:
                 raise ValueError(f"cannot encode {ch!r}")
@@ -128,7 +137,7 @@ def pairs_of(s):
     out = []
     buf = ""
     for ch in s + "\0":
-        if ch != "\0" and ord(ch) < 0x80:
+        if ch != "\0" and is_pair_char(ch):
             buf += ch
         else:
             if len(buf) % 2:
@@ -231,7 +240,7 @@ def plan(items, exe, ext=True, ps1_table=None, log=print):
             if it.want:                    # applied in place or carried as a long: its codes draw either way
                 drawn.update(it.fixed)
                 for p in it.pairs:
-                    if p not in slotted:
+                    if p not in slotted and not needs_slot(p):
                         drawn.update(fallback_codes(p))
             if not it.applied:             # the Japanese stays in the bank (a long's original too: kept drawable)
                 drawn.update(raw_codes(it.raw))
@@ -242,8 +251,10 @@ def plan(items, exe, ext=True, ps1_table=None, log=print):
             if it.want:                    # over-budget ones too: satlong appends them as longs
                 counts.update(it.pairs)
         counts.update(extra_pairs())
-        ranked = [p for p, _ in counts.most_common()]
+        ranked = sorted(counts, key=lambda p: (not needs_slot(p), -counts[p]))
         slotted = set(ranked[:len(pool)])
+        if any(needs_slot(pair) for pair in ranked[len(pool):]):
+            raise ValueError("No hay suficientes glifos Saturn para todos los pares con acento")
         changed = 0
         for it in items:
             if not it.want:
@@ -265,13 +276,15 @@ def plan(items, exe, ext=True, ps1_table=None, log=print):
             [s for s in range(KANJI_LO, CODE_HI) if s not in drawn]
     import satexec
     hole_lo, hole_hi = satexec.sjis_range()        # the exec hole's codes (0x83C0..0x889E) stay out of the text
-    fresh = [s for s in fresh if (s & 0xFF) not in (0x00, 0x80) and (s >> 8) != 0 and not hole_lo <= s < hole_hi]
+    fresh = [s for s in fresh if (s & 0xFF) not in (0x00, 0x80) and (s >> 8) != 0
+             and not hole_lo <= s < hole_hi and s not in satexec.SPARE_CODES]
     recoded = 0
     fi = 0
     for pair, slot in zip(ranked[:len(pool)], pool):
         code = ps1_table.get(pair, [None, None])[1]
         sjis = satfont.code_to_sjis(code) if code is not None else None
-        if sjis is None or sjis in drawn or sjis in taken_codes or not CODE_LO <= sjis < CODE_HI:
+        if (sjis is None or sjis in drawn or sjis in taken_codes
+                or sjis in satexec.SPARE_CODES or not CODE_LO <= sjis < CODE_HI):
             while fresh[fi] in taken_codes:
                 fi += 1
             sjis = fresh[fi]

@@ -21,14 +21,16 @@
    "b1": 36709,
    "speaker": "Waiter",
    "colour": 7,
-   "en": "Welcome. A table for one?",
+   "en": "Bienvenido. ¿Una mesa para uno?",
    "rows": [
-    "Welcome. A table for one?"
+    "Bienvenido. ¿Una mesa para",
+    "uno?"
    ],
    "rows_plain": [
-    "Welcome. A table for one?"
+    "Bienvenido. ¿Una mesa para uno?"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Camarero"
   }
  ]
 }

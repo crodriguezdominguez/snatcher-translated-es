@@ -21,14 +21,16 @@
    "b1": 43325,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Kremlin map data entered. Heading for the church.",
+   "en": "Datos del mapa del Kremlin introducidos. Dirigiéndose a la iglesia.",
    "rows": [
-    "Kremlin map data entered.",
-    "Heading for the church."
+    "Datos del mapa del Kremlin",
+    "introducidos. Dirigiéndose a",
+    "la iglesia."
    ],
    "rows_plain": [
-    "Kremlin map data entered. Heading",
-    "for the church."
+    "Datos del mapa del Kremlin",
+    "introducidos. Dirigiéndose a la",
+    "iglesia."
    ],
    "enabled": true,
    "face": [
@@ -49,12 +51,13 @@
    "b1": 22727,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Flight mode. Ascending.",
+   "en": "Modo de vuelo activado. Ascendiendo.",
    "rows": [
-    "Flight mode. Ascending."
+    "Modo de vuelo activado.",
+    "Ascendiendo."
    ],
    "rows_plain": [
-    "Flight mode. Ascending."
+    "Modo de vuelo activado. Ascendiendo."
    ],
    "enabled": true
   },
@@ -69,12 +72,12 @@
    "b1": 20419,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie, please be safe.",
+   "en": "Jamie, por favor, cuidado.",
    "rows": [
-    "Jamie, please be safe."
+    "Jamie, por favor, cuidado."
    ],
    "rows_plain": [
-    "Jamie, please be safe."
+    "Jamie, por favor, cuidado."
    ],
    "enabled": true,
    "face": [
@@ -95,13 +98,14 @@
    "b1": 33231,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Remember our time limit, Gillian.",
+   "en": "Recuerda el límite de tiempo, Gillian.",
    "rows": [
-    "Remember our time limit,",
-    "Gillian."
+    "Recuerda el límite de",
+    "tiempo, Gillian."
    ],
    "rows_plain": [
-    "Remember our time limit, Gillian."
+    "Recuerda el límite de tiempo,",
+    "Gillian."
    ],
    "enabled": true
   },
@@ -116,14 +120,14 @@
    "b1": 41925,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Fifty years to make up for in just twelve hours.",
+   "en": "Cincuenta años por recuperar en solo doce horas.",
    "rows": [
-    "Fifty years to make up for",
-    "in just twelve hours."
+    "Cincuenta años por recuperar",
+    "en solo doce horas."
    ],
    "rows_plain": [
-    "Fifty years to make up for in just",
-    "twelve hours."
+    "Cincuenta años por recuperar en solo",
+    "doce horas."
    ],
    "enabled": true
   },
@@ -138,12 +142,12 @@
    "b1": 5271,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Snow!",
+   "en": "¡Nieve!",
    "rows": [
-    "Snow!"
+    "¡Nieve!"
    ],
    "rows_plain": [
-    "Snow!"
+    "¡Nieve!"
    ],
    "enabled": true,
    "face": [
@@ -164,16 +168,16 @@
    "b1": 75216,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Snow Cedar. We've entered the Snow Cedar area. Put on your nasal filters.",
+   "en": "Cedro de las nieves. Hemos entrado en su zona. Ponte los filtros nasales.",
    "rows": [
-    "Snow Cedar. We've entered",
-    "the Snow Cedar area. Put on",
-    "your nasal filters."
+    "Cedro de las nieves. Hemos",
+    "entrado en su zona. Ponte",
+    "los filtros nasales."
    ],
    "rows_plain": [
-    "Snow Cedar. We've entered the Snow",
-    "Cedar area. Put on your nasal",
-    "filters."
+    "Cedro de las nieves. Hemos entrado",
+    "en su zona. Ponte los filtros",
+    "nasales."
    ],
    "enabled": true
   },
@@ -188,12 +192,12 @@
    "b1": 97899,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Inhaling it is dangerous.",
+   "en": "Inhalarlo es peligroso.",
    "rows": [
-    "Inhaling it is dangerous."
+    "Inhalarlo es peligroso."
    ],
    "rows_plain": [
-    "Inhaling it is dangerous."
+    "Inhalarlo es peligroso."
    ],
    "enabled": true
   },
@@ -208,12 +212,12 @@
    "b1": 3818,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Understood.",
+   "en": "Entendido.",
    "rows": [
-    "Understood."
+    "Entendido."
    ],
    "rows_plain": [
-    "Understood."
+    "Entendido."
    ],
    "enabled": true
   },
@@ -228,14 +232,15 @@
    "b1": 29441,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Radio contact will be impossible from here. Ready?",
+   "en": "La comunicación por radio será imposible desde aquí. ¿Listo?",
    "rows": [
-    "Radio contact will be",
-    "impossible from here. Ready?"
+    "La comunicación por radio",
+    "será imposible desde aquí.",
+    "¿Listo?"
    ],
    "rows_plain": [
-    "Radio contact will be impossible",
-    "from here. Ready?"
+    "La comunicación por radio será",
+    "imposible desde aquí. ¿Listo?"
    ],
    "enabled": true
   },
@@ -250,13 +255,14 @@
    "b1": 43823,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Descending. Switched to hover mode.",
+   "en": "Descendiendo. Cambiado al modo de hover.",
    "rows": [
-    "Descending. Switched to",
-    "hover mode."
+    "Descendiendo. Cambiado al",
+    "modo de hover."
    ],
    "rows_plain": [
-    "Descending. Switched to hover mode."
+    "Descendiendo. Cambiado al modo de",
+    "hover."
    ],
    "enabled": true
   },
@@ -271,13 +277,13 @@
    "b1": 21930,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We've arrived, Gillian. What now?",
+   "en": "Hemos llegado, Gillian. ¿Y ahora?",
    "rows": [
-    "We've arrived, Gillian. What",
-    "now?"
+    "Hemos llegado, Gillian. ¿Y",
+    "ahora?"
    ],
    "rows_plain": [
-    "We've arrived, Gillian. What now?"
+    "Hemos llegado, Gillian. ¿Y ahora?"
    ],
    "enabled": true
   },
@@ -292,12 +298,12 @@
    "b1": 19755,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll open the door.",
+   "en": "Yo abriré la puerta.",
    "rows": [
-    "I'll open the door."
+    "Yo abriré la puerta."
    ],
    "rows_plain": [
-    "I'll open the door."
+    "Yo abriré la puerta."
    ],
    "enabled": true,
    "face": [
@@ -318,12 +324,12 @@
    "b1": 24129,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh? It won't open.",
+   "en": "¿Eh? No se abre.",
    "rows": [
-    "Huh? It won't open."
+    "¿Eh? No se abre."
    ],
    "rows_plain": [
-    "Huh? It won't open."
+    "¿Eh? No se abre."
    ],
    "enabled": true
   },
@@ -338,14 +344,15 @@
    "b1": 46046,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "My scan shows no lock. It must be rusted shut.",
+   "en": "No detecto ninguna cerradura. La habrá atascado el óxido.",
    "rows": [
-    "My scan shows no lock. It",
-    "must be rusted shut."
+    "No detecto ninguna",
+    "cerradura. La habrá atascado",
+    "el óxido."
    ],
    "rows_plain": [
-    "My scan shows no lock. It must be",
-    "rusted shut."
+    "No detecto ninguna cerradura. La",
+    "habrá atascado el óxido."
    ],
    "enabled": true
   },
@@ -360,13 +367,13 @@
    "b1": 24823,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Well, they come and go underground.",
+   "en": "Bueno, vienen y van bajo tierra.",
    "rows": [
-    "Well, they come and go",
-    "underground."
+    "Bueno, vienen y van bajo",
+    "tierra."
    ],
    "rows_plain": [
-    "Well, they come and go underground."
+    "Bueno, vienen y van bajo tierra."
    ],
    "enabled": true
   },
@@ -381,12 +388,12 @@
    "b1": 12631,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's push together.",
+   "en": "Vamos a empujar juntos.",
    "rows": [
-    "Let's push together."
+    "Vamos a empujar juntos."
    ],
    "rows_plain": [
-    "Let's push together."
+    "Vamos a empujar juntos."
    ],
    "enabled": true
   },
@@ -401,13 +408,13 @@
    "b1": 26943,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ready? Push! One, two, three!",
+   "en": "¿Listo? ¡Empuja! ¡Una, dos y tres!",
    "rows": [
-    "Ready? Push! One, two,",
-    "three!"
+    "¿Listo? ¡Empuja! ¡Una, dos y",
+    "tres!"
    ],
    "rows_plain": [
-    "Ready? Push! One, two, three!"
+    "¿Listo? ¡Empuja! ¡Una, dos y tres!"
    ],
    "enabled": true
   },
@@ -422,12 +429,12 @@
    "b1": 12814,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's open.",
+   "en": "Está abierto.",
    "rows": [
-    "It's open."
+    "Está abierto."
    ],
    "rows_plain": [
-    "It's open."
+    "Está abierto."
    ],
    "enabled": true
   },
@@ -442,14 +449,15 @@
    "b1": 32964,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is the process of covering a Snatcher's frame,",
+   "en": "Este es el proceso de cubrir el marco de un Snatcher,",
    "rows": [
-    "This is the process of",
-    "covering a Snatcher's frame,"
+    "Este es el proceso de",
+    "cubrir el marco de un",
+    "Snatcher,"
    ],
    "rows_plain": [
-    "This is the process of covering a",
-    "Snatcher's frame,"
+    "Este es el proceso de cubrir el",
+    "marco de un Snatcher,"
    ],
    "enabled": true,
    "face": [
@@ -470,14 +478,14 @@
    "b1": 57011,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "its endoskeleton, with artificial skin.",
+   "en": "su esqueleto interno, con piel artificial.",
    "rows": [
-    "its endoskeleton, with",
-    "artificial skin."
+    "su esqueleto interno, con",
+    "piel artificial."
    ],
    "rows_plain": [
-    "its endoskeleton, with artificial",
-    "skin."
+    "su esqueleto interno, con piel",
+    "artificial."
    ],
    "enabled": true,
    "face": [
@@ -488,25 +496,51 @@
    "face_src": "own"
   },
   {
-   "id": "B250_c10f16",
+   "id": "B250_c10f16_es1",
    "line": 756,
    "act": 3,
    "sector": 2258,
    "offset": 254,
    "size": 74257,
    "b0": 0,
+   "b1": 66640,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Primero, ajustan el Snatcher desnudo para que coincida con su",
+   "rows": [
+    "Primero, ajustan el Snatcher",
+    "desnudo para que coincida",
+    "con su"
+   ],
+   "rows_plain": [
+    "Primero, ajustan el Snatcher desnudo",
+    "para que coincida con su"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B250_c10f16_es2",
+   "line": 756,
+   "act": 3,
+   "sector": 2258,
+   "offset": 254,
+   "size": 74257,
+   "b0": 66640,
    "b1": 74257,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First, they resize the bare Snatcher to match its victim.",
+   "en": "víctima.",
    "rows": [
-    "First, they resize the bare",
-    "Snatcher to match its",
-    "victim."
+    "víctima."
    ],
    "rows_plain": [
-    "First, they resize the bare Snatcher",
-    "to match its victim."
+    "víctima."
    ],
    "enabled": true,
    "face": [
@@ -527,61 +561,101 @@
    "b1": 30943,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Its shape and size are adjusted by extending",
+   "en": "Su forma y tamaño se modifican extendiendo",
    "rows": [
-    "Its shape and size are",
-    "adjusted by extending"
+    "Su forma y tamaño se",
+    "modifican extendiendo"
    ],
    "rows_plain": [
-    "Its shape and size are adjusted by",
-    "extending"
+    "Su forma y tamaño se modifican",
+    "extendiendo"
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f17b",
+   "id": "B250_c10f17b_es1",
    "line": 757,
    "act": 3,
    "sector": 2290,
    "offset": 143,
    "size": 185620,
    "b0": 30943,
-   "b1": 82908,
+   "b1": 79739,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "or contracting its units and slots. They change its sex by replacing the sex unit.",
+   "en": "o contrayendo sus unidades y ranuras. El sexo se cambia sustituyendo la unidad",
    "rows": [
-    "or contracting its units and",
-    "slots. They change its sex",
-    "by replacing the sex unit."
+    "o contrayendo sus unidades y",
+    "ranuras. El sexo se cambia",
+    "sustituyendo la unidad"
    ],
    "rows_plain": [
-    "or contracting its units and slots.",
-    "They change its sex by replacing the",
-    "sex unit."
+    "o contrayendo sus unidades y",
+    "ranuras. El sexo se cambia",
+    "sustituyendo la unidad"
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f17c",
+   "id": "B250_c10f17b_es2",
+   "line": 757,
+   "act": 3,
+   "sector": 2290,
+   "offset": 143,
+   "size": 185620,
+   "b0": 79739,
+   "b1": 82908,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "sexual.",
+   "rows": [
+    "sexual."
+   ],
+   "rows_plain": [
+    "sexual."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f17c_es1",
    "line": 757,
    "act": 3,
    "sector": 2290,
    "offset": 143,
    "size": 185620,
    "b0": 82908,
+   "b1": 124304,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Para copiar la cara de la víctima, ajustan las mandíbulas superior e",
+   "rows": [
+    "Para copiar la cara de la",
+    "víctima, ajustan las",
+    "mandíbulas superior e"
+   ],
+   "rows_plain": [
+    "Para copiar la cara de la víctima,",
+    "ajustan las mandíbulas superior e"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f17c_es2",
+   "line": 757,
+   "act": 3,
+   "sector": 2290,
+   "offset": 143,
+   "size": 185620,
+   "b0": 124304,
    "b1": 129949,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "To copy the victim's face, they adjust the upper and lower jaws,",
+   "en": "inferior,",
    "rows": [
-    "To copy the victim's face,",
-    "they adjust the upper and",
-    "lower jaws,"
+    "inferior,"
    ],
    "rows_plain": [
-    "To copy the victim's face, they",
-    "adjust the upper and lower jaws,"
+    "inferior,"
    ],
    "enabled": true
   },
@@ -596,37 +670,58 @@
    "b1": 185620,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "cheekbones, temporal bones and teeth to match the data.",
+   "en": "huesos temporales y dientes para que coincidan con los datos.",
    "rows": [
-    "cheekbones, temporal bones",
-    "and teeth to match the data."
+    "huesos temporales y dientes",
+    "para que coincidan con los",
+    "datos."
    ],
    "rows_plain": [
-    "cheekbones, temporal bones and teeth",
-    "to match the data."
+    "huesos temporales y dientes para que",
+    "coincidan con los datos."
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f18",
+   "id": "B250_c10f18_es1",
    "line": 758,
    "act": 3,
    "sector": 2369,
    "offset": 2167,
    "size": 43795,
    "b0": 0,
+   "b1": 37538,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Como dijo Gibson, esto limita el tamaño de las personas que pueden",
+   "rows": [
+    "Como dijo Gibson, esto",
+    "limita el tamaño de las",
+    "personas que pueden"
+   ],
+   "rows_plain": [
+    "Como dijo Gibson, esto limita el",
+    "tamaño de las personas que pueden"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f18_es2",
+   "line": 758,
+   "act": 3,
+   "sector": 2369,
+   "offset": 2167,
+   "size": 43795,
+   "b0": 37538,
    "b1": 43795,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "As Gibson said, this limits the size of the people they can snatch.",
+   "en": "arrebatar.",
    "rows": [
-    "As Gibson said, this limits",
-    "the size of the people they",
-    "can snatch."
+    "arrebatar."
    ],
    "rows_plain": [
-    "As Gibson said, this limits the size",
-    "of the people they can snatch."
+    "arrebatar."
    ],
    "enabled": true
   },
@@ -641,14 +736,15 @@
    "b1": 32591,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They can only expand or change shape so far.",
+   "en": "Sólo pueden expandirse o cambiar de forma hasta cierto punto.",
    "rows": [
-    "They can only expand or",
-    "change shape so far."
+    "Sólo pueden expandirse o",
+    "cambiar de forma hasta",
+    "cierto punto."
    ],
    "rows_plain": [
-    "They can only expand or change shape",
-    "so far."
+    "Sólo pueden expandirse o cambiar de",
+    "forma hasta cierto punto."
    ],
    "enabled": true
   },
@@ -663,38 +759,58 @@
    "b1": 62528,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They can't snatch children, the elderly or large men.",
+   "en": "No pueden secuestrar niños, ancianos ni hombres grandes.",
    "rows": [
-    "They can't snatch children,",
-    "the elderly or large men."
+    "No pueden secuestrar niños,",
+    "ancianos ni hombres grandes."
    ],
    "rows_plain": [
-    "They can't snatch children, the",
-    "elderly or large men."
+    "No pueden secuestrar niños, ancianos",
+    "ni hombres grandes."
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f20",
+   "id": "B250_c10f20_es1",
    "line": 760,
    "act": 3,
    "sector": 2415,
    "offset": 1586,
    "size": 65427,
    "b0": 0,
+   "b1": 36177,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "A continuación, cubren el esqueleto con músculo.",
+   "rows": [
+    "A continuación, cubren el",
+    "esqueleto con músculo."
+   ],
+   "rows_plain": [
+    "A continuación, cubren el",
+    "esqueleto con músculo."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f20_es2",
+   "line": 760,
+   "act": 3,
+   "sector": 2415,
+   "offset": 1586,
+   "size": 65427,
+   "b0": 36177,
    "b1": 65427,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Next, they cover the skeleton with muscle. Only skeletal muscle, of course.",
+   "en": "Sólo músculo esquelético, por supuesto.",
    "rows": [
-    "Next, they cover the",
-    "skeleton with muscle. Only",
-    "skeletal muscle, of course."
+    "Sólo músculo esquelético,",
+    "por supuesto."
    ],
    "rows_plain": [
-    "Next, they cover the skeleton with",
-    "muscle. Only skeletal muscle, of",
-    "course."
+    "Sólo músculo esquelético, por",
+    "supuesto."
    ],
    "enabled": true
   },
@@ -709,12 +825,12 @@
    "b1": 10093,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Is it organic?",
+   "en": "¿Es orgánico?",
    "rows": [
-    "Is it organic?"
+    "¿Es orgánico?"
    ],
    "rows_plain": [
-    "Is it organic?"
+    "¿Es orgánico?"
    ],
    "enabled": true
   },
@@ -729,15 +845,16 @@
    "b1": 54779,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No. It seems to be a plastic gel whose surface responds mechanically.",
+   "en": "No. Parece ser un gel de plástico cuya superficie responde mecánicamente.",
    "rows": [
-    "No. It seems to be a plastic",
-    "gel whose surface responds",
-    "mechanically."
+    "No. Parece ser un gel de",
+    "plástico cuya superficie",
+    "responde mecánicamente."
    ],
    "rows_plain": [
-    "No. It seems to be a plastic gel",
-    "whose surface responds mechanically."
+    "No. Parece ser un gel de plástico",
+    "cuya superficie responde",
+    "mecánicamente."
    ],
    "enabled": true
   },
@@ -752,15 +869,15 @@
    "b1": 95808,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It converts chemical reactions into mechanical energy.",
+   "en": "Convierte las reacciones químicas en energía mecánica.",
    "rows": [
-    "It converts chemical",
-    "reactions into mechanical",
-    "energy."
+    "Convierte las reacciones",
+    "químicas en energía",
+    "mecánica."
    ],
    "rows_plain": [
-    "It converts chemical reactions into",
-    "mechanical energy."
+    "Convierte las reacciones químicas",
+    "en energía mecánica."
    ],
    "enabled": true
   },
@@ -775,38 +892,58 @@
    "b1": 38676,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is where they apply the troublesome artificial skin.",
+   "en": "Aquí es donde aplican la piel artificial problemática.",
    "rows": [
-    "This is where they apply the",
-    "troublesome artificial skin."
+    "Aquí es donde aplican la",
+    "piel artificial",
+    "problemática."
    ],
    "rows_plain": [
-    "This is where they apply the",
-    "troublesome artificial skin."
+    "Aquí es donde aplican la piel",
+    "artificial problemática."
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f24",
+   "id": "B250_c10f24_es1",
    "line": 764,
    "act": 3,
    "sector": 2506,
    "offset": 106,
    "size": 124536,
    "b0": 0,
+   "b1": 79888,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Se injertan células sintéticas hechas con biotecnología y diseño",
+   "rows": [
+    "Se injertan células",
+    "sintéticas hechas con",
+    "biotecnología y diseño"
+   ],
+   "rows_plain": [
+    "Se injertan células sintéticas",
+    "hechas con biotecnología y diseño"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f24_es2",
+   "line": 764,
+   "act": 3,
+   "sector": 2506,
+   "offset": 106,
+   "size": 124536,
+   "b0": 79888,
    "b1": 90197,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Synthetic cells made with biotechnology and protein design are grafted",
+   "en": "proteico",
    "rows": [
-    "Synthetic cells made with",
-    "biotechnology and protein",
-    "design are grafted"
+    "proteico"
    ],
    "rows_plain": [
-    "Synthetic cells made with",
-    "biotechnology and protein design are",
-    "grafted"
+    "proteico"
    ],
    "enabled": true
   },
@@ -821,15 +958,15 @@
    "b1": 124536,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "on slowly to avoid rejection of the inorganic parts beneath.",
+   "en": "lentamente para evitar el rechazo de las partes inorgánicas debajo.",
    "rows": [
-    "on slowly to avoid rejection",
-    "of the inorganic parts",
-    "beneath."
+    "lentamente para evitar el",
+    "rechazo de las partes",
+    "inorgánicas debajo."
    ],
    "rows_plain": [
-    "on slowly to avoid rejection of the",
-    "inorganic parts beneath."
+    "lentamente para evitar el rechazo de",
+    "las partes inorgánicas debajo."
    ],
    "enabled": true
   },
@@ -844,14 +981,15 @@
    "b1": 23595,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Defective skin that turns cancerous under UV light.",
+   "en": "La piel defectuosa que se vuelve cancerosa bajo la luz UV.",
    "rows": [
-    "Defective skin that turns",
-    "cancerous under UV light."
+    "La piel defectuosa que se",
+    "vuelve cancerosa bajo la",
+    "luz UV."
    ],
    "rows_plain": [
-    "Defective skin that turns cancerous",
-    "under UV light."
+    "La piel defectuosa que se vuelve",
+    "cancerosa bajo la luz UV."
    ],
    "enabled": true
   },
@@ -866,14 +1004,15 @@
    "b1": 44032,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Finally, they implant hair on the head and body.",
+   "en": "Finalmente, se implantan pelos en la cabeza y el cuerpo.",
    "rows": [
-    "Finally, they implant hair",
-    "on the head and body."
+    "Finalmente, se implantan",
+    "pelos en la cabeza y el",
+    "cuerpo."
    ],
    "rows_plain": [
-    "Finally, they implant hair on the",
-    "head and body."
+    "Finalmente, se implantan pelos en",
+    "la cabeza y el cuerpo."
    ],
    "enabled": true
   },
@@ -888,14 +1027,15 @@
    "b1": 76333,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They transplant artificial hair follicle cells,",
+   "en": "Transplantan células artificiales del folículo piloso.",
    "rows": [
-    "They transplant artificial",
-    "hair follicle cells,"
+    "Transplantan células",
+    "artificiales del folículo",
+    "piloso."
    ],
    "rows_plain": [
-    "They transplant artificial hair",
-    "follicle cells,"
+    "Transplantan células artificiales",
+    "del folículo piloso."
    ],
    "enabled": true
   },
@@ -910,14 +1050,15 @@
    "b1": 99797,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "so the hair regrows even if it falls out.",
+   "en": "así que el cabello vuelve a crecer incluso si se cae.",
    "rows": [
-    "so the hair regrows even if",
-    "it falls out."
+    "así que el cabello vuelve",
+    "a crecer incluso si se",
+    "cae."
    ],
    "rows_plain": [
-    "so the hair regrows even if it falls",
-    "out."
+    "así que el cabello vuelve a crecer",
+    "incluso si se cae."
    ],
    "enabled": true
   },
@@ -932,14 +1073,15 @@
    "b1": 24606,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What about scars, blemishes and burns?",
+   "en": "¿Qué hay de las cicatrices, manchas y quemaduras?",
    "rows": [
-    "What about scars, blemishes",
-    "and burns?"
+    "¿Qué hay de las",
+    "cicatrices, manchas y",
+    "quemaduras?"
    ],
    "rows_plain": [
-    "What about scars, blemishes and",
-    "burns?"
+    "¿Qué hay de las cicatrices,",
+    "manchas y quemaduras?"
    ],
    "enabled": true
   },
@@ -954,14 +1096,16 @@
    "b1": 49225,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They're added at this stage, using the victim's data.",
+   "en": "Se añaden en esta etapa, utilizando los datos de la víctima.",
    "rows": [
-    "They're added at this stage,",
-    "using the victim's data."
+    "Se añaden en esta etapa,",
+    "utilizando los datos de la",
+    "víctima."
    ],
    "rows_plain": [
-    "They're added at this stage, using",
-    "the victim's data."
+    "Se añaden en esta etapa,",
+    "utilizando los datos de la",
+    "víctima."
    ],
    "enabled": true
   },
@@ -976,13 +1120,13 @@
    "b1": 74727,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Wrinkles and signs of age, too.",
+   "en": "También arrugas y signos de edad.",
    "rows": [
-    "Wrinkles and signs of age,",
-    "too."
+    "También arrugas y signos",
+    "de edad."
    ],
    "rows_plain": [
-    "Wrinkles and signs of age, too."
+    "También arrugas y signos de edad."
    ],
    "enabled": true
   },
@@ -997,14 +1141,14 @@
    "b1": 36429,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "This is where they create human replacements",
+   "en": "Aquí es donde crean reemplazos humanos",
    "rows": [
-    "This is where they create",
-    "human replacements"
+    "Aquí es donde crean",
+    "reemplazos humanos"
    ],
    "rows_plain": [
-    "This is where they create human",
-    "replacements"
+    "Aquí es donde crean reemplazos",
+    "humanos"
    ],
    "enabled": true,
    "face": [
@@ -1025,14 +1169,14 @@
    "b1": 68808,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "from endoskeletons sent by the Kremlin.",
+   "en": "de los endosqueletos enviados por el Kremlin.",
    "rows": [
-    "from endoskeletons sent by",
-    "the Kremlin."
+    "de los endosqueletos",
+    "enviados por el Kremlin."
    ],
    "rows_plain": [
-    "from endoskeletons sent by the",
-    "Kremlin."
+    "de los endosqueletos enviados por",
+    "el Kremlin."
    ],
    "enabled": true,
    "face": [
@@ -1053,14 +1197,14 @@
    "b1": 115243,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then they send them into the city through the tunnels.",
+   "en": "Luego los envían a la ciudad por los túneles.",
    "rows": [
-    "Then they send them into the",
-    "city through the tunnels."
+    "Luego los envían a la",
+    "ciudad por los túneles."
    ],
    "rows_plain": [
-    "Then they send them into the city",
-    "through the tunnels."
+    "Luego los envían a la ciudad por",
+    "los túneles."
    ],
    "enabled": true,
    "face": [
@@ -1081,14 +1225,14 @@
    "b1": 32062,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "And Queen Hospital maintains their artificial skin.",
+   "en": "Y Hospital Queen mantiene su piel artificial.",
    "rows": [
-    "And Queen Hospital maintains",
-    "their artificial skin."
+    "Y Hospital Queen mantiene",
+    "su piel artificial."
    ],
    "rows_plain": [
-    "And Queen Hospital maintains their",
-    "artificial skin."
+    "Y Hospital Queen mantiene su piel",
+    "artificial."
    ],
    "enabled": true
   },
@@ -1103,13 +1247,13 @@
    "b1": 15545,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "But who's behind it? And why?",
+   "en": "Pero ¿quién está detrás de esto?",
    "rows": [
-    "But who's behind it? And",
-    "why?"
+    "Pero ¿quién está detrás de",
+    "esto?"
    ],
    "rows_plain": [
-    "But who's behind it? And why?"
+    "Pero ¿quién está detrás de esto?"
    ],
    "enabled": true
   },
@@ -1124,15 +1268,15 @@
    "b1": 62196,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Look over there, Gillian. Several Snatchers are already complete.",
+   "en": "Mira por ahí, Gillian, ya hay varios Snatchers completos.",
    "rows": [
-    "Look over there, Gillian.",
-    "Several Snatchers are",
-    "already complete."
+    "Mira por ahí, Gillian, ya",
+    "hay varios Snatchers",
+    "completos."
    ],
    "rows_plain": [
-    "Look over there, Gillian. Several",
-    "Snatchers are already complete."
+    "Mira por ahí, Gillian, ya hay varios",
+    "Snatchers completos."
    ],
    "enabled": true
   },
@@ -1147,16 +1291,16 @@
    "b1": 42392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Look! The American president! The Japanese and British prime ministers!",
+   "en": "¡El presidente americano, los primeros ministros japoneses y británicos!",
    "rows": [
-    "Look! The American",
-    "president! The Japanese and",
-    "British prime ministers!"
+    "¡El presidente americano,",
+    "los primeros ministros",
+    "japoneses y británicos!"
    ],
    "rows_plain": [
-    "Look! The American president! The",
-    "Japanese and British prime",
-    "ministers!"
+    "¡El presidente americano, los",
+    "primeros ministros japoneses y",
+    "británicos!"
    ],
    "enabled": true
   },
@@ -1171,12 +1315,12 @@
    "b1": 13103,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You too, Gillian!",
+   "en": "¡Tú también, Gillian!",
    "rows": [
-    "You too, Gillian!"
+    "¡Tú también, Gillian!"
    ],
    "rows_plain": [
-    "You too, Gillian!"
+    "¡Tú también, Gillian!"
    ],
    "enabled": true
   },
@@ -1191,39 +1335,65 @@
    "b1": 62745,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I knew it! They'll attack the summit and snatch every country's leaders at once!",
+   "en": "¡Lo sabía! ¡Atacarán la cumbre y suplantarán a todos los mandatarios a la vez!",
    "rows": [
-    "I knew it! They'll attack",
-    "the summit and snatch every",
-    "country's leaders at once!"
+    "¡Lo sabía! ¡Atacarán la",
+    "cumbre y suplantarán a todos",
+    "los mandatarios a la vez!"
    ],
    "rows_plain": [
-    "I knew it! They'll attack the summit",
-    "and snatch every country's leaders",
-    "at once!"
+    "¡Lo sabía! ¡Atacarán la cumbre y",
+    "suplantarán a todos los mandatarios",
+    "a la vez!"
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f36",
+   "id": "B250_c10f36_es1",
    "line": 776,
    "act": 3,
    "sector": 2803,
    "offset": 425,
    "size": 60818,
    "b0": 0,
+   "b1": 55626,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Quieren secuestrarte, el último JUNKER, y luego abandonar la",
+   "rows": [
+    "Quieren secuestrarte, el",
+    "último JUNKER, y luego",
+    "abandonar la"
+   ],
+   "rows_plain": [
+    "Quieren secuestrarte, el último",
+    "JUNKER, y luego abandonar la"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B250_c10f36_es2",
+   "line": 776,
+   "act": 3,
+   "sector": 2803,
+   "offset": 425,
+   "size": 60818,
+   "b0": 55626,
    "b1": 60818,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They intend to snatch you, the last JUNKER, and then leave the city.",
+   "en": "ciudad.",
    "rows": [
-    "They intend to snatch you,",
-    "the last JUNKER, and then",
-    "leave the city."
+    "ciudad."
    ],
    "rows_plain": [
-    "They intend to snatch you, the last",
-    "JUNKER, and then leave the city."
+    "ciudad."
    ],
    "enabled": true,
    "face": [
@@ -1244,16 +1414,15 @@
    "b1": 57468,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Snatch the world's leaders, and the world is theirs. But it doesn't make sense.",
+   "en": "Robar a los líderes del mundo y el mundo será suyo. Pero no cuadra.",
    "rows": [
-    "Snatch the world's leaders,",
-    "and the world is theirs. But",
-    "it doesn't make sense."
+    "Robar a los líderes del",
+    "mundo y el mundo será suyo.",
+    "Pero no cuadra."
    ],
    "rows_plain": [
-    "Snatch the world's leaders, and the",
-    "world is theirs. But it doesn't make",
-    "sense."
+    "Robar a los líderes del mundo y el",
+    "mundo será suyo. Pero no cuadra."
    ],
    "enabled": true
   },
@@ -1268,40 +1437,59 @@
    "b1": 99660,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Their defective artificial skin should make global expansion difficult.",
+   "en": "Su piel artificial defectuosa dificultará la expansión global.",
    "rows": [
-    "Their defective artificial",
-    "skin should make global",
-    "expansion difficult."
+    "Su piel artificial",
+    "defectuosa dificultará la",
+    "expansión global."
    ],
    "rows_plain": [
-    "Their defective artificial skin",
-    "should make global expansion",
-    "difficult."
+    "Su piel artificial defectuosa",
+    "dificultará la expansión global."
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f38",
+   "id": "B250_c10f38_es1",
    "line": 778,
    "act": 3,
    "sector": 2872,
    "offset": 547,
    "size": 69356,
    "b0": 0,
+   "b1": 49540,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Chin dijo que habían encontrado una manera de perfeccionar su piel.",
+   "rows": [
+    "Chin dijo que habían",
+    "encontrado una manera de",
+    "perfeccionar su piel."
+   ],
+   "rows_plain": [
+    "Chin dijo que habían encontrado",
+    "una manera de perfeccionar su",
+    "piel."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f38_es2",
+   "line": 778,
+   "act": 3,
+   "sector": 2872,
+   "offset": 547,
+   "size": 69356,
+   "b0": 49540,
    "b1": 69356,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Chin said they'd found a way to perfect their skin. Could something have happened?",
+   "en": "¿Podría haber pasado algo?",
    "rows": [
-    "Chin said they'd found a way",
-    "to perfect their skin. Could",
-    "something have happened?"
+    "¿Podría haber pasado algo?"
    ],
    "rows_plain": [
-    "Chin said they'd found a way to",
-    "perfect their skin. Could something",
-    "have happened?"
+    "¿Podría haber pasado algo?"
    ],
    "enabled": true
   },
@@ -1316,14 +1504,14 @@
    "b1": 44996,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I don't know. But look how many Snatchers there are.",
+   "en": "No lo sé, pero mira cuántos Snatchers hay.",
    "rows": [
-    "I don't know. But look how",
-    "many Snatchers there are."
+    "No lo sé, pero mira",
+    "cuántos Snatchers hay."
    ],
    "rows_plain": [
-    "I don't know. But look how many",
-    "Snatchers there are."
+    "No lo sé, pero mira cuántos",
+    "Snatchers hay."
    ],
    "enabled": true
   },
@@ -1338,37 +1526,57 @@
    "b1": 83160,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They're certainly planning something new.",
+   "en": "Ciertamente están planeando algo nuevo.",
    "rows": [
-    "They're certainly planning",
-    "something new."
+    "Ciertamente están",
+    "planeando algo nuevo."
    ],
    "rows_plain": [
-    "They're certainly planning something",
-    "new."
+    "Ciertamente están planeando algo",
+    "nuevo."
    ],
    "enabled": true
   },
   {
-   "id": "B250_c10f40",
+   "id": "B250_c10f40_es1",
    "line": 780,
    "act": 3,
    "sector": 2937,
    "offset": 2003,
    "size": 50881,
    "b0": 0,
+   "b1": 47533,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Gillian, esta es la base de los Snatchers. ¡Hay que destruirla",
+   "rows": [
+    "Gillian, esta es la base de",
+    "los Snatchers. ¡Hay que",
+    "destruirla"
+   ],
+   "rows_plain": [
+    "Gillian, esta es la base de los",
+    "Snatchers. ¡Hay que destruirla"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B250_c10f40_es2",
+   "line": 780,
+   "act": 3,
+   "sector": 2937,
+   "offset": 2003,
+   "size": 50881,
+   "b0": 47533,
    "b1": 50881,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is definitely the Snatchers' base, Gillian. Let's destroy it all!",
+   "en": "entera!",
    "rows": [
-    "This is definitely the",
-    "Snatchers' base, Gillian.",
-    "Let's destroy it all!"
+    "entera!"
    ],
    "rows_plain": [
-    "This is definitely the Snatchers'",
-    "base, Gillian. Let's destroy it all!"
+    "entera!"
    ],
    "enabled": true
   },
@@ -1383,15 +1591,14 @@
    "b1": 40336,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No! Jamie's still here! Metal, how much time is left?",
+   "en": "¡No! ¡Jamie sigue aquí! Metal, ¿cuánto tiempo queda?",
    "rows": [
-    "No! Jamie's still here!",
-    "Metal, how much time is",
-    "left?"
+    "¡No! ¡Jamie sigue aquí!",
+    "Metal, ¿cuánto tiempo queda?"
    ],
    "rows_plain": [
-    "No! Jamie's still here! Metal, how",
-    "much time is left?"
+    "¡No! ¡Jamie sigue aquí! Metal,",
+    "¿cuánto tiempo queda?"
    ],
    "enabled": true
   },
@@ -1406,14 +1613,14 @@
    "b1": 37317,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The summit has started. We're out of time.",
+   "en": "La cumbre ha empezado. Se acabó el tiempo.",
    "rows": [
-    "The summit has started.",
-    "We're out of time."
+    "La cumbre ha empezado. Se",
+    "acabó el tiempo."
    ],
    "rows_plain": [
-    "The summit has started. We're out of",
-    "time."
+    "La cumbre ha empezado. Se acabó el",
+    "tiempo."
    ],
    "enabled": true
   },
@@ -1428,16 +1635,15 @@
    "b1": 93218,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "After the deadline, I can't help you anymore. I'll have to take you into custody.",
+   "en": "Después de la fecha límite, no puedo ayudarte más.",
    "rows": [
-    "After the deadline, I can't",
-    "help you anymore. I'll have",
-    "to take you into custody."
+    "Después de la fecha",
+    "límite, no puedo ayudarte",
+    "más."
    ],
    "rows_plain": [
-    "After the deadline, I can't help you",
-    "anymore. I'll have to take you into",
-    "custody."
+    "Después de la fecha límite, no",
+    "puedo ayudarte más."
    ],
    "enabled": true
   },
@@ -1452,15 +1658,14 @@
    "b1": 49630,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right. If the military strikes here, what weapon will they use?",
+   "en": "Si los militares atacan aquí, ¿qué arma usarán?",
    "rows": [
-    "All right. If the military",
-    "strikes here, what weapon",
-    "will they use?"
+    "Si los militares atacan",
+    "aquí, ¿qué arma usarán?"
    ],
    "rows_plain": [
-    "All right. If the military strikes",
-    "here, what weapon will they use?"
+    "Si los militares atacan aquí, ¿qué",
+    "arma usarán?"
    ],
    "enabled": true
   },
@@ -1475,14 +1680,15 @@
    "b1": 33847,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Probably a particle beam from a killer satellite.",
+   "en": "Probablemente un rayo de partículas de un satélite asesino.",
    "rows": [
-    "Probably a particle beam",
-    "from a killer satellite."
+    "Probablemente un rayo de",
+    "partículas de un satélite",
+    "asesino."
    ],
    "rows_plain": [
-    "Probably a particle beam from a",
-    "killer satellite."
+    "Probablemente un rayo de",
+    "partículas de un satélite asesino."
    ],
    "enabled": true
   },
@@ -1497,14 +1703,14 @@
    "b1": 33788,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A particle beam? There'll be nothing left.",
+   "en": "¿Un haz de partículas? No va a quedar nada.",
    "rows": [
-    "A particle beam? There'll be",
-    "nothing left."
+    "¿Un haz de partículas? No va",
+    "a quedar nada."
    ],
    "rows_plain": [
-    "A particle beam? There'll be nothing",
-    "left."
+    "¿Un haz de partículas? No va a",
+    "quedar nada."
    ],
    "enabled": true,
    "face": [
@@ -1525,15 +1731,14 @@
    "b1": 46046,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Everything will vaporize. Only a huge crater will remain.",
+   "en": "Todo se vaporizará; solo quedará un gran cráter.",
    "rows": [
-    "Everything will vaporize.",
-    "Only a huge crater will",
-    "remain."
+    "Todo se vaporizará; solo",
+    "quedará un gran cráter."
    ],
    "rows_plain": [
-    "Everything will vaporize. Only a",
-    "huge crater will remain."
+    "Todo se vaporizará; solo quedará un",
+    "gran cráter."
    ],
    "enabled": true
   },
@@ -1548,14 +1753,14 @@
    "b1": 53255,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ask them for another hour, Metal! Even thirty minutes!",
+   "en": "Pídales otra hora, Metal, incluso treinta minutos.",
    "rows": [
-    "Ask them for another hour,",
-    "Metal! Even thirty minutes!"
+    "Pídales otra hora, Metal,",
+    "incluso treinta minutos."
    ],
    "rows_plain": [
-    "Ask them for another hour, Metal!",
-    "Even thirty minutes!"
+    "Pídales otra hora, Metal, incluso",
+    "treinta minutos."
    ],
    "enabled": true,
    "face": [
@@ -1576,13 +1781,13 @@
    "b1": 22277,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood. I'll do what I can.",
+   "en": "Comprendo, haré lo que pueda.",
    "rows": [
-    "Understood. I'll do what I",
-    "can."
+    "Comprendo, haré lo que",
+    "pueda."
    ],
    "rows_plain": [
-    "Understood. I'll do what I can."
+    "Comprendo, haré lo que pueda."
    ],
    "enabled": true
   },
@@ -1597,13 +1802,14 @@
    "b1": 16671,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'll rescue Jamie while you do that.",
+   "en": "Yo rescataré a Jamie mientras haces eso.",
    "rows": [
-    "I'll rescue Jamie while you",
-    "do that."
+    "Yo rescataré a Jamie",
+    "mientras haces eso."
    ],
    "rows_plain": [
-    "I'll rescue Jamie while you do that."
+    "Yo rescataré a Jamie mientras",
+    "haces eso."
    ],
    "enabled": true
   },
@@ -1618,14 +1824,14 @@
    "b1": 37304,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Snow Cedar makes the signal unstable here.",
+   "en": "El cedro de las nieves está interfiriendo en la señal.",
    "rows": [
-    "Snow Cedar makes the signal",
-    "unstable here."
+    "El cedro de las nieves está",
+    "interfiriendo en la señal."
    ],
    "rows_plain": [
-    "Snow Cedar makes the signal unstable",
-    "here."
+    "El cedro de las nieves está",
+    "interfiriendo en la señal."
    ],
    "enabled": true
   },
@@ -1640,14 +1846,14 @@
    "b1": 60397,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll go outside the area to contact them.",
+   "en": "Iré fuera de la zona para contactarlos.",
    "rows": [
-    "I'll go outside the area to",
-    "contact them."
+    "Iré fuera de la zona para",
+    "contactarlos."
    ],
    "rows_plain": [
-    "I'll go outside the area to contact",
-    "them."
+    "Iré fuera de la zona para",
+    "contactarlos."
    ],
    "enabled": true
   },
@@ -1662,12 +1868,13 @@
    "b1": 19498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right. Please, Metal.",
+   "en": "Está bien, por favor, Metal.",
    "rows": [
-    "All right. Please, Metal."
+    "Está bien, por favor,",
+    "Metal."
    ],
    "rows_plain": [
-    "All right. Please, Metal."
+    "Está bien, por favor, Metal."
    ],
    "enabled": true
   },
@@ -1682,14 +1889,14 @@
    "b1": 43593,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Thirty minutes, Gillian. Promise you'll come back.",
+   "en": "30 minutos, Gillian. Prométeme que volverás.",
    "rows": [
-    "Thirty minutes, Gillian.",
-    "Promise you'll come back."
+    "30 minutos, Gillian.",
+    "Prométeme que volverás."
    ],
    "rows_plain": [
-    "Thirty minutes, Gillian. Promise",
-    "you'll come back."
+    "30 minutos, Gillian. Prométeme que",
+    "volverás."
    ],
    "enabled": true
   },
@@ -1704,12 +1911,12 @@
    "b1": 4061,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I will.",
+   "en": "Lo haré.",
    "rows": [
-    "I will."
+    "Lo haré."
    ],
    "rows_plain": [
-    "I will."
+    "Lo haré."
    ],
    "enabled": true,
    "face": [
@@ -1730,13 +1937,13 @@
    "b1": 47942,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'm sorry I couldn't be more help, Gillian.",
+   "en": "Siento no poder ser más de ayuda, Gillian.",
    "rows": [
-    "I'm sorry I couldn't be more",
-    "help, Gillian."
+    "Siento no poder ser más de",
+    "ayuda, Gillian."
    ],
    "rows_plain": [
-    "I'm sorry I couldn't be more help,",
+    "Siento no poder ser más de ayuda,",
     "Gillian."
    ],
    "enabled": true
@@ -1752,15 +1959,16 @@
    "b1": 45265,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Don't worry. With no one slowing me down, thirty minutes is plenty!",
+   "en": "¡No te preocupes, si nadie me ralentiza, 30 minutos son suficientes!",
    "rows": [
-    "Don't worry. With no one",
-    "slowing me down, thirty",
-    "minutes is plenty!"
+    "¡No te preocupes, si nadie",
+    "me ralentiza, 30 minutos",
+    "son suficientes!"
    ],
    "rows_plain": [
-    "Don't worry. With no one slowing me",
-    "down, thirty minutes is plenty!"
+    "¡No te preocupes, si nadie me",
+    "ralentiza, 30 minutos son",
+    "suficientes!"
    ],
    "enabled": true
   },
@@ -1775,12 +1983,12 @@
    "b1": 11025,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Go!",
+   "en": "¡Vamos!",
    "rows": [
-    "Go!"
+    "¡Vamos!"
    ],
    "rows_plain": [
-    "Go!"
+    "¡Vamos!"
    ],
    "enabled": true,
    "note": "'Go!' is 0.32 s of audio and the plain box comes up about 0.3 s into a line: the card was never shown (the regression's short-cue check). Its window runs on to a second of the decoder's count, which keeps counting past the line's 3,531 bytes (to ~14,000), until the next line takes over"
@@ -1796,12 +2004,12 @@
    "b1": 24723,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood! Thirty minutes!",
+   "en": "¡Entendido, 30 minutos!",
    "rows": [
-    "Understood! Thirty minutes!"
+    "¡Entendido, 30 minutos!"
    ],
    "rows_plain": [
-    "Understood! Thirty minutes!"
+    "¡Entendido, 30 minutos!"
    ],
    "enabled": true
   },
@@ -1816,13 +2024,13 @@
    "b1": 37928,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Thirty minutes. That's tight.",
+   "en": "30 minutos, eso es apretado.",
    "rows": [
-    "Thirty minutes. That's",
-    "tight."
+    "30 minutos, eso es",
+    "apretado."
    ],
    "rows_plain": [
-    "Thirty minutes. That's tight."
+    "30 minutos, eso es apretado."
    ],
    "enabled": true,
    "face": [
@@ -1843,14 +2051,14 @@
    "b1": 33955,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Only that room left. Let's open the door.",
+   "en": "Sólo queda esa habitación. Abre la puerta.",
    "rows": [
-    "Only that room left. Let's",
-    "open the door."
+    "Sólo queda esa habitación.",
+    "Abre la puerta."
    ],
    "rows_plain": [
-    "Only that room left. Let's open the",
-    "door."
+    "Sólo queda esa habitación. Abre la",
+    "puerta."
    ],
    "enabled": true
   }

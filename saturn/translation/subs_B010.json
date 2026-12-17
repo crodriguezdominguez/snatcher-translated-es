@@ -21,15 +21,14 @@
    "b1": 33233,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm Gillian Seed. I've been assigned to JUNKER as of today.",
+   "en": "Soy Gillian Seed. Desde hoy estoy destinado en JUNKER.",
    "rows": [
-    "I'm Gillian Seed. I've been",
-    "assigned to JUNKER as of",
-    "today."
+    "Soy Gillian Seed. Desde hoy",
+    "estoy destinado en JUNKER."
    ],
    "rows_plain": [
-    "I'm Gillian Seed. I've been assigned",
-    "to JUNKER as of today."
+    "Soy Gillian Seed. Desde hoy estoy",
+    "destinado en JUNKER."
    ],
    "enabled": true,
    "face": [
@@ -50,13 +49,12 @@
    "b1": 28982,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Mr. Gillian Seed. My apologies.",
+   "en": "Perdone, señor Seed.",
    "rows": [
-    "Mr. Gillian Seed. My",
-    "apologies."
+    "Perdone, señor Seed."
    ],
    "rows_plain": [
-    "Mr. Gillian Seed. My apologies."
+    "Perdone, señor Seed."
    ],
    "enabled": true,
    "face": [
@@ -77,12 +75,12 @@
    "b1": 9413,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Mr. Seed.",
+   "en": "Señor Seed.",
    "rows": [
-    "Mr. Seed."
+    "Señor Seed."
    ],
    "rows_plain": [
-    "Mr. Seed."
+    "Señor Seed."
    ],
    "enabled": true
   },
@@ -97,13 +95,14 @@
    "b1": 28904,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Just Gillian, Mika. Call me Gillian.",
+   "en": "Gillian, a secas. Llámame Gillian, Mika.",
    "rows": [
-    "Just Gillian, Mika. Call me",
-    "Gillian."
+    "Gillian, a secas. Llámame",
+    "Gillian, Mika."
    ],
    "rows_plain": [
-    "Just Gillian, Mika. Call me Gillian."
+    "Gillian, a secas. Llámame Gillian,",
+    "Mika."
    ],
    "enabled": true,
    "face": [
@@ -124,16 +123,14 @@
    "b1": 62582,
    "speaker": "Mika",
    "colour": 3,
-   "en": "All right, Gillian. I'll open the door to HQ. I'll show you around inside.",
+   "en": "De acuerdo, Gillian. Te abro y te enseño el cuartel.",
    "rows": [
-    "All right, Gillian. I'll",
-    "open the door to HQ. I'll",
-    "show you around inside."
+    "De acuerdo, Gillian. Te abro",
+    "y te enseño el cuartel."
    ],
    "rows_plain": [
-    "All right, Gillian. I'll open the",
-    "door to HQ. I'll show you around",
-    "inside."
+    "De acuerdo, Gillian. Te abro y te",
+    "enseño el cuartel."
    ],
    "enabled": true,
    "face": [
@@ -154,15 +151,15 @@
    "b1": 53356,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Oh, right. The Chief asked me to show you around when you arrived.",
+   "en": "Ah, sí. El jefe me pidió que te enseñara el cuartel cuando llegaras.",
    "rows": [
-    "Oh, right. The Chief asked",
-    "me to show you around when",
-    "you arrived."
+    "Ah, sí. El jefe me pidió que",
+    "te enseñara el cuartel",
+    "cuando llegaras."
    ],
    "rows_plain": [
-    "Oh, right. The Chief asked me to",
-    "show you around when you arrived."
+    "Ah, sí. El jefe me pidió que te",
+    "enseñara el cuartel cuando llegaras."
    ],
    "enabled": true
   },
@@ -177,12 +174,12 @@
    "b1": 6560,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Chief?",
+   "en": "¿El jefe?",
    "rows": [
-    "The Chief?"
+    "¿El jefe?"
    ],
    "rows_plain": [
-    "The Chief?"
+    "¿El jefe?"
    ],
    "enabled": true
   },
@@ -197,14 +194,14 @@
    "b1": 41543,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The head of JUNKER HQ. He's through that door.",
+   "en": "El jefe de JUNKER. Está tras esa puerta.",
    "rows": [
-    "The head of JUNKER HQ. He's",
-    "through that door."
+    "El jefe de JUNKER. Está tras",
+    "esa puerta."
    ],
    "rows_plain": [
-    "The head of JUNKER HQ. He's through",
-    "that door."
+    "El jefe de JUNKER. Está tras esa",
+    "puerta."
    ],
    "enabled": true
   },
@@ -219,13 +216,13 @@
    "b1": 30338,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Chief, I've brought Mr. Gillian Seed.",
+   "en": "Jefe, le presento al señor Gillian Seed.",
    "rows": [
-    "Chief, I've brought Mr.",
+    "Jefe, le presento al señor",
     "Gillian Seed."
    ],
    "rows_plain": [
-    "Chief, I've brought Mr. Gillian",
+    "Jefe, le presento al señor Gillian",
     "Seed."
    ],
    "enabled": true,
@@ -247,15 +244,15 @@
    "b1": 80531,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Welcome, Gillian Seed. I'm Benson Cunningham, Chief of JUNKER HQ.",
+   "en": "Bienvenido, Gillian. Soy Benson Cunningham, el jefe de JUNKER.",
    "rows": [
-    "Welcome, Gillian Seed. I'm",
-    "Benson Cunningham, Chief of",
-    "JUNKER HQ."
+    "Bienvenido, Gillian. Soy",
+    "Benson Cunningham, el jefe",
+    "de JUNKER."
    ],
    "rows_plain": [
-    "Welcome, Gillian Seed. I'm Benson",
-    "Cunningham, Chief of JUNKER HQ."
+    "Bienvenido, Gillian. Soy Benson",
+    "Cunningham, el jefe de JUNKER."
    ],
    "enabled": true,
    "face": [
@@ -263,7 +260,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_010",
@@ -276,14 +274,15 @@
    "b1": 40048,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm Gillian Seed, from the 17th Special Forces Unit.",
+   "en": "Soy Gillian Seed, de la Unidad 17 de Fuerzas Especiales.",
    "rows": [
-    "I'm Gillian Seed, from the",
-    "17th Special Forces Unit."
+    "Soy Gillian Seed, de la",
+    "Unidad 17 de Fuerzas",
+    "Especiales."
    ],
    "rows_plain": [
-    "I'm Gillian Seed, from the 17th",
-    "Special Forces Unit."
+    "Soy Gillian Seed, de la Unidad 17 de",
+    "Fuerzas Especiales."
    ],
    "enabled": true,
    "face": [
@@ -294,25 +293,25 @@
    "face_src": "own"
   },
   {
-   "id": "B010_011",
+   "id": "B010_011_es1",
    "line": 209,
    "act": 1,
    "sector": 3894,
    "offset": 772,
    "size": 92357,
    "b0": 0,
-   "b1": 53949,
+   "b1": 46808,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Seed, I've heard how well you did in special military training.",
+   "en": "Seed, me han hablado muy bien de tu paso por las fuerzas",
    "rows": [
-    "Seed, I've heard how well",
-    "you did in special military",
-    "training."
+    "Seed, me han hablado muy",
+    "bien de tu paso por las",
+    "fuerzas"
    ],
    "rows_plain": [
-    "Seed, I've heard how well you did in",
-    "special military training."
+    "Seed, me han hablado muy bien de tu",
+    "paso por las fuerzas"
    ],
    "enabled": true,
    "face": [
@@ -320,7 +319,35 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
+  },
+  {
+   "id": "B010_011_es2",
+   "line": 209,
+   "act": 1,
+   "sector": 3894,
+   "offset": 772,
+   "size": 92357,
+   "b0": 46808,
+   "b1": 53949,
+   "speaker": "Chief",
+   "colour": 6,
+   "en": "especiales.",
+   "rows": [
+    "especiales."
+   ],
+   "rows_plain": [
+    "especiales."
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_011b",
@@ -333,15 +360,14 @@
    "b1": 92357,
    "speaker": "Chief",
    "colour": 6,
-   "en": "I want you to put those talents to work on this assignment.",
+   "en": "Quiero que aproveches esas habilidades en esta misión.",
    "rows": [
-    "I want you to put those",
-    "talents to work on this",
-    "assignment."
+    "Quiero que aproveches esas",
+    "habilidades en esta misión."
    ],
    "rows_plain": [
-    "I want you to put those talents to",
-    "work on this assignment."
+    "Quiero que aproveches esas",
+    "habilidades en esta misión."
    ],
    "enabled": true,
    "face": [
@@ -349,7 +375,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_012",
@@ -362,17 +389,18 @@
    "b1": 74535,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Your file says you have amnesia. Has your memory returned?",
+   "en": "Según tu expediente tienes amnesia. ¿Has recuperado la memoria?",
    "rows": [
-    "Your file says you have",
-    "amnesia. Has your memory",
-    "returned?"
+    "Según tu expediente tienes",
+    "amnesia. ¿Has recuperado la",
+    "memoria?"
    ],
    "rows_plain": [
-    "Your file says you have amnesia. Has",
-    "your memory returned?"
+    "Según tu expediente tienes amnesia.",
+    "¿Has recuperado la memoria?"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Jefe"
   },
   {
    "id": "B010_013",
@@ -385,14 +413,14 @@
    "b1": 30448,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's right. The military found me three years ago.",
+   "en": "Así es. El ejército me encontró hace tres años.",
    "rows": [
-    "That's right. The military",
-    "found me three years ago."
+    "Así es. El ejército me",
+    "encontró hace tres años."
    ],
    "rows_plain": [
-    "That's right. The military found me",
-    "three years ago."
+    "Así es. El ejército me encontró hace",
+    "tres años."
    ],
    "enabled": true,
    "face": [
@@ -413,13 +441,14 @@
    "b1": 60895,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I remember nothing from before that.",
+   "en": "No recuerdo nada de antes de aquello.",
    "rows": [
-    "I remember nothing from",
-    "before that."
+    "No recuerdo nada de antes de",
+    "aquello."
    ],
    "rows_plain": [
-    "I remember nothing from before that."
+    "No recuerdo nada de antes de",
+    "aquello."
    ],
    "enabled": true,
    "face": [
@@ -440,12 +469,12 @@
    "b1": 14189,
    "speaker": "Mika",
    "colour": 3,
-   "en": "You had a wife, didn't you?",
+   "en": "Estabas casado, ¿verdad?",
    "rows": [
-    "You had a wife, didn't you?"
+    "Estabas casado, ¿verdad?"
    ],
    "rows_plain": [
-    "You had a wife, didn't you?"
+    "Estabas casado, ¿verdad?"
    ],
    "enabled": true,
    "face": [
@@ -466,15 +495,15 @@
    "b1": 49648,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Yes, but we're separated now. Neither of us has any memories.",
+   "en": "Sí, pero nos separamos. Ninguno recuerda su vida anterior.",
    "rows": [
-    "Yes, but we're separated",
-    "now. Neither of us has any",
-    "memories."
+    "Sí, pero nos separamos.",
+    "Ninguno recuerda su vida",
+    "anterior."
    ],
    "rows_plain": [
-    "Yes, but we're separated now.",
-    "Neither of us has any memories."
+    "Sí, pero nos separamos. Ninguno",
+    "recuerda su vida anterior."
    ],
    "enabled": true,
    "face": [
@@ -495,12 +524,13 @@
    "b1": 74472,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "How could we make it work?",
+   "en": "¿Cómo iba a funcionar lo nuestro?",
    "rows": [
-    "How could we make it work?"
+    "¿Cómo iba a funcionar lo",
+    "nuestro?"
    ],
    "rows_plain": [
-    "How could we make it work?"
+    "¿Cómo iba a funcionar lo nuestro?"
    ],
    "enabled": true,
    "face": [
@@ -521,12 +551,12 @@
    "b1": 9726,
    "speaker": "Chief",
    "colour": 6,
-   "en": "I can imagine.",
+   "en": "Me lo imagino.",
    "rows": [
-    "I can imagine."
+    "Me lo imagino."
    ],
    "rows_plain": [
-    "I can imagine."
+    "Me lo imagino."
    ],
    "enabled": true,
    "face": [
@@ -534,7 +564,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_017",
@@ -547,14 +578,14 @@
    "b1": 29209,
    "speaker": "Chief",
    "colour": 6,
-   "en": "You should understand your assignment now.",
+   "en": "Supongo que ya tienes clara tu misión.",
    "rows": [
-    "You should understand your",
-    "assignment now."
+    "Supongo que ya tienes clara",
+    "tu misión."
    ],
    "rows_plain": [
-    "You should understand your",
-    "assignment now."
+    "Supongo que ya tienes clara tu",
+    "misión."
    ],
    "enabled": true,
    "face": [
@@ -562,7 +593,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_018",
@@ -575,12 +607,13 @@
    "b1": 30038,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I see. Like a police badge.",
+   "en": "Entiendo. Como una placa de policía.",
    "rows": [
-    "I see. Like a police badge."
+    "Entiendo. Como una placa de",
+    "policía."
    ],
    "rows_plain": [
-    "I see. Like a police badge."
+    "Entiendo. Como una placa de policía."
    ],
    "enabled": true,
    "face": [
@@ -601,15 +634,14 @@
    "b1": 43539,
    "speaker": "Chief",
    "colour": 6,
-   "en": "It's not much, but here's money for your investigation expenses.",
+   "en": "Toma, para los gastos de la investigación. No es mucho.",
    "rows": [
-    "It's not much, but here's",
-    "money for your investigation",
-    "expenses."
+    "Toma, para los gastos de la",
+    "investigación. No es mucho."
    ],
    "rows_plain": [
-    "It's not much, but here's money for",
-    "your investigation expenses."
+    "Toma, para los gastos de la",
+    "investigación. No es mucho."
    ],
    "enabled": true,
    "face": [
@@ -617,7 +649,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_020",
@@ -630,12 +663,12 @@
    "b1": 9369,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Cash?",
+   "en": "¿El dinero en efectivo?",
    "rows": [
-    "Cash?"
+    "¿El dinero en efectivo?"
    ],
    "rows_plain": [
-    "Cash?"
+    "¿El dinero en efectivo?"
    ],
    "enabled": true,
    "face": [
@@ -656,15 +689,15 @@
    "b1": 47255,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Cards only work in certain areas. You'll definitely need cash.",
+   "en": "Hay sitios donde no aceptan tarjetas. Te hará falta efectivo.",
    "rows": [
-    "Cards only work in certain",
-    "areas. You'll definitely",
-    "need cash."
+    "Hay sitios donde no aceptan",
+    "tarjetas. Te hará falta",
+    "efectivo."
    ],
    "rows_plain": [
-    "Cards only work in certain areas.",
-    "You'll definitely need cash."
+    "Hay sitios donde no aceptan",
+    "tarjetas. Te hará falta efectivo."
    ],
    "enabled": true,
    "face": [
@@ -672,7 +705,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_022",
@@ -685,12 +719,12 @@
    "b1": 22181,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Sounds like a rough city.",
+   "en": "Parece una ciudad dura.",
    "rows": [
-    "Sounds like a rough city."
+    "Parece una ciudad dura."
    ],
    "rows_plain": [
-    "Sounds like a rough city."
+    "Parece una ciudad dura."
    ],
    "enabled": true,
    "face": [
@@ -711,14 +745,14 @@
    "b1": 37462,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Get your JUNKER equipment from Harry, our mechanic.",
+   "en": "Pídele tu equipo a Harry, nuestro mecánico.",
    "rows": [
-    "Get your JUNKER equipment",
-    "from Harry, our mechanic."
+    "Pídele tu equipo a Harry,",
+    "nuestro mecánico."
    ],
    "rows_plain": [
-    "Get your JUNKER equipment from",
-    "Harry, our mechanic."
+    "Pídele tu equipo a Harry, nuestro",
+    "mecánico."
    ],
    "enabled": true,
    "face": [
@@ -726,7 +760,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B010_035",
@@ -739,16 +774,15 @@
    "b1": 69107,
    "speaker": "Mika",
    "colour": 3,
-   "en": "I'm Mika Slayton, JUNKER HQ's receptionist and operator. Nice to meet you.",
+   "en": "Soy Mika Slayton, recepcionista y operadora de JUNKER. Encantada.",
    "rows": [
-    "I'm Mika Slayton, JUNKER",
-    "HQ's receptionist and",
-    "operator. Nice to meet you."
+    "Soy Mika Slayton,",
+    "recepcionista y operadora de",
+    "JUNKER. Encantada."
    ],
    "rows_plain": [
-    "I'm Mika Slayton, JUNKER HQ's",
-    "receptionist and operator. Nice to",
-    "meet you."
+    "Soy Mika Slayton, recepcionista y",
+    "operadora de JUNKER. Encantada."
    ],
    "enabled": true,
    "face": [
@@ -769,12 +803,12 @@
    "b1": 22352,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Oh, Harry's back.",
+   "en": "Ah, ya ha vuelto Harry.",
    "rows": [
-    "Oh, Harry's back."
+    "Ah, ya ha vuelto Harry."
    ],
    "rows_plain": [
-    "Oh, Harry's back."
+    "Ah, ya ha vuelto Harry."
    ],
    "enabled": true,
    "face": [
@@ -795,13 +829,13 @@
    "b1": 46294,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Welcome. You're Gillian Seed?",
+   "en": "Bienvenido. ¿Tú eres Gillian Seed?",
    "rows": [
-    "Welcome. You're Gillian",
+    "Bienvenido. ¿Tú eres Gillian",
     "Seed?"
    ],
    "rows_plain": [
-    "Welcome. You're Gillian Seed?"
+    "Bienvenido. ¿Tú eres Gillian Seed?"
    ],
    "enabled": true,
    "face": [
@@ -822,12 +856,12 @@
    "b1": 21386,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Have we met somewhere?",
+   "en": "¿Nos conocemos de algo?",
    "rows": [
-    "Have we met somewhere?"
+    "¿Nos conocemos de algo?"
    ],
    "rows_plain": [
-    "Have we met somewhere?"
+    "¿Nos conocemos de algo?"
    ],
    "enabled": true
   },
@@ -842,12 +876,13 @@
    "b1": 24852,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No, this is the first time.",
+   "en": "No, es la primera vez que nos vemos.",
    "rows": [
-    "No, this is the first time."
+    "No, es la primera vez que",
+    "nos vemos."
    ],
    "rows_plain": [
-    "No, this is the first time."
+    "No, es la primera vez que nos vemos."
    ],
    "enabled": true,
    "face": [
@@ -868,12 +903,13 @@
    "b1": 27704,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Then I must be imagining it.",
+   "en": "Entonces habrá sido cosa mía.",
    "rows": [
-    "Then I must be imagining it."
+    "Entonces habrá sido cosa",
+    "mía."
    ],
    "rows_plain": [
-    "Then I must be imagining it."
+    "Entonces habrá sido cosa mía."
    ],
    "enabled": true,
    "face": [
@@ -894,37 +930,56 @@
    "b1": 49940,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Oh, right. Don't rush me. I've got it ready.",
+   "en": "Ah, sí. No me metas prisa. Ya lo tengo listo.",
    "rows": [
-    "Oh, right. Don't rush me.",
-    "I've got it ready."
+    "Ah, sí. No me metas prisa.",
+    "Ya lo tengo listo."
    ],
    "rows_plain": [
-    "Oh, right. Don't rush me. I've got",
-    "it ready."
+    "Ah, sí. No me metas prisa. Ya lo",
+    "tengo listo."
    ],
    "enabled": true
   },
   {
-   "id": "B010_028",
+   "id": "B010_028_es1",
    "line": 229,
    "act": 1,
    "sector": 4241,
    "offset": 1206,
    "size": 175767,
    "b0": 0,
+   "b1": 55871,
+   "speaker": "Harry",
+   "colour": 5,
+   "en": "Este es el bláster de los JUNKER. Se adapta a",
+   "rows": [
+    "Este es el bláster de los",
+    "JUNKER. Se adapta a"
+   ],
+   "rows_plain": [
+    "Este es el bláster de los JUNKER. Se",
+    "adapta a"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B010_028_es2",
+   "line": 229,
+   "act": 1,
+   "sector": 4241,
+   "offset": 1206,
+   "size": 175767,
+   "b0": 55871,
    "b1": 72917,
    "speaker": "Harry",
    "colour": 5,
-   "en": "This is the Blaster, a JUNKER's weapon. It has a feedback system.",
+   "en": "quien lo empuña.",
    "rows": [
-    "This is the Blaster, a",
-    "JUNKER's weapon. It has a",
-    "feedback system."
+    "quien lo empuña."
    ],
    "rows_plain": [
-    "This is the Blaster, a JUNKER's",
-    "weapon. It has a feedback system."
+    "quien lo empuña."
    ],
    "enabled": true
   },
@@ -939,14 +994,14 @@
    "b1": 128286,
    "speaker": "Harry",
    "colour": 5,
-   "en": "It responds to the speed of your reflexes.",
+   "en": "Responde a la rapidez de tus reflejos.",
    "rows": [
-    "It responds to the speed of",
-    "your reflexes."
+    "Responde a la rapidez de tus",
+    "reflejos."
    ],
    "rows_plain": [
-    "It responds to the speed of your",
-    "reflexes."
+    "Responde a la rapidez de tus",
+    "reflejos."
    ],
    "enabled": true
   },
@@ -961,14 +1016,14 @@
    "b1": 175767,
    "speaker": "Harry",
    "colour": 5,
-   "en": "The Blaster's performance depends on who's using it.",
+   "en": "Su rendimiento depende de la persona que lo use.",
    "rows": [
-    "The Blaster's performance",
-    "depends on who's using it."
+    "Su rendimiento depende de la",
+    "persona que lo use."
    ],
    "rows_plain": [
-    "The Blaster's performance depends on",
-    "who's using it."
+    "Su rendimiento depende de la persona",
+    "que lo use."
    ],
    "enabled": true
   },
@@ -983,12 +1038,12 @@
    "b1": 21697,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Go on, hold it.",
+   "en": "Anda, cógelo.",
    "rows": [
-    "Go on, hold it."
+    "Anda, cógelo."
    ],
    "rows_plain": [
-    "Go on, hold it."
+    "Anda, cógelo."
    ],
    "enabled": true
   },
@@ -1003,12 +1058,12 @@
    "b1": 20094,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's light.",
+   "en": "Qué ligero.",
    "rows": [
-    "It's light."
+    "Qué ligero."
    ],
    "rows_plain": [
-    "It's light."
+    "Qué ligero."
    ],
    "enabled": true
   },
@@ -1023,14 +1078,15 @@
    "b1": 52143,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Isn't it? Nothing like the ray guns the military uses.",
+   "en": "¿A que sí? No se parece en nada a las pistolas de rayos del ejército.",
    "rows": [
-    "Isn't it? Nothing like the",
-    "ray guns the military uses."
+    "¿A que sí? No se parece en",
+    "nada a las pistolas de rayos",
+    "del ejército."
    ],
    "rows_plain": [
-    "Isn't it? Nothing like the ray guns",
-    "the military uses."
+    "¿A que sí? No se parece en nada a",
+    "las pistolas de rayos del ejército."
    ],
    "enabled": true,
    "face": [
@@ -1051,14 +1107,15 @@
    "b1": 123582,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Super engineering plastic, carbon fiber and ceramic.",
+   "en": "Polímero de alto rendimiento, fibra de carbono y cerámica.",
    "rows": [
-    "Super engineering plastic,",
-    "carbon fiber and ceramic."
+    "Polímero de alto",
+    "rendimiento, fibra de",
+    "carbono y cerámica."
    ],
    "rows_plain": [
-    "Super engineering plastic, carbon",
-    "fiber and ceramic."
+    "Polímero de alto rendimiento, fibra",
+    "de carbono y cerámica."
    ],
    "enabled": true,
    "face": [
@@ -1079,14 +1136,14 @@
    "b1": 166299,
    "speaker": "Harry",
    "colour": 5,
-   "en": "So temperature changes won't affect it.",
+   "en": "Por eso resiste los cambios de temperatura.",
    "rows": [
-    "So temperature changes won't",
-    "affect it."
+    "Por eso resiste los cambios",
+    "de temperatura."
    ],
    "rows_plain": [
-    "So temperature changes won't affect",
-    "it."
+    "Por eso resiste los cambios de",
+    "temperatura."
    ],
    "enabled": true,
    "face": [
@@ -1097,26 +1154,50 @@
    "face_src": "own"
   },
   {
-   "id": "B010_031d",
+   "id": "B010_031d_es1",
    "line": 232,
    "act": 1,
    "sector": 4335,
    "offset": 308,
    "size": 258065,
    "b0": 166299,
+   "b1": 235778,
+   "speaker": "Harry",
+   "colour": 5,
+   "en": "Tiene un diseño ergonómico y mucha potencia de fuego.",
+   "rows": [
+    "Tiene un diseño ergonómico y",
+    "mucha potencia de fuego."
+   ],
+   "rows_plain": [
+    "Tiene un diseño ergonómico y mucha",
+    "potencia de fuego."
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B010_031d_es2",
+   "line": 232,
+   "act": 1,
+   "sector": 4335,
+   "offset": 308,
+   "size": 258065,
+   "b0": 235778,
    "b1": 258065,
    "speaker": "Harry",
    "colour": 5,
-   "en": "It's ergonomically designed for function and firepower. Well, do you like it?",
+   "en": "¿Qué te parece?",
    "rows": [
-    "It's ergonomically designed",
-    "for function and firepower.",
-    "Well, do you like it?"
+    "¿Qué te parece?"
    ],
    "rows_plain": [
-    "It's ergonomically designed for",
-    "function and firepower. Well, do you",
-    "like it?"
+    "¿Qué te parece?"
    ],
    "enabled": true,
    "face": [
@@ -1137,12 +1218,12 @@
    "b1": 8784,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Not bad.",
+   "en": "No está mal.",
    "rows": [
-    "Not bad."
+    "No está mal."
    ],
    "rows_plain": [
-    "Not bad."
+    "No está mal."
    ],
    "enabled": true
   },
@@ -1157,16 +1238,15 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "I know. Shall we call the Navigator I built just for you? Hey, Metal Gear!",
+   "en": "Ya sé. ¿Llamamos al navegador que te he construido? ¡Eh, Metal Gear!",
    "rows": [
-    "I know. Shall we call the",
-    "Navigator I built just for",
-    "you? Hey, Metal Gear!"
+    "Ya sé. ¿Llamamos al",
+    "navegador que te he",
+    "construido? ¡Eh, Metal Gear!"
    ],
    "rows_plain": [
-    "I know. Shall we call the Navigator",
-    "I built just for you? Hey, Metal",
-    "Gear!"
+    "Ya sé. ¿Llamamos al navegador que te",
+    "he construido? ¡Eh, Metal Gear!"
    ],
    "enabled": true,
    "face_char": 4
@@ -1182,12 +1262,12 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Metal, introduce yourself.",
+   "en": "Metal, preséntate.",
    "rows": [
-    "Metal, introduce yourself."
+    "Metal, preséntate."
    ],
    "rows_plain": [
-    "Metal, introduce yourself."
+    "Metal, preséntate."
    ],
    "enabled": true,
    "face_char": 4
@@ -1203,14 +1283,14 @@
    "size": 3920280,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, I'm Metal Gear Mk. II. Nice to meet you.",
+   "en": "Gillian, soy Metal Gear Mk. II. Encantado de conocerte.",
    "rows": [
-    "Gillian, I'm Metal Gear Mk.",
-    "II. Nice to meet you."
+    "Gillian, soy Metal Gear Mk.",
+    "II. Encantado de conocerte."
    ],
    "rows_plain": [
-    "Gillian, I'm Metal Gear Mk. II. Nice",
-    "to meet you."
+    "Gillian, soy Metal Gear Mk. II.",
+    "Encantado de conocerte."
    ],
    "enabled": true,
    "face_char": 5
@@ -1226,12 +1306,13 @@
    "size": 3920280,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal Gear? Strange name.",
+   "en": "Metal Gear es un nombre extraño.",
    "rows": [
-    "Metal Gear? Strange name."
+    "Metal Gear es un nombre",
+    "extraño."
    ],
    "rows_plain": [
-    "Metal Gear? Strange name."
+    "Metal Gear es un nombre extraño."
    ],
    "enabled": true,
    "face_char": 1
@@ -1247,12 +1328,12 @@
    "size": 3920280,
    "speaker": "Mika",
    "colour": 3,
-   "en": "He's cute.",
+   "en": "Es muy lindo.",
    "rows": [
-    "He's cute."
+    "Es muy lindo."
    ],
    "rows_plain": [
-    "He's cute."
+    "Es muy lindo."
    ],
    "enabled": true,
    "face_char": 2
@@ -1268,12 +1349,12 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "He's blushing.",
+   "en": "Se está enrojeciendo.",
    "rows": [
-    "He's blushing."
+    "Se está enrojeciendo."
    ],
    "rows_plain": [
-    "He's blushing."
+    "Se está enrojeciendo."
    ],
    "enabled": true,
    "face_char": 4
@@ -1289,13 +1370,13 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "I based his shape on Metal Gear,",
+   "en": "Basé su forma en Metal Gear,",
    "rows": [
-    "I based his shape on Metal",
+    "Basé su forma en Metal",
     "Gear,"
    ],
    "rows_plain": [
-    "I based his shape on Metal Gear,"
+    "Basé su forma en Metal Gear,"
    ],
    "enabled": true,
    "face_char": 4
@@ -1311,15 +1392,15 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "the machine that terrified the world at the end of the twentieth century.",
+   "en": "la máquina que aterrorizó al mundo a finales del siglo XX.",
    "rows": [
-    "the machine that terrified",
-    "the world at the end of the",
-    "twentieth century."
+    "la máquina que aterrorizó",
+    "al mundo a finales del",
+    "siglo XX."
    ],
    "rows_plain": [
-    "the machine that terrified the world",
-    "at the end of the twentieth century."
+    "la máquina que aterrorizó al mundo",
+    "a finales del siglo XX."
    ],
    "enabled": true,
    "face_char": 4
@@ -1335,14 +1416,14 @@
    "size": 3920280,
    "speaker": "Harry",
    "colour": 5,
-   "en": "But this one was developed for peaceful use.",
+   "en": "Pero este fue desarrollado para uso pacífico.",
    "rows": [
-    "But this one was developed",
-    "for peaceful use."
+    "Pero este fue desarrollado",
+    "para uso pacífico."
    ],
    "rows_plain": [
-    "But this one was developed for",
-    "peaceful use."
+    "Pero este fue desarrollado para",
+    "uso pacífico."
    ],
    "enabled": true,
    "face_char": 4
@@ -1358,14 +1439,14 @@
    "b1": 40224,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Jean Jack Gibson is calling. I'll put him through.",
+   "en": "Llama Jean Jack Gibson. Te paso con él.",
    "rows": [
-    "Jean Jack Gibson is calling.",
-    "I'll put him through."
+    "Llama Jean Jack Gibson. Te",
+    "paso con él."
    ],
    "rows_plain": [
-    "Jean Jack Gibson is calling. I'll",
-    "put him through."
+    "Llama Jean Jack Gibson. Te paso con",
+    "él."
    ],
    "enabled": true
   },
@@ -1380,14 +1461,15 @@
    "b1": 45208,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "JUNKER HQ! I've cornered a suspected Snatcher!",
+   "en": "¡Cuartel general! ¡He acorralado a un presunto Snatcher!",
    "rows": [
-    "JUNKER HQ! I've cornered a",
-    "suspected Snatcher!"
+    "¡Cuartel general! ¡He",
+    "acorralado a un presunto",
+    "Snatcher!"
    ],
    "rows_plain": [
-    "JUNKER HQ! I've cornered a suspected",
-    "Snatcher!"
+    "¡Cuartel general! ¡He acorralado a",
+    "un presunto Snatcher!"
    ],
    "enabled": true
   },
@@ -1402,14 +1484,14 @@
    "b1": 91306,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Factory ruins, District M. Send backup now!",
+   "en": "Ruinas de fábrica, Distrito M. ¡Envíame refuerzos ya!",
    "rows": [
-    "Factory ruins, District M.",
-    "Send backup now!"
+    "Ruinas de fábrica, Distrito",
+    "M. ¡Envíame refuerzos ya!"
    ],
    "rows_plain": [
-    "Factory ruins, District M. Send",
-    "backup now!"
+    "Ruinas de fábrica, Distrito M.",
+    "¡Envíame refuerzos ya!"
    ],
    "enabled": true
   },
@@ -1424,14 +1506,14 @@
    "b1": 36518,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Gillian, we've got a case! Get to the scene!",
+   "en": "¡Gillian, tenemos un caso! ¡Ve al lugar!",
    "rows": [
-    "Gillian, we've got a case!",
-    "Get to the scene!"
+    "¡Gillian, tenemos un caso!",
+    "¡Ve al lugar!"
    ],
    "rows_plain": [
-    "Gillian, we've got a case! Get to",
-    "the scene!"
+    "¡Gillian, tenemos un caso! ¡Ve al",
+    "lugar!"
    ],
    "enabled": true
   },
@@ -1446,14 +1528,13 @@
    "b1": 35096,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's hurry. We'll take the Tricycle to the scene.",
+   "en": "Date prisa. Iremos en el triciclo.",
    "rows": [
-    "Let's hurry. We'll take the",
-    "Tricycle to the scene."
+    "Date prisa. Iremos en el",
+    "triciclo."
    ],
    "rows_plain": [
-    "Let's hurry. We'll take the Tricycle",
-    "to the scene."
+    "Date prisa. Iremos en el triciclo."
    ],
    "enabled": true
   },
@@ -1468,12 +1549,12 @@
    "b1": 16600,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Be careful, Gillian.",
+   "en": "Tenga cuidado, Gillian.",
    "rows": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "rows_plain": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "enabled": true,
    "face": [
@@ -1494,14 +1575,14 @@
    "b1": 37583,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is the Tricycle, a vehicle for JUNKER use only.",
+   "en": "Este es el triciclo. Es de uso exclusivo de JUNKER.",
    "rows": [
-    "This is the Tricycle, a",
-    "vehicle for JUNKER use only."
+    "Este es el triciclo. Es de",
+    "uso exclusivo de JUNKER."
    ],
    "rows_plain": [
-    "This is the Tricycle, a vehicle for",
-    "JUNKER use only."
+    "Este es el triciclo. Es de uso",
+    "exclusivo de JUNKER."
    ],
    "enabled": true,
    "face": [
@@ -1522,15 +1603,16 @@
    "b1": 92411,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It can drive on three wheels, hover and fly at high speed.",
+   "en": "Puede rodar a tres ruedas, mantenerse en el aire y volar a gran velocidad.",
    "rows": [
-    "It can drive on three",
-    "wheels, hover and fly at",
-    "high speed."
+    "Puede rodar a tres ruedas,",
+    "mantenerse en el aire y",
+    "volar a gran velocidad."
    ],
    "rows_plain": [
-    "It can drive on three wheels, hover",
-    "and fly at high speed."
+    "Puede rodar a tres ruedas,",
+    "mantenerse en el aire y volar a gran",
+    "velocidad."
    ],
    "enabled": true,
    "face": [
@@ -1541,25 +1623,51 @@
    "face_src": "own"
   },
   {
-   "id": "B010_c4f7c",
+   "id": "B010_c4f7c_es1",
    "line": 239,
    "act": 1,
    "sector": 4544,
    "offset": 1185,
    "size": 141490,
    "b0": 92411,
+   "b1": 135032,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Es un VTOL, así que puede despegar verticalmente incluso en espacios",
+   "rows": [
+    "Es un VTOL, así que puede",
+    "despegar verticalmente",
+    "incluso en espacios"
+   ],
+   "rows_plain": [
+    "Es un VTOL, así que puede despegar",
+    "verticalmente incluso en espacios"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B010_c4f7c_es2",
+   "line": 239,
+   "act": 1,
+   "sector": 4544,
+   "offset": 1185,
+   "size": 141490,
+   "b0": 135032,
    "b1": 141490,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's a VTOL, so it can take off vertically even in tight spaces.",
+   "en": "estrechos.",
    "rows": [
-    "It's a VTOL, so it can take",
-    "off vertically even in tight",
-    "spaces."
+    "estrechos."
    ],
    "rows_plain": [
-    "It's a VTOL, so it can take off",
-    "vertically even in tight spaces."
+    "estrechos."
    ],
    "enabled": true,
    "face": [
@@ -1580,14 +1688,14 @@
    "b1": 33688,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A flying tricycle, right? One picked me up earlier.",
+   "en": "¿Un triciclo volador? Antes me recogió uno.",
    "rows": [
-    "A flying tricycle, right?",
-    "One picked me up earlier."
+    "¿Un triciclo volador? Antes",
+    "me recogió uno."
    ],
    "rows_plain": [
-    "A flying tricycle, right? One picked",
-    "me up earlier."
+    "¿Un triciclo volador? Antes me",
+    "recogió uno."
    ],
    "enabled": true,
    "face": [
@@ -1608,14 +1716,14 @@
    "b1": 32940,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We'll use this Tricycle for investigations.",
+   "en": "Usaremos este triciclo en las investigaciones.",
    "rows": [
-    "We'll use this Tricycle for",
-    "investigations."
+    "Usaremos este triciclo en",
+    "las investigaciones."
    ],
    "rows_plain": [
-    "We'll use this Tricycle for",
-    "investigations."
+    "Usaremos este triciclo en las",
+    "investigaciones."
    ],
    "enabled": true,
    "face": [
@@ -1636,15 +1744,15 @@
    "b1": 93774,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You can now save your investigation progress. Just ask me anytime.",
+   "en": "Ya puedes guardar la partida. Pídemelo cuando quieras.",
    "rows": [
-    "You can now save your",
-    "investigation progress. Just",
-    "ask me anytime."
+    "Ya puedes guardar la",
+    "partida. Pídemelo cuando",
+    "quieras."
    ],
    "rows_plain": [
-    "You can now save your investigation",
-    "progress. Just ask me anytime."
+    "Ya puedes guardar la partida.",
+    "Pídemelo cuando quieras."
    ],
    "enabled": true,
    "face": [
@@ -1665,13 +1773,14 @@
    "b1": 23961,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We're heading to the factory ruins.",
+   "en": "Nos dirigimos a las ruinas de la fábrica.",
    "rows": [
-    "We're heading to the factory",
-    "ruins."
+    "Nos dirigimos a las ruinas",
+    "de la fábrica."
    ],
    "rows_plain": [
-    "We're heading to the factory ruins."
+    "Nos dirigimos a las ruinas de la",
+    "fábrica."
    ],
    "enabled": true,
    "face": [
@@ -1692,17 +1801,18 @@
    "b1": 44273,
    "speaker": "Chief",
    "colour": 6,
-   "en": "This is your JUNKER card. It identifies you as a JUNKER.",
+   "en": "Este carné te acredita como agente de JUNKER.",
    "rows": [
-    "This is your JUNKER card. It",
-    "identifies you as a JUNKER."
+    "Este carné te acredita como",
+    "agente de JUNKER."
    ],
    "rows_plain": [
-    "This is your JUNKER card. It",
-    "identifies you as a JUNKER."
+    "Este carné te acredita como agente",
+    "de JUNKER."
    ],
    "enabled": true,
-   "chain": "B010_017"
+   "chain": "B010_017",
+   "label": "Jefe"
   },
   {
    "id": "B010_037b",
@@ -1715,17 +1825,18 @@
    "b1": 88546,
    "speaker": "Chief",
    "colour": 6,
-   "en": "It grants you a JUNKER's special authority.",
+   "en": "Te otorga la autoridad especial de un JUNKER.",
    "rows": [
-    "It grants you a JUNKER's",
-    "special authority."
+    "Te otorga la autoridad",
+    "especial de un JUNKER."
    ],
    "rows_plain": [
-    "It grants you a JUNKER's special",
-    "authority."
+    "Te otorga la autoridad especial de",
+    "un JUNKER."
    ],
    "enabled": true,
-   "chain": "B010_017"
+   "chain": "B010_017",
+   "label": "Jefe"
   },
   {
    "id": "B010_fly_0",
@@ -1738,13 +1849,13 @@
    "size": 2186670,
    "speaker": "",
    "colour": 7,
-   "en": "My first day, and already a case.",
+   "en": "Mi primer día, y ya un caso.",
    "rows": [
-    "My first day, and already a",
-    "case."
+    "Mi primer día, y ya un",
+    "caso."
    ],
    "rows_plain": [
-    "My first day, and already a case."
+    "Mi primer día, y ya un caso."
    ],
    "enabled": true
   },
@@ -1759,15 +1870,15 @@
    "size": 2186670,
    "speaker": "",
    "colour": 7,
-   "en": "Gibson, an ace JUNKER, has cornered a suspected Snatcher.",
+   "en": "Gibson, un agente de primera, ha acorralado a un presunto Snatcher.",
    "rows": [
-    "Gibson, an ace JUNKER, has",
-    "cornered a suspected",
-    "Snatcher."
+    "Gibson, un agente de",
+    "primera, ha acorralado a un",
+    "presunto Snatcher."
    ],
    "rows_plain": [
-    "Gibson, an ace JUNKER, has cornered",
-    "a suspected Snatcher."
+    "Gibson, un agente de primera, ha",
+    "acorralado a un presunto Snatcher."
    ],
    "enabled": true
   },
@@ -1782,15 +1893,15 @@
    "size": 2186670,
    "speaker": "",
    "colour": 7,
-   "en": "Is the man really a Snatcher? And what are Snatchers?",
+   "en": "¿Es el hombre realmente un Snatcher? ¿Y qué son los Snatchers?",
    "rows": [
-    "Is the man really a",
-    "Snatcher? And what are",
+    "¿Es el hombre realmente un",
+    "Snatcher? ¿Y qué son los",
     "Snatchers?"
    ],
    "rows_plain": [
-    "Is the man really a Snatcher? And",
-    "what are Snatchers?"
+    "¿Es el hombre realmente un Snatcher?",
+    "¿Y qué son los Snatchers?"
    ],
    "enabled": true
   }

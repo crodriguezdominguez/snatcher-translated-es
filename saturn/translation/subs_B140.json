@@ -21,18 +21,19 @@
    "size": 9161248,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Let's go over your report once more. Metal Gear, take it from here.",
+   "en": "Vamos a repasar su informe una vez más. Metal Gear, tú lo llevas.",
    "rows": [
-    "Let's go over your report",
-    "once more. Metal Gear, take",
-    "it from here."
+    "Vamos a repasar su informe",
+    "una vez más. Metal Gear, tú",
+    "lo llevas."
    ],
    "rows_plain": [
-    "Let's go over your report once more.",
-    "Metal Gear, take it from here."
+    "Vamos a repasar su informe una vez",
+    "más. Metal Gear, tú lo llevas."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_replay_01",
@@ -45,39 +46,60 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes, sir. I'll play back the footage I recorded.",
+   "en": "Sí, señor. Reproduciré las imágenes que grabé.",
    "rows": [
-    "Yes, sir. I'll play back the",
-    "footage I recorded."
+    "Sí, señor. Reproduciré las",
+    "imágenes que grabé."
    ],
    "rows_plain": [
-    "Yes, sir. I'll play back the footage",
-    "I recorded."
+    "Sí, señor. Reproduciré las imágenes",
+    "que grabé."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B140_replay_01b",
+   "id": "B140_replay_01b_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 1238928,
+   "b1": 1508163,
+   "size": 9161248,
+   "speaker": "",
+   "colour": 7,
+   "en": "Después de que Gibson te contactó, fuiste directamente a las ruinas",
+   "rows": [
+    "Después de que Gibson te",
+    "contactó, fuiste",
+    "directamente a las ruinas"
+   ],
+   "rows_plain": [
+    "Después de que Gibson te contactó,",
+    "fuiste directamente a las ruinas"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_replay_01b_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 1508163,
    "b1": 1632426,
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "After Gibson contacted you, you went straight to the Factory ruins in M District.",
+   "en": "de la fábrica en el Distrito M.",
    "rows": [
-    "After Gibson contacted you,",
-    "you went straight to the",
-    "Factory ruins in M District."
+    "de la fábrica en el",
+    "Distrito M."
    ],
    "rows_plain": [
-    "After Gibson contacted you, you went",
-    "straight to the Factory ruins in M",
-    "District."
+    "de la fábrica en el Distrito M."
    ],
    "enabled": true,
    "face_char": 3
@@ -93,38 +115,62 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Someone had murdered Gibson inside the Factory ruins.",
+   "en": "Alguien había asesinado a Gibson dentro de las ruinas de la fábrica.",
    "rows": [
-    "Someone had murdered Gibson",
-    "inside the Factory ruins."
+    "Alguien había asesinado a",
+    "Gibson dentro de las",
+    "ruinas de la fábrica."
    ],
    "rows_plain": [
-    "Someone had murdered Gibson inside",
-    "the Factory ruins."
+    "Alguien había asesinado a Gibson",
+    "dentro de las ruinas de la",
+    "fábrica."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_replay_01d",
+   "id": "B140_replay_01d_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 2013526,
+   "b1": 2312006,
+   "size": 9161248,
+   "speaker": "",
+   "colour": 7,
+   "en": "El pelo y el tejido de la piel encontrados en su cuerpo indican que dos",
+   "rows": [
+    "El pelo y el tejido de la",
+    "piel encontrados en su",
+    "cuerpo indican que dos"
+   ],
+   "rows_plain": [
+    "El pelo y el tejido de la piel",
+    "encontrados en su cuerpo indican",
+    "que dos"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_replay_01d_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 2312006,
    "b1": 2355265,
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Hair and skin tissue found on his body indicated that two Snatchers,",
+   "en": "Snatchers,",
    "rows": [
-    "Hair and skin tissue found",
-    "on his body indicated that",
-    "two Snatchers,"
+    "Snatchers,"
    ],
    "rows_plain": [
-    "Hair and skin tissue found on his",
-    "body indicated that two Snatchers,"
+    "Snatchers,"
    ],
    "enabled": true,
    "face_char": 3
@@ -140,13 +186,14 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "a man and a woman, were responsible.",
+   "en": "un hombre y una mujer, eran responsables.",
    "rows": [
-    "a man and a woman, were",
-    "responsible."
+    "un hombre y una mujer,",
+    "eran responsables."
    ],
    "rows_plain": [
-    "a man and a woman, were responsible."
+    "un hombre y una mujer, eran",
+    "responsables."
    ],
    "enabled": true,
    "face_char": 3
@@ -162,14 +209,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Meanwhile, a floppy disk containing Gibson's",
+   "en": "Mientras tanto, un disquete que contiene la investigación de Gibson",
    "rows": [
-    "Meanwhile, a floppy disk",
-    "containing Gibson's"
+    "Mientras tanto, un disquete",
+    "que contiene la",
+    "investigación de Gibson"
    ],
    "rows_plain": [
-    "Meanwhile, a floppy disk containing",
-    "Gibson's"
+    "Mientras tanto, un disquete que",
+    "contiene la investigación de Gibson"
    ],
    "enabled": true,
    "face_char": 3
@@ -185,14 +233,14 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "research revealed a major weakness of the Snatchers.",
+   "en": "reveló una debilidad importante de los Snatchers.",
    "rows": [
-    "research revealed a major",
-    "weakness of the Snatchers."
+    "reveló una debilidad",
+    "importante de los Snatchers."
    ],
    "rows_plain": [
-    "research revealed a major weakness",
-    "of the Snatchers."
+    "reveló una debilidad importante de",
+    "los Snatchers."
    ],
    "enabled": true,
    "face_char": 3
@@ -208,15 +256,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "It appears that this discovery was what got Gibson killed",
+   "en": "Parece que este descubrimiento fue lo que mató a Gibson",
    "rows": [
-    "It appears that this",
-    "discovery was what got",
-    "Gibson killed"
+    "Parece que este",
+    "descubrimiento fue lo que",
+    "mató a Gibson"
    ],
    "rows_plain": [
-    "It appears that this discovery was",
-    "what got Gibson killed"
+    "Parece que este descubrimiento fue",
+    "lo que mató a Gibson"
    ],
    "enabled": true,
    "face_char": 3
@@ -232,12 +280,12 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "by the Snatchers.",
+   "en": "por los Snatchers.",
    "rows": [
-    "by the Snatchers."
+    "por los Snatchers."
    ],
    "rows_plain": [
-    "by the Snatchers."
+    "por los Snatchers."
    ],
    "enabled": true,
    "face_char": 3
@@ -253,16 +301,16 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Their weakness lies in the differences between them and real humans.",
+   "en": "Su debilidad radica en las diferencias entre ellos y los humanos reales.",
    "rows": [
-    "Their weakness lies in the",
-    "differences between them and",
-    "real humans."
+    "Su debilidad radica en las",
+    "diferencias entre ellos y",
+    "los humanos reales."
    ],
    "rows_plain": [
-    "Their weakness lies in the",
-    "differences between them and real",
-    "humans."
+    "Su debilidad radica en las",
+    "diferencias entre ellos y los",
+    "humanos reales."
    ],
    "enabled": true,
    "face_char": 3
@@ -278,15 +326,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Their artificial skin is sensitive to ultraviolet light.",
+   "en": "Su piel artificial es sensible a la luz ultravioleta.",
    "rows": [
-    "Their artificial skin is",
-    "sensitive to ultraviolet",
-    "light."
+    "Su piel artificial es",
+    "sensible a la luz",
+    "ultravioleta."
    ],
    "rows_plain": [
-    "Their artificial skin is sensitive",
-    "to ultraviolet light."
+    "Su piel artificial es sensible a",
+    "la luz ultravioleta."
    ],
    "enabled": true,
    "face_char": 3
@@ -302,15 +350,16 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Long exposure causes cancer resembling malignant melanoma.",
+   "en": "La exposición prolongada causa cáncer parecido al melanoma maligno.",
    "rows": [
-    "Long exposure causes cancer",
-    "resembling malignant",
-    "melanoma."
+    "La exposición prolongada",
+    "causa cáncer parecido al",
+    "melanoma maligno."
    ],
    "rows_plain": [
-    "Long exposure causes cancer",
-    "resembling malignant melanoma."
+    "La exposición prolongada causa",
+    "cáncer parecido al melanoma",
+    "maligno."
    ],
    "enabled": true,
    "face_char": 3
@@ -326,38 +375,60 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "This limits where and when they can act.",
+   "en": "Esto limita dónde y cuándo pueden actuar.",
    "rows": [
-    "This limits where and when",
-    "they can act."
+    "Esto limita dónde y cuándo",
+    "pueden actuar."
    ],
    "rows_plain": [
-    "This limits where and when they can",
-    "act."
+    "Esto limita dónde y cuándo pueden",
+    "actuar."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_replay_01o",
+   "id": "B140_replay_01o_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 4897970,
+   "b1": 5217261,
+   "size": 9161248,
+   "speaker": "",
+   "colour": 7,
+   "en": "Sólo en la noche, en mitad del invierno, cuando las horas de luz diurna son más",
+   "rows": [
+    "Sólo en la noche, en mitad",
+    "del invierno, cuando las",
+    "horas de luz diurna son más"
+   ],
+   "rows_plain": [
+    "Sólo en la noche, en mitad del",
+    "invierno, cuando las horas de luz",
+    "diurna son más"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_replay_01o_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 5217261,
    "b1": 5247878,
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Only at night, in midwinter when daylight hours are shortest.",
+   "en": "cortas.",
    "rows": [
-    "Only at night, in midwinter",
-    "when daylight hours are",
-    "shortest."
+    "cortas."
    ],
    "rows_plain": [
-    "Only at night, in midwinter when",
-    "daylight hours are shortest."
+    "cortas."
    ],
    "enabled": true,
    "face_char": 3
@@ -373,15 +444,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Their artificial skin takes at least six months to become stable.",
+   "en": "Su piel artificial tarda al menos seis meses en estabilizarse.",
    "rows": [
-    "Their artificial skin takes",
-    "at least six months to",
-    "become stable."
+    "Su piel artificial tarda al",
+    "menos seis meses en",
+    "estabilizarse."
    ],
    "rows_plain": [
-    "Their artificial skin takes at least",
-    "six months to become stable."
+    "Su piel artificial tarda al menos",
+    "seis meses en estabilizarse."
    ],
    "enabled": true,
    "face_char": 3
@@ -397,14 +468,14 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "They are vulnerable during those six months.",
+   "en": "Son vulnerables durante esos seis meses.",
    "rows": [
-    "They are vulnerable during",
-    "those six months."
+    "Son vulnerables durante",
+    "esos seis meses."
    ],
    "rows_plain": [
-    "They are vulnerable during those six",
-    "months."
+    "Son vulnerables durante esos seis",
+    "meses."
    ],
    "enabled": true,
    "face_char": 3
@@ -420,39 +491,62 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "They must avoid ultraviolet light throughout that time.",
+   "en": "Deben evitar la luz ultravioleta durante todo ese tiempo.",
    "rows": [
-    "They must avoid ultraviolet",
-    "light throughout that time."
+    "Deben evitar la luz",
+    "ultravioleta durante todo",
+    "ese tiempo."
    ],
    "rows_plain": [
-    "They must avoid ultraviolet light",
-    "throughout that time."
+    "Deben evitar la luz ultravioleta",
+    "durante todo ese tiempo."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_replay_01rb",
+   "id": "B140_replay_01rb_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 6206426,
+   "b1": 6539750,
+   "size": 9161248,
+   "speaker": "",
+   "colour": 7,
+   "en": "Gibson debe haber descubierto esto usando las habilidades que",
+   "rows": [
+    "Gibson debe haber",
+    "descubierto esto usando",
+    "las habilidades que"
+   ],
+   "rows_plain": [
+    "Gibson debe haber descubierto esto",
+    "usando las habilidades que"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_replay_01rb_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 6539750,
    "b1": 6737486,
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Gibson must have uncovered this using the skills he developed as a Science Cop.",
+   "en": "desarrolló como policía de ciencias.",
    "rows": [
-    "Gibson must have uncovered",
-    "this using the skills he",
-    "developed as a Science Cop."
+    "desarrolló como policía de",
+    "ciencias."
    ],
    "rows_plain": [
-    "Gibson must have uncovered this",
-    "using the skills he developed as a",
-    "Science Cop."
+    "desarrolló como policía de",
+    "ciencias."
    ],
    "enabled": true,
    "face_char": 3
@@ -468,14 +562,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "That's why they were using sunscreen even in midwinter.",
+   "en": "Es por eso que usaban protector solar incluso en mitad de invierno.",
    "rows": [
-    "That's why they were using",
-    "sunscreen even in midwinter."
+    "Es por eso que usaban",
+    "protector solar incluso en",
+    "mitad de invierno."
    ],
    "rows_plain": [
-    "That's why they were using sunscreen",
-    "even in midwinter."
+    "Es por eso que usaban protector",
+    "solar incluso en mitad de invierno."
    ],
    "enabled": true,
    "face_char": 3
@@ -491,14 +586,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "This means they need one thing to survive.",
+   "en": "Esto significa que necesitan una cosa para sobrevivir.",
    "rows": [
-    "This means they need one",
-    "thing to survive."
+    "Esto significa que",
+    "necesitan una cosa para",
+    "sobrevivir."
    ],
    "rows_plain": [
-    "This means they need one thing to",
-    "survive."
+    "Esto significa que necesitan una",
+    "cosa para sobrevivir."
    ],
    "enabled": true,
    "face_char": 3
@@ -514,15 +610,15 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "A hospital equipped to treat their cancerous artificial skin.",
+   "en": "Un hospital equipado para tratar su piel artificial cancerosa.",
    "rows": [
-    "A hospital equipped to treat",
-    "their cancerous artificial",
-    "skin."
+    "Un hospital equipado para",
+    "tratar su piel artificial",
+    "cancerosa."
    ],
    "rows_plain": [
-    "A hospital equipped to treat their",
-    "cancerous artificial skin."
+    "Un hospital equipado para tratar",
+    "su piel artificial cancerosa."
    ],
    "enabled": true,
    "face_char": 3
@@ -538,39 +634,61 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "Gibson may have found the hospital maintaining their skin.",
+   "en": "Gibson pudo haber encontrado al hospital que mantenía su piel.",
    "rows": [
-    "Gibson may have found the",
-    "hospital maintaining their",
-    "skin."
+    "Gibson pudo haber encontrado",
+    "al hospital que mantenía su",
+    "piel."
    ],
    "rows_plain": [
-    "Gibson may have found the hospital",
-    "maintaining their skin."
+    "Gibson pudo haber encontrado al",
+    "hospital que mantenía su piel."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_replay_01x",
+   "id": "B140_replay_01x_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 8437042,
+   "b1": 8760132,
+   "size": 9161248,
+   "speaker": "",
+   "colour": 7,
+   "en": "Para rastrear los pasos de Gibson, la carne de ballena encontrada en su",
+   "rows": [
+    "Para rastrear los pasos de",
+    "Gibson, la carne de",
+    "ballena encontrada en su"
+   ],
+   "rows_plain": [
+    "Para rastrear los pasos de Gibson,",
+    "la carne de ballena encontrada en",
+    "su"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_replay_01x_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 8760132,
    "b1": 8839735,
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "To retrace Gibson's steps, whale meat found in his stomach led you",
+   "en": "estómago te llevó",
    "rows": [
-    "To retrace Gibson's steps,",
-    "whale meat found in his",
-    "stomach led you"
+    "estómago te llevó"
    ],
    "rows_plain": [
-    "To retrace Gibson's steps, whale",
-    "meat found in his stomach led you"
+    "estómago te llevó"
    ],
    "enabled": true,
    "face_char": 3
@@ -586,14 +704,14 @@
    "size": 9161248,
    "speaker": "",
    "colour": 7,
-   "en": "to Outer Heaven, the only restaurant that serves it.",
+   "en": "al Outer Heaven, el único restaurante que lo sirve.",
    "rows": [
-    "to Outer Heaven, the only",
-    "restaurant that serves it."
+    "al Outer Heaven, el único",
+    "restaurante que lo sirve."
    ],
    "rows_plain": [
-    "to Outer Heaven, the only restaurant",
-    "that serves it."
+    "al Outer Heaven, el único",
+    "restaurante que lo sirve."
    ],
    "enabled": true,
    "face_char": 3
@@ -609,14 +727,14 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Dancer Isabella Velvet's account was used",
+   "en": "Se utilizó la cuenta de la bailarina Isabella Velvet",
    "rows": [
-    "Dancer Isabella Velvet's",
-    "account was used"
+    "Se utilizó la cuenta de la",
+    "bailarina Isabella Velvet"
    ],
    "rows_plain": [
-    "Dancer Isabella Velvet's account was",
-    "used"
+    "Se utilizó la cuenta de la",
+    "bailarina Isabella Velvet"
    ],
    "enabled": true,
    "face_char": 3
@@ -632,15 +750,16 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "to make a composite of the man Gibson had been following.",
+   "en": "para hacer un retrato robot del hombre que Gibson había estado siguiendo.",
    "rows": [
-    "to make a composite of the",
-    "man Gibson had been",
-    "following."
+    "para hacer un retrato robot",
+    "del hombre que Gibson había",
+    "estado siguiendo."
    ],
    "rows_plain": [
-    "to make a composite of the man",
-    "Gibson had been following."
+    "para hacer un retrato robot del",
+    "hombre que Gibson había estado",
+    "siguiendo."
    ],
    "enabled": true,
    "face_char": 3
@@ -656,38 +775,61 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "HQ's main computer, Gaudi, checked the composite.",
+   "en": "La computadora principal de la sede, Gaudi, comprobó el retrato robot.",
    "rows": [
-    "HQ's main computer, Gaudi,",
-    "checked the composite."
+    "La computadora principal de",
+    "la sede, Gaudi, comprobó el",
+    "retrato robot."
    ],
    "rows_plain": [
-    "HQ's main computer, Gaudi, checked",
-    "the composite."
+    "La computadora principal de la sede,",
+    "Gaudi, comprobó el retrato robot."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_f3_00d",
+   "id": "B140_f3_00d_es1",
    "reel": 152,
    "sdaif": "SDAIF_F2.AIF",
    "rate": 30000,
    "frames": 5056605,
    "b0": 1255804,
+   "b1": 1549387,
+   "size": 10113264,
+   "speaker": "",
+   "colour": 7,
+   "en": "Dos hombres coincidieron y se convirtieron en sospechosos: Ivan",
+   "rows": [
+    "Dos hombres coincidieron y",
+    "se convirtieron en",
+    "sospechosos: Ivan"
+   ],
+   "rows_plain": [
+    "Dos hombres coincidieron y se",
+    "convirtieron en sospechosos: Ivan"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_f3_00d_es2",
+   "reel": 152,
+   "sdaif": "SDAIF_F2.AIF",
+   "rate": 30000,
+   "frames": 5056605,
+   "b0": 1549387,
    "b1": 1674522,
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Two men matched and became suspects: Ivan Rodriguez and Freddy Nielsen.",
+   "en": "Rodríguez y Freddy Nielsen.",
    "rows": [
-    "Two men matched and became",
-    "suspects: Ivan Rodriguez and",
-    "Freddy Nielsen."
+    "Rodríguez y Freddy",
+    "Nielsen."
    ],
    "rows_plain": [
-    "Two men matched and became suspects:",
-    "Ivan Rodriguez and Freddy Nielsen."
+    "Rodríguez y Freddy Nielsen."
    ],
    "enabled": true,
    "face_char": 3
@@ -703,12 +845,12 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Ivan was cleared.",
+   "en": "Ivan fue liberado.",
    "rows": [
-    "Ivan was cleared."
+    "Ivan fue liberado."
    ],
    "rows_plain": [
-    "Ivan was cleared."
+    "Ivan fue liberado."
    ],
    "enabled": true,
    "face_char": 3
@@ -724,15 +866,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Despite his tan, there was no malignant melanoma on his skin.",
+   "en": "A pesar de su bronceado, no había melanoma maligno en su piel.",
    "rows": [
-    "Despite his tan, there was",
-    "no malignant melanoma on his",
-    "skin."
+    "A pesar de su bronceado,",
+    "no había melanoma maligno",
+    "en su piel."
    ],
    "rows_plain": [
-    "Despite his tan, there was no",
-    "malignant melanoma on his skin."
+    "A pesar de su bronceado, no había",
+    "melanoma maligno en su piel."
    ],
    "enabled": true,
    "face_char": 3
@@ -748,13 +890,13 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "His Liquid Sky case was handed over",
+   "en": "Su caso Liquid Sky fue entregado",
    "rows": [
-    "His Liquid Sky case was",
-    "handed over"
+    "Su caso Liquid Sky fue",
+    "entregado"
    ],
    "rows_plain": [
-    "His Liquid Sky case was handed over"
+    "Su caso Liquid Sky fue entregado"
    ],
    "enabled": true,
    "face_char": 3
@@ -770,39 +912,61 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "to the Narcotics Enforcement Special Investigation Division.",
+   "en": "a la División de Investigación Especial de Control de Narcóticos.",
    "rows": [
-    "to the Narcotics Enforcement",
-    "Special Investigation",
-    "Division."
+    "a la División de",
+    "Investigación Especial de",
+    "Control de Narcóticos."
    ],
    "rows_plain": [
-    "to the Narcotics Enforcement Special",
-    "Investigation Division."
+    "a la División de Investigación",
+    "Especial de Control de Narcóticos."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_f3_00i",
+   "id": "B140_f3_00i_es1",
    "reel": 152,
    "sdaif": "SDAIF_F2.AIF",
    "rate": 30000,
    "frames": 5056605,
    "b0": 2709518,
+   "b1": 2999878,
+   "size": 10113264,
+   "speaker": "",
+   "colour": 7,
+   "en": "Una búsqueda en la casa de Freddy Nielsen encontró grandes cantidades de",
+   "rows": [
+    "Una búsqueda en la casa de",
+    "Freddy Nielsen encontró",
+    "grandes cantidades de"
+   ],
+   "rows_plain": [
+    "Una búsqueda en la casa de Freddy",
+    "Nielsen encontró grandes",
+    "cantidades de"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_f3_00i_es2",
+   "reel": 152,
+   "sdaif": "SDAIF_F2.AIF",
+   "rate": 30000,
+   "frames": 5056605,
+   "b0": 2999878,
    "b1": 3066246,
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "A search of Freddy Nielsen's home found large amounts of sunscreen.",
+   "en": "protector solar.",
    "rows": [
-    "A search of Freddy Nielsen's",
-    "home found large amounts of",
-    "sunscreen."
+    "protector solar."
    ],
    "rows_plain": [
-    "A search of Freddy Nielsen's home",
-    "found large amounts of sunscreen."
+    "protector solar."
    ],
    "enabled": true,
    "face_char": 3
@@ -818,39 +982,62 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "His wife, Lisa Nielsen, was exposed as a Snatcher and eliminated.",
+   "en": "Su esposa, Lisa Nielsen, fue expuesta como un Snatcher y eliminada.",
    "rows": [
-    "His wife, Lisa Nielsen, was",
-    "exposed as a Snatcher and",
-    "eliminated."
+    "Su esposa, Lisa Nielsen,",
+    "fue expuesta como un",
+    "Snatcher y eliminada."
    ],
    "rows_plain": [
-    "His wife, Lisa Nielsen, was exposed",
-    "as a Snatcher and eliminated."
+    "Su esposa, Lisa Nielsen, fue",
+    "expuesta como un Snatcher y",
+    "eliminada."
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_f3_00jb",
+   "id": "B140_f3_00jb_es1",
    "reel": 152,
    "sdaif": "SDAIF_F2.AIF",
    "rate": 30000,
    "frames": 5056605,
    "b0": 3418176,
+   "b1": 3720516,
+   "size": 10113264,
+   "speaker": "",
+   "colour": 7,
+   "en": "Las células de la piel encontradas bajo las uñas de Gibson fueron",
+   "rows": [
+    "Las células de la piel",
+    "encontradas bajo las uñas",
+    "de Gibson fueron"
+   ],
+   "rows_plain": [
+    "Las células de la piel encontradas",
+    "bajo las uñas de Gibson fueron"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_f3_00jb_es2",
+   "reel": 152,
+   "sdaif": "SDAIF_F2.AIF",
+   "rate": 30000,
+   "frames": 5056605,
+   "b0": 3720516,
    "b1": 3845292,
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "The skin cells found under Gibson's nails were identified as Lisa's.",
+   "en": "identificadas como de Lisa.",
    "rows": [
-    "The skin cells found under",
-    "Gibson's nails were",
-    "identified as Lisa's."
+    "identificadas como de",
+    "Lisa."
    ],
    "rows_plain": [
-    "The skin cells found under Gibson's",
-    "nails were identified as Lisa's."
+    "identificadas como de Lisa."
    ],
    "enabled": true,
    "face_char": 3
@@ -866,15 +1053,16 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Freddy Nielsen was also exposed as a Snatcher and eliminated.",
+   "en": "Freddy Nielsen también fue expuesto como un Snatcher y eliminado.",
    "rows": [
-    "Freddy Nielsen was also",
-    "exposed as a Snatcher and",
-    "eliminated."
+    "Freddy Nielsen también fue",
+    "expuesto como un Snatcher",
+    "y eliminado."
    ],
    "rows_plain": [
-    "Freddy Nielsen was also exposed as a",
-    "Snatcher and eliminated."
+    "Freddy Nielsen también fue",
+    "expuesto como un Snatcher y",
+    "eliminado."
    ],
    "enabled": true,
    "face_char": 3
@@ -890,14 +1078,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "The hair in Gibson's hand was identified as Freddy's.",
+   "en": "El pelo en la mano de Gibson fue identificado como de Freddy.",
    "rows": [
-    "The hair in Gibson's hand",
-    "was identified as Freddy's."
+    "El pelo en la mano de",
+    "Gibson fue identificado",
+    "como de Freddy."
    ],
    "rows_plain": [
-    "The hair in Gibson's hand was",
-    "identified as Freddy's."
+    "El pelo en la mano de Gibson fue",
+    "identificado como de Freddy."
    ],
    "enabled": true,
    "face_char": 3
@@ -913,15 +1102,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "So Lisa and Freddy were the two Snatchers who killed Gibson.",
+   "en": "Lisa y Freddy fueron los dos Snatchers que mataron a Gibson.",
    "rows": [
-    "So Lisa and Freddy were the",
-    "two Snatchers who killed",
-    "Gibson."
+    "Lisa y Freddy fueron los",
+    "dos Snatchers que mataron",
+    "a Gibson."
    ],
    "rows_plain": [
-    "So Lisa and Freddy were the two",
-    "Snatchers who killed Gibson."
+    "Lisa y Freddy fueron los dos",
+    "Snatchers que mataron a Gibson."
    ],
    "enabled": true,
    "face_char": 3
@@ -937,39 +1126,61 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "What of Randam Hajile, the bounty hunter who saved Gillian?",
+   "en": "¿Y Randam Hajile, el cazador de recompensas que salvó a Gillian?",
    "rows": [
-    "What of Randam Hajile, the",
-    "bounty hunter who saved",
+    "¿Y Randam Hajile, el cazador",
+    "de recompensas que salvó a",
     "Gillian?"
    ],
    "rows_plain": [
-    "What of Randam Hajile, the bounty",
-    "hunter who saved Gillian?"
+    "¿Y Randam Hajile, el cazador de",
+    "recompensas que salvó a Gillian?"
    ],
    "enabled": true,
    "face_char": 3
   },
   {
-   "id": "B140_f3_00p",
+   "id": "B140_f3_00p_es1",
    "reel": 152,
    "sdaif": "SDAIF_F2.AIF",
    "rate": 30000,
    "frames": 5056605,
    "b0": 5138236,
+   "b1": 5500133,
+   "size": 10113264,
+   "speaker": "",
+   "colour": 7,
+   "en": "Todos los datos de su registro de cazador de recompensas resultaron ser",
+   "rows": [
+    "Todos los datos de su",
+    "registro de cazador de",
+    "recompensas resultaron ser"
+   ],
+   "rows_plain": [
+    "Todos los datos de su registro de",
+    "cazador de recompensas resultaron",
+    "ser"
+   ],
+   "enabled": true,
+   "face_char": 3
+  },
+  {
+   "id": "B140_f3_00p_es2",
+   "reel": 152,
+   "sdaif": "SDAIF_F2.AIF",
+   "rate": 30000,
+   "frames": 5056605,
+   "b0": 5500133,
    "b1": 5536848,
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "All the data on his bounty hunter registration turned out to be false.",
+   "en": "falsos.",
    "rows": [
-    "All the data on his bounty",
-    "hunter registration turned",
-    "out to be false."
+    "falsos."
    ],
    "rows_plain": [
-    "All the data on his bounty hunter",
-    "registration turned out to be false."
+    "falsos."
    ],
    "enabled": true,
    "face_char": 3
@@ -985,13 +1196,14 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "None of it was real. Friend or foe?",
+   "en": "Nada de eso era real. ¿Amigo o enemigo?",
    "rows": [
-    "None of it was real. Friend",
-    "or foe?"
+    "Nada de eso era real.",
+    "¿Amigo o enemigo?"
    ],
    "rows_plain": [
-    "None of it was real. Friend or foe?"
+    "Nada de eso era real. ¿Amigo o",
+    "enemigo?"
    ],
    "enabled": true,
    "face_char": 3
@@ -1007,16 +1219,16 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "What about the account for his bounty payments? It's a shared bounty account.",
+   "en": "¿Y la cuenta de sus pagos de recompensas? Es una cuenta compartida.",
    "rows": [
-    "What about the account for",
-    "his bounty payments? It's a",
-    "shared bounty account."
+    "¿Y la cuenta de sus pagos de",
+    "recompensas? Es una cuenta",
+    "compartida."
    ],
    "rows_plain": [
-    "What about the account for his",
-    "bounty payments? It's a shared",
-    "bounty account."
+    "¿Y la cuenta de sus pagos de",
+    "recompensas? Es una cuenta",
+    "compartida."
    ],
    "enabled": true,
    "face_char": 3
@@ -1032,15 +1244,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "The money was moved elsewhere. There's no lead there.",
+   "en": "El dinero fue trasladado a otro lugar. No hay pista allí.",
    "rows": [
-    "The money was moved",
-    "elsewhere. There's no lead",
-    "there."
+    "El dinero fue trasladado a",
+    "otro lugar. No hay pista",
+    "allí."
    ],
    "rows_plain": [
-    "The money was moved elsewhere.",
-    "There's no lead there."
+    "El dinero fue trasladado a otro",
+    "lugar. No hay pista allí."
    ],
    "enabled": true,
    "face_char": 3
@@ -1056,17 +1268,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Thank you, Metal Gear. Now the real work begins.",
+   "en": "Gracias, Metal Gear. Ahora comienza el trabajo real.",
    "rows": [
-    "Thank you, Metal Gear. Now",
-    "the real work begins."
+    "Gracias, Metal Gear. Ahora",
+    "comienza el trabajo real."
    ],
    "rows_plain": [
-    "Thank you, Metal Gear. Now the real",
-    "work begins."
+    "Gracias, Metal Gear. Ahora",
+    "comienza el trabajo real."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_12b",
@@ -1079,17 +1292,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "If we hit the Snatcher hospital Gibson was after,",
+   "en": "Si llegamos al hospital de Snatcher que buscaba Gibson,",
    "rows": [
-    "If we hit the Snatcher",
-    "hospital Gibson was after,"
+    "Si llegamos al hospital de",
+    "Snatcher que buscaba Gibson,"
    ],
    "rows_plain": [
-    "If we hit the Snatcher hospital",
-    "Gibson was after,"
+    "Si llegamos al hospital de Snatcher",
+    "que buscaba Gibson,"
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_12c",
@@ -1102,17 +1316,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "we may be able to stop them snatching more people.",
+   "en": "quizá podamos evitar que se lleven más personas.",
    "rows": [
-    "we may be able to stop them",
-    "snatching more people."
+    "quizá podamos evitar que",
+    "se lleven más personas."
    ],
    "rows_plain": [
-    "we may be able to stop them",
-    "snatching more people."
+    "quizá podamos evitar que se lleven",
+    "más personas."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_12d",
@@ -1125,17 +1340,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "And if we find something like patient records,",
+   "en": "Y si encontramos algo como registros de pacientes,",
    "rows": [
-    "And if we find something",
-    "like patient records,"
+    "Y si encontramos algo como",
+    "registros de pacientes,"
    ],
    "rows_plain": [
-    "And if we find something like",
-    "patient records,"
+    "Y si encontramos algo como",
+    "registros de pacientes,"
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_12e",
@@ -1148,17 +1364,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "we won't have to hunt for each Snatcher.",
+   "en": "no tendríamos que cazar a cada Snatcher.",
    "rows": [
-    "we won't have to hunt for",
-    "each Snatcher."
+    "no tendríamos que cazar a",
+    "cada Snatcher."
    ],
    "rows_plain": [
-    "we won't have to hunt for each",
+    "no tendríamos que cazar a cada",
     "Snatcher."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_15",
@@ -1171,13 +1388,14 @@
    "size": 10113264,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Our lead is Little John's memory?",
+   "en": "¿Nuestra pista es la memoria de Little John?",
    "rows": [
-    "Our lead is Little John's",
-    "memory?"
+    "¿Nuestra pista es la",
+    "memoria de Little John?"
    ],
    "rows_plain": [
-    "Our lead is Little John's memory?"
+    "¿Nuestra pista es la memoria de",
+    "Little John?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1193,19 +1411,19 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Yes. With luck, there may be something left in Little John's memory.",
+   "en": "Sí, con suerte, podría quedar algo en la memoria de Little John.",
    "rows": [
-    "Yes. With luck, there may be",
-    "something left in Little",
-    "John's memory."
+    "Sí, con suerte, podría",
+    "quedar algo en la memoria de",
+    "Little John."
    ],
    "rows_plain": [
-    "Yes. With luck, there may be",
-    "something left in Little John's",
-    "memory."
+    "Sí, con suerte, podría quedar algo",
+    "en la memoria de Little John."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_16b",
@@ -1218,17 +1436,19 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Navigators record everything they do with their JUNKER,",
+   "en": "Los navegadores registran todo lo que hacen con su JUNKER,",
    "rows": [
-    "Navigators record everything",
-    "they do with their JUNKER,"
+    "Los navegadores registran",
+    "todo lo que hacen con su",
+    "JUNKER,"
    ],
    "rows_plain": [
-    "Navigators record everything they do",
-    "with their JUNKER,"
+    "Los navegadores registran todo lo",
+    "que hacen con su JUNKER,"
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_17",
@@ -1241,16 +1461,17 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "in case something goes wrong.",
+   "en": "en caso de que algo salga mal.",
    "rows": [
-    "in case something goes",
-    "wrong."
+    "en caso de que algo salga",
+    "mal."
    ],
    "rows_plain": [
-    "in case something goes wrong."
+    "en caso de que algo salga mal."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_18",
@@ -1263,14 +1484,14 @@
    "size": 10113264,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "In case something goes wrong. And it did.",
+   "en": "En caso de que algo salga mal. Y ocurrió.",
    "rows": [
-    "In case something goes",
-    "wrong. And it did."
+    "En caso de que algo salga",
+    "mal. Y ocurrió."
    ],
    "rows_plain": [
-    "In case something goes wrong. And it",
-    "did."
+    "En caso de que algo salga mal. Y",
+    "ocurrió."
    ],
    "enabled": true,
    "face_char": 1
@@ -1286,17 +1507,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "It should be restored by now. Go see Harry.",
+   "en": "Debería haberse restaurado ya. Ve a ver a Harry.",
    "rows": [
-    "It should be restored by",
-    "now. Go see Harry."
+    "Debería haberse restaurado",
+    "ya. Ve a ver a Harry."
    ],
    "rows_plain": [
-    "It should be restored by now. Go see",
-    "Harry."
+    "Debería haberse restaurado ya. Ve a",
+    "ver a Harry."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B140_f3_20",
@@ -1309,17 +1531,18 @@
    "size": 10113264,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Gillian, start investigating that hospital.",
+   "en": "Gillian, empieza a investigar ese hospital.",
    "rows": [
-    "Gillian, start investigating",
-    "that hospital."
+    "Gillian, empieza a",
+    "investigar ese hospital."
    ],
    "rows_plain": [
-    "Gillian, start investigating that",
+    "Gillian, empieza a investigar ese",
     "hospital."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   }
  ]
 }

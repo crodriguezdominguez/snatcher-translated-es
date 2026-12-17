@@ -21,14 +21,14 @@
    "b1": 45944,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Dr. Petrovich Madnar, a robotics specialist.",
+   "en": "El Dr. Petrovich Madnar, especialista en robótica.",
    "rows": [
-    "Dr. Petrovich Madnar, a",
-    "robotics specialist."
+    "El Dr. Petrovich Madnar,",
+    "especialista en robótica."
    ],
    "rows_plain": [
-    "Dr. Petrovich Madnar, a robotics",
-    "specialist."
+    "El Dr. Petrovich Madnar,",
+    "especialista en robótica."
    ],
    "enabled": true
   },
@@ -43,15 +43,15 @@
    "b1": 110841,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "His son Elijah Madnar, genetic engineering and microbiology.",
+   "en": "Su hijo Elijah Madnar, ingeniería genética y microbiología.",
    "rows": [
-    "His son Elijah Madnar,",
-    "genetic engineering and",
-    "microbiology."
+    "Su hijo Elijah Madnar,",
+    "ingeniería genética y",
+    "microbiología."
    ],
    "rows_plain": [
-    "His son Elijah Madnar, genetic",
-    "engineering and microbiology."
+    "Su hijo Elijah Madnar, ingeniería",
+    "genética y microbiología."
    ],
    "enabled": true
   },
@@ -66,14 +66,15 @@
    "b1": 158334,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "My fields were nanobiology and picobiology.",
+   "en": "Mis campos eran nanobiología y picobiología.",
    "rows": [
-    "My fields were nanobiology",
-    "and picobiology."
+    "Mis campos eran",
+    "nanobiología y",
+    "picobiología."
    ],
    "rows_plain": [
-    "My fields were nanobiology and",
-    "picobiology."
+    "Mis campos eran nanobiología y",
+    "picobiología."
    ],
    "enabled": true
   },
@@ -88,15 +89,15 @@
    "b1": 200591,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, behavioral physiology and psychopathology.",
+   "en": "Gillian, fisiología conductual y psicopatología.",
    "rows": [
-    "Gillian, behavioral",
-    "physiology and",
-    "psychopathology."
+    "Gillian, fisiología",
+    "conductual y",
+    "psicopatología."
    ],
    "rows_plain": [
-    "Gillian, behavioral physiology and",
-    "psychopathology."
+    "Gillian, fisiología conductual y",
+    "psicopatología."
    ],
    "enabled": true
   },
@@ -111,16 +112,15 @@
    "b1": 152828,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You remember me? I am Elijah Madnar, Petrovich Madnar's only son. Elijah himself.",
+   "en": "¿Me recuerdas? Soy Elijah Madnar, el único hijo de Petrovich Madnar.",
    "rows": [
-    "You remember me? I am Elijah",
-    "Madnar, Petrovich Madnar's",
-    "only son. Elijah himself."
+    "¿Me recuerdas? Soy Elijah",
+    "Madnar, el único hijo de",
+    "Petrovich Madnar."
    ],
    "rows_plain": [
-    "You remember me? I am Elijah Madnar,",
-    "Petrovich Madnar's only son. Elijah",
-    "himself."
+    "¿Me recuerdas? Soy Elijah Madnar, el",
+    "único hijo de Petrovich Madnar."
    ],
    "enabled": true
   },
@@ -135,37 +135,57 @@
    "b1": 199733,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Though I've grown old and frail.",
+   "en": "Aunque me he vuelto viejo y frágil.",
    "rows": [
-    "Though I've grown old and",
-    "frail."
+    "Aunque me he vuelto viejo",
+    "y frágil."
    ],
    "rows_plain": [
-    "Though I've grown old and frail."
+    "Aunque me he vuelto viejo y",
+    "frágil."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c11f3",
+   "id": "B260_c11f3_es1",
    "line": 823,
    "act": 3,
    "sector": 3758,
    "offset": 114,
    "size": 153308,
    "b0": 0,
+   "b1": 75921,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "Hace cincuenta años, trabajamos en un proyecto secreto en la Unión",
+   "rows": [
+    "Hace cincuenta años,",
+    "trabajamos en un proyecto",
+    "secreto en la Unión"
+   ],
+   "rows_plain": [
+    "Hace cincuenta años, trabajamos en",
+    "un proyecto secreto en la Unión"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c11f3_es2",
+   "line": 823,
+   "act": 3,
+   "sector": 3758,
+   "offset": 114,
+   "size": 153308,
+   "b0": 75921,
    "b1": 87784,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Fifty years ago, we worked on a top-secret project in the Soviet Union.",
+   "en": "Soviética.",
    "rows": [
-    "Fifty years ago, we worked",
-    "on a top-secret project in",
-    "the Soviet Union."
+    "Soviética."
    ],
    "rows_plain": [
-    "Fifty years ago, we worked on a",
-    "top-secret project in the Soviet",
-    "Union."
+    "Soviética."
    ],
    "enabled": true
   },
@@ -180,14 +200,14 @@
    "b1": 122941,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The Cold War still divided East and West.",
+   "en": "La Guerra Fría aún dividía Oriente y Occidente.",
    "rows": [
-    "The Cold War still divided",
-    "East and West."
+    "La Guerra Fría aún dividía",
+    "Oriente y Occidente."
    ],
    "rows_plain": [
-    "The Cold War still divided East and",
-    "West."
+    "La Guerra Fría aún dividía Oriente y",
+    "Occidente."
    ],
    "enabled": true
   },
@@ -202,14 +222,14 @@
    "b1": 153308,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Everyone lived in fear of nuclear war.",
+   "en": "Todos vivían con miedo a la guerra nuclear.",
    "rows": [
-    "Everyone lived in fear of",
-    "nuclear war."
+    "Todos vivían con miedo a",
+    "la guerra nuclear."
    ],
    "rows_plain": [
-    "Everyone lived in fear of nuclear",
-    "war."
+    "Todos vivían con miedo a la guerra",
+    "nuclear."
    ],
    "enabled": true
   },
@@ -224,14 +244,15 @@
    "b1": 64354,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The communist bloc was facing an economic crisis.",
+   "en": "El bloque comunista enfrentaba una crisis económica.",
    "rows": [
-    "The communist bloc was",
-    "facing an economic crisis."
+    "El bloque comunista",
+    "enfrentaba una crisis",
+    "económica."
    ],
    "rows_plain": [
-    "The communist bloc was facing an",
-    "economic crisis."
+    "El bloque comunista enfrentaba una",
+    "crisis económica."
    ],
    "enabled": true
   },
@@ -246,14 +267,15 @@
    "b1": 108409,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Democratic and nationalist movements were rising.",
+   "en": "Los movimientos demócratas y nacionalistas estaban creciendo.",
    "rows": [
-    "Democratic and nationalist",
-    "movements were rising."
+    "Los movimientos demócratas",
+    "y nacionalistas estaban",
+    "creciendo."
    ],
    "rows_plain": [
-    "Democratic and nationalist movements",
-    "were rising."
+    "Los movimientos demócratas y",
+    "nacionalistas estaban creciendo."
    ],
    "enabled": true
   },
@@ -268,37 +290,58 @@
    "b1": 140035,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The survival of socialism was at stake.",
+   "en": "La supervivencia del socialismo estaba en juego.",
    "rows": [
-    "The survival of socialism",
-    "was at stake."
+    "La supervivencia del",
+    "socialismo estaba en",
+    "juego."
    ],
    "rows_plain": [
-    "The survival of socialism was at",
-    "stake."
+    "La supervivencia del socialismo",
+    "estaba en juego."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c11f5",
+   "id": "B260_c11f5_es1",
    "line": 825,
    "act": 3,
    "sector": 3878,
    "offset": 186,
    "size": 135220,
    "b0": 0,
+   "b1": 47535,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "Pronto se esperaba un tratado para detener la producción de armas",
+   "rows": [
+    "Pronto se esperaba un",
+    "tratado para detener la",
+    "producción de armas"
+   ],
+   "rows_plain": [
+    "Pronto se esperaba un tratado para",
+    "detener la producción de armas"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c11f5_es2",
+   "line": 825,
+   "act": 3,
+   "sector": 3878,
+   "offset": 186,
+   "size": 135220,
+   "b0": 47535,
    "b1": 55081,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "A treaty to halt nuclear arms production was expected soon.",
+   "en": "nucleares.",
    "rows": [
-    "A treaty to halt nuclear",
-    "arms production was expected",
-    "soon."
+    "nucleares."
    ],
    "rows_plain": [
-    "A treaty to halt nuclear arms",
-    "production was expected soon."
+    "nucleares."
    ],
    "enabled": true
   },
@@ -313,14 +356,15 @@
    "b1": 94894,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Meanwhile, America and the other military",
+   "en": "Mientras tanto, Estados Unidos y el resto de potencias",
    "rows": [
-    "Meanwhile, America and the",
-    "other military"
+    "Mientras tanto, Estados",
+    "Unidos y el resto de",
+    "potencias"
    ],
    "rows_plain": [
-    "Meanwhile, America and the other",
-    "military"
+    "Mientras tanto, Estados Unidos y el",
+    "resto de potencias"
    ],
    "enabled": true
   },
@@ -335,14 +379,15 @@
    "b1": 135220,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "powers were entering an arms race in space.",
+   "en": "estaban entrando en una carrera de armamentos en el espacio.",
    "rows": [
-    "powers were entering an arms",
-    "race in space."
+    "estaban entrando en una",
+    "carrera de armamentos en el",
+    "espacio."
    ],
    "rows_plain": [
-    "powers were entering an arms race in",
-    "space."
+    "estaban entrando en una carrera de",
+    "armamentos en el espacio."
    ],
    "enabled": true
   },
@@ -357,16 +402,16 @@
    "b1": 66230,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The world's military balance had reached its limit. It was a naive age.",
+   "en": "El equilibrio militar del mundo había alcanzado su límite. Era una era ingenua.",
    "rows": [
-    "The world's military balance",
-    "had reached its limit. It",
-    "was a naive age."
+    "El equilibrio militar del",
+    "mundo había alcanzado su",
+    "límite. Era una era ingenua."
    ],
    "rows_plain": [
-    "The world's military balance had",
-    "reached its limit. It was a naive",
-    "age."
+    "El equilibrio militar del mundo",
+    "había alcanzado su límite. Era una",
+    "era ingenua."
    ],
    "enabled": true
   },
@@ -381,14 +426,15 @@
    "b1": 95612,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The great powers' leaders believed military",
+   "en": "Los líderes de las grandes potencias creían que sólo la fuerza",
    "rows": [
-    "The great powers' leaders",
-    "believed military"
+    "Los líderes de las grandes",
+    "potencias creían que sólo la",
+    "fuerza"
    ],
    "rows_plain": [
-    "The great powers' leaders believed",
-    "military"
+    "Los líderes de las grandes potencias",
+    "creían que sólo la fuerza"
    ],
    "enabled": true
   },
@@ -403,38 +449,58 @@
    "b1": 125644,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "force alone could make their nations stronger.",
+   "en": "Sólo la fuerza podría hacer que sus naciones fueran más fuertes.",
    "rows": [
-    "force alone could make their",
-    "nations stronger."
+    "Sólo la fuerza podría hacer",
+    "que sus naciones fueran más",
+    "fuertes."
    ],
    "rows_plain": [
-    "force alone could make their nations",
-    "stronger."
+    "Sólo la fuerza podría hacer que sus",
+    "naciones fueran más fuertes."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c11f7",
+   "id": "B260_c11f7_es1",
    "line": 830,
    "act": 3,
    "sector": 4094,
    "offset": 2025,
    "size": 126243,
    "b0": 0,
+   "b1": 54214,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "El Proyecto Snatcher: reemplazar secretamente a los VIP enemigos con",
+   "rows": [
+    "El Proyecto Snatcher:",
+    "reemplazar secretamente a",
+    "los VIP enemigos con"
+   ],
+   "rows_plain": [
+    "El Proyecto Snatcher: reemplazar",
+    "secretamente a los VIP enemigos con"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c11f7_es2",
+   "line": 830,
+   "act": 3,
+   "sector": 4094,
+   "offset": 2025,
+   "size": 126243,
+   "b0": 54214,
    "b1": 70643,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Snatcher Project. Secretly replace enemy VIPs with Kremlin puppets.",
+   "en": "títeres del Kremlin.",
    "rows": [
-    "The Snatcher Project.",
-    "Secretly replace enemy VIPs",
-    "with Kremlin puppets."
+    "títeres del Kremlin."
    ],
    "rows_plain": [
-    "The Snatcher Project. Secretly",
-    "replace enemy VIPs with Kremlin",
-    "puppets."
+    "títeres del Kremlin."
    ],
    "enabled": true
   },
@@ -449,14 +515,14 @@
    "b1": 94903,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Control their politics and economies,",
+   "en": "Controlar sus políticas y economías,",
    "rows": [
-    "Control their politics and",
-    "economies,"
+    "Controlar sus políticas y",
+    "economías,"
    ],
    "rows_plain": [
-    "Control their politics and",
-    "economies,"
+    "Controlar sus políticas y",
+    "economías,"
    ],
    "enabled": true
   },
@@ -471,14 +537,15 @@
    "b1": 126243,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "and spread communism and socialism from within.",
+   "en": "y difundir el comunismo y el socialismo desde dentro.",
    "rows": [
-    "and spread communism and",
-    "socialism from within."
+    "y difundir el comunismo y",
+    "el socialismo desde",
+    "dentro."
    ],
    "rows_plain": [
-    "and spread communism and socialism",
-    "from within."
+    "y difundir el comunismo y el",
+    "socialismo desde dentro."
    ],
    "enabled": true
   },
@@ -493,37 +560,58 @@
    "b1": 43372,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They'd apparently been held here for three years",
+   "en": "Al parecer, habían estado aquí durante tres años",
    "rows": [
-    "They'd apparently been held",
-    "here for three years"
+    "Al parecer, habían estado",
+    "aquí durante tres años"
    ],
    "rows_plain": [
-    "They'd apparently been held here for",
-    "three years"
+    "Al parecer, habían estado aquí",
+    "durante tres años"
    ],
    "enabled": true
   },
   {
-   "id": "B260_c11f8b",
+   "id": "B260_c11f8b_es1",
    "line": 817,
    "act": 3,
    "sector": 3612,
    "offset": 1959,
    "size": 115480,
    "b0": 43372,
+   "b1": 103305,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "para desarrollar la piel artificial para los Snatchers. Uno era su",
+   "rows": [
+    "para desarrollar la piel",
+    "artificial para los",
+    "Snatchers. Uno era su"
+   ],
+   "rows_plain": [
+    "para desarrollar la piel",
+    "artificial para los Snatchers. Uno",
+    "era su"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c11f8b_es2",
+   "line": 817,
+   "act": 3,
+   "sector": 3612,
+   "offset": 1959,
+   "size": 115480,
+   "b0": 103305,
    "b1": 115480,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "to develop artificial skin for the Snatchers. One was his own father.",
+   "en": "propio padre.",
    "rows": [
-    "to develop artificial skin",
-    "for the Snatchers. One was",
-    "his own father."
+    "propio padre."
    ],
    "rows_plain": [
-    "to develop artificial skin for the",
-    "Snatchers. One was his own father."
+    "propio padre."
    ],
    "enabled": true
   },
@@ -538,13 +626,13 @@
    "b1": 15662,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They gathered brilliant scientists",
+   "en": "Reúnan a científicos brillantes",
    "rows": [
-    "They gathered brilliant",
-    "scientists"
+    "Reúnan a científicos",
+    "brillantes"
    ],
    "rows_plain": [
-    "They gathered brilliant scientists"
+    "Reúnan a científicos brillantes"
    ],
    "enabled": true
   },
@@ -559,16 +647,15 @@
    "b1": 100238,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "from around the world to develop the Snatchers. Some were brought there by force.",
+   "en": "de todo el mundo para desarrollar a los Snatchers.",
    "rows": [
-    "from around the world to",
-    "develop the Snatchers. Some",
-    "were brought there by force."
+    "de todo el mundo para",
+    "desarrollar a los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "from around the world to develop the",
-    "Snatchers. Some were brought there",
-    "by force."
+    "de todo el mundo para desarrollar",
+    "a los Snatchers."
    ],
    "enabled": true
   },
@@ -583,15 +670,15 @@
    "b1": 60189,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Development began in Neo Akademgorodok, in Novosibirsk.",
+   "en": "El desarrollo comenzó en Neo Akademgorodok, en Novosibirsk.",
    "rows": [
-    "Development began in Neo",
-    "Akademgorodok, in",
+    "El desarrollo comenzó en",
+    "Neo Akademgorodok, en",
     "Novosibirsk."
    ],
    "rows_plain": [
-    "Development began in Neo",
-    "Akademgorodok, in Novosibirsk."
+    "El desarrollo comenzó en Neo",
+    "Akademgorodok, en Novosibirsk."
    ],
    "enabled": true,
    "face": [
@@ -612,13 +699,14 @@
    "b1": 102676,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Then it moved beneath the Kremlin.",
+   "en": "Luego se trasladó debajo del Kremlin.",
    "rows": [
-    "Then it moved beneath the",
+    "Luego se trasladó debajo del",
     "Kremlin."
    ],
    "rows_plain": [
-    "Then it moved beneath the Kremlin."
+    "Luego se trasladó debajo del",
+    "Kremlin."
    ],
    "enabled": true,
    "face": [
@@ -639,15 +727,15 @@
    "b1": 65685,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Perestroika and glasnost were fueling calls for democracy.",
+   "en": "Perestroika y glasnost alimentaban los llamados a la democracia.",
    "rows": [
-    "Perestroika and glasnost",
-    "were fueling calls for",
-    "democracy."
+    "Perestroika y glasnost",
+    "alimentaban los llamados a",
+    "la democracia."
    ],
    "rows_plain": [
-    "Perestroika and glasnost were",
-    "fueling calls for democracy."
+    "Perestroika y glasnost alimentaban",
+    "los llamados a la democracia."
    ],
    "enabled": true
   },
@@ -662,14 +750,14 @@
    "b1": 100372,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "So the conservatives hid us underground.",
+   "en": "Así que los conservadores nos ocultaron bajo tierra.",
    "rows": [
-    "So the conservatives hid us",
-    "underground."
+    "Así que los conservadores",
+    "nos ocultaron bajo tierra."
    ],
    "rows_plain": [
-    "So the conservatives hid us",
-    "underground."
+    "Así que los conservadores nos",
+    "ocultaron bajo tierra."
    ],
    "enabled": true
   },
@@ -684,15 +772,15 @@
    "b1": 76334,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "You were an intelligence agent sent by the CIA, Gillian.",
+   "en": "Eras un agente de inteligencia enviado por la CIA, Gillian.",
    "rows": [
-    "You were an intelligence",
-    "agent sent by the CIA,",
-    "Gillian."
+    "Eras un agente de",
+    "inteligencia enviado por",
+    "la CIA, Gillian."
    ],
    "rows_plain": [
-    "You were an intelligence agent sent",
-    "by the CIA, Gillian."
+    "Eras un agente de inteligencia",
+    "enviado por la CIA, Gillian."
    ],
    "enabled": true
   },
@@ -707,14 +795,14 @@
    "b1": 105897,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Your mission was to sabotage the project.",
+   "en": "Tu misión era sabotear el proyecto.",
    "rows": [
-    "Your mission was to sabotage",
-    "the project."
+    "Tu misión era sabotear el",
+    "proyecto."
    ],
    "rows_plain": [
-    "Your mission was to sabotage the",
-    "project."
+    "Tu misión era sabotear el",
+    "proyecto."
    ],
    "enabled": true
   },
@@ -729,15 +817,16 @@
    "b1": 39318,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "A huge explosion struck Chernoton Laboratory. The cause was unknown.",
+   "en": "Una enorme explosión golpeó el Laboratorio Chernoton. La causa era desconocida.",
    "rows": [
-    "A huge explosion struck",
-    "Chernoton Laboratory. The",
-    "cause was unknown."
+    "Una enorme explosión golpeó",
+    "el Laboratorio Chernoton. La",
+    "causa era desconocida."
    ],
    "rows_plain": [
-    "A huge explosion struck Chernoton",
-    "Laboratory. The cause was unknown."
+    "Una enorme explosión golpeó el",
+    "Laboratorio Chernoton. La causa era",
+    "desconocida."
    ],
    "enabled": true
   },
@@ -752,15 +841,14 @@
    "b1": 76424,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "A germ weapon under development escaped into the air.",
+   "en": "Un arma biológica en desarrollo escapó al aire.",
    "rows": [
-    "A germ weapon under",
-    "development escaped into the",
-    "air."
+    "Un arma biológica en",
+    "desarrollo escapó al aire."
    ],
    "rows_plain": [
-    "A germ weapon under development",
-    "escaped into the air."
+    "Un arma biológica en desarrollo",
+    "escapó al aire."
    ],
    "enabled": true
   },
@@ -775,14 +863,13 @@
    "b1": 105046,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "It destroyed the country and the project.",
+   "en": "Destruyó el país y el proyecto.",
    "rows": [
-    "It destroyed the country and",
-    "the project."
+    "Destruyó el país y el",
+    "proyecto."
    ],
    "rows_plain": [
-    "It destroyed the country and the",
-    "project."
+    "Destruyó el país y el proyecto."
    ],
    "enabled": true
   },
@@ -797,15 +884,15 @@
    "b1": 47364,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "But the Kremlin's conservative tyrants thought differently.",
+   "en": "Pero los tiranos conservadores del Kremlin pensaban diferente.",
    "rows": [
-    "But the Kremlin's",
-    "conservative tyrants thought",
-    "differently."
+    "Pero los tiranos",
+    "conservadores del Kremlin",
+    "pensaban diferente."
    ],
    "rows_plain": [
-    "But the Kremlin's conservative",
-    "tyrants thought differently."
+    "Pero los tiranos conservadores del",
+    "Kremlin pensaban diferente."
    ],
    "enabled": true
   },
@@ -820,13 +907,12 @@
    "b1": 69123,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They sought military supremacy",
+   "en": "Buscan la supremacía militar",
    "rows": [
-    "They sought military",
-    "supremacy"
+    "Buscan la supremacía militar"
    ],
    "rows_plain": [
-    "They sought military supremacy"
+    "Buscan la supremacía militar"
    ],
    "enabled": true
   },
@@ -841,14 +927,14 @@
    "b1": 94729,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "through a completely different approach.",
+   "en": "a través de un enfoque completamente diferente.",
    "rows": [
-    "through a completely",
-    "different approach."
+    "a través de un enfoque",
+    "completamente diferente."
    ],
    "rows_plain": [
-    "through a completely different",
-    "approach."
+    "a través de un enfoque completamente",
+    "diferente."
    ],
    "enabled": true
   },
@@ -863,13 +949,14 @@
    "b1": 17940,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The reformers were gaining ground.",
+   "en": "Los reformadores estaban ganando terreno.",
    "rows": [
-    "The reformers were gaining",
-    "ground."
+    "Los reformadores estaban",
+    "ganando terreno."
    ],
    "rows_plain": [
-    "The reformers were gaining ground."
+    "Los reformadores estaban ganando",
+    "terreno."
    ],
    "enabled": true
   },
@@ -884,14 +971,15 @@
    "b1": 54932,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The Kremlin conservatives were desperate.",
+   "en": "Los conservadores del Kremlin estaban desesperados.",
    "rows": [
-    "The Kremlin conservatives",
-    "were desperate."
+    "Los conservadores del",
+    "Kremlin estaban",
+    "desesperados."
    ],
    "rows_plain": [
-    "The Kremlin conservatives were",
-    "desperate."
+    "Los conservadores del Kremlin",
+    "estaban desesperados."
    ],
    "enabled": true
   },
@@ -906,14 +994,14 @@
    "b1": 96076,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "So they launched that childish scheme.",
+   "en": "Así que lanzaron ese esquema infantil.",
    "rows": [
-    "So they launched that",
-    "childish scheme."
+    "Así que lanzaron ese",
+    "esquema infantil."
    ],
    "rows_plain": [
-    "So they launched that childish",
-    "scheme."
+    "Así que lanzaron ese esquema",
+    "infantil."
    ],
    "enabled": true
   },
@@ -928,14 +1016,14 @@
    "b1": 54777,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "We entered cold sleep in a shelter beneath the Kremlin,",
+   "en": "Entramos en sueño frío en un refugio bajo el Kremlin,",
    "rows": [
-    "We entered cold sleep in a",
-    "shelter beneath the Kremlin,"
+    "Entramos en sueño frío en un",
+    "refugio bajo el Kremlin,"
    ],
    "rows_plain": [
-    "We entered cold sleep in a shelter",
-    "beneath the Kremlin,"
+    "Entramos en sueño frío en un refugio",
+    "bajo el Kremlin,"
    ],
    "enabled": true,
    "face": [
@@ -956,14 +1044,14 @@
    "b1": 85274,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "until the bacteria would become harmless.",
+   "en": "hasta que las bacterias se volvieran inofensivas.",
    "rows": [
-    "until the bacteria would",
-    "become harmless."
+    "hasta que las bacterias se",
+    "volvieran inofensivas."
    ],
    "rows_plain": [
-    "until the bacteria would become",
-    "harmless."
+    "hasta que las bacterias se",
+    "volvieran inofensivas."
    ],
    "enabled": true,
    "face": [
@@ -984,15 +1072,15 @@
    "b1": 88451,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah, why would you do this? Dr. Petrovich just died.",
+   "en": "Elijah, ¿por qué harías esto? El Dr. Petrovich acaba de morir.",
    "rows": [
-    "Elijah, why would you do",
-    "this? Dr. Petrovich just",
-    "died."
+    "Elijah, ¿por qué harías",
+    "esto? El Dr. Petrovich acaba",
+    "de morir."
    ],
    "rows_plain": [
-    "Elijah, why would you do this? Dr.",
-    "Petrovich just died."
+    "Elijah, ¿por qué harías esto? El Dr.",
+    "Petrovich acaba de morir."
    ],
    "enabled": true,
    "face": [
@@ -1013,14 +1101,14 @@
    "b1": 84323,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "What? My father? I see. My father is dead.",
+   "en": "¿Qué? ¿Mi padre? Entiendo. Mi padre está muerto.",
    "rows": [
-    "What? My father? I see. My",
-    "father is dead."
+    "¿Qué? ¿Mi padre? Entiendo.",
+    "Mi padre está muerto."
    ],
    "rows_plain": [
-    "What? My father? I see. My father is",
-    "dead."
+    "¿Qué? ¿Mi padre? Entiendo. Mi padre",
+    "está muerto."
    ],
    "enabled": true
   },
@@ -1035,14 +1123,15 @@
    "b1": 30082,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "During the chaos of the Catastrophe, Dr. Petrovich",
+   "en": "Durante el caos de la Catástrofe, el Dr. Petrovich",
    "rows": [
-    "During the chaos of the",
-    "Catastrophe, Dr. Petrovich"
+    "Durante el caos de la",
+    "Catástrofe, el Dr.",
+    "Petrovich"
    ],
    "rows_plain": [
-    "During the chaos of the Catastrophe,",
-    "Dr. Petrovich"
+    "Durante el caos de la Catástrofe,",
+    "el Dr. Petrovich"
    ],
    "enabled": true,
    "face": [
@@ -1063,15 +1152,16 @@
    "b1": 81827,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "and our son Harry were miraculously rescued by the American government.",
+   "en": "y nuestro hijo Harry fueron rescatados milagrosamente por el gobierno americano.",
    "rows": [
-    "and our son Harry were",
-    "miraculously rescued by the",
-    "American government."
+    "y nuestro hijo Harry fueron",
+    "rescatados milagrosamente",
+    "por el gobierno americano."
    ],
    "rows_plain": [
-    "and our son Harry were miraculously",
-    "rescued by the American government."
+    "y nuestro hijo Harry fueron",
+    "rescatados milagrosamente por el",
+    "gobierno americano."
    ],
    "enabled": true,
    "face": [
@@ -1092,15 +1182,15 @@
    "b1": 67331,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Don't you remember Dr. Petrovich? Dr. Petrovich Madnar.",
+   "en": "¿No recuerdas al Dr. Petrovich? Dr. Petrovich Madnar.",
    "rows": [
-    "Don't you remember Dr.",
+    "¿No recuerdas al Dr.",
     "Petrovich? Dr. Petrovich",
     "Madnar."
    ],
    "rows_plain": [
-    "Don't you remember Dr. Petrovich?",
-    "Dr. Petrovich Madnar."
+    "¿No recuerdas al Dr. Petrovich? Dr.",
+    "Petrovich Madnar."
    ],
    "enabled": true,
    "face": [
@@ -1121,14 +1211,16 @@
    "b1": 68933,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "At the top was our team: the Frankenstein Project team.",
+   "en": "En la cima estaba nuestro equipo: el equipo del Proyecto Frankenstein.",
    "rows": [
-    "At the top was our team: the",
-    "Frankenstein Project team."
+    "En la cima estaba nuestro",
+    "equipo: el equipo del",
+    "Proyecto Frankenstein."
    ],
    "rows_plain": [
-    "At the top was our team: the",
-    "Frankenstein Project team."
+    "En la cima estaba nuestro equipo:",
+    "el equipo del Proyecto",
+    "Frankenstein."
    ],
    "enabled": true
   },
@@ -1143,14 +1235,15 @@
    "b1": 72610,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Then, on June 6, 1991, the accident happened.",
+   "en": "Luego, el 6 de junio de 1991, ocurrió el accidente.",
    "rows": [
-    "Then, on June 6, 1991, the",
-    "accident happened."
+    "Luego, el 6 de junio de",
+    "1991, ocurrió el",
+    "accidente."
    ],
    "rows_plain": [
-    "Then, on June 6, 1991, the accident",
-    "happened."
+    "Luego, el 6 de junio de 1991,",
+    "ocurrió el accidente."
    ],
    "enabled": true
   },
@@ -1165,15 +1258,16 @@
    "b1": 70900,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Fifty years later, three years ago, the 17th expedition found us.",
+   "en": "Cincuenta años después, hace tres años, la 17a expedición nos encontró.",
    "rows": [
-    "Fifty years later, three",
-    "years ago, the 17th",
-    "expedition found us."
+    "Cincuenta años después,",
+    "hace tres años, la 17a",
+    "expedición nos encontró."
    ],
    "rows_plain": [
-    "Fifty years later, three years ago,",
-    "the 17th expedition found us."
+    "Cincuenta años después, hace tres",
+    "años, la 17a expedición nos",
+    "encontró."
    ],
    "enabled": true
   },
@@ -1188,15 +1282,15 @@
    "b1": 62347,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "All right, Gillian. I'll tell you about that terrible past.",
+   "en": "Muy bien, Gillian, te contaré sobre ese terrible pasado.",
    "rows": [
-    "All right, Gillian. I'll",
-    "tell you about that terrible",
-    "past."
+    "Muy bien, Gillian, te",
+    "contaré sobre ese terrible",
+    "pasado."
    ],
    "rows_plain": [
-    "All right, Gillian. I'll tell you",
-    "about that terrible past."
+    "Muy bien, Gillian, te contaré",
+    "sobre ese terrible pasado."
    ],
    "enabled": true
   },
@@ -1211,15 +1305,16 @@
    "b1": 61611,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The reformers joined forces with America to stop the project.",
+   "en": "Los reformadores unieron fuerzas con Estados Unidos para detener el proyecto.",
    "rows": [
-    "The reformers joined forces",
-    "with America to stop the",
-    "project."
+    "Los reformadores unieron",
+    "fuerzas con Estados Unidos",
+    "para detener el proyecto."
    ],
    "rows_plain": [
-    "The reformers joined forces with",
-    "America to stop the project."
+    "Los reformadores unieron fuerzas",
+    "con Estados Unidos para detener el",
+    "proyecto."
    ],
    "enabled": true
   },
@@ -1234,14 +1329,14 @@
    "b1": 59971,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It's been a long time, Jamie. And you, Gillian.",
+   "en": "Ha pasado mucho tiempo, Jamie. Y tú, Gillian.",
    "rows": [
-    "It's been a long time,",
-    "Jamie. And you, Gillian."
+    "Ha pasado mucho tiempo,",
+    "Jamie. Y tú, Gillian."
    ],
    "rows_plain": [
-    "It's been a long time, Jamie. And",
-    "you, Gillian."
+    "Ha pasado mucho tiempo, Jamie. Y tú,",
+    "Gillian."
    ],
    "enabled": true
   },
@@ -1256,38 +1351,58 @@
    "b1": 52586,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Tell me, Jamie. Who am I? What were we doing in the Kremlin?",
+   "en": "Dime, Jamie, ¿quién soy? ¿Qué hacíamos en el Kremlin?",
    "rows": [
-    "Tell me, Jamie. Who am I?",
-    "What were we doing in the",
-    "Kremlin?"
+    "Dime, Jamie, ¿quién soy?",
+    "¿Qué hacíamos en el Kremlin?"
    ],
    "rows_plain": [
-    "Tell me, Jamie. Who am I? What were",
-    "we doing in the Kremlin?"
+    "Dime, Jamie, ¿quién soy? ¿Qué",
+    "hacíamos en el Kremlin?"
    ],
    "enabled": true
   },
   {
-   "id": "B260_c11f28",
+   "id": "B260_c11f28_es1",
    "line": 834,
    "act": 3,
    "sector": 4227,
    "offset": 2270,
    "size": 56620,
    "b0": 0,
+   "b1": 28687,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "Cuatro científicos dirigidos por el doctor",
+   "rows": [
+    "Cuatro científicos dirigidos",
+    "por el doctor"
+   ],
+   "rows_plain": [
+    "Cuatro científicos dirigidos por el",
+    "doctor"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c11f28_es2",
+   "line": 834,
+   "act": 3,
+   "sector": 4227,
+   "offset": 2270,
+   "size": 56620,
+   "b0": 28687,
    "b1": 56620,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Four scientists led by Dr. Petrovich Madnar, who lies here now.",
+   "en": "Petrovich Madnar, que ahora yace aquí.",
    "rows": [
-    "Four scientists led by Dr.",
-    "Petrovich Madnar, who lies",
-    "here now."
+    "Petrovich Madnar, que ahora",
+    "yace aquí."
    ],
    "rows_plain": [
-    "Four scientists led by Dr. Petrovich",
-    "Madnar, who lies here now."
+    "Petrovich Madnar, que ahora yace",
+    "aquí."
    ],
    "enabled": true
   },
@@ -1302,16 +1417,15 @@
    "b1": 55064,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Our government must know about that. That's why they assigned you to JUNKER.",
+   "en": "Nuestro gobierno debe saberlo, por eso te asignaron a JUNKER.",
    "rows": [
-    "Our government must know",
-    "about that. That's why they",
-    "assigned you to JUNKER."
+    "Nuestro gobierno debe",
+    "saberlo, por eso te",
+    "asignaron a JUNKER."
    ],
    "rows_plain": [
-    "Our government must know about that.",
-    "That's why they assigned you to",
-    "JUNKER."
+    "Nuestro gobierno debe saberlo, por",
+    "eso te asignaron a JUNKER."
    ],
    "enabled": true
   },
@@ -1326,16 +1440,16 @@
    "b1": 131733,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I was happy. Despite all the political turmoil, every day was fulfilling.",
+   "en": "Era feliz. Pese a la agitación política, cada día me llenaba de satisfacción.",
    "rows": [
-    "I was happy. Despite all the",
-    "political turmoil, every day",
-    "was fulfilling."
+    "Era feliz. Pese a la",
+    "agitación política, cada día",
+    "me llenaba de satisfacción."
    ],
    "rows_plain": [
-    "I was happy. Despite all the",
-    "political turmoil, every day was",
-    "fulfilling."
+    "Era feliz. Pese a la agitación",
+    "política, cada día me llenaba de",
+    "satisfacción."
    ],
    "enabled": true
   },
@@ -1350,14 +1464,14 @@
    "b1": 205244,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "My father trusted me. Jamie watched over me.",
+   "en": "Mi padre confiaba en mí. Jamie me cuidaba.",
    "rows": [
-    "My father trusted me. Jamie",
-    "watched over me."
+    "Mi padre confiaba en mí.",
+    "Jamie me cuidaba."
    ],
    "rows_plain": [
-    "My father trusted me. Jamie watched",
-    "over me."
+    "Mi padre confiaba en mí. Jamie me",
+    "cuidaba."
    ],
    "enabled": true
   },
@@ -1372,37 +1486,56 @@
    "b1": 278756,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I worked desperately to complete my research.",
+   "en": "Trabajé sin descanso para terminar mi investigación.",
    "rows": [
-    "I worked desperately to",
-    "complete my research."
+    "Trabajé sin descanso para",
+    "terminar mi investigación."
    ],
    "rows_plain": [
-    "I worked desperately to complete my",
-    "research."
+    "Trabajé sin descanso para terminar",
+    "mi investigación."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c12f2",
+   "id": "B260_c12f2_es1",
    "line": 871,
    "act": 3,
    "sector": 5305,
    "offset": 830,
    "size": 252451,
    "b0": 0,
+   "b1": 65049,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Aún era joven, un estudiante de investigación electrónica",
+   "rows": [
+    "Aún era joven, un estudiante",
+    "de investigación electrónica"
+   ],
+   "rows_plain": [
+    "Aún era joven, un estudiante de",
+    "investigación electrónica"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f2_es2",
+   "line": 871,
+   "act": 3,
+   "sector": 5305,
+   "offset": 830,
+   "size": 252451,
+   "b0": 65049,
    "b1": 86338,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I was still young, an electronics research student just starting out.",
+   "en": "recién empezando.",
    "rows": [
-    "I was still young, an",
-    "electronics research student",
-    "just starting out."
+    "recién empezando."
    ],
    "rows_plain": [
-    "I was still young, an electronics",
-    "research student just starting out."
+    "recién empezando."
    ],
    "enabled": true
   },
@@ -1417,15 +1550,15 @@
    "b1": 143552,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "My father's connections got me into the Snatcher Project.",
+   "en": "Las conexiones de mi padre me metieron en el proyecto Snatcher.",
    "rows": [
-    "My father's connections got",
-    "me into the Snatcher",
-    "Project."
+    "Las conexiones de mi padre",
+    "me metieron en el proyecto",
+    "Snatcher."
    ],
    "rows_plain": [
-    "My father's connections got me into",
-    "the Snatcher Project."
+    "Las conexiones de mi padre me",
+    "metieron en el proyecto Snatcher."
    ],
    "enabled": true
   },
@@ -1440,16 +1573,15 @@
    "b1": 252451,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That's where I met you, Jamie. You were my father Petrovich's assistant.",
+   "en": "Ahí es donde te conocí, Jamie. Eras la asistente de mi padre, Petrovich.",
    "rows": [
-    "That's where I met you,",
-    "Jamie. You were my father",
-    "Petrovich's assistant."
+    "Ahí es donde te conocí,",
+    "Jamie. Eras la asistente de",
+    "mi padre, Petrovich."
    ],
    "rows_plain": [
-    "That's where I met you, Jamie. You",
-    "were my father Petrovich's",
-    "assistant."
+    "Ahí es donde te conocí, Jamie. Eras",
+    "la asistente de mi padre, Petrovich."
    ],
    "enabled": true
   },
@@ -1464,37 +1596,58 @@
    "b1": 107377,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That's when I learned you were a CIA agent, Gillian.",
+   "en": "Fue entonces cuando supe que eras una agente de la CIA, Gillian.",
    "rows": [
-    "That's when I learned you",
-    "were a CIA agent, Gillian."
+    "Fue entonces cuando supe",
+    "que eras una agente de la",
+    "CIA, Gillian."
    ],
    "rows_plain": [
-    "That's when I learned you were a CIA",
-    "agent, Gillian."
+    "Fue entonces cuando supe que eras",
+    "una agente de la CIA, Gillian."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c12f3c",
+   "id": "B260_c12f3c_es1",
    "line": 889,
    "act": 3,
    "sector": 6200,
    "offset": 1782,
    "size": 231114,
    "b0": 107377,
+   "b1": 157512,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Y tú, Gillian, estabas planeando entregar en secreto nuestra",
+   "rows": [
+    "Y tú, Gillian, estabas",
+    "planeando entregar en",
+    "secreto nuestra"
+   ],
+   "rows_plain": [
+    "Y tú, Gillian, estabas planeando",
+    "entregar en secreto nuestra"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f3c_es2",
+   "line": 889,
+   "act": 3,
+   "sector": 6200,
+   "offset": 1782,
+   "size": 231114,
+   "b0": 157512,
    "b1": 168750,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "And you, Gillian, were planning to secretly hand our research",
+   "en": "investigación",
    "rows": [
-    "And you, Gillian, were",
-    "planning to secretly hand",
-    "our research"
+    "investigación"
    ],
    "rows_plain": [
-    "And you, Gillian, were planning to",
-    "secretly hand our research"
+    "investigación"
    ],
    "enabled": true
   },
@@ -1509,40 +1662,58 @@
    "b1": 231114,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "over to your country's military. It was a cash deal with your government.",
+   "en": "Fue un trato en efectivo con su gobierno.",
    "rows": [
-    "over to your country's",
-    "military. It was a cash deal",
-    "with your government."
+    "Fue un trato en efectivo con",
+    "su gobierno."
    ],
    "rows_plain": [
-    "over to your country's military. It",
-    "was a cash deal with your",
-    "government."
+    "Fue un trato en efectivo con su",
+    "gobierno."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c12f4",
+   "id": "B260_c12f4_es1",
    "line": 895,
    "act": 3,
    "sector": 6537,
    "offset": 1413,
    "size": 222028,
    "b0": 0,
+   "b1": 102238,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "La piel artificial no necesitaba linfocitos T, células de Langerhans ni",
+   "rows": [
+    "La piel artificial no",
+    "necesitaba linfocitos T,",
+    "células de Langerhans ni"
+   ],
+   "rows_plain": [
+    "La piel artificial no necesitaba",
+    "linfocitos T, células de Langerhans",
+    "ni"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f4_es2",
+   "line": 895,
+   "act": 3,
+   "sector": 6537,
+   "offset": 1413,
+   "size": 222028,
+   "b0": 102238,
    "b1": 132124,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Artificial skin didn't need T lymphocytes, Langerhans cells or endocrine cells.",
+   "en": "células endocrinas.",
    "rows": [
-    "Artificial skin didn't need",
-    "T lymphocytes, Langerhans",
-    "cells or endocrine cells."
+    "células endocrinas."
    ],
    "rows_plain": [
-    "Artificial skin didn't need T",
-    "lymphocytes, Langerhans cells or",
-    "endocrine cells."
+    "células endocrinas."
    ],
    "enabled": true
   },
@@ -1557,14 +1728,15 @@
    "b1": 222028,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "We needed keratinocytes and pigment cells: melanocytes.",
+   "en": "Necesitábamos queratinocitos y células pigmentarias: melanocitos.",
    "rows": [
-    "We needed keratinocytes and",
-    "pigment cells: melanocytes."
+    "Necesitábamos",
+    "queratinocitos y células",
+    "pigmentarias: melanocitos."
    ],
    "rows_plain": [
-    "We needed keratinocytes and pigment",
-    "cells: melanocytes."
+    "Necesitábamos queratinocitos y",
+    "células pigmentarias: melanocitos."
    ],
    "enabled": true
   },
@@ -1579,14 +1751,15 @@
    "b1": 33096,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The reformist leaders wanted to hide this insane project.",
+   "en": "Los líderes reformistas querían ocultar este loco proyecto.",
    "rows": [
-    "The reformist leaders wanted",
-    "to hide this insane project."
+    "Los líderes reformistas",
+    "querían ocultar este loco",
+    "proyecto."
    ],
    "rows_plain": [
-    "The reformist leaders wanted to hide",
-    "this insane project."
+    "Los líderes reformistas querían",
+    "ocultar este loco proyecto."
    ],
    "enabled": true
   },
@@ -1601,15 +1774,15 @@
    "b1": 132164,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "They ordered us to dispose of all our research materials.",
+   "en": "Nos ordenaron destruir todos los materiales de investigación.",
    "rows": [
-    "They ordered us to dispose",
-    "of all our research",
-    "materials."
+    "Nos ordenaron destruir todos",
+    "los materiales de",
+    "investigación."
    ],
    "rows_plain": [
-    "They ordered us to dispose of all",
-    "our research materials."
+    "Nos ordenaron destruir todos los",
+    "materiales de investigación."
    ],
    "enabled": true
   },
@@ -1624,14 +1797,13 @@
    "b1": 200943,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Then they planned to put us on trial.",
+   "en": "Luego planeaban llevarnos a juicio.",
    "rows": [
-    "Then they planned to put us",
-    "on trial."
+    "Luego planeaban llevarnos a",
+    "juicio."
    ],
    "rows_plain": [
-    "Then they planned to put us on",
-    "trial."
+    "Luego planeaban llevarnos a juicio."
    ],
    "enabled": true
   },
@@ -1646,14 +1818,14 @@
    "b1": 54913,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The bioroids were 80 percent complete.",
+   "en": "Los bioroides estaban al 80 por ciento completos.",
    "rows": [
-    "The bioroids were 80 percent",
-    "complete."
+    "Los bioroides estaban al 80",
+    "por ciento completos."
    ],
    "rows_plain": [
-    "The bioroids were 80 percent",
-    "complete."
+    "Los bioroides estaban al 80 por",
+    "ciento completos."
    ],
    "enabled": true,
    "face": [
@@ -1664,26 +1836,51 @@
    "face_src": "own"
   },
   {
-   "id": "B260_c12f6b",
+   "id": "B260_c12f6b_es1",
    "line": 894,
    "act": 3,
    "sector": 6449,
    "offset": 994,
    "size": 204931,
    "b0": 54913,
+   "b1": 129576,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "El esqueleto interno del núcleo estaba casi terminado, pero la piel",
+   "rows": [
+    "El esqueleto interno del",
+    "núcleo estaba casi",
+    "terminado, pero la piel"
+   ],
+   "rows_plain": [
+    "El esqueleto interno del núcleo",
+    "estaba casi terminado, pero la piel"
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B260_c12f6b_es2",
+   "line": 894,
+   "act": 3,
+   "sector": 6449,
+   "offset": 994,
+   "size": 204931,
+   "b0": 129576,
    "b1": 153698,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The core endoskeleton was nearly finished. but the artificial skin was not.",
+   "en": "artificial no lo estaba.",
    "rows": [
-    "The core endoskeleton was",
-    "nearly finished. but the",
-    "artificial skin was not."
+    "artificial no lo estaba."
    ],
    "rows_plain": [
-    "The core endoskeleton was nearly",
-    "finished. but the artificial skin",
-    "was not."
+    "artificial no lo estaba."
    ],
    "enabled": true,
    "face": [
@@ -1704,13 +1901,13 @@
    "b1": 204931,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That was my work, and Jamie's.",
+   "en": "Ese era mi trabajo, y el de Jamie.",
    "rows": [
-    "That was my work, and",
-    "Jamie's."
+    "Ese era mi trabajo, y el",
+    "de Jamie."
    ],
    "rows_plain": [
-    "That was my work, and Jamie's."
+    "Ese era mi trabajo, y el de Jamie."
    ],
    "enabled": true,
    "face": [
@@ -1731,15 +1928,16 @@
    "b1": 48516,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Artificial protein technology was too limited back then.",
+   "en": "La tecnología de proteínas artificiales era demasiado limitada entonces.",
    "rows": [
-    "Artificial protein",
-    "technology was too limited",
-    "back then."
+    "La tecnología de proteínas",
+    "artificiales era demasiado",
+    "limitada entonces."
    ],
    "rows_plain": [
-    "Artificial protein technology was",
-    "too limited back then."
+    "La tecnología de proteínas",
+    "artificiales era demasiado",
+    "limitada entonces."
    ],
    "enabled": true
   },
@@ -1754,14 +1952,15 @@
    "b1": 98802,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Synthesizing real cells was extremely difficult.",
+   "en": "La síntesis de células reales fue extremadamente difícil.",
    "rows": [
-    "Synthesizing real cells was",
-    "extremely difficult."
+    "La síntesis de células",
+    "reales fue extremadamente",
+    "difícil."
    ],
    "rows_plain": [
-    "Synthesizing real cells was",
-    "extremely difficult."
+    "La síntesis de células reales fue",
+    "extremadamente difícil."
    ],
    "enabled": true
   },
@@ -1776,13 +1975,14 @@
    "b1": 161622,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Research like that took years.",
+   "en": "Una investigación como esa tomó años.",
    "rows": [
-    "Research like that took",
-    "years."
+    "Una investigación como esa",
+    "tomó años."
    ],
    "rows_plain": [
-    "Research like that took years."
+    "Una investigación como esa tomó",
+    "años."
    ],
    "enabled": true
   },
@@ -1797,14 +1997,14 @@
    "b1": 87558,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Fifty years ago in Moscow, I was obsessed.",
+   "en": "Hace cincuenta años en Moscú, estaba obsesionado.",
    "rows": [
-    "Fifty years ago in Moscow, I",
-    "was obsessed."
+    "Hace cincuenta años en",
+    "Moscú, estaba obsesionado."
    ],
    "rows_plain": [
-    "Fifty years ago in Moscow, I was",
-    "obsessed."
+    "Hace cincuenta años en Moscú,",
+    "estaba obsesionado."
    ],
    "enabled": true
   },
@@ -1819,38 +2019,57 @@
    "b1": 155266,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "With my research, and with you, Jamie.",
+   "en": "Con mi investigación, y contigo, Jamie.",
    "rows": [
-    "With my research, and with",
-    "you, Jamie."
+    "Con mi investigación, y",
+    "contigo, Jamie."
    ],
    "rows_plain": [
-    "With my research, and with you,",
+    "Con mi investigación, y contigo,",
     "Jamie."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c12f9",
+   "id": "B260_c12f9_es1",
    "line": 883,
    "act": 3,
    "sector": 5903,
    "offset": 1495,
    "size": 148631,
    "b0": 0,
+   "b1": 74193,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "A pesar de eso, mis sentimientos se fortalecieron, y mi padre",
+   "rows": [
+    "A pesar de eso, mis",
+    "sentimientos se",
+    "fortalecieron, y mi padre"
+   ],
+   "rows_plain": [
+    "A pesar de eso, mis sentimientos se",
+    "fortalecieron, y mi padre"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f9_es2",
+   "line": 883,
+   "act": 3,
+   "sector": 5903,
+   "offset": 1495,
+   "size": 148631,
+   "b0": 74193,
    "b1": 98498,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Even so, my feelings only grew stronger. My father worried about me.",
+   "en": "se preocupó por mí.",
    "rows": [
-    "Even so, my feelings only",
-    "grew stronger. My father",
-    "worried about me."
+    "se preocupó por mí."
    ],
    "rows_plain": [
-    "Even so, my feelings only grew",
-    "stronger. My father worried about",
-    "me."
+    "se preocupó por mí."
    ],
    "enabled": true
   },
@@ -1865,15 +2084,15 @@
    "b1": 148631,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "He tried to take me off the project, but I wouldn't let go.",
+   "en": "Intentó sacarme del proyecto, pero no lo dejé ir.",
    "rows": [
-    "He tried to take me off the",
-    "project, but I wouldn't let",
-    "go."
+    "Intentó sacarme del",
+    "proyecto, pero no lo dejé",
+    "ir."
    ],
    "rows_plain": [
-    "He tried to take me off the project,",
-    "but I wouldn't let go."
+    "Intentó sacarme del proyecto, pero",
+    "no lo dejé ir."
    ],
    "enabled": true
   },
@@ -1888,15 +2107,15 @@
    "b1": 87899,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Your beauty captivated me, Jamie. Your smile filled my heart.",
+   "en": "Tu belleza me cautivó, Jamie. Tu sonrisa llenó mi corazón.",
    "rows": [
-    "Your beauty captivated me,",
-    "Jamie. Your smile filled my",
-    "heart."
+    "Tu belleza me cautivó,",
+    "Jamie. Tu sonrisa llenó mi",
+    "corazón."
    ],
    "rows_plain": [
-    "Your beauty captivated me, Jamie.",
-    "Your smile filled my heart."
+    "Tu belleza me cautivó, Jamie. Tu",
+    "sonrisa llenó mi corazón."
    ],
    "enabled": true
   },
@@ -1911,14 +2130,15 @@
    "b1": 144184,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You had something the women of the East didn't.",
+   "en": "Tuviste algo que las mujeres del Este no tenían.",
    "rows": [
-    "You had something the women",
-    "of the East didn't."
+    "Tuviste algo que las",
+    "mujeres del Este no",
+    "tenían."
    ],
    "rows_plain": [
-    "You had something the women of the",
-    "East didn't."
+    "Tuviste algo que las mujeres del",
+    "Este no tenían."
    ],
    "enabled": true
   },
@@ -1933,15 +2153,15 @@
    "b1": 98981,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I was young and withdrawn, but you slowly opened my heart.",
+   "en": "Yo era joven y retirado, pero lentamente abriste mi corazón.",
    "rows": [
-    "I was young and withdrawn,",
-    "but you slowly opened my",
-    "heart."
+    "Yo era joven y retirado,",
+    "pero lentamente abriste mi",
+    "corazón."
    ],
    "rows_plain": [
-    "I was young and withdrawn, but you",
-    "slowly opened my heart."
+    "Yo era joven y retirado, pero",
+    "lentamente abriste mi corazón."
    ],
    "enabled": true
   },
@@ -1956,12 +2176,13 @@
    "b1": 147843,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I couldn't stop my feelings.",
+   "en": "No podía detener mis sentimientos.",
    "rows": [
-    "I couldn't stop my feelings."
+    "No podía detener mis",
+    "sentimientos."
    ],
    "rows_plain": [
-    "I couldn't stop my feelings."
+    "No podía detener mis sentimientos."
    ],
    "enabled": true
   },
@@ -1976,14 +2197,15 @@
    "b1": 27565,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The Cold War between East and West ended.",
+   "en": "La Guerra Fría entre Oriente y Occidente terminó.",
    "rows": [
-    "The Cold War between East",
-    "and West ended."
+    "La Guerra Fría entre",
+    "Oriente y Occidente",
+    "terminó."
    ],
    "rows_plain": [
-    "The Cold War between East and West",
-    "ended."
+    "La Guerra Fría entre Oriente y",
+    "Occidente terminó."
    ],
    "enabled": true
   },
@@ -1998,14 +2220,15 @@
    "b1": 88030,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The conservatives behind the project lost power.",
+   "en": "Los conservadores detrás del proyecto perdieron el poder.",
    "rows": [
-    "The conservatives behind the",
-    "project lost power."
+    "Los conservadores detrás",
+    "del proyecto perdieron el",
+    "poder."
    ],
    "rows_plain": [
-    "The conservatives behind the project",
-    "lost power."
+    "Los conservadores detrás del",
+    "proyecto perdieron el poder."
    ],
    "enabled": true
   },
@@ -2020,14 +2243,14 @@
    "b1": 130415,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The Frankenstein Project was canceled.",
+   "en": "El Proyecto Frankenstein fue cancelado.",
    "rows": [
-    "The Frankenstein Project was",
-    "canceled."
+    "El Proyecto Frankenstein",
+    "fue cancelado."
    ],
    "rows_plain": [
-    "The Frankenstein Project was",
-    "canceled."
+    "El Proyecto Frankenstein fue",
+    "cancelado."
    ],
    "enabled": true
   },
@@ -2042,15 +2265,15 @@
    "b1": 79040,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I wasn't a politician. I didn't care what happened to the state.",
+   "en": "No era político, no me importaba lo que le sucediera al estado.",
    "rows": [
-    "I wasn't a politician. I",
-    "didn't care what happened to",
-    "the state."
+    "No era político, no me",
+    "importaba lo que le",
+    "sucediera al estado."
    ],
    "rows_plain": [
-    "I wasn't a politician. I didn't care",
-    "what happened to the state."
+    "No era político, no me importaba",
+    "lo que le sucediera al estado."
    ],
    "enabled": true
   },
@@ -2065,14 +2288,14 @@
    "b1": 130947,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "My research and Jamie were my whole world.",
+   "en": "Mi investigación y Jamie eran todo mi mundo.",
    "rows": [
-    "My research and Jamie were",
-    "my whole world."
+    "Mi investigación y Jamie",
+    "eran todo mi mundo."
    ],
    "rows_plain": [
-    "My research and Jamie were my whole",
-    "world."
+    "Mi investigación y Jamie eran todo",
+    "mi mundo."
    ],
    "enabled": true
   },
@@ -2087,16 +2310,15 @@
    "b1": 117028,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You appeared, Gillian. You came into our lives. And everything fell apart.",
+   "en": "Te apareciste, Gillian. Entraste en nuestras vidas. Y todo se desmoronó.",
    "rows": [
-    "You appeared, Gillian. You",
-    "came into our lives. And",
-    "everything fell apart."
+    "Te apareciste, Gillian.",
+    "Entraste en nuestras vidas.",
+    "Y todo se desmoronó."
    ],
    "rows_plain": [
-    "You appeared, Gillian. You came into",
-    "our lives. And everything fell",
-    "apart."
+    "Te apareciste, Gillian. Entraste en",
+    "nuestras vidas. Y todo se desmoronó."
    ],
    "enabled": true
   },
@@ -2111,38 +2333,59 @@
    "b1": 110179,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You and Jamie fell in love, married and had a child.",
+   "en": "Tú y Jamie se enamoraron, se casaron y tuvieron un hijo.",
    "rows": [
-    "You and Jamie fell in love,",
-    "married and had a child."
+    "Tú y Jamie se enamoraron,",
+    "se casaron y tuvieron un",
+    "hijo."
    ],
    "rows_plain": [
-    "You and Jamie fell in love, married",
-    "and had a child."
+    "Tú y Jamie se enamoraron, se",
+    "casaron y tuvieron un hijo."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c12f16",
+   "id": "B260_c12f16_es1",
    "line": 891,
    "act": 3,
    "sector": 6356,
    "offset": 1299,
    "size": 108345,
    "b0": 0,
+   "b1": 100417,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Estaba a punto de perderlo todo. No te puedes imaginar el shock que supuso para un",
+   "rows": [
+    "Estaba a punto de perderlo",
+    "todo. No te puedes imaginar",
+    "el shock que supuso para un"
+   ],
+   "rows_plain": [
+    "Estaba a punto de perderlo todo. No",
+    "te puedes imaginar el shock que",
+    "supuso para un"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f16_es2",
+   "line": 891,
+   "act": 3,
+   "sector": 6356,
+   "offset": 1299,
+   "size": 108345,
+   "b0": 100417,
    "b1": 108345,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I was about to lose it all. You can't imagine the shock that was to a young man.",
+   "en": "joven.",
    "rows": [
-    "I was about to lose it all.",
-    "You can't imagine the shock",
-    "that was to a young man."
+    "joven."
    ],
    "rows_plain": [
-    "I was about to lose it all. You",
-    "can't imagine the shock that was to",
-    "a young man."
+    "joven."
    ],
    "enabled": true
   },
@@ -2157,13 +2400,13 @@
    "b1": 29754,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That year, the wave of democracy",
+   "en": "Ese año, la ola de democracia",
    "rows": [
-    "That year, the wave of",
-    "democracy"
+    "Ese año, la ola de",
+    "democracia"
    ],
    "rows_plain": [
-    "That year, the wave of democracy"
+    "Ese año, la ola de democracia"
    ],
    "enabled": true
   },
@@ -2178,15 +2421,15 @@
    "b1": 91951,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "that swept Eastern Europe spread throughout our country.",
+   "en": "que barrió Europa del Este se extendió por todo nuestro país.",
    "rows": [
-    "that swept Eastern Europe",
-    "spread throughout our",
-    "country."
+    "que barrió Europa del Este",
+    "se extendió por todo",
+    "nuestro país."
    ],
    "rows_plain": [
-    "that swept Eastern Europe spread",
-    "throughout our country."
+    "que barrió Europa del Este se",
+    "extendió por todo nuestro país."
    ],
    "enabled": true
   },
@@ -2201,14 +2444,14 @@
    "b1": 89944,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But even that small happiness didn't last.",
+   "en": "Pero incluso esa pequeña felicidad no duró.",
    "rows": [
-    "But even that small",
-    "happiness didn't last."
+    "Pero incluso esa pequeña",
+    "felicidad no duró."
    ],
    "rows_plain": [
-    "But even that small happiness didn't",
-    "last."
+    "Pero incluso esa pequeña felicidad",
+    "no duró."
    ],
    "enabled": true
   },
@@ -2223,16 +2466,16 @@
    "b1": 90198,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Far from home, Jamie quickly grew close to Gillian, her fellow countryman.",
+   "en": "Lejos de casa, Jamie se acercó rápidamente a Gillian, su compatriota.",
    "rows": [
-    "Far from home, Jamie quickly",
-    "grew close to Gillian, her",
-    "fellow countryman."
+    "Lejos de casa, Jamie se",
+    "acercó rápidamente a",
+    "Gillian, su compatriota."
    ],
    "rows_plain": [
-    "Far from home, Jamie quickly grew",
-    "close to Gillian, her fellow",
-    "countryman."
+    "Lejos de casa, Jamie se acercó",
+    "rápidamente a Gillian, su",
+    "compatriota."
    ],
    "enabled": true
   },
@@ -2247,15 +2490,14 @@
    "b1": 99018,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The original plan was to Snatch an entire country at once.",
+   "en": "El plan original era cazar a un país entero de golpe.",
    "rows": [
-    "The original plan was to",
-    "Snatch an entire country at",
-    "once."
+    "El plan original era cazar a",
+    "un país entero de golpe."
    ],
    "rows_plain": [
-    "The original plan was to Snatch an",
-    "entire country at once."
+    "El plan original era cazar a un país",
+    "entero de golpe."
    ],
    "enabled": true
   },
@@ -2270,15 +2512,15 @@
    "b1": 215878,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "We had to replace a whole nation or city in a single night.",
+   "en": "Tuvimos que reemplazar a toda una nación o ciudad en una sola noche.",
    "rows": [
-    "We had to replace a whole",
-    "nation or city in a single",
-    "night."
+    "Tuvimos que reemplazar a",
+    "toda una nación o ciudad",
+    "en una sola noche."
    ],
    "rows_plain": [
-    "We had to replace a whole nation or",
-    "city in a single night."
+    "Tuvimos que reemplazar a toda una",
+    "nación o ciudad en una sola noche."
    ],
    "enabled": true
   },
@@ -2293,14 +2535,14 @@
    "b1": 55028,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Neo Kobe was cut off from the outside world.",
+   "en": "Neo Kobe fue cortado del mundo exterior.",
    "rows": [
-    "Neo Kobe was cut off from",
-    "the outside world."
+    "Neo Kobe fue cortado del",
+    "mundo exterior."
    ],
    "rows_plain": [
-    "Neo Kobe was cut off from the",
-    "outside world."
+    "Neo Kobe fue cortado del mundo",
+    "exterior."
    ],
    "enabled": true,
    "face": [
@@ -2321,14 +2563,14 @@
    "b1": 110055,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Ideal for simulating a miniature nation.",
+   "en": "Ideal para simular una nación en miniatura.",
    "rows": [
-    "Ideal for simulating a",
-    "miniature nation."
+    "Ideal para simular una",
+    "nación en miniatura."
    ],
    "rows_plain": [
-    "Ideal for simulating a miniature",
-    "nation."
+    "Ideal para simular una nación en",
+    "miniatura."
    ],
    "enabled": true,
    "face": [
@@ -2349,14 +2591,15 @@
    "b1": 161295,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Its mix of ethnic groups also made it ideal",
+   "en": "Su mezcla de grupos étnicos también lo hizo ideal",
    "rows": [
-    "Its mix of ethnic groups",
-    "also made it ideal"
+    "Su mezcla de grupos",
+    "étnicos también lo hizo",
+    "ideal"
    ],
    "rows_plain": [
-    "Its mix of ethnic groups also made",
-    "it ideal"
+    "Su mezcla de grupos étnicos",
+    "también lo hizo ideal"
    ],
    "enabled": true,
    "face": [
@@ -2377,14 +2620,15 @@
    "b1": 219520,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "for gathering a wide range of data on Snatching.",
+   "en": "para recopilar una amplia gama de datos sobre Snatcher.",
    "rows": [
-    "for gathering a wide range",
-    "of data on Snatching."
+    "para recopilar una amplia",
+    "gama de datos sobre",
+    "Snatcher."
    ],
    "rows_plain": [
-    "for gathering a wide range of data",
-    "on Snatching."
+    "para recopilar una amplia gama de",
+    "datos sobre Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -2405,15 +2649,15 @@
    "b1": 45786,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "After I sealed off the institute, I entered cold sleep",
+   "en": "Después de sellar el instituto, entré en hibernación",
    "rows": [
-    "After I sealed off the",
-    "institute, I entered cold",
-    "sleep"
+    "Después de sellar el",
+    "instituto, entré en",
+    "hibernación"
    ],
    "rows_plain": [
-    "After I sealed off the institute, I",
-    "entered cold sleep"
+    "Después de sellar el instituto,",
+    "entré en hibernación"
    ],
    "enabled": true,
    "face": [
@@ -2434,15 +2678,16 @@
    "b1": 105610,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "in an underground shelter with you two, who had failed to escape.",
+   "en": "en un refugio subterráneo con ustedes dos, que no habían logrado escapar.",
    "rows": [
-    "in an underground shelter",
-    "with you two, who had failed",
-    "to escape."
+    "en un refugio subterráneo",
+    "con ustedes dos, que no",
+    "habían logrado escapar."
    ],
    "rows_plain": [
-    "in an underground shelter with you",
-    "two, who had failed to escape."
+    "en un refugio subterráneo con",
+    "ustedes dos, que no habían logrado",
+    "escapar."
    ],
    "enabled": true,
    "face": [
@@ -2463,14 +2708,14 @@
    "b1": 143865,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I left a satellite to monitor the atmosphere.",
+   "en": "Dejé un satélite para monitorear la atmósfera.",
    "rows": [
-    "I left a satellite to",
-    "monitor the atmosphere."
+    "Dejé un satélite para",
+    "monitorear la atmósfera."
    ],
    "rows_plain": [
-    "I left a satellite to monitor the",
-    "atmosphere."
+    "Dejé un satélite para monitorear",
+    "la atmósfera."
    ],
    "enabled": true,
    "face": [
@@ -2481,25 +2726,51 @@
    "face_src": "own"
   },
   {
-   "id": "B260_c13f3d",
+   "id": "B260_c13f3d_es1",
    "line": 904,
    "act": 3,
    "sector": 7049,
    "offset": 328,
    "size": 202619,
    "b0": 143865,
+   "b1": 183989,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Nos despertaríamos automáticamente cuando Lucifer Alpha se",
+   "rows": [
+    "Nos despertaríamos",
+    "automáticamente cuando",
+    "Lucifer Alpha se"
+   ],
+   "rows_plain": [
+    "Nos despertaríamos automáticamente",
+    "cuando Lucifer Alpha se"
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B260_c13f3d_es2",
+   "line": 904,
+   "act": 3,
+   "sector": 7049,
+   "offset": 328,
+   "size": 202619,
+   "b0": 183989,
    "b1": 202619,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "We would wake automatically when Lucifer Alpha became harmless.",
+   "en": "convirtiera en inofensivo.",
    "rows": [
-    "We would wake automatically",
-    "when Lucifer Alpha became",
-    "harmless."
+    "convirtiera en inofensivo."
    ],
    "rows_plain": [
-    "We would wake automatically when",
-    "Lucifer Alpha became harmless."
+    "convirtiera en inofensivo."
    ],
    "enabled": true,
    "face": [
@@ -2520,14 +2791,14 @@
    "b1": 79068,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "And back then, I couldn't have persuaded Jamie.",
+   "en": "Y entonces, no podía haber convencido a Jamie.",
    "rows": [
-    "And back then, I couldn't",
-    "have persuaded Jamie."
+    "Y entonces, no podía haber",
+    "convencido a Jamie."
    ],
    "rows_plain": [
-    "And back then, I couldn't have",
-    "persuaded Jamie."
+    "Y entonces, no podía haber",
+    "convencido a Jamie."
    ],
    "enabled": true
   },
@@ -2542,14 +2813,15 @@
    "b1": 182747,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It wasn't time yet. I reset your timers to infinity.",
+   "en": "No era el momento. Reajusté sus temporizadores al infinito.",
    "rows": [
-    "It wasn't time yet. I reset",
-    "your timers to infinity."
+    "No era el momento. Reajusté",
+    "sus temporizadores al",
+    "infinito."
    ],
    "rows_plain": [
-    "It wasn't time yet. I reset your",
-    "timers to infinity."
+    "No era el momento. Reajusté sus",
+    "temporizadores al infinito."
    ],
    "enabled": true
   },
@@ -2564,37 +2836,57 @@
    "b1": 87877,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But Jamie was always sleeping beside me.",
+   "en": "Pero Jamie siempre dormía a mi lado.",
    "rows": [
-    "But Jamie was always",
-    "sleeping beside me."
+    "Pero Jamie siempre dormía",
+    "a mi lado."
    ],
    "rows_plain": [
-    "But Jamie was always sleeping beside",
-    "me."
+    "Pero Jamie siempre dormía a mi",
+    "lado."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f5b",
+   "id": "B260_c13f5b_es1",
    "line": 918,
    "act": 3,
    "sector": 7676,
    "offset": 2121,
    "size": 186371,
    "b0": 87877,
+   "b1": 168989,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Hablé contigo durante cuarenta años, en ese oscuro refugio",
+   "rows": [
+    "Hablé contigo durante",
+    "cuarenta años, en ese",
+    "oscuro refugio"
+   ],
+   "rows_plain": [
+    "Hablé contigo durante cuarenta",
+    "años, en ese oscuro refugio"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f5b_es2",
+   "line": 918,
+   "act": 3,
+   "sector": 7676,
+   "offset": 2121,
+   "size": 186371,
+   "b0": 168989,
    "b1": 186371,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I spoke to you for forty years, in that dark underground shelter.",
+   "en": "subterráneo.",
    "rows": [
-    "I spoke to you for forty",
-    "years, in that dark",
-    "underground shelter."
+    "subterráneo."
    ],
    "rows_plain": [
-    "I spoke to you for forty years, in",
-    "that dark underground shelter."
+    "subterráneo."
    ],
    "enabled": true
   },
@@ -2609,15 +2901,16 @@
    "b1": 106808,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "For forty years, I worked alone in the darkness beneath the Kremlin,",
+   "en": "Durante cuarenta años, trabajé solo en la oscuridad bajo el Kremlin,",
    "rows": [
-    "For forty years, I worked",
-    "alone in the darkness",
-    "beneath the Kremlin,"
+    "Durante cuarenta años,",
+    "trabajé solo en la",
+    "oscuridad bajo el Kremlin,"
    ],
    "rows_plain": [
-    "For forty years, I worked alone in",
-    "the darkness beneath the Kremlin,"
+    "Durante cuarenta años, trabajé",
+    "solo en la oscuridad bajo el",
+    "Kremlin,"
    ],
    "enabled": true
   },
@@ -2632,61 +2925,101 @@
    "b1": 175971,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "developing the bioroids' artificial skin.",
+   "en": "desarrollando la piel artificial de los bioroides.",
    "rows": [
-    "developing the bioroids'",
-    "artificial skin."
+    "desarrollando la piel",
+    "artificial de los bioroides."
    ],
    "rows_plain": [
-    "developing the bioroids' artificial",
-    "skin."
+    "desarrollando la piel artificial de",
+    "los bioroides."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f7",
+   "id": "B260_c13f7_es1",
    "line": 907,
    "act": 3,
    "sector": 7175,
    "offset": 2245,
    "size": 161309,
    "b0": 0,
-   "b1": 161309,
+   "b1": 135419,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "No, it worked. I woke exactly ten years later. Before you two, Gillian.",
+   "en": "No, funcionó. Desperté exactamente diez años después, antes que ustedes",
    "rows": [
-    "No, it worked. I woke",
-    "exactly ten years later.",
-    "Before you two, Gillian."
+    "No, funcionó. Desperté",
+    "exactamente diez años",
+    "después, antes que ustedes"
    ],
    "rows_plain": [
-    "No, it worked. I woke exactly ten",
-    "years later. Before you two,",
-    "Gillian."
+    "No, funcionó. Desperté exactamente",
+    "diez años después, antes que ustedes"
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f8",
+   "id": "B260_c13f7_es2",
+   "line": 907,
+   "act": 3,
+   "sector": 7175,
+   "offset": 2245,
+   "size": 161309,
+   "b0": 135419,
+   "b1": 161309,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "dos, Gillian.",
+   "rows": [
+    "dos, Gillian."
+   ],
+   "rows_plain": [
+    "dos, Gillian."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f8_es1",
    "line": 912,
    "act": 3,
    "sector": 7338,
    "offset": 573,
    "size": 161793,
    "b0": 0,
+   "b1": 100040,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Planeé despertar solo a Jamie, para que pudiéramos terminar los bioroides",
+   "rows": [
+    "Planeé despertar solo a",
+    "Jamie, para que pudiéramos",
+    "terminar los bioroides"
+   ],
+   "rows_plain": [
+    "Planeé despertar solo a Jamie,",
+    "para que pudiéramos terminar los",
+    "bioroides"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f8_es2",
+   "line": 912,
+   "act": 3,
+   "sector": 7338,
+   "offset": 573,
+   "size": 161793,
+   "b0": 100040,
    "b1": 109904,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I planned to wake only Jamie, so we could finish the bioroids together.",
+   "en": "juntos.",
    "rows": [
-    "I planned to wake only",
-    "Jamie, so we could finish",
-    "the bioroids together."
+    "juntos."
    ],
    "rows_plain": [
-    "I planned to wake only Jamie, so we",
-    "could finish the bioroids together."
+    "juntos."
    ],
    "enabled": true
   },
@@ -2701,36 +3034,56 @@
    "b1": 161793,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You would sleep forever, Gillian.",
+   "en": "Dormirías para siempre, Gillian.",
    "rows": [
-    "You would sleep forever,",
+    "Dormirías para siempre,",
     "Gillian."
    ],
    "rows_plain": [
-    "You would sleep forever, Gillian."
+    "Dormirías para siempre, Gillian."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f9",
+   "id": "B260_c13f9_es1",
    "line": 903,
    "act": 3,
    "sector": 6983,
    "offset": 1581,
    "size": 152131,
    "b0": 0,
+   "b1": 66585,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "El 6 de junio actué, después de mover los materiales de",
+   "rows": [
+    "El 6 de junio actué,",
+    "después de mover los",
+    "materiales de"
+   ],
+   "rows_plain": [
+    "El 6 de junio actué, después de",
+    "mover los materiales de"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f9_es2",
+   "line": 903,
+   "act": 3,
+   "sector": 6983,
+   "offset": 1581,
+   "size": 152131,
+   "b0": 66585,
    "b1": 99250,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "On June 6, I acted, after moving the bioroid research materials",
+   "en": "investigación de bioroides",
    "rows": [
-    "On June 6, I acted, after",
-    "moving the bioroid research",
-    "materials"
+    "investigación de bioroides"
    ],
    "rows_plain": [
-    "On June 6, I acted, after moving the",
-    "bioroid research materials"
+    "investigación de bioroides"
    ],
    "enabled": true
   },
@@ -2745,36 +3098,55 @@
    "b1": 152131,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "and records into the shelter.",
+   "en": "y registros en el refugio.",
    "rows": [
-    "and records into the",
-    "shelter."
+    "y registros en el refugio."
    ],
    "rows_plain": [
-    "and records into the shelter."
+    "y registros en el refugio."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f10",
+   "id": "B260_c13f10_es1",
    "line": 898,
    "act": 3,
    "sector": 6795,
    "offset": 1349,
    "size": 145676,
    "b0": 0,
+   "b1": 58639,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Otro equipo estaba desarrollando un arma germinal junto con los",
+   "rows": [
+    "Otro equipo estaba",
+    "desarrollando un arma",
+    "germinal junto con los"
+   ],
+   "rows_plain": [
+    "Otro equipo estaba desarrollando un",
+    "arma germinal junto con los"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f10_es2",
+   "line": 898,
+   "act": 3,
+   "sector": 6795,
+   "offset": 1349,
+   "size": 145676,
+   "b0": 58639,
    "b1": 67138,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "So another team was developing a germ weapon alongside the Snatchers.",
+   "en": "Snatchers.",
    "rows": [
-    "So another team was",
-    "developing a germ weapon",
-    "alongside the Snatchers."
+    "Snatchers."
    ],
    "rows_plain": [
-    "So another team was developing a",
-    "germ weapon alongside the Snatchers."
+    "Snatchers."
    ],
    "enabled": true
   },
@@ -2789,40 +3161,60 @@
    "b1": 145676,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Reliable and fast-acting, able to kill an entire population in an instant.",
+   "en": "Confiable y rápido, capaz de matar a toda una población en un instante.",
    "rows": [
-    "Reliable and fast-acting,",
-    "able to kill an entire",
-    "population in an instant."
+    "Confiable y rápido, capaz",
+    "de matar a toda una",
+    "población en un instante."
    ],
    "rows_plain": [
-    "Reliable and fast-acting, able to",
-    "kill an entire population in an",
-    "instant."
+    "Confiable y rápido, capaz de matar",
+    "a toda una población en un",
+    "instante."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f11",
+   "id": "B260_c13f11_es1",
    "line": 917,
    "act": 3,
    "sector": 7614,
    "offset": 2293,
    "size": 143916,
    "b0": 0,
+   "b1": 117907,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Día tras día, sin visitantes, sin luz solar, sin cambios de colores de",
+   "rows": [
+    "Día tras día, sin",
+    "visitantes, sin luz solar,",
+    "sin cambios de colores de"
+   ],
+   "rows_plain": [
+    "Día tras día, sin visitantes, sin",
+    "luz solar, sin cambios de colores",
+    "de"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f11_es2",
+   "line": 917,
+   "act": 3,
+   "sector": 7614,
+   "offset": 2293,
+   "size": 143916,
+   "b0": 117907,
    "b1": 143916,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Day after day, no visitors. No sunlight. No changing colors of the seasons.",
+   "en": "las estaciones.",
    "rows": [
-    "Day after day, no visitors.",
-    "No sunlight. No changing",
-    "colors of the seasons."
+    "las estaciones."
    ],
    "rows_plain": [
-    "Day after day, no visitors. No",
-    "sunlight. No changing colors of the",
-    "seasons."
+    "las estaciones."
    ],
    "enabled": true
   },
@@ -2837,14 +3229,14 @@
    "b1": 117922,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Exactly. The RA011 virus, developed by another team.",
+   "en": "El virus RA011, desarrollado por otro equipo.",
    "rows": [
-    "Exactly. The RA011 virus,",
-    "developed by another team."
+    "El virus RA011, desarrollado",
+    "por otro equipo."
    ],
    "rows_plain": [
-    "Exactly. The RA011 virus,",
-    "developed by another team."
+    "El virus RA011, desarrollado por",
+    "otro equipo."
    ],
    "enabled": true
   },
@@ -2859,14 +3251,15 @@
    "b1": 121507,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I chose Neo Kobe City as my first test of the Snatchers.",
+   "en": "Escogí Neo Kobe City como mi primera prueba de los Snatchers.",
    "rows": [
-    "I chose Neo Kobe City as my",
-    "first test of the Snatchers."
+    "Escogí Neo Kobe City como",
+    "mi primera prueba de los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "I chose Neo Kobe City as my first",
-    "test of the Snatchers."
+    "Escogí Neo Kobe City como mi",
+    "primera prueba de los Snatchers."
    ],
    "enabled": true
   },
@@ -2881,15 +3274,15 @@
    "b1": 107011,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But I couldn't do it. Not with Jamie sleeping so peacefully.",
+   "en": "Pero no podía hacerlo, no con Jamie durmiendo tan tranquilo.",
    "rows": [
-    "But I couldn't do it. Not",
-    "with Jamie sleeping so",
-    "peacefully."
+    "Pero no podía hacerlo, no",
+    "con Jamie durmiendo tan",
+    "tranquilo."
    ],
    "rows_plain": [
-    "But I couldn't do it. Not with Jamie",
-    "sleeping so peacefully."
+    "Pero no podía hacerlo, no con",
+    "Jamie durmiendo tan tranquilo."
    ],
    "enabled": true,
    "face": [
@@ -2900,26 +3293,52 @@
    "face_src": "own"
   },
   {
-   "id": "B260_c13f15",
+   "id": "B260_c13f15_es1",
    "line": 929,
    "act": 3,
    "sector": 8156,
    "offset": 1953,
    "size": 110267,
    "b0": 0,
+   "b1": 94699,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Encontré a mi padre en un hospital gubernamental. Era viejo, pero tenía una",
+   "rows": [
+    "Encontré a mi padre en un",
+    "hospital gubernamental. Era",
+    "viejo, pero tenía una"
+   ],
+   "rows_plain": [
+    "Encontré a mi padre en un hospital",
+    "gubernamental. Era viejo, pero tenía",
+    "una"
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B260_c13f15_es2",
+   "line": 929,
+   "act": 3,
+   "sector": 8156,
+   "offset": 1953,
+   "size": 110267,
+   "b0": 94699,
    "b1": 110267,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Yes. I found my father in a government hospital. He was old, but his mind was sharp.",
+   "en": "mente aguda.",
    "rows": [
-    "Yes. I found my father in a",
-    "government hospital. He was",
-    "old, but his mind was sharp."
+    "mente aguda."
    ],
    "rows_plain": [
-    "Yes. I found my father in a",
-    "government hospital. He was old, but",
-    "his mind was sharp."
+    "mente aguda."
    ],
    "enabled": true,
    "face": [
@@ -2940,14 +3359,15 @@
    "b1": 51396,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "First, I Snatched the Siberian search team",
+   "en": "Primero, secuestré al equipo de búsqueda siberiano",
    "rows": [
-    "First, I Snatched the",
-    "Siberian search team"
+    "Primero, secuestré al",
+    "equipo de búsqueda",
+    "siberiano"
    ],
    "rows_plain": [
-    "First, I Snatched the Siberian",
-    "search team"
+    "Primero, secuestré al equipo de",
+    "búsqueda siberiano"
    ],
    "enabled": true
   },
@@ -2962,38 +3382,59 @@
    "b1": 99276,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "to secure a route for transporting the bioroids.",
+   "en": "para asegurar una ruta para el transporte de los bioroides.",
    "rows": [
-    "to secure a route for",
-    "transporting the bioroids."
+    "para asegurar una ruta para",
+    "el transporte de los",
+    "bioroides."
    ],
    "rows_plain": [
-    "to secure a route for transporting",
-    "the bioroids."
+    "para asegurar una ruta para el",
+    "transporte de los bioroides."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f17",
+   "id": "B260_c13f17_es1",
    "line": 924,
    "act": 3,
    "sector": 7997,
    "offset": 1501,
    "size": 101699,
    "b0": 0,
+   "b1": 93876,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Otra razón fue la propia cultura japonesa, con su profunda desconfianza hacia",
+   "rows": [
+    "Otra razón fue la propia",
+    "cultura japonesa, con su",
+    "profunda desconfianza hacia"
+   ],
+   "rows_plain": [
+    "Otra razón fue la propia cultura",
+    "japonesa, con su profunda",
+    "desconfianza hacia"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f17_es2",
+   "line": 924,
+   "act": 3,
+   "sector": 7997,
+   "offset": 1501,
+   "size": 101699,
+   "b0": 93876,
    "b1": 101699,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Another reason was Japanese culture itself, with its deep suspicion of others.",
+   "en": "los demás.",
    "rows": [
-    "Another reason was Japanese",
-    "culture itself, with its",
-    "deep suspicion of others."
+    "los demás."
    ],
    "rows_plain": [
-    "Another reason was Japanese culture",
-    "itself, with its deep suspicion of",
-    "others."
+    "los demás."
    ],
    "enabled": true
   },
@@ -3008,15 +3449,16 @@
    "b1": 106147,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I gathered data and tried to find a solution. But nothing worked.",
+   "en": "Recolecté datos e intenté encontrar una solución, pero nada funcionó.",
    "rows": [
-    "I gathered data and tried to",
-    "find a solution. But nothing",
-    "worked."
+    "Recolecté datos e intenté",
+    "encontrar una solución,",
+    "pero nada funcionó."
    ],
    "rows_plain": [
-    "I gathered data and tried to find a",
-    "solution. But nothing worked."
+    "Recolecté datos e intenté",
+    "encontrar una solución, pero nada",
+    "funcionó."
    ],
    "enabled": true
   },
@@ -3031,15 +3473,15 @@
    "b1": 87619,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "As an insider, I could easily blow up the laboratory.",
+   "en": "Como infiltrado, podría destruir fácilmente el laboratorio.",
    "rows": [
-    "As an insider, I could",
-    "easily blow up the",
-    "laboratory."
+    "Como infiltrado, podría",
+    "destruir fácilmente el",
+    "laboratorio."
    ],
    "rows_plain": [
-    "As an insider, I could easily blow",
-    "up the laboratory."
+    "Como infiltrado, podría destruir",
+    "fácilmente el laboratorio."
    ],
    "enabled": true
   },
@@ -3054,13 +3496,13 @@
    "b1": 32747,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Everything went according to plan.",
+   "en": "Todo salió según lo planeado.",
    "rows": [
-    "Everything went according to",
-    "plan."
+    "Todo salió según lo",
+    "planeado."
    ],
    "rows_plain": [
-    "Everything went according to plan."
+    "Todo salió según lo planeado."
    ],
    "enabled": true
   },
@@ -3075,36 +3517,57 @@
    "b1": 87326,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "My real struggle began afterward.",
+   "en": "Mi verdadera lucha comenzó después.",
    "rows": [
-    "My real struggle began",
-    "afterward."
+    "Mi verdadera lucha comenzó",
+    "después."
    ],
    "rows_plain": [
-    "My real struggle began afterward."
+    "Mi verdadera lucha comenzó",
+    "después."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c13f21",
+   "id": "B260_c13f21_es1",
    "line": 926,
    "act": 3,
    "sector": 8058,
    "offset": 922,
    "size": 84611,
    "b0": 0,
+   "b1": 68816,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Fue completamente inesperado. Había pasado cuarenta años en esa",
+   "rows": [
+    "Fue completamente",
+    "inesperado. Había pasado",
+    "cuarenta años en esa"
+   ],
+   "rows_plain": [
+    "Fue completamente inesperado. Había",
+    "pasado cuarenta años en esa"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c13f21_es2",
+   "line": 926,
+   "act": 3,
+   "sector": 8058,
+   "offset": 922,
+   "size": 84611,
+   "b0": 68816,
    "b1": 84611,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It was completely unexpected. I'd spent forty years on that research.",
+   "en": "investigación.",
    "rows": [
-    "It was completely",
-    "unexpected. I'd spent forty",
-    "years on that research."
+    "investigación."
    ],
    "rows_plain": [
-    "It was completely unexpected. I'd",
-    "spent forty years on that research."
+    "investigación."
    ],
    "enabled": true
   },
@@ -3119,15 +3582,15 @@
    "b1": 76564,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But a mistake put both you and Gillian in the government's hands.",
+   "en": "Pero un error te puso a ti y a Gillian en manos del gobierno.",
    "rows": [
-    "But a mistake put both you",
-    "and Gillian in the",
-    "government's hands."
+    "Pero un error te puso a ti",
+    "y a Gillian en manos del",
+    "gobierno."
    ],
    "rows_plain": [
-    "But a mistake put both you and",
-    "Gillian in the government's hands."
+    "Pero un error te puso a ti y a",
+    "Gillian en manos del gobierno."
    ],
    "enabled": true
   },
@@ -3142,14 +3605,14 @@
    "b1": 44804,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What are you planning? This won't bring Jamie back!",
+   "en": "¿Qué estás tramando? ¡Esto no va a devolver a Jamie!",
    "rows": [
-    "What are you planning? This",
-    "won't bring Jamie back!"
+    "¿Qué estás tramando? ¡Esto",
+    "no va a devolver a Jamie!"
    ],
    "rows_plain": [
-    "What are you planning? This won't",
-    "bring Jamie back!"
+    "¿Qué estás tramando? ¡Esto no va a",
+    "devolver a Jamie!"
    ],
    "enabled": true,
    "face": [
@@ -3170,14 +3633,15 @@
    "b1": 58774,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I'm simply exploring what it means to be human.",
+   "en": "Simplemente estoy explorando lo que significa ser humano.",
    "rows": [
-    "I'm simply exploring what it",
-    "means to be human."
+    "Simplemente estoy",
+    "explorando lo que",
+    "significa ser humano."
    ],
    "rows_plain": [
-    "I'm simply exploring what it means",
-    "to be human."
+    "Simplemente estoy explorando lo",
+    "que significa ser humano."
    ],
    "enabled": true
   },
@@ -3192,14 +3656,15 @@
    "b1": 132995,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Jamie may have inspired me once, but not anymore.",
+   "en": "Jamie puede haberme inspirado una vez, pero ya no.",
    "rows": [
-    "Jamie may have inspired me",
-    "once, but not anymore."
+    "Jamie puede haberme",
+    "inspirado una vez, pero ya",
+    "no."
    ],
    "rows_plain": [
-    "Jamie may have inspired me once, but",
-    "not anymore."
+    "Jamie puede haberme inspirado una",
+    "vez, pero ya no."
    ],
    "enabled": true
   },
@@ -3214,38 +3679,58 @@
    "b1": 22675,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Isn't that just a scientist's arrogance?",
+   "en": "¿No será eso solo la arrogancia de un científico?",
    "rows": [
-    "Isn't that just a",
-    "scientist's arrogance?"
+    "¿No será eso solo la",
+    "arrogancia de un científico?"
    ],
    "rows_plain": [
-    "Isn't that just a scientist's",
-    "arrogance?"
+    "¿No será eso solo la arrogancia de",
+    "un científico?"
    ],
    "enabled": true
   },
   {
-   "id": "B260_c14f5",
+   "id": "B260_c14f5_es1",
    "line": 937,
    "act": 3,
    "sector": 8396,
    "offset": 1458,
    "size": 124633,
    "b0": 0,
+   "b1": 86701,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Los seres humanos son frágiles. Incluso la confianza más fuerte se",
+   "rows": [
+    "Los seres humanos son",
+    "frágiles. Incluso la",
+    "confianza más fuerte se"
+   ],
+   "rows_plain": [
+    "Los seres humanos son frágiles.",
+    "Incluso la confianza más fuerte se"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c14f5_es2",
+   "line": 937,
+   "act": 3,
+   "sector": 8396,
+   "offset": 1458,
+   "size": 124633,
+   "b0": 86701,
    "b1": 124633,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Humans are fragile. Even the strongest trust crumbles under the slightest doubt.",
+   "en": "desmorona bajo la menor duda.",
    "rows": [
-    "Humans are fragile. Even the",
-    "strongest trust crumbles",
-    "under the slightest doubt."
+    "desmorona bajo la menor",
+    "duda."
    ],
    "rows_plain": [
-    "Humans are fragile. Even the",
-    "strongest trust crumbles under the",
-    "slightest doubt."
+    "desmorona bajo la menor duda."
    ],
    "enabled": true
   },
@@ -3260,14 +3745,15 @@
    "b1": 57566,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Look how the Snatchers have shaken humanity.",
+   "en": "Mira cómo los Snatchers han sacudido a la humanidad.",
    "rows": [
-    "Look how the Snatchers have",
-    "shaken humanity."
+    "Mira cómo los Snatchers",
+    "han sacudido a la",
+    "humanidad."
    ],
    "rows_plain": [
-    "Look how the Snatchers have shaken",
-    "humanity."
+    "Mira cómo los Snatchers han",
+    "sacudido a la humanidad."
    ],
    "enabled": true
   },
@@ -3282,14 +3768,16 @@
    "b1": 127482,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "For all our scientific progress and lofty ideals,",
+   "en": "Por todo nuestro progreso científico y nuestros elevados ideales,",
    "rows": [
-    "For all our scientific",
-    "progress and lofty ideals,"
+    "Por todo nuestro progreso",
+    "científico y nuestros",
+    "elevados ideales,"
    ],
    "rows_plain": [
-    "For all our scientific progress and",
-    "lofty ideals,"
+    "Por todo nuestro progreso",
+    "científico y nuestros elevados",
+    "ideales,"
    ],
    "enabled": true
   },
@@ -3304,14 +3792,13 @@
    "b1": 187514,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "we still doubt, hate and kill each other.",
+   "en": "aún dudamos, odiamos y nos matamos.",
    "rows": [
-    "we still doubt, hate and",
-    "kill each other."
+    "aún dudamos, odiamos y nos",
+    "matamos."
    ],
    "rows_plain": [
-    "we still doubt, hate and kill each",
-    "other."
+    "aún dudamos, odiamos y nos matamos."
    ],
    "enabled": true
   },
@@ -3326,14 +3813,15 @@
    "b1": 73731,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Snatchers are merely tools that bring that out.",
+   "en": "Los Snatchers son simplemente herramientas para sacar eso.",
    "rows": [
-    "Snatchers are merely tools",
-    "that bring that out."
+    "Los Snatchers son",
+    "simplemente herramientas",
+    "para sacar eso."
    ],
    "rows_plain": [
-    "Snatchers are merely tools that",
-    "bring that out."
+    "Los Snatchers son simplemente",
+    "herramientas para sacar eso."
    ],
    "enabled": true
   },
@@ -3348,14 +3836,16 @@
    "b1": 90467,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Through them, I simply reveal what lies within us.",
+   "en": "A través de ellos, simplemente revelo lo que está dentro de nosotros.",
    "rows": [
-    "Through them, I simply",
-    "reveal what lies within us."
+    "A través de ellos,",
+    "simplemente revelo lo que",
+    "está dentro de nosotros."
    ],
    "rows_plain": [
-    "Through them, I simply reveal what",
-    "lies within us."
+    "A través de ellos, simplemente",
+    "revelo lo que está dentro de",
+    "nosotros."
    ],
    "enabled": true
   },
@@ -3370,14 +3860,16 @@
    "b1": 80109,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I think this experiment has shown me humanity's limits.",
+   "en": "Creo que este experimento me ha mostrado los límites de la humanidad.",
    "rows": [
-    "I think this experiment has",
-    "shown me humanity's limits."
+    "Creo que este experimento",
+    "me ha mostrado los límites",
+    "de la humanidad."
    ],
    "rows_plain": [
-    "I think this experiment has shown me",
-    "humanity's limits."
+    "Creo que este experimento me ha",
+    "mostrado los límites de la",
+    "humanidad."
    ],
    "enabled": true,
    "face": [
@@ -3398,14 +3890,14 @@
    "b1": 149123,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Perhaps they can advance no further on their own.",
+   "en": "Tal vez no puedan avanzar más por sí solos.",
    "rows": [
-    "Perhaps they can advance no",
-    "further on their own."
+    "Tal vez no puedan avanzar",
+    "más por sí solos."
    ],
    "rows_plain": [
-    "Perhaps they can advance no further",
-    "on their own."
+    "Tal vez no puedan avanzar más por",
+    "sí solos."
    ],
    "enabled": true,
    "face": [
@@ -3426,14 +3918,16 @@
    "b1": 79346,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "To evolve further, humanity needs a perfect leader.",
+   "en": "Para evolucionar aún más, la humanidad necesita un líder perfecto.",
    "rows": [
-    "To evolve further, humanity",
-    "needs a perfect leader."
+    "Para evolucionar aún más,",
+    "la humanidad necesita un",
+    "líder perfecto."
    ],
    "rows_plain": [
-    "To evolve further, humanity needs a",
-    "perfect leader."
+    "Para evolucionar aún más, la",
+    "humanidad necesita un líder",
+    "perfecto."
    ],
    "enabled": true
   },
@@ -3448,14 +3942,15 @@
    "b1": 172958,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "A resolute leader, unmoved by petty doubts.",
+   "en": "Un líder decidido, no conmovido por pequeñas dudas.",
    "rows": [
-    "A resolute leader, unmoved",
-    "by petty doubts."
+    "Un líder decidido, no",
+    "conmovido por pequeñas",
+    "dudas."
    ],
    "rows_plain": [
-    "A resolute leader, unmoved by petty",
-    "doubts."
+    "Un líder decidido, no conmovido",
+    "por pequeñas dudas."
    ],
    "enabled": true
   },
@@ -3470,13 +3965,14 @@
    "b1": 30485,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "People will never follow Snatchers!",
+   "en": "¡La gente nunca seguirá a los Snatchers!",
    "rows": [
-    "People will never follow",
-    "Snatchers!"
+    "¡La gente nunca seguirá a",
+    "los Snatchers!"
    ],
    "rows_plain": [
-    "People will never follow Snatchers!"
+    "¡La gente nunca seguirá a los",
+    "Snatchers!"
    ],
    "enabled": true
   },
@@ -3491,14 +3987,14 @@
    "b1": 55045,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "They will if they don't know what their leaders are.",
+   "en": "Lo harán si no saben quiénes son sus líderes.",
    "rows": [
-    "They will if they don't know",
-    "what their leaders are."
+    "Lo harán si no saben quiénes",
+    "son sus líderes."
    ],
    "rows_plain": [
-    "They will if they don't know what",
-    "their leaders are."
+    "Lo harán si no saben quiénes son sus",
+    "líderes."
    ],
    "enabled": true
   },
@@ -3513,14 +4009,14 @@
    "b1": 139683,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "People have always sought an absolute god.",
+   "en": "La gente siempre ha buscado un dios absoluto.",
    "rows": [
-    "People have always sought an",
-    "absolute god."
+    "La gente siempre ha",
+    "buscado un dios absoluto."
    ],
    "rows_plain": [
-    "People have always sought an",
-    "absolute god."
+    "La gente siempre ha buscado un",
+    "dios absoluto."
    ],
    "enabled": true
   },
@@ -3535,14 +4031,15 @@
    "b1": 116366,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Remove all doubt, and Snatchers can be their gods.",
+   "en": "Elimine toda duda, y los Snatchers pueden ser sus dioses.",
    "rows": [
-    "Remove all doubt, and",
-    "Snatchers can be their gods."
+    "Elimine toda duda, y los",
+    "Snatchers pueden ser sus",
+    "dioses."
    ],
    "rows_plain": [
-    "Remove all doubt, and Snatchers can",
-    "be their gods."
+    "Elimine toda duda, y los Snatchers",
+    "pueden ser sus dioses."
    ],
    "enabled": true
   },
@@ -3557,13 +4054,14 @@
    "b1": 156925,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "A superior humanity made flesh.",
+   "en": "Una humanidad superior se hizo carne.",
    "rows": [
-    "A superior humanity made",
-    "flesh."
+    "Una humanidad superior se",
+    "hizo carne."
    ],
    "rows_plain": [
-    "A superior humanity made flesh."
+    "Una humanidad superior se hizo",
+    "carne."
    ],
    "enabled": true
   },
@@ -3578,12 +4076,12 @@
    "b1": 18870,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I'm so close.",
+   "en": "Estoy tan cerca.",
    "rows": [
-    "I'm so close."
+    "Estoy tan cerca."
    ],
    "rows_plain": [
-    "I'm so close."
+    "Estoy tan cerca."
    ],
    "enabled": true
   },
@@ -3598,37 +4096,57 @@
    "b1": 68037,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Once the artificial skin is complete,",
+   "en": "Una vez que la piel artificial esté completa,",
    "rows": [
-    "Once the artificial skin is",
-    "complete,"
+    "Una vez que la piel",
+    "artificial esté completa,"
    ],
    "rows_plain": [
-    "Once the artificial skin is",
-    "complete,"
+    "Una vez que la piel artificial esté",
+    "completa,"
    ],
    "enabled": true
   },
   {
-   "id": "B260_c14f14c",
+   "id": "B260_c14f14c_es1",
    "line": 946,
    "act": 3,
    "sector": 8880,
    "offset": 2161,
    "size": 148605,
    "b0": 68037,
+   "b1": 125184,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "los Snatchers superarán a la humanidad y se convertirán en",
+   "rows": [
+    "los Snatchers superarán a la",
+    "humanidad y se convertirán",
+    "en"
+   ],
+   "rows_plain": [
+    "los Snatchers superarán a la",
+    "humanidad y se convertirán en"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c14f14c_es2",
+   "line": 946,
+   "act": 3,
+   "sector": 8880,
+   "offset": 2161,
+   "size": 148605,
+   "b0": 125184,
    "b1": 148605,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Snatchers will surpass humanity and become true human beings.",
+   "en": "verdaderos seres humanos.",
    "rows": [
-    "Snatchers will surpass",
-    "humanity and become true",
-    "human beings."
+    "verdaderos seres humanos."
    ],
    "rows_plain": [
-    "Snatchers will surpass humanity and",
-    "become true human beings."
+    "verdaderos seres humanos."
    ],
    "enabled": true
   },
@@ -3643,15 +4161,16 @@
    "b1": 54459,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Perfect artificial skin is impossible. Dr. Petrovich is dead.",
+   "en": "La piel artificial perfecta es imposible. El Dr. Petrovich está muerto.",
    "rows": [
-    "Perfect artificial skin is",
-    "impossible. Dr. Petrovich is",
-    "dead."
+    "La piel artificial perfecta",
+    "es imposible. El Dr.",
+    "Petrovich está muerto."
    ],
    "rows_plain": [
-    "Perfect artificial skin is",
-    "impossible. Dr. Petrovich is dead."
+    "La piel artificial perfecta es",
+    "imposible. El Dr. Petrovich está",
+    "muerto."
    ],
    "enabled": true
   },
@@ -3666,14 +4185,15 @@
    "b1": 66017,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I no longer need my father. I have a sample he made.",
+   "en": "Ya no necesito a mi padre. Tengo una muestra que él hizo.",
    "rows": [
-    "I no longer need my father.",
-    "I have a sample he made."
+    "Ya no necesito a mi padre.",
+    "Tengo una muestra que él",
+    "hizo."
    ],
    "rows_plain": [
-    "I no longer need my father. I have a",
-    "sample he made."
+    "Ya no necesito a mi padre. Tengo una",
+    "muestra que él hizo."
    ],
    "enabled": true,
    "face": [
@@ -3694,12 +4214,13 @@
    "b1": 90043,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Once I've analyzed it,",
+   "en": "Una vez que lo haya analizado,",
    "rows": [
-    "Once I've analyzed it,"
+    "Una vez que lo haya",
+    "analizado,"
    ],
    "rows_plain": [
-    "Once I've analyzed it,"
+    "Una vez que lo haya analizado,"
    ],
    "enabled": true,
    "face": [
@@ -3710,26 +4231,26 @@
    "face_src": "own"
   },
   {
-   "id": "B260_c14f16c",
+   "id": "B260_c14f16c_es1",
    "line": 948,
    "act": 3,
    "sector": 8968,
    "offset": 713,
    "size": 159683,
    "b0": 90043,
-   "b1": 159683,
+   "b1": 151848,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I can mass-produce perfect artificial skin in any quantity I need.",
+   "en": "puedo producir en masa piel artificial perfecta en cualquier cantidad que",
    "rows": [
-    "I can mass-produce perfect",
-    "artificial skin in any",
-    "quantity I need."
+    "puedo producir en masa piel",
+    "artificial perfecta en",
+    "cualquier cantidad que"
    ],
    "rows_plain": [
-    "I can mass-produce perfect",
-    "artificial skin in any quantity I",
-    "need."
+    "puedo producir en masa piel",
+    "artificial perfecta en cualquier",
+    "cantidad que"
    ],
    "enabled": true,
    "face": [
@@ -3740,25 +4261,77 @@
    "face_src": "own"
   },
   {
-   "id": "B260_c14f17",
+   "id": "B260_c14f16c_es2",
+   "line": 948,
+   "act": 3,
+   "sector": 8968,
+   "offset": 713,
+   "size": 159683,
+   "b0": 151848,
+   "b1": 159683,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "necesite.",
+   "rows": [
+    "necesite."
+   ],
+   "rows_plain": [
+    "necesite."
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B260_c14f17_es1",
    "line": 949,
    "act": 3,
    "sector": 9037,
    "offset": 40,
    "size": 121891,
    "b0": 0,
+   "b1": 47789,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "O simplemente puedo cultivar las células necesarias:",
+   "rows": [
+    "O simplemente puedo",
+    "cultivar las células",
+    "necesarias:"
+   ],
+   "rows_plain": [
+    "O simplemente puedo cultivar las",
+    "células necesarias:"
+   ],
+   "enabled": true,
+   "face": [
+    6,
+    6,
+    12
+   ],
+   "face_src": "resident"
+  },
+  {
+   "id": "B260_c14f17_es2",
+   "line": 949,
+   "act": 3,
+   "sector": 9037,
+   "offset": 40,
+   "size": 121891,
+   "b0": 47789,
    "b1": 62126,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Or I can simply culture the necessary cells: keratinocytes,",
+   "en": "queratinocitos,",
    "rows": [
-    "Or I can simply culture the",
-    "necessary cells:",
-    "keratinocytes,"
+    "queratinocitos,"
    ],
    "rows_plain": [
-    "Or I can simply culture the",
-    "necessary cells: keratinocytes,"
+    "queratinocitos,"
    ],
    "enabled": true,
    "face": [
@@ -3779,14 +4352,16 @@
    "b1": 121891,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "epithelial cells and pigment cells, then multiply them.",
+   "en": "células epiteliales y células pigmentarias, y luego multiplicarlas.",
    "rows": [
-    "epithelial cells and pigment",
-    "cells, then multiply them."
+    "células epiteliales y",
+    "células pigmentarias, y",
+    "luego multiplicarlas."
    ],
    "rows_plain": [
-    "epithelial cells and pigment cells,",
-    "then multiply them."
+    "células epiteliales y células",
+    "pigmentarias, y luego",
+    "multiplicarlas."
    ],
    "enabled": true,
    "face": [
@@ -3807,14 +4382,15 @@
    "b1": 56419,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What are you talking about? Where's this perfect skin?",
+   "en": "¿De qué estás hablando? ¿Dónde está esta piel perfecta?",
    "rows": [
-    "What are you talking about?",
-    "Where's this perfect skin?"
+    "¿De qué estás hablando?",
+    "¿Dónde está esta piel",
+    "perfecta?"
    ],
    "rows_plain": [
-    "What are you talking about? Where's",
-    "this perfect skin?"
+    "¿De qué estás hablando? ¿Dónde",
+    "está esta piel perfecta?"
    ],
    "enabled": true
   },
@@ -3829,12 +4405,12 @@
    "b1": 15909,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Look at this.",
+   "en": "Mira esto.",
    "rows": [
-    "Look at this."
+    "Mira esto."
    ],
    "rows_plain": [
-    "Look at this."
+    "Mira esto."
    ],
    "enabled": true,
    "face": [
@@ -3855,14 +4431,14 @@
    "b1": 35202,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It was found in the ruins of Queen Hospital.",
+   "en": "Fue encontrado en las ruinas del Hospital Queen.",
    "rows": [
-    "It was found in the ruins of",
-    "Queen Hospital."
+    "Fue encontrado en las",
+    "ruinas del Hospital Queen."
    ],
    "rows_plain": [
-    "It was found in the ruins of Queen",
-    "Hospital."
+    "Fue encontrado en las ruinas del",
+    "Hospital Queen."
    ],
    "enabled": true
   },
@@ -3877,12 +4453,12 @@
    "b1": 10051,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam!",
+   "en": "¡Randam!",
    "rows": [
-    "Randam!"
+    "¡Randam!"
    ],
    "rows_plain": [
-    "Randam!"
+    "¡Randam!"
    ],
    "enabled": true,
    "face": [
@@ -3903,12 +4479,12 @@
    "b1": 60035,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Ah, so you do know him.",
+   "en": "Así que lo conoces.",
    "rows": [
-    "Ah, so you do know him."
+    "Así que lo conoces."
    ],
    "rows_plain": [
-    "Ah, so you do know him."
+    "Así que lo conoces."
    ],
    "enabled": true,
    "face": [
@@ -3929,12 +4505,12 @@
    "b1": 19271,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "He's a Snatcher?!",
+   "en": "¿Es un Snatcher?",
    "rows": [
-    "He's a Snatcher?!"
+    "¿Es un Snatcher?"
    ],
    "rows_plain": [
-    "He's a Snatcher?!"
+    "¿Es un Snatcher?"
    ],
    "enabled": true
   },
@@ -3949,12 +4525,12 @@
    "b1": 54947,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That's not quite accurate.",
+   "en": "No es del todo exacto.",
    "rows": [
-    "That's not quite accurate."
+    "No es del todo exacto."
    ],
    "rows_plain": [
-    "That's not quite accurate."
+    "No es del todo exacto."
    ],
    "enabled": true
   },
@@ -3969,16 +4545,15 @@
    "b1": 159523,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "My father secretly built that bioroid in the likeness of his son. Me.",
+   "en": "Mi padre construyó secretamente ese bioroide a imagen de su hijo. A mí.",
    "rows": [
-    "My father secretly built",
-    "that bioroid in the likeness",
-    "of his son. Me."
+    "Mi padre construyó",
+    "secretamente ese bioroide a",
+    "imagen de su hijo. A mí."
    ],
    "rows_plain": [
-    "My father secretly built that",
-    "bioroid in the likeness of his son.",
-    "Me."
+    "Mi padre construyó secretamente ese",
+    "bioroide a imagen de su hijo. A mí."
    ],
    "enabled": true
   },
@@ -3993,15 +4568,15 @@
    "b1": 90339,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Here in this factory. He programmed it to destroy Snatchers.",
+   "en": "Aquí en esta fábrica. Lo programó para destruir a los Snatchers.",
    "rows": [
-    "Here in this factory. He",
-    "programmed it to destroy",
+    "Aquí en esta fábrica. Lo",
+    "programó para destruir a los",
     "Snatchers."
    ],
    "rows_plain": [
-    "Here in this factory. He programmed",
-    "it to destroy Snatchers."
+    "Aquí en esta fábrica. Lo programó",
+    "para destruir a los Snatchers."
    ],
    "enabled": true
   },
@@ -4016,16 +4591,16 @@
    "b1": 95058,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That bioroid gave me no end of trouble. It's far superior to my Snatchers.",
+   "en": "Ese bioroide me causó más de un problema. Es mucho más superior que mis Snatchers.",
    "rows": [
-    "That bioroid gave me no end",
-    "of trouble. It's far",
-    "superior to my Snatchers."
+    "Ese bioroide me causó más de",
+    "un problema. Es mucho más",
+    "superior que mis Snatchers."
    ],
    "rows_plain": [
-    "That bioroid gave me no end of",
-    "trouble. It's far superior to my",
-    "Snatchers."
+    "Ese bioroide me causó más de un",
+    "problema. Es mucho más superior que",
+    "mis Snatchers."
    ],
    "enabled": true
   },
@@ -4040,15 +4615,15 @@
    "b1": 101276,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It believes it's human. He even gave it childhood memories. Ha!",
+   "en": "Cree que es humano. Incluso le dio recuerdos de la infancia. ¡Ja!",
    "rows": [
-    "It believes it's human. He",
-    "even gave it childhood",
-    "memories. Ha!"
+    "Cree que es humano. Incluso",
+    "le dio recuerdos de la",
+    "infancia. ¡Ja!"
    ],
    "rows_plain": [
-    "It believes it's human. He even gave",
-    "it childhood memories. Ha!"
+    "Cree que es humano. Incluso le dio",
+    "recuerdos de la infancia. ¡Ja!"
    ],
    "enabled": true
   },
@@ -4063,13 +4638,14 @@
    "b1": 150692,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Copies of my memories, of course.",
+   "en": "Copias de mis recuerdos, por supuesto.",
    "rows": [
-    "Copies of my memories, of",
-    "course."
+    "Copias de mis recuerdos,",
+    "por supuesto."
    ],
    "rows_plain": [
-    "Copies of my memories, of course."
+    "Copias de mis recuerdos, por",
+    "supuesto."
    ],
    "enabled": true
   },
@@ -4084,35 +4660,55 @@
    "b1": 11910,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Just like my father.",
+   "en": "Igual que mi padre.",
    "rows": [
-    "Just like my father."
+    "Igual que mi padre."
    ],
    "rows_plain": [
-    "Just like my father."
+    "Igual que mi padre."
    ],
    "enabled": true
   },
   {
-   "id": "B260_c14f29b",
+   "id": "B260_c14f29b_es1",
    "line": 961,
    "act": 3,
    "sector": 9512,
    "offset": 1598,
    "size": 158404,
    "b0": 11910,
+   "b1": 57672,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Ese viejo tonto hizo fácilmente la piel que no pude perfeccionar en",
+   "rows": [
+    "Ese viejo tonto hizo",
+    "fácilmente la piel que no",
+    "pude perfeccionar en"
+   ],
+   "rows_plain": [
+    "Ese viejo tonto hizo fácilmente la",
+    "piel que no pude perfeccionar en"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c14f29b_es2",
+   "line": 961,
+   "act": 3,
+   "sector": 9512,
+   "offset": 1598,
+   "size": 158404,
+   "b0": 57672,
    "b1": 67529,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That old fool easily made the skin I couldn't perfect in forty years.",
+   "en": "cuarenta años.",
    "rows": [
-    "That old fool easily made",
-    "the skin I couldn't perfect",
-    "in forty years."
+    "cuarenta años."
    ],
    "rows_plain": [
-    "That old fool easily made the skin I",
-    "couldn't perfect in forty years."
+    "cuarenta años."
    ],
    "enabled": true
   },
@@ -4127,15 +4723,15 @@
    "b1": 158404,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "And a perfect bioroid that doesn't even know what it is.",
+   "en": "Y un bioroide perfecto que ni siquiera sabe lo que es.",
    "rows": [
-    "And a perfect bioroid that",
-    "doesn't even know what it",
-    "is."
+    "Y un bioroide perfecto que",
+    "ni siquiera sabe lo que",
+    "es."
    ],
    "rows_plain": [
-    "And a perfect bioroid that doesn't",
-    "even know what it is."
+    "Y un bioroide perfecto que ni",
+    "siquiera sabe lo que es."
    ],
    "enabled": true
   },
@@ -4150,14 +4746,14 @@
    "b1": 57602,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "What's more, these cells regenerate themselves.",
+   "en": "Además, estas células se regeneran.",
    "rows": [
-    "What's more, these cells",
-    "regenerate themselves."
+    "Además, estas células se",
+    "regeneran."
    ],
    "rows_plain": [
-    "What's more, these cells regenerate",
-    "themselves."
+    "Además, estas células se",
+    "regeneran."
    ],
    "enabled": true
   },
@@ -4172,14 +4768,14 @@
    "b1": 89860,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Supply them once, and there's no need",
+   "en": "Suplímelos una vez, y no habrá necesidad",
    "rows": [
-    "Supply them once, and",
-    "there's no need"
+    "Suplímelos una vez, y no",
+    "habrá necesidad"
    ],
    "rows_plain": [
-    "Supply them once, and there's no",
-    "need"
+    "Suplímelos una vez, y no habrá",
+    "necesidad"
    ],
    "enabled": true
   },
@@ -4194,14 +4790,14 @@
    "b1": 127447,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "for further grafts of their own skin, or cultures.",
+   "en": "de nuevos injertos de su propia piel o cultivos.",
    "rows": [
-    "for further grafts of their",
-    "own skin, or cultures."
+    "de nuevos injertos de su",
+    "propia piel o cultivos."
    ],
    "rows_plain": [
-    "for further grafts of their own",
-    "skin, or cultures."
+    "de nuevos injertos de su propia piel",
+    "o cultivos."
    ],
    "enabled": true
   },
@@ -4216,12 +4812,12 @@
    "b1": 9994,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Is he dead?",
+   "en": "¿Está muerto?",
    "rows": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "rows_plain": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "enabled": true,
    "face": [
@@ -4242,15 +4838,16 @@
    "b1": 76836,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Its power and main systems have shut down. It's just scrap.",
+   "en": "Su energía y los sistemas principales se han apagado. Es solo chatarra.",
    "rows": [
-    "Its power and main systems",
-    "have shut down. It's just",
-    "scrap."
+    "Su energía y los sistemas",
+    "principales se han apagado.",
+    "Es solo chatarra."
    ],
    "rows_plain": [
-    "Its power and main systems have shut",
-    "down. It's just scrap."
+    "Su energía y los sistemas",
+    "principales se han apagado. Es solo",
+    "chatarra."
    ],
    "enabled": true
   },
@@ -4265,14 +4862,14 @@
    "b1": 161635,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But I've kept the precious artificial skin alive.",
+   "en": "Pero he mantenido viva la preciosa piel artificial.",
    "rows": [
-    "But I've kept the precious",
-    "artificial skin alive."
+    "Pero he mantenido viva la",
+    "preciosa piel artificial."
    ],
    "rows_plain": [
-    "But I've kept the precious",
-    "artificial skin alive."
+    "Pero he mantenido viva la preciosa",
+    "piel artificial."
    ],
    "enabled": true
   },
@@ -4287,14 +4884,15 @@
    "b1": 81407,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Now I can begin phase two of the Snatch Project:",
+   "en": "Ahora puedo comenzar la segunda fase del Proyecto Snatch:",
    "rows": [
-    "Now I can begin phase two of",
-    "the Snatch Project:"
+    "Ahora puedo comenzar la",
+    "segunda fase del Proyecto",
+    "Snatch:"
    ],
    "rows_plain": [
-    "Now I can begin phase two of the",
-    "Snatch Project:"
+    "Ahora puedo comenzar la segunda",
+    "fase del Proyecto Snatch:"
    ],
    "enabled": true
   },
@@ -4309,14 +4907,14 @@
    "b1": 127535,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "full-scale infiltration of the world.",
+   "en": "infiltración a gran escala del mundo.",
    "rows": [
-    "full-scale infiltration of",
-    "the world."
+    "infiltración a gran escala",
+    "del mundo."
    ],
    "rows_plain": [
-    "full-scale infiltration of the",
-    "world."
+    "infiltración a gran escala del",
+    "mundo."
    ],
    "enabled": true
   },
@@ -4331,14 +4929,14 @@
    "b1": 34461,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The summit's over. You won't get away with it.",
+   "en": "La cumbre ha terminado. No te escaparás.",
    "rows": [
-    "The summit's over. You won't",
-    "get away with it."
+    "La cumbre ha terminado. No",
+    "te escaparás."
    ],
    "rows_plain": [
-    "The summit's over. You won't get",
-    "away with it."
+    "La cumbre ha terminado. No te",
+    "escaparás."
    ],
    "enabled": true
   },
@@ -4353,16 +4951,15 @@
    "b1": 98719,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "What does the summit matter? With perfect skin, nothing will hold us back.",
+   "en": "¿Qué importa la cumbre? Con la piel perfecta, nada nos detendrá.",
    "rows": [
-    "What does the summit matter?",
-    "With perfect skin, nothing",
-    "will hold us back."
+    "¿Qué importa la cumbre? Con",
+    "la piel perfecta, nada nos",
+    "detendrá."
    ],
    "rows_plain": [
-    "What does the summit matter? With",
-    "perfect skin, nothing will hold us",
-    "back."
+    "¿Qué importa la cumbre? Con la piel",
+    "perfecta, nada nos detendrá."
    ],
    "enabled": true
   },
@@ -4377,14 +4974,14 @@
    "b1": 181389,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "We can go anywhere, and no one will know.",
+   "en": "Podemos ir a cualquier lugar, y nadie lo sabrá.",
    "rows": [
-    "We can go anywhere, and no",
-    "one will know."
+    "Podemos ir a cualquier",
+    "lugar, y nadie lo sabrá."
    ],
    "rows_plain": [
-    "We can go anywhere, and no one will",
-    "know."
+    "Podemos ir a cualquier lugar, y",
+    "nadie lo sabrá."
    ],
    "enabled": true
   },
@@ -4399,12 +4996,12 @@
    "b1": 34556,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie, are you all right?",
+   "en": "Jamie, ¿estás bien?",
    "rows": [
-    "Jamie, are you all right?"
+    "Jamie, ¿estás bien?"
    ],
    "rows_plain": [
-    "Jamie, are you all right?"
+    "Jamie, ¿estás bien?"
    ],
    "enabled": true,
    "face": [
@@ -4425,12 +5022,12 @@
    "b1": 32963,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian! You came for me.",
+   "en": "Gillian, viniste por mí.",
    "rows": [
-    "Gillian! You came for me."
+    "Gillian, viniste por mí."
    ],
    "rows_plain": [
-    "Gillian! You came for me."
+    "Gillian, viniste por mí."
    ],
    "enabled": true
   },
@@ -4445,12 +5042,12 @@
    "b1": 12386,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Are you hurt?",
+   "en": "¿Estás herido?",
    "rows": [
-    "Are you hurt?"
+    "¿Estás herido?"
    ],
    "rows_plain": [
-    "Are you hurt?"
+    "¿Estás herido?"
    ],
    "enabled": true
   },
@@ -4465,13 +5062,13 @@
    "b1": 30936,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I'm all right. They won't hurt me.",
+   "en": "Estoy bien. No me harán daño.",
    "rows": [
-    "I'm all right. They won't",
-    "hurt me."
+    "Estoy bien. No me harán",
+    "daño."
    ],
    "rows_plain": [
-    "I'm all right. They won't hurt me."
+    "Estoy bien. No me harán daño."
    ],
    "enabled": true
   },
@@ -4486,15 +5083,16 @@
    "b1": 102083,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "At least, not until their work on perfect artificial skin is complete.",
+   "en": "Al menos, no hasta que terminen su trabajo con la piel artificial perfecta.",
    "rows": [
-    "At least, not until their",
-    "work on perfect artificial",
-    "skin is complete."
+    "Al menos, no hasta que",
+    "terminen su trabajo con la",
+    "piel artificial perfecta."
    ],
    "rows_plain": [
-    "At least, not until their work on",
-    "perfect artificial skin is complete."
+    "Al menos, no hasta que terminen su",
+    "trabajo con la piel artificial",
+    "perfecta."
    ],
    "enabled": true
   },
@@ -4509,13 +5107,14 @@
    "b1": 23491,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You're researching artificial skin?",
+   "en": "¿Estás investigando la piel artificial?",
    "rows": [
-    "You're researching",
-    "artificial skin?"
+    "¿Estás investigando la",
+    "piel artificial?"
    ],
    "rows_plain": [
-    "You're researching artificial skin?"
+    "¿Estás investigando la piel",
+    "artificial?"
    ],
    "enabled": true
   },
@@ -4530,12 +5129,13 @@
    "b1": 44610,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "My memory's back. All of it.",
+   "en": "Mi memoria ha regresado, todo.",
    "rows": [
-    "My memory's back. All of it."
+    "Mi memoria ha regresado,",
+    "todo."
    ],
    "rows_plain": [
-    "My memory's back. All of it."
+    "Mi memoria ha regresado, todo."
    ],
    "enabled": true
   },
@@ -4550,12 +5150,12 @@
    "b1": 28323,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What happened, Jamie?",
+   "en": "¿Qué pasó, Jamie?",
    "rows": [
-    "What happened, Jamie?"
+    "¿Qué pasó, Jamie?"
    ],
    "rows_plain": [
-    "What happened, Jamie?"
+    "¿Qué pasó, Jamie?"
    ],
    "enabled": true
   },
@@ -4570,14 +5170,14 @@
    "b1": 44177,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They threatened to kill him. To kill Harry.",
+   "en": "Amenazaron con matarlo para matar a Harry.",
    "rows": [
-    "They threatened to kill him.",
-    "To kill Harry."
+    "Amenazaron con matarlo",
+    "para matar a Harry."
    ],
    "rows_plain": [
-    "They threatened to kill him. To kill",
-    "Harry."
+    "Amenazaron con matarlo para matar",
+    "a Harry."
    ],
    "enabled": true
   },
@@ -4592,14 +5192,15 @@
    "b1": 90862,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They forced me to help develop artificial skin.",
+   "en": "Me obligaron a ayudar a desarrollar piel artificial.",
    "rows": [
-    "They forced me to help",
-    "develop artificial skin."
+    "Me obligaron a ayudar a",
+    "desarrollar piel",
+    "artificial."
    ],
    "rows_plain": [
-    "They forced me to help develop",
-    "artificial skin."
+    "Me obligaron a ayudar a",
+    "desarrollar piel artificial."
    ],
    "enabled": true
   },
@@ -4614,14 +5215,13 @@
    "b1": 31454,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The doctor's condition was getting worse,",
+   "en": "La condición del doctor empeoraba.",
    "rows": [
-    "The doctor's condition was",
-    "getting worse,"
+    "La condición del doctor",
+    "empeoraba."
    ],
    "rows_plain": [
-    "The doctor's condition was getting",
-    "worse,"
+    "La condición del doctor empeoraba."
    ],
    "enabled": true
   },
@@ -4636,14 +5236,14 @@
    "b1": 57379,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "so they brought me here to take his place.",
+   "en": "Así que me trajeron aquí para tomar su lugar.",
    "rows": [
-    "so they brought me here to",
-    "take his place."
+    "Así que me trajeron aquí",
+    "para tomar su lugar."
    ],
    "rows_plain": [
-    "so they brought me here to take his",
-    "place."
+    "Así que me trajeron aquí para tomar",
+    "su lugar."
    ],
    "enabled": true
   },
@@ -4658,16 +5258,16 @@
    "b1": 92792,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, Harry the mechanic is our son. He's lived alone for fifty years.",
+   "en": "Gillian, Harry el mecánico es nuestro hijo. Ha vivido solo durante cincuenta años.",
    "rows": [
-    "Gillian, Harry the mechanic",
-    "is our son. He's lived alone",
-    "for fifty years."
+    "Gillian, Harry el mecánico",
+    "es nuestro hijo. Ha vivido",
+    "solo durante cincuenta años."
    ],
    "rows_plain": [
-    "Gillian, Harry the mechanic is our",
-    "son. He's lived alone for fifty",
-    "years."
+    "Gillian, Harry el mecánico es",
+    "nuestro hijo. Ha vivido solo durante",
+    "cincuenta años."
    ],
    "enabled": true
   },
@@ -4682,12 +5282,12 @@
    "b1": 22619,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie, Harry's already...",
+   "en": "Jamie, Harry ya está...",
    "rows": [
-    "Jamie, Harry's already..."
+    "Jamie, Harry ya está..."
    ],
    "rows_plain": [
-    "Jamie, Harry's already..."
+    "Jamie, Harry ya está..."
    ],
    "enabled": true,
    "face": [
@@ -4708,15 +5308,15 @@
    "b1": 65985,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I had no choice. They threatened me. But I can't go on.",
+   "en": "No tuve otra opción. Me amenazaron, pero no puedo seguir adelante.",
    "rows": [
-    "I had no choice. They",
-    "threatened me. But I can't",
-    "go on."
+    "No tuve otra opción. Me",
+    "amenazaron, pero no puedo",
+    "seguir adelante."
    ],
    "rows_plain": [
-    "I had no choice. They threatened me.",
-    "But I can't go on."
+    "No tuve otra opción. Me amenazaron,",
+    "pero no puedo seguir adelante."
    ],
    "enabled": true
   },
@@ -4731,12 +5331,12 @@
    "b1": 5567,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie!",
+   "en": "¡Jamie!",
    "rows": [
-    "Jamie!"
+    "¡Jamie!"
    ],
    "rows_plain": [
-    "Jamie!"
+    "¡Jamie!"
    ],
    "enabled": true
   },
@@ -4751,14 +5351,14 @@
    "b1": 60706,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The doctor just died. He was over a hundred.",
+   "en": "El doctor acaba de morir. Tenía más de cien años.",
    "rows": [
-    "The doctor just died. He was",
-    "over a hundred."
+    "El doctor acaba de morir.",
+    "Tenía más de cien años."
    ],
    "rows_plain": [
-    "The doctor just died. He was over a",
-    "hundred."
+    "El doctor acaba de morir. Tenía más",
+    "de cien años."
    ],
    "enabled": true
   },
@@ -4773,14 +5373,14 @@
    "b1": 55680,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The three of us failed to escape: you, me and Elijah.",
+   "en": "Los tres no pudimos escapar: tú, yo y Elijah.",
    "rows": [
-    "The three of us failed to",
-    "escape: you, me and Elijah."
+    "Los tres no pudimos",
+    "escapar: tú, yo y Elijah."
    ],
    "rows_plain": [
-    "The three of us failed to escape:",
-    "you, me and Elijah."
+    "Los tres no pudimos escapar: tú,",
+    "yo y Elijah."
    ],
    "enabled": true
   },
@@ -4795,14 +5395,15 @@
    "b1": 50891,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah's pod was already empty when we were rescued.",
+   "en": "La cápsula de Elijah ya estaba vacía cuando nos rescataron.",
    "rows": [
-    "Elijah's pod was already",
-    "empty when we were rescued."
+    "La cápsula de Elijah ya",
+    "estaba vacía cuando nos",
+    "rescataron."
    ],
    "rows_plain": [
-    "Elijah's pod was already empty when",
-    "we were rescued."
+    "La cápsula de Elijah ya estaba",
+    "vacía cuando nos rescataron."
    ],
    "enabled": true
   },
@@ -4817,15 +5418,15 @@
    "b1": 42447,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Whose father? I don't understand. Jamie, you've lost me.",
+   "en": "¿De quién padre? No entiendo. Jamie, me has perdido.",
    "rows": [
-    "Whose father? I don't",
-    "understand. Jamie, you've",
-    "lost me."
+    "¿De quién padre? No",
+    "entiendo. Jamie, me has",
+    "perdido."
    ],
    "rows_plain": [
-    "Whose father? I don't understand.",
-    "Jamie, you've lost me."
+    "¿De quién padre? No entiendo. Jamie,",
+    "me has perdido."
    ],
    "enabled": true
   },
@@ -4840,15 +5441,15 @@
    "b1": 49176,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Elijah Madnar? The man in the chapel? The one who looked like Randam?",
+   "en": "¿Elijah Madnar? ¿El hombre de la capilla? ¿El que se parecía a Randam?",
    "rows": [
-    "Elijah Madnar? The man in",
-    "the chapel? The one who",
-    "looked like Randam?"
+    "¿Elijah Madnar? ¿El hombre",
+    "de la capilla? ¿El que se",
+    "parecía a Randam?"
    ],
    "rows_plain": [
-    "Elijah Madnar? The man in the",
-    "chapel? The one who looked like",
+    "¿Elijah Madnar? ¿El hombre de la",
+    "capilla? ¿El que se parecía a",
     "Randam?"
    ],
    "enabled": true
@@ -4864,12 +5465,12 @@
    "b1": 10856,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam?",
+   "en": "¿Randam?",
    "rows": [
-    "Randam?"
+    "¿Randam?"
    ],
    "rows_plain": [
-    "Randam?"
+    "¿Randam?"
    ],
    "enabled": true
   },
@@ -4884,12 +5485,12 @@
    "b1": 47587,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No, that's not him.",
+   "en": "No, no es él.",
    "rows": [
-    "No, that's not him."
+    "No, no es él."
    ],
    "rows_plain": [
-    "No, that's not him."
+    "No, no es él."
    ],
    "enabled": true
   },
@@ -4904,12 +5505,12 @@
    "b1": 34819,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The doctor? That old man?",
+   "en": "¿El médico? ¿Ese viejo?",
    "rows": [
-    "The doctor? That old man?"
+    "¿El médico? ¿Ese viejo?"
    ],
    "rows_plain": [
-    "The doctor? That old man?"
+    "¿El médico? ¿Ese viejo?"
    ],
    "enabled": true,
    "face": [
@@ -4930,13 +5531,12 @@
    "b1": 36549,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "All right? Stay calm and listen.",
+   "en": "Tranquilo, escucha.",
    "rows": [
-    "All right? Stay calm and",
-    "listen."
+    "Tranquilo, escucha."
    ],
    "rows_plain": [
-    "All right? Stay calm and listen."
+    "Tranquilo, escucha."
    ],
    "enabled": true
   },
@@ -4951,14 +5551,15 @@
    "b1": 37763,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "A plan more horrifying than anyone could imagine.",
+   "en": "Un plan más horrible de lo que cualquiera podría imaginar.",
    "rows": [
-    "A plan more horrifying than",
-    "anyone could imagine."
+    "Un plan más horrible de lo",
+    "que cualquiera podría",
+    "imaginar."
    ],
    "rows_plain": [
-    "A plan more horrifying than anyone",
-    "could imagine."
+    "Un plan más horrible de lo que",
+    "cualquiera podría imaginar."
    ],
    "enabled": true
   },
@@ -4973,13 +5574,13 @@
    "b1": 36223,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah Madnar is here, with the Snatchers...",
+   "en": "Elijah Madnar está aquí, con los Snatchers...",
    "rows": [
-    "Elijah Madnar is here, with",
-    "the Snatchers..."
+    "Elijah Madnar está aquí,",
+    "con los Snatchers..."
    ],
    "rows_plain": [
-    "Elijah Madnar is here, with the",
+    "Elijah Madnar está aquí, con los",
     "Snatchers..."
    ],
    "enabled": true
@@ -4995,12 +5596,12 @@
    "b1": 33442,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I'll tell you the rest.",
+   "en": "Te contaré el resto.",
    "rows": [
-    "I'll tell you the rest."
+    "Te contaré el resto."
    ],
    "rows_plain": [
-    "I'll tell you the rest."
+    "Te contaré el resto."
    ],
    "enabled": true
   },
@@ -5015,12 +5616,12 @@
    "b1": 34338,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah? Is that you?",
+   "en": "Elijah, ¿es usted?",
    "rows": [
-    "Elijah? Is that you?"
+    "Elijah, ¿es usted?"
    ],
    "rows_plain": [
-    "Elijah? Is that you?"
+    "Elijah, ¿es usted?"
    ],
    "enabled": true
   },
@@ -5035,12 +5636,12 @@
    "b1": 31342,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Madnar? This old man?",
+   "en": "Madnar, ¿este viejo?",
    "rows": [
-    "Madnar? This old man?"
+    "Madnar, ¿este viejo?"
    ],
    "rows_plain": [
-    "Madnar? This old man?"
+    "Madnar, ¿este viejo?"
    ],
    "enabled": true
   },
@@ -5055,13 +5656,13 @@
    "b1": 28050,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "You really can't remember anything?",
+   "en": "¿De verdad no recuerdas nada?",
    "rows": [
-    "You really can't remember",
-    "anything?"
+    "¿De verdad no recuerdas",
+    "nada?"
    ],
    "rows_plain": [
-    "You really can't remember anything?"
+    "¿De verdad no recuerdas nada?"
    ],
    "enabled": true
   },
@@ -5076,12 +5677,12 @@
    "b1": 25824,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who the hell am I?",
+   "en": "¿Quién diablos soy yo?",
    "rows": [
-    "Who the hell am I?"
+    "¿Quién diablos soy yo?"
    ],
    "rows_plain": [
-    "Who the hell am I?"
+    "¿Quién diablos soy yo?"
    ],
    "enabled": true
   },
@@ -5096,13 +5697,12 @@
    "b1": 31517,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, was that your doing?",
+   "en": "¿Gillian, fue tu culpa?",
    "rows": [
-    "Gillian, was that your",
-    "doing?"
+    "¿Gillian, fue tu culpa?"
    ],
    "rows_plain": [
-    "Gillian, was that your doing?"
+    "¿Gillian, fue tu culpa?"
    ],
    "enabled": true
   },
@@ -5117,14 +5717,14 @@
    "b1": 32327,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's impossible! I caused the Catastrophe?",
+   "en": "¡Eso es imposible! ¿Yo causé la Catástrofe?",
    "rows": [
-    "That's impossible! I caused",
-    "the Catastrophe?"
+    "¡Eso es imposible! ¿Yo",
+    "causé la Catástrofe?"
    ],
    "rows_plain": [
-    "That's impossible! I caused the",
-    "Catastrophe?"
+    "¡Eso es imposible! ¿Yo causé la",
+    "Catástrofe?"
    ],
    "enabled": true
   },
@@ -5139,12 +5739,12 @@
    "b1": 32438,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Yes, Elijah is alive!",
+   "en": "¡Sí, Elías está vivo!",
    "rows": [
-    "Yes, Elijah is alive!"
+    "¡Sí, Elías está vivo!"
    ],
    "rows_plain": [
-    "Yes, Elijah is alive!"
+    "¡Sí, Elías está vivo!"
    ],
    "enabled": true
   },
@@ -5159,12 +5759,12 @@
    "b1": 20824,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The project was going well.",
+   "en": "El proyecto iba bien.",
    "rows": [
-    "The project was going well."
+    "El proyecto iba bien."
    ],
    "rows_plain": [
-    "The project was going well."
+    "El proyecto iba bien."
    ],
    "enabled": true
   },
@@ -5179,12 +5779,12 @@
    "b1": 21923,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It's me, Jamie.",
+   "en": "Soy yo, Jamie.",
    "rows": [
-    "It's me, Jamie."
+    "Soy yo, Jamie."
    ],
    "rows_plain": [
-    "It's me, Jamie."
+    "Soy yo, Jamie."
    ],
    "enabled": true,
    "face": [
@@ -5205,12 +5805,12 @@
    "b1": 13923,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "That's right, Gillian.",
+   "en": "Así es, Gillian.",
    "rows": [
-    "That's right, Gillian."
+    "Así es, Gillian."
    ],
    "rows_plain": [
-    "That's right, Gillian."
+    "Así es, Gillian."
    ],
    "enabled": true,
    "face": [
@@ -5231,12 +5831,12 @@
    "b1": 12095,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I was in the CIA?",
+   "en": "¿Estaba en la CIA?",
    "rows": [
-    "I was in the CIA?"
+    "¿Estaba en la CIA?"
    ],
    "rows_plain": [
-    "I was in the CIA?"
+    "¿Estaba en la CIA?"
    ],
    "enabled": true
   },
@@ -5251,12 +5851,12 @@
    "b1": 3809,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who?!",
+   "en": "¡¿Quién?!",
    "rows": [
-    "Who?!"
+    "¡¿Quién?!"
    ],
    "rows_plain": [
-    "Who?!"
+    "¡¿Quién?!"
    ],
    "enabled": true
   },
@@ -5271,12 +5871,12 @@
    "b1": 23349,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "That's when I decided",
+   "en": "Fue entonces cuando decidí",
    "rows": [
-    "That's when I decided"
+    "Fue entonces cuando decidí"
    ],
    "rows_plain": [
-    "That's when I decided"
+    "Fue entonces cuando decidí"
    ],
    "enabled": true,
    "face": [
@@ -5297,15 +5897,15 @@
    "b1": 85879,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "to carry out the insane plan I'd been developing in secret.",
+   "en": "llevar a cabo el plan loco que había estado desarrollando en secreto.",
    "rows": [
-    "to carry out the insane plan",
-    "I'd been developing in",
-    "secret."
+    "llevar a cabo el plan loco",
+    "que había estado",
+    "desarrollando en secreto."
    ],
    "rows_plain": [
-    "to carry out the insane plan I'd",
-    "been developing in secret."
+    "llevar a cabo el plan loco que había",
+    "estado desarrollando en secreto."
    ],
    "enabled": true,
    "face": [
@@ -5326,12 +5926,13 @@
    "b1": 80963,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Why make me say it, Jamie?",
+   "en": "¿Por qué me haces decirlo, Jamie?",
    "rows": [
-    "Why make me say it, Jamie?"
+    "¿Por qué me haces decirlo,",
+    "Jamie?"
    ],
    "rows_plain": [
-    "Why make me say it, Jamie?"
+    "¿Por qué me haces decirlo, Jamie?"
    ],
    "enabled": true,
    "face": [
@@ -5352,14 +5953,14 @@
    "b1": 76803,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It was all because of you, Jamie. Your beauty.",
+   "en": "Todo fue por tu culpa, Jamie, tu belleza.",
    "rows": [
-    "It was all because of you,",
-    "Jamie. Your beauty."
+    "Todo fue por tu culpa,",
+    "Jamie, tu belleza."
    ],
    "rows_plain": [
-    "It was all because of you, Jamie.",
-    "Your beauty."
+    "Todo fue por tu culpa, Jamie, tu",
+    "belleza."
    ],
    "enabled": true,
    "face": [
@@ -5370,25 +5971,45 @@
    "face_src": "resident"
   },
   {
-   "id": "B260_c12f23",
+   "id": "B260_c12f23_es1",
    "line": 880,
    "act": 3,
    "sector": 5813,
    "offset": 1752,
    "size": 77957,
    "b0": 0,
+   "b1": 68676,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "Todo lo que pude hacer fue ver desde las sombras mientras ustedes dos se",
+   "rows": [
+    "Todo lo que pude hacer fue",
+    "ver desde las sombras",
+    "mientras ustedes dos se"
+   ],
+   "rows_plain": [
+    "Todo lo que pude hacer fue ver desde",
+    "las sombras mientras ustedes dos se"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_c12f23_es2",
+   "line": 880,
+   "act": 3,
+   "sector": 5813,
+   "offset": 1752,
+   "size": 77957,
+   "b0": 68676,
    "b1": 77957,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "All I could do was watch from the shadows as you two grew closer.",
+   "en": "acercaban.",
    "rows": [
-    "All I could do was watch",
-    "from the shadows as you two",
-    "grew closer."
+    "acercaban."
    ],
    "rows_plain": [
-    "All I could do was watch from the",
-    "shadows as you two grew closer."
+    "acercaban."
    ],
    "enabled": true
   },
@@ -5403,16 +6024,15 @@
    "b1": 73987,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah, what happened to you? You were never capable of anything like this.",
+   "en": "Elijah, ¿qué te pasó? Nunca fuiste capaz de algo así.",
    "rows": [
-    "Elijah, what happened to",
-    "you? You were never capable",
-    "of anything like this."
+    "Elijah, ¿qué te pasó?",
+    "Nunca fuiste capaz de algo",
+    "así."
    ],
    "rows_plain": [
-    "Elijah, what happened to you? You",
-    "were never capable of anything like",
-    "this."
+    "Elijah, ¿qué te pasó? Nunca fuiste",
+    "capaz de algo así."
    ],
    "enabled": true
   },
@@ -5427,14 +6047,15 @@
    "b1": 70819,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You and Gillian were to be sent back to your country.",
+   "en": "Tú y Gillian debían ser enviados de vuelta a su país.",
    "rows": [
-    "You and Gillian were to be",
-    "sent back to your country."
+    "Tú y Gillian debían ser",
+    "enviados de vuelta a su",
+    "país."
    ],
    "rows_plain": [
-    "You and Gillian were to be sent back",
-    "to your country."
+    "Tú y Gillian debían ser enviados",
+    "de vuelta a su país."
    ],
    "enabled": true
   },
@@ -5449,13 +6070,14 @@
    "b1": 58038,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Forty years have changed me, too.",
+   "en": "Cuarenta años también me han cambiado a mí.",
    "rows": [
-    "Forty years have changed me,",
-    "too."
+    "Cuarenta años también me han",
+    "cambiado a mí."
    ],
    "rows_plain": [
-    "Forty years have changed me, too."
+    "Cuarenta años también me han",
+    "cambiado a mí."
    ],
    "enabled": true
   },
@@ -5470,13 +6092,14 @@
    "b1": 54180,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You joined our project, Gillian.",
+   "en": "Te uniste a nuestro proyecto, Gillian.",
    "rows": [
-    "You joined our project,",
-    "Gillian."
+    "Te uniste a nuestro",
+    "proyecto, Gillian."
    ],
    "rows_plain": [
-    "You joined our project, Gillian."
+    "Te uniste a nuestro proyecto,",
+    "Gillian."
    ],
    "enabled": true,
    "face": [
@@ -5497,13 +6120,13 @@
    "b1": 47756,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "I wanted to be near you, Jamie.",
+   "en": "Quería estar cerca de ti, Jamie.",
    "rows": [
-    "I wanted to be near you,",
+    "Quería estar cerca de ti,",
     "Jamie."
    ],
    "rows_plain": [
-    "I wanted to be near you, Jamie."
+    "Quería estar cerca de ti, Jamie."
    ],
    "enabled": true
   },
@@ -5518,12 +6141,13 @@
    "b1": 39715,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I can't believe it. Why?",
+   "en": "No puedo creerlo. ¿Por qué?",
    "rows": [
-    "I can't believe it. Why?"
+    "No puedo creerlo. ¿Por",
+    "qué?"
    ],
    "rows_plain": [
-    "I can't believe it. Why?"
+    "No puedo creerlo. ¿Por qué?"
    ],
    "enabled": true,
    "face": [
@@ -5544,12 +6168,12 @@
    "b1": 20767,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Harry.",
+   "en": "¿Por qué no?",
    "rows": [
-    "Harry."
+    "¿Por qué no?"
    ],
    "rows_plain": [
-    "Harry."
+    "¿Por qué no?"
    ],
    "enabled": true
   },
@@ -5564,12 +6188,12 @@
    "b1": 21603,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Elijah.",
+   "en": "Elías.",
    "rows": [
-    "Elijah."
+    "Elías."
    ],
    "rows_plain": [
-    "Elijah."
+    "Elías."
    ],
    "enabled": true,
    "face": [
@@ -5590,12 +6214,12 @@
    "b1": 6930,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian!",
+   "en": "¡Gillian!",
    "rows": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "rows_plain": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "enabled": true
   },
@@ -5610,14 +6234,14 @@
    "b1": 77024,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Without my father's help, I decided to wake you.",
+   "en": "Sin la ayuda de mi padre, decidí despertarte.",
    "rows": [
-    "Without my father's help, I",
-    "decided to wake you."
+    "Sin la ayuda de mi padre,",
+    "decidí despertarte."
    ],
    "rows_plain": [
-    "Without my father's help, I decided",
-    "to wake you."
+    "Sin la ayuda de mi padre, decidí",
+    "despertarte."
    ],
    "enabled": true
   },
@@ -5632,14 +6256,14 @@
    "b1": 61092,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "How could you? Half the world died because of you!",
+   "en": "¿Cómo pudiste? ¡La mitad del mundo murió por tu culpa!",
    "rows": [
-    "How could you? Half the",
-    "world died because of you!"
+    "¿Cómo pudiste? ¡La mitad del",
+    "mundo murió por tu culpa!"
    ],
    "rows_plain": [
-    "How could you? Half the world died",
-    "because of you!"
+    "¿Cómo pudiste? ¡La mitad del mundo",
+    "murió por tu culpa!"
    ],
    "enabled": true,
    "face": [
@@ -5660,14 +6284,14 @@
    "b1": 65012,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Three years ago, I finally completed my research.",
+   "en": "Hace tres años, finalmente terminé mi investigación.",
    "rows": [
-    "Three years ago, I finally",
-    "completed my research."
+    "Hace tres años, finalmente",
+    "terminé mi investigación."
    ],
    "rows_plain": [
-    "Three years ago, I finally completed",
-    "my research."
+    "Hace tres años, finalmente terminé",
+    "mi investigación."
    ],
    "enabled": true
   },
@@ -5682,14 +6306,14 @@
    "b1": 50435,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "After ten years, Lucifer mutated naturally.",
+   "en": "Después de diez años, Lucifer mutó naturalmente.",
    "rows": [
-    "After ten years, Lucifer",
-    "mutated naturally."
+    "Después de diez años,",
+    "Lucifer mutó naturalmente."
    ],
    "rows_plain": [
-    "After ten years, Lucifer mutated",
-    "naturally."
+    "Después de diez años, Lucifer mutó",
+    "naturalmente."
    ],
    "enabled": true
   },
@@ -5704,14 +6328,14 @@
    "b1": 54131,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The vaccine, L-Angels, was already complete.",
+   "en": "La vacuna, L-Angels, ya estaba completa.",
    "rows": [
-    "The vaccine, L-Angels, was",
-    "already complete."
+    "La vacuna, L-Angels, ya",
+    "estaba completa."
    ],
    "rows_plain": [
-    "The vaccine, L-Angels, was already",
-    "complete."
+    "La vacuna, L-Angels, ya estaba",
+    "completa."
    ],
    "enabled": true
   },
@@ -5726,12 +6350,12 @@
    "b1": 53698,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "That's so sad.",
+   "en": "Qué triste.",
    "rows": [
-    "That's so sad."
+    "Qué triste."
    ],
    "rows_plain": [
-    "That's so sad."
+    "Qué triste."
    ],
    "enabled": true
   },
@@ -5746,14 +6370,14 @@
    "b1": 55238,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Of course, my father refused to help.",
+   "en": "Por supuesto, mi padre se negó a ayudar.",
    "rows": [
-    "Of course, my father refused",
-    "to help."
+    "Por supuesto, mi padre se",
+    "negó a ayudar."
    ],
    "rows_plain": [
-    "Of course, my father refused to",
-    "help."
+    "Por supuesto, mi padre se negó a",
+    "ayudar."
    ],
    "enabled": true
   },
@@ -5768,14 +6392,15 @@
    "b1": 41687,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "But the automatic revival system didn't work.",
+   "en": "Pero el sistema de reactivación automática no funcionó.",
    "rows": [
-    "But the automatic revival",
-    "system didn't work."
+    "Pero el sistema de",
+    "reactivación automática no",
+    "funcionó."
    ],
    "rows_plain": [
-    "But the automatic revival system",
-    "didn't work."
+    "Pero el sistema de reactivación",
+    "automática no funcionó."
    ],
    "enabled": true
   },
@@ -5790,14 +6415,14 @@
    "b1": 41955,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Even sealed off, how did you avoid infection?",
+   "en": "Incluso aislado, ¿cómo evitaste la infección?",
    "rows": [
-    "Even sealed off, how did you",
-    "avoid infection?"
+    "Incluso aislado, ¿cómo",
+    "evitaste la infección?"
    ],
    "rows_plain": [
-    "Even sealed off, how did you avoid",
-    "infection?"
+    "Incluso aislado, ¿cómo evitaste la",
+    "infección?"
    ],
    "enabled": true,
    "face": [
@@ -5818,14 +6443,15 @@
    "b1": 39486,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "But the test exposed a flaw in the artificial skin.",
+   "en": "Pero la prueba expuso una falla en la piel artificial.",
    "rows": [
-    "But the test exposed a flaw",
-    "in the artificial skin."
+    "Pero la prueba expuso una",
+    "falla en la piel",
+    "artificial."
    ],
    "rows_plain": [
-    "But the test exposed a flaw in the",
-    "artificial skin."
+    "Pero la prueba expuso una falla en",
+    "la piel artificial."
    ],
    "enabled": true
   },
@@ -5840,14 +6466,14 @@
    "b1": 38025,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "So that's why you brought Dr. Petrovich here.",
+   "en": "Así que por eso trajo al Dr. Petrovich aquí.",
    "rows": [
-    "So that's why you brought",
-    "Dr. Petrovich here."
+    "Así que por eso trajo al",
+    "Dr. Petrovich aquí."
    ],
    "rows_plain": [
-    "So that's why you brought Dr.",
-    "Petrovich here."
+    "Así que por eso trajo al Dr.",
+    "Petrovich aquí."
    ],
    "enabled": true
   },
@@ -5862,14 +6488,14 @@
    "b1": 37698,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Of course he refused. The doctor would never...",
+   "en": "Por supuesto que se negó, el doctor nunca lo haría.",
    "rows": [
-    "Of course he refused. The",
-    "doctor would never..."
+    "Por supuesto que se negó, el",
+    "doctor nunca lo haría."
    ],
    "rows_plain": [
-    "Of course he refused. The doctor",
-    "would never..."
+    "Por supuesto que se negó, el doctor",
+    "nunca lo haría."
    ],
    "enabled": true
   },
@@ -5904,12 +6530,12 @@
    "b1": 32419,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then all of it...",
+   "en": "Entonces todo...",
    "rows": [
-    "Then all of it..."
+    "Entonces todo..."
    ],
    "rows_plain": [
-    "Then all of it..."
+    "Entonces todo..."
    ],
    "enabled": true,
    "face": [
@@ -5930,12 +6556,12 @@
    "b1": 15622,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "How could you?",
+   "en": "¿Cómo pudiste?",
    "rows": [
-    "How could you?"
+    "¿Cómo pudiste?"
    ],
    "rows_plain": [
-    "How could you?"
+    "¿Cómo pudiste?"
    ],
    "enabled": true
   },
@@ -5950,38 +6576,59 @@
    "b1": 109667,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "The world will obey me. No one can stop me now.",
+   "en": "El mundo me obedecerá, nadie puede detenerme ahora.",
    "rows": [
-    "The world will obey me. No",
-    "one can stop me now."
+    "El mundo me obedecerá,",
+    "nadie puede detenerme",
+    "ahora."
    ],
    "rows_plain": [
-    "The world will obey me. No one can",
-    "stop me now."
+    "El mundo me obedecerá, nadie puede",
+    "detenerme ahora."
    ],
    "enabled": true
   },
   {
-   "id": "B260_f2_0",
+   "id": "B260_f2_0_es1",
    "line": 969,
    "act": 3,
    "sector": 9904,
    "offset": 1122,
    "size": 105155,
    "b0": 0,
+   "b1": 79961,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "La política y la ideología no significan nada. Sólo mi voluntad decidirá el",
+   "rows": [
+    "La política y la ideología",
+    "no significan nada. Sólo",
+    "mi voluntad decidirá el"
+   ],
+   "rows_plain": [
+    "La política y la ideología no",
+    "significan nada. Sólo mi voluntad",
+    "decidirá el"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_f2_0_es2",
+   "line": 969,
+   "act": 3,
+   "sector": 9904,
+   "offset": 1122,
+   "size": 105155,
+   "b0": 79961,
    "b1": 105155,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Politics and ideology mean nothing. My will alone shall decide humanity's future.",
+   "en": "futuro de la humanidad.",
    "rows": [
-    "Politics and ideology mean",
-    "nothing. My will alone shall",
-    "decide humanity's future."
+    "futuro de la humanidad."
    ],
    "rows_plain": [
-    "Politics and ideology mean nothing.",
-    "My will alone shall decide",
-    "humanity's future."
+    "futuro de la humanidad."
    ],
    "enabled": true
   },
@@ -5996,14 +6643,15 @@
    "b1": 40721,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You're insane! You can't Snatch all of humanity!",
+   "en": "¡Estás loco! ¡No puedes secuestrar a toda la humanidad!",
    "rows": [
-    "You're insane! You can't",
-    "Snatch all of humanity!"
+    "¡Estás loco! ¡No puedes",
+    "secuestrar a toda la",
+    "humanidad!"
    ],
    "rows_plain": [
-    "You're insane! You can't Snatch all",
-    "of humanity!"
+    "¡Estás loco! ¡No puedes secuestrar a",
+    "toda la humanidad!"
    ],
    "enabled": true
   },
@@ -6018,15 +6666,15 @@
    "b1": 52528,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "There's an automated Snatcher factory beneath the Kremlin.",
+   "en": "Hay una fábrica automática de Snatcher debajo del Kremlin.",
    "rows": [
-    "There's an automated",
-    "Snatcher factory beneath the",
+    "Hay una fábrica automática",
+    "de Snatcher debajo del",
     "Kremlin."
    ],
    "rows_plain": [
-    "There's an automated Snatcher",
-    "factory beneath the Kremlin."
+    "Hay una fábrica automática de",
+    "Snatcher debajo del Kremlin."
    ],
    "enabled": true
   },
@@ -6041,13 +6689,14 @@
    "b1": 106236,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "It's still producing new Snatchers.",
+   "en": "Todavía está produciendo nuevos Snatchers.",
    "rows": [
-    "It's still producing new",
-    "Snatchers."
+    "Todavía está produciendo",
+    "nuevos Snatchers."
    ],
    "rows_plain": [
-    "It's still producing new Snatchers."
+    "Todavía está produciendo nuevos",
+    "Snatchers."
    ],
    "enabled": true
   },
@@ -6062,14 +6711,15 @@
    "b1": 41441,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "No matter what you do, you can't Snatch a human heart.",
+   "en": "No importa lo que hagas, no puedes arrancar un corazón humano.",
    "rows": [
-    "No matter what you do, you",
-    "can't Snatch a human heart."
+    "No importa lo que hagas,",
+    "no puedes arrancar un",
+    "corazón humano."
    ],
    "rows_plain": [
-    "No matter what you do, you can't",
-    "Snatch a human heart."
+    "No importa lo que hagas, no puedes",
+    "arrancar un corazón humano."
    ],
    "enabled": true
   },
@@ -6084,37 +6734,56 @@
    "b1": 67490,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "What would any of this achieve?",
+   "en": "¿Qué lograría cualquiera de esto?",
    "rows": [
-    "What would any of this",
-    "achieve?"
+    "¿Qué lograría cualquiera",
+    "de esto?"
    ],
    "rows_plain": [
-    "What would any of this achieve?"
+    "¿Qué lograría cualquiera de esto?"
    ],
    "enabled": true
   },
   {
-   "id": "B260_f6_0",
+   "id": "B260_f6_0_es1",
    "line": 973,
    "act": 3,
    "sector": 10042,
    "offset": 12,
    "size": 218531,
    "b0": 0,
+   "b1": 127820,
+   "speaker": "Madnar",
+   "colour": 2,
+   "en": "La humanidad es tonta, Jamie. Pero yo soy diferente. Soy el salvador",
+   "rows": [
+    "La humanidad es tonta,",
+    "Jamie. Pero yo soy",
+    "diferente. Soy el salvador"
+   ],
+   "rows_plain": [
+    "La humanidad es tonta, Jamie. Pero",
+    "yo soy diferente. Soy el salvador"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_f6_0_es2",
+   "line": 973,
+   "act": 3,
+   "sector": 10042,
+   "offset": 12,
+   "size": 218531,
+   "b0": 127820,
    "b1": 158807,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Humanity is foolish, Jamie. But I'm different. I'm the savior of humanity.",
+   "en": "de la humanidad.",
    "rows": [
-    "Humanity is foolish, Jamie.",
-    "But I'm different. I'm the",
-    "savior of humanity."
+    "de la humanidad."
    ],
    "rows_plain": [
-    "Humanity is foolish, Jamie. But I'm",
-    "different. I'm the savior of",
-    "humanity."
+    "de la humanidad."
    ],
    "enabled": true
   },
@@ -6129,12 +6798,13 @@
    "b1": 218531,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "No, of all life on Earth!",
+   "en": "¡No, de toda la vida en la Tierra!",
    "rows": [
-    "No, of all life on Earth!"
+    "¡No, de toda la vida en la",
+    "Tierra!"
    ],
    "rows_plain": [
-    "No, of all life on Earth!"
+    "¡No, de toda la vida en la Tierra!"
    ],
    "enabled": true
   },
@@ -6149,13 +6819,13 @@
    "b1": 22901,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'm afraid that won't happen.",
+   "en": "Me temo que eso no sucederá.",
    "rows": [
-    "I'm afraid that won't",
-    "happen."
+    "Me temo que eso no",
+    "sucederá."
    ],
    "rows_plain": [
-    "I'm afraid that won't happen."
+    "Me temo que eso no sucederá."
    ],
    "enabled": true
   },
@@ -6170,12 +6840,12 @@
    "b1": 7138,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true
   },
@@ -6190,15 +6860,15 @@
    "b1": 44599,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "In ten minutes, a particle beam will strike this church.",
+   "en": "En diez minutos, un rayo de partículas golpeará esta iglesia.",
    "rows": [
-    "In ten minutes, a particle",
-    "beam will strike this",
-    "church."
+    "En diez minutos, un rayo",
+    "de partículas golpeará",
+    "esta iglesia."
    ],
    "rows_plain": [
-    "In ten minutes, a particle beam will",
-    "strike this church."
+    "En diez minutos, un rayo de",
+    "partículas golpeará esta iglesia."
    ],
    "enabled": true
   },
@@ -6213,16 +6883,16 @@
    "b1": 73473,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'm guiding a killer satellite's beam here with GPS and fifteen satellites.",
+   "en": "Estoy guiando el haz de un satélite asesino aquí con GPS y quince satélites.",
    "rows": [
-    "I'm guiding a killer",
-    "satellite's beam here with",
-    "GPS and fifteen satellites."
+    "Estoy guiando el haz de un",
+    "satélite asesino aquí con",
+    "GPS y quince satélites."
    ],
    "rows_plain": [
-    "I'm guiding a killer satellite's",
-    "beam here with GPS and fifteen",
-    "satellites."
+    "Estoy guiando el haz de un",
+    "satélite asesino aquí con GPS y",
+    "quince satélites."
    ],
    "enabled": true,
    "face": [
@@ -6243,12 +6913,12 @@
    "b1": 89763,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It won't miss.",
+   "en": "No se perderá.",
    "rows": [
-    "It won't miss."
+    "No se perderá."
    ],
    "rows_plain": [
-    "It won't miss."
+    "No se perderá."
    ],
    "enabled": true,
    "face": [
@@ -6269,15 +6939,14 @@
    "b1": 37231,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Everything within several kilometers of me will be destroyed.",
+   "en": "Todo a varios kilómetros a mi alrededor será destruido.",
    "rows": [
-    "Everything within several",
-    "kilometers of me will be",
-    "destroyed."
+    "Todo a varios kilómetros a",
+    "mi alrededor será destruido."
    ],
    "rows_plain": [
-    "Everything within several kilometers",
-    "of me will be destroyed."
+    "Todo a varios kilómetros a mi",
+    "alrededor será destruido."
    ],
    "enabled": true
   },
@@ -6292,15 +6961,15 @@
    "b1": 69328,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Stop this madness! You'll destroy my research! You inferior analyzer!",
+   "en": "¡Detengan esta locura! ¡Destruirán mi investigación!",
    "rows": [
-    "Stop this madness! You'll",
-    "destroy my research! You",
-    "inferior analyzer!"
+    "¡Detengan esta locura!",
+    "¡Destruirán mi",
+    "investigación!"
    ],
    "rows_plain": [
-    "Stop this madness! You'll destroy my",
-    "research! You inferior analyzer!"
+    "¡Detengan esta locura! ¡Destruirán",
+    "mi investigación!"
    ],
    "enabled": true
   },
@@ -6315,13 +6984,13 @@
    "b1": 17969,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, what did the summit decide?",
+   "en": "Metal, ¿qué decidió la cumbre?",
    "rows": [
-    "Metal, what did the summit",
-    "decide?"
+    "Metal, ¿qué decidió la",
+    "cumbre?"
    ],
    "rows_plain": [
-    "Metal, what did the summit decide?"
+    "Metal, ¿qué decidió la cumbre?"
    ],
    "enabled": true
   },
@@ -6336,37 +7005,57 @@
    "b1": 17594,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Fearing the spread of Snatchers,",
+   "en": "Temiendo la propagación de los Snatcher,",
    "rows": [
-    "Fearing the spread of",
-    "Snatchers,"
+    "Temiendo la propagación de",
+    "los Snatcher,"
    ],
    "rows_plain": [
-    "Fearing the spread of Snatchers,"
+    "Temiendo la propagación de los",
+    "Snatcher,"
    ],
    "enabled": true
   },
   {
-   "id": "B260_f14_0b",
+   "id": "B260_f14_0b_es1",
    "line": 981,
    "act": 3,
    "sector": 10260,
    "offset": 840,
    "size": 108818,
    "b0": 17594,
+   "b1": 55777,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "los delegados de cada nación autorizaron unánimemente el uso de",
+   "rows": [
+    "los delegados de cada nación",
+    "autorizaron unánimemente el",
+    "uso de"
+   ],
+   "rows_plain": [
+    "los delegados de cada nación",
+    "autorizaron unánimemente el uso de"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_f14_0b_es2",
+   "line": 981,
+   "act": 3,
+   "sector": 10260,
+   "offset": 840,
+   "size": 108818,
+   "b0": 55777,
    "b1": 65793,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "every nation's delegates unanimously authorized the use of nuclear weapons.",
+   "en": "armas nucleares.",
    "rows": [
-    "every nation's delegates",
-    "unanimously authorized the",
-    "use of nuclear weapons."
+    "armas nucleares."
    ],
    "rows_plain": [
-    "every nation's delegates unanimously",
-    "authorized the use of nuclear",
-    "weapons."
+    "armas nucleares."
    ],
    "enabled": true
   },
@@ -6381,14 +7070,13 @@
    "b1": 108818,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The military is sealing off the city.",
+   "en": "El ejército está sellando la ciudad.",
    "rows": [
-    "The military is sealing off",
-    "the city."
+    "El ejército está sellando la",
+    "ciudad."
    ],
    "rows_plain": [
-    "The military is sealing off the",
-    "city."
+    "El ejército está sellando la ciudad."
    ],
    "enabled": true
   },
@@ -6403,14 +7091,13 @@
    "b1": 22154,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They're going to let the citizens die?",
+   "en": "¿Dejarán morir a los ciudadanos?",
    "rows": [
-    "They're going to let the",
-    "citizens die?"
+    "¿Dejarán morir a los",
+    "ciudadanos?"
    ],
    "rows_plain": [
-    "They're going to let the citizens",
-    "die?"
+    "¿Dejarán morir a los ciudadanos?"
    ],
    "enabled": true
   },
@@ -6425,12 +7112,13 @@
    "b1": 20424,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The citizens are panicking.",
+   "en": "Los ciudadanos están en pánico.",
    "rows": [
-    "The citizens are panicking."
+    "Los ciudadanos están en",
+    "pánico."
    ],
    "rows_plain": [
-    "The citizens are panicking."
+    "Los ciudadanos están en pánico."
    ],
    "enabled": true
   },
@@ -6445,15 +7133,15 @@
    "b1": 74035,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "But if the beam destroys this place, the blockade will be lifted.",
+   "en": "Pero si el rayo destruye este lugar, el bloqueo se levantará.",
    "rows": [
-    "But if the beam destroys",
-    "this place, the blockade",
-    "will be lifted."
+    "Pero si el rayo destruye",
+    "este lugar, el bloqueo se",
+    "levantará."
    ],
    "rows_plain": [
-    "But if the beam destroys this place,",
-    "the blockade will be lifted."
+    "Pero si el rayo destruye este lugar,",
+    "el bloqueo se levantará."
    ],
    "enabled": true
   },
@@ -6468,12 +7156,14 @@
    "b1": 96739,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is our last chance.",
+   "en": "Esta es nuestra última oportunidad.",
    "rows": [
-    "This is our last chance."
+    "Esta es nuestra última",
+    "oportunidad."
    ],
    "rows_plain": [
-    "This is our last chance."
+    "Esta es nuestra última",
+    "oportunidad."
    ],
    "enabled": true
   },
@@ -6488,14 +7178,14 @@
    "b1": 40194,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll handle things here. Gillian, take Jamie and go.",
+   "en": "Yo me encargo aquí. Gillian, lleva a Jamie y vámonos.",
    "rows": [
-    "I'll handle things here.",
-    "Gillian, take Jamie and go."
+    "Yo me encargo aquí. Gillian,",
+    "lleva a Jamie y vámonos."
    ],
    "rows_plain": [
-    "I'll handle things here. Gillian,",
-    "take Jamie and go."
+    "Yo me encargo aquí. Gillian, lleva a",
+    "Jamie y vámonos."
    ],
    "enabled": true
   },
@@ -6510,12 +7200,12 @@
    "b1": 24835,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "You insolent robot!",
+   "en": "¡Tú insolente robot!",
    "rows": [
-    "You insolent robot!"
+    "¡Tú insolente robot!"
    ],
    "rows_plain": [
-    "You insolent robot!"
+    "¡Tú insolente robot!"
    ],
    "enabled": true
   },
@@ -6530,14 +7220,13 @@
    "b1": 41187,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Move and I'll detonate! Hurry, Gillian!",
+   "en": "Muévete y exploto. ¡Rápido, Gillian!",
    "rows": [
-    "Move and I'll detonate!",
-    "Hurry, Gillian!"
+    "Muévete y exploto. ¡Rápido,",
+    "Gillian!"
    ],
    "rows_plain": [
-    "Move and I'll detonate! Hurry,",
-    "Gillian!"
+    "Muévete y exploto. ¡Rápido, Gillian!"
    ],
    "enabled": true,
    "face": [
@@ -6558,12 +7247,12 @@
    "b1": 9146,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, don't!",
+   "en": "¡Metal, no lo hagas!",
    "rows": [
-    "Metal, don't!"
+    "¡Metal, no lo hagas!"
    ],
    "rows_plain": [
-    "Metal, don't!"
+    "¡Metal, no lo hagas!"
    ],
    "enabled": true
   },
@@ -6578,13 +7267,13 @@
    "b1": 30600,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I won't let a single Snatcher escape!",
+   "en": "¡No dejaré que un solo Snatcher se escape!",
    "rows": [
-    "I won't let a single",
-    "Snatcher escape!"
+    "¡No dejaré que un solo",
+    "Snatcher se escape!"
    ],
    "rows_plain": [
-    "I won't let a single Snatcher",
+    "¡No dejaré que un solo Snatcher se",
     "escape!"
    ],
    "enabled": true,
@@ -6606,14 +7295,14 @@
    "b1": 52415,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll destroy this artificial skin, too!",
+   "en": "¡Destruiré también esta piel artificial!",
    "rows": [
-    "I'll destroy this artificial",
-    "skin, too!"
+    "¡Destruiré también esta piel",
+    "artificial!"
    ],
    "rows_plain": [
-    "I'll destroy this artificial skin,",
-    "too!"
+    "¡Destruiré también esta piel",
+    "artificial!"
    ],
    "enabled": true,
    "face": [
@@ -6634,12 +7323,13 @@
    "b1": 26635,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "A piece of junk like you?",
+   "en": "¿Un pedazo de basura como tú?",
    "rows": [
-    "A piece of junk like you?"
+    "¿Un pedazo de basura como",
+    "tú?"
    ],
    "rows_plain": [
-    "A piece of junk like you?"
+    "¿Un pedazo de basura como tú?"
    ],
    "enabled": true
   },
@@ -6654,15 +7344,15 @@
    "b1": 74577,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "If you're the beam's target, we'll just carry you outside!",
+   "en": "Si eres el objetivo del rayo, te llevaremos afuera.",
    "rows": [
-    "If you're the beam's target,",
-    "we'll just carry you",
-    "outside!"
+    "Si eres el objetivo del",
+    "rayo, te llevaremos",
+    "afuera."
    ],
    "rows_plain": [
-    "If you're the beam's target, we'll",
-    "just carry you outside!"
+    "Si eres el objetivo del rayo, te",
+    "llevaremos afuera."
    ],
    "enabled": true
   },
@@ -6677,12 +7367,13 @@
    "b1": 35875,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Get this runt out of here!",
+   "en": "¡Llévate a este crío de aquí!",
    "rows": [
-    "Get this runt out of here!"
+    "¡Llévate a este crío de",
+    "aquí!"
    ],
    "rows_plain": [
-    "Get this runt out of here!"
+    "¡Llévate a este crío de aquí!"
    ],
    "enabled": true
   },
@@ -6697,12 +7388,12 @@
    "b1": 5203,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true,
    "face": [
@@ -6723,12 +7414,12 @@
    "b1": 15247,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Stupid robot!",
+   "en": "¡Robot estúpido!",
    "rows": [
-    "Stupid robot!"
+    "¡Robot estúpido!"
    ],
    "rows_plain": [
-    "Stupid robot!"
+    "¡Robot estúpido!"
    ],
    "enabled": true
   },
@@ -6743,12 +7434,12 @@
    "b1": 14378,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "What a nuisance!",
+   "en": "¡Qué molestia!",
    "rows": [
-    "What a nuisance!"
+    "¡Qué molestia!"
    ],
    "rows_plain": [
-    "What a nuisance!"
+    "¡Qué molestia!"
    ],
    "enabled": true
   },
@@ -6763,12 +7454,12 @@
    "b1": 8750,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "What's happening?",
+   "en": "¿Qué está pasando?",
    "rows": [
-    "What's happening?"
+    "¿Qué está pasando?"
    ],
    "rows_plain": [
-    "What's happening?"
+    "¿Qué está pasando?"
    ],
    "enabled": true
   },
@@ -6783,13 +7474,13 @@
    "b1": 42082,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "How? You shouldn't be able to move!",
+   "en": "¡No deberías poder moverte!",
    "rows": [
-    "How? You shouldn't be able",
-    "to move!"
+    "¡No deberías poder",
+    "moverte!"
    ],
    "rows_plain": [
-    "How? You shouldn't be able to move!"
+    "¡No deberías poder moverte!"
    ],
    "enabled": true
   },
@@ -6804,12 +7495,12 @@
    "b1": 23006,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I don't know when to quit.",
+   "en": "No sé cuándo dejarlo.",
    "rows": [
-    "I don't know when to quit."
+    "No sé cuándo dejarlo."
    ],
    "rows_plain": [
-    "I don't know when to quit."
+    "No sé cuándo dejarlo."
    ],
    "enabled": true
   },
@@ -6824,12 +7515,12 @@
    "b1": 11966,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Impossible!",
+   "en": "¡Esto es imposible!",
    "rows": [
-    "Impossible!"
+    "¡Esto es imposible!"
    ],
    "rows_plain": [
-    "Impossible!"
+    "¡Esto es imposible!"
    ],
    "enabled": true
   },
@@ -6844,14 +7535,14 @@
    "b1": 32421,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You're dying with me. Don't fight it. Hey, Snatchers!",
+   "en": "Estás muriendo conmigo, no lo luches. ¡Oye, Snatchers!",
    "rows": [
-    "You're dying with me. Don't",
-    "fight it. Hey, Snatchers!"
+    "Estás muriendo conmigo, no",
+    "lo luches. ¡Oye, Snatchers!"
    ],
    "rows_plain": [
-    "You're dying with me. Don't fight",
-    "it. Hey, Snatchers!"
+    "Estás muriendo conmigo, no lo",
+    "luches. ¡Oye, Snatchers!"
    ],
    "enabled": true
   },
@@ -6866,15 +7557,14 @@
    "b1": 83477,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Keep your hands off the little guy, or I'll snap his neck!",
+   "en": "¡No toques al crío, o le rompo el cuello!",
    "rows": [
-    "Keep your hands off the",
-    "little guy, or I'll snap his",
-    "neck!"
+    "¡No toques al crío, o le",
+    "rompo el cuello!"
    ],
    "rows_plain": [
-    "Keep your hands off the little guy,",
-    "or I'll snap his neck!"
+    "¡No toques al crío, o le rompo el",
+    "cuello!"
    ],
    "enabled": true
   },
@@ -6889,12 +7579,12 @@
    "b1": 8080,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam!",
+   "en": "¡Randam!",
    "rows": [
-    "Randam!"
+    "¡Randam!"
    ],
    "rows_plain": [
-    "Randam!"
+    "¡Randam!"
    ],
    "enabled": true,
    "face": [
@@ -6915,15 +7605,15 @@
    "b1": 63926,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I don't like being used. You and I will see the end together.",
+   "en": "No me gusta que me usen, tú y yo veremos el fin juntos.",
    "rows": [
-    "I don't like being used. You",
-    "and I will see the end",
-    "together."
+    "No me gusta que me usen,",
+    "tú y yo veremos el fin",
+    "juntos."
    ],
    "rows_plain": [
-    "I don't like being used. You and I",
-    "will see the end together."
+    "No me gusta que me usen, tú y yo",
+    "veremos el fin juntos."
    ],
    "enabled": true
   },
@@ -6938,16 +7628,15 @@
    "b1": 55980,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Five minutes, Gillian. The Tricycle's waiting outside. Get in it.",
+   "en": "Cinco minutos, Gillian, el triciclo está esperando afuera.",
    "rows": [
-    "Five minutes, Gillian. The",
-    "Tricycle's waiting outside.",
-    "Get in it."
+    "Cinco minutos, Gillian, el",
+    "triciclo está esperando",
+    "afuera."
    ],
    "rows_plain": [
-    "Five minutes, Gillian. The",
-    "Tricycle's waiting outside. Get in",
-    "it."
+    "Cinco minutos, Gillian, el triciclo",
+    "está esperando afuera."
    ],
    "enabled": true
   },
@@ -6962,14 +7651,14 @@
    "b1": 49416,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Let go! I'm Elijah Madnar! You're a copy of me!",
+   "en": "¡Soy Elijah Madnar! ¡Tú eres una copia de mí!",
    "rows": [
-    "Let go! I'm Elijah Madnar!",
-    "You're a copy of me!"
+    "¡Soy Elijah Madnar! ¡Tú eres",
+    "una copia de mí!"
    ],
    "rows_plain": [
-    "Let go! I'm Elijah Madnar! You're a",
-    "copy of me!"
+    "¡Soy Elijah Madnar! ¡Tú eres una",
+    "copia de mí!"
    ],
    "enabled": true
   },
@@ -6984,14 +7673,14 @@
    "b1": 50558,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Real or fake, we're both going to die here.",
+   "en": "Verdadero o falso, ambos moriremos aquí.",
    "rows": [
-    "Real or fake, we're both",
-    "going to die here."
+    "Verdadero o falso, ambos",
+    "moriremos aquí."
    ],
    "rows_plain": [
-    "Real or fake, we're both going to",
-    "die here."
+    "Verdadero o falso, ambos moriremos",
+    "aquí."
    ],
    "enabled": true
   },
@@ -7006,14 +7695,15 @@
    "b1": 86968,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Once we're both dead, there won't be a fake anymore.",
+   "en": "Una vez que ambos estemos muertos, ya no habrá una falsa.",
    "rows": [
-    "Once we're both dead, there",
-    "won't be a fake anymore."
+    "Una vez que ambos estemos",
+    "muertos, ya no habrá una",
+    "falsa."
    ],
    "rows_plain": [
-    "Once we're both dead, there won't be",
-    "a fake anymore."
+    "Una vez que ambos estemos muertos,",
+    "ya no habrá una falsa."
    ],
    "enabled": true
   },
@@ -7028,13 +7718,14 @@
    "b1": 38030,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Just logic! A machine's programming!",
+   "en": "¡Sólo lógica, programación de una máquina!",
    "rows": [
-    "Just logic! A machine's",
-    "programming!"
+    "¡Sólo lógica, programación",
+    "de una máquina!"
    ],
    "rows_plain": [
-    "Just logic! A machine's programming!"
+    "¡Sólo lógica, programación de una",
+    "máquina!"
    ],
    "enabled": true
   },
@@ -7049,12 +7740,12 @@
    "b1": 12840,
    "speaker": "Randam",
    "colour": 3,
-   "en": "This is my choice!",
+   "en": "¡Esta es mi elección!",
    "rows": [
-    "This is my choice!"
+    "¡Esta es mi elección!"
    ],
    "rows_plain": [
-    "This is my choice!"
+    "¡Esta es mi elección!"
    ],
    "enabled": true
   },
@@ -7069,14 +7760,15 @@
    "b1": 50000,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Machines have no will! They can't sacrifice themselves!",
+   "en": "Las máquinas no tienen voluntad, no pueden sacrificarse.",
    "rows": [
-    "Machines have no will! They",
-    "can't sacrifice themselves!"
+    "Las máquinas no tienen",
+    "voluntad, no pueden",
+    "sacrificarse."
    ],
    "rows_plain": [
-    "Machines have no will! They can't",
-    "sacrifice themselves!"
+    "Las máquinas no tienen voluntad,",
+    "no pueden sacrificarse."
    ],
    "enabled": true
   },
@@ -7091,12 +7783,12 @@
    "b1": 10357,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You sure about that?",
+   "en": "¿Estás seguro de eso?",
    "rows": [
-    "You sure about that?"
+    "¿Estás seguro de eso?"
    ],
    "rows_plain": [
-    "You sure about that?"
+    "¿Estás seguro de eso?"
    ],
    "enabled": true
   },
@@ -7111,15 +7803,15 @@
    "b1": 50975,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Four minutes. Get out, now! Destroy the automated factory beneath the Kremlin.",
+   "en": "Cuatro minutos. Sal ahora. Destruye la fábrica automática bajo el Kremlin.",
    "rows": [
-    "Four minutes. Get out, now!",
-    "Destroy the automated",
-    "factory beneath the Kremlin."
+    "Cuatro minutos. Sal ahora.",
+    "Destruye la fábrica",
+    "automática bajo el Kremlin."
    ],
    "rows_plain": [
-    "Four minutes. Get out, now! Destroy",
-    "the automated factory beneath the",
+    "Cuatro minutos. Sal ahora. Destruye",
+    "la fábrica automática bajo el",
     "Kremlin."
    ],
    "enabled": true
@@ -7135,12 +7827,12 @@
    "b1": 9486,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Stop!",
+   "en": "¡Detente!",
    "rows": [
-    "Stop!"
+    "¡Detente!"
    ],
    "rows_plain": [
-    "Stop!"
+    "¡Detente!"
    ],
    "enabled": true
   },
@@ -7155,15 +7847,15 @@
    "b1": 45123,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian! Even if the memories in my head were made up...",
+   "en": "Gillian. Incluso si los recuerdos en mi cabeza se hubieran inventado...",
    "rows": [
-    "Gillian! Even if the",
-    "memories in my head were",
-    "made up..."
+    "Gillian. Incluso si los",
+    "recuerdos en mi cabeza se",
+    "hubieran inventado..."
    ],
    "rows_plain": [
-    "Gillian! Even if the memories in my",
-    "head were made up..."
+    "Gillian. Incluso si los recuerdos en",
+    "mi cabeza se hubieran inventado..."
    ],
    "enabled": true
   },
@@ -7178,16 +7870,16 @@
    "b1": 45355,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I know! Our memories of fighting together are real! There's no doubt about that!",
+   "en": "¡Lo sé! Los recuerdos de luchar juntos son reales. No hay duda de eso.",
    "rows": [
-    "I know! Our memories of",
-    "fighting together are real!",
-    "There's no doubt about that!"
+    "¡Lo sé! Los recuerdos de",
+    "luchar juntos son reales. No",
+    "hay duda de eso."
    ],
    "rows_plain": [
-    "I know! Our memories of fighting",
-    "together are real! There's no doubt",
-    "about that!"
+    "¡Lo sé! Los recuerdos de luchar",
+    "juntos son reales. No hay duda de",
+    "eso."
    ],
    "enabled": true
   },
@@ -7202,14 +7894,14 @@
    "b1": 31934,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You've become a fine JUNKER, Gillian.",
+   "en": "Te has convertido en un buen JUNKER, Gillian.",
    "rows": [
-    "You've become a fine JUNKER,",
-    "Gillian."
+    "Te has convertido en un",
+    "buen JUNKER, Gillian."
    ],
    "rows_plain": [
-    "You've become a fine JUNKER,",
-    "Gillian."
+    "Te has convertido en un buen",
+    "JUNKER, Gillian."
    ],
    "enabled": true
   },
@@ -7224,13 +7916,14 @@
    "b1": 31915,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I enjoyed working with you, Gillian.",
+   "en": "Me ha gustado trabajar contigo, Gillian.",
    "rows": [
-    "I enjoyed working with you,",
-    "Gillian."
+    "Me ha gustado trabajar",
+    "contigo, Gillian."
    ],
    "rows_plain": [
-    "I enjoyed working with you, Gillian."
+    "Me ha gustado trabajar contigo,",
+    "Gillian."
    ],
    "enabled": true
   },
@@ -7245,12 +7938,12 @@
    "b1": 8835,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true,
    "face": [
@@ -7271,14 +7964,15 @@
    "b1": 44162,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "If you can, recover my remains, like Little John's.",
+   "en": "Si puedes, recupera mis restos, como el de Little John.",
    "rows": [
-    "If you can, recover my",
-    "remains, like Little John's."
+    "Si puedes, recupera mis",
+    "restos, como el de Little",
+    "John."
    ],
    "rows_plain": [
-    "If you can, recover my remains, like",
-    "Little John's."
+    "Si puedes, recupera mis restos,",
+    "como el de Little John."
    ],
    "enabled": true,
    "face": [
@@ -7299,12 +7993,12 @@
    "b1": 24432,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Little John? I understand!",
+   "en": "¿Little John? ¡Entiendo!",
    "rows": [
-    "Little John? I understand!"
+    "¿Little John? ¡Entiendo!"
    ],
    "rows_plain": [
-    "Little John? I understand!"
+    "¿Little John? ¡Entiendo!"
    ],
    "enabled": true
   },
@@ -7319,12 +8013,12 @@
    "b1": 16244,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Hurry! Three minutes!",
+   "en": "¡Vamos, tres minutos!",
    "rows": [
-    "Hurry! Three minutes!"
+    "¡Vamos, tres minutos!"
    ],
    "rows_plain": [
-    "Hurry! Three minutes!"
+    "¡Vamos, tres minutos!"
    ],
    "enabled": true
   },
@@ -7339,14 +8033,13 @@
    "b1": 29191,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm sorry. Both of you! Let's go, Jamie!",
+   "en": "Lo siento, los dos. ¡Vamos, Jamie!",
    "rows": [
-    "I'm sorry. Both of you!",
-    "Let's go, Jamie!"
+    "Lo siento, los dos.",
+    "¡Vamos, Jamie!"
    ],
    "rows_plain": [
-    "I'm sorry. Both of you! Let's go,",
-    "Jamie!"
+    "Lo siento, los dos. ¡Vamos, Jamie!"
    ],
    "enabled": true
   },
@@ -7361,12 +8054,13 @@
    "b1": 25785,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "No! Don't let her go! Jamie!",
+   "en": "¡No! ¡No la dejes ir! ¡Jamie!",
    "rows": [
-    "No! Don't let her go! Jamie!"
+    "¡No! ¡No la dejes ir!",
+    "¡Jamie!"
    ],
    "rows_plain": [
-    "No! Don't let her go! Jamie!"
+    "¡No! ¡No la dejes ir! ¡Jamie!"
    ],
    "enabled": true
   },
@@ -7381,14 +8075,14 @@
    "b1": 31030,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Pathetic. You don't even know how to love someone.",
+   "en": "Es patético. Ni siquiera sabes amar a alguien.",
    "rows": [
-    "Pathetic. You don't even",
-    "know how to love someone."
+    "Es patético. Ni siquiera",
+    "sabes amar a alguien."
    ],
    "rows_plain": [
-    "Pathetic. You don't even know how to",
-    "love someone."
+    "Es patético. Ni siquiera sabes amar",
+    "a alguien."
    ],
    "enabled": true
   },
@@ -7403,13 +8097,13 @@
    "b1": 29808,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "What are you laughing at, machine?!",
+   "en": "¿A qué te estás riendo, máquina?",
    "rows": [
-    "What are you laughing at,",
-    "machine?!"
+    "¿A qué te estás riendo,",
+    "máquina?"
    ],
    "rows_plain": [
-    "What are you laughing at, machine?!"
+    "¿A qué te estás riendo, máquina?"
    ],
    "enabled": true
   },
@@ -7424,14 +8118,14 @@
    "b1": 50722,
    "speaker": "Randam",
    "colour": 3,
-   "en": "By Snatching you, I'll take myself back.",
+   "en": "Al secuestrarte, me devolveré a mí mismo.",
    "rows": [
-    "By Snatching you, I'll take",
-    "myself back."
+    "Al secuestrarte, me",
+    "devolveré a mí mismo."
    ],
    "rows_plain": [
-    "By Snatching you, I'll take myself",
-    "back."
+    "Al secuestrarte, me devolveré a mí",
+    "mismo."
    ],
    "enabled": true
   },
@@ -7446,37 +8140,58 @@
    "b1": 43524,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Under a minute, Randam. It's all right now. Thank you.",
+   "en": "En menos de un minuto, Randam. Ya está bien. Gracias.",
    "rows": [
-    "Under a minute, Randam. It's",
-    "all right now. Thank you."
+    "En menos de un minuto,",
+    "Randam. Ya está bien.",
+    "Gracias."
    ],
    "rows_plain": [
-    "Under a minute, Randam. It's all",
-    "right now. Thank you."
+    "En menos de un minuto, Randam. Ya",
+    "está bien. Gracias."
    ],
    "enabled": true
   },
   {
-   "id": "B260_f58_0",
+   "id": "B260_f58_0_es1",
    "line": 1025,
    "act": 3,
    "sector": 10952,
    "offset": 1487,
    "size": 45686,
    "b0": 0,
+   "b1": 38801,
+   "speaker": "Randam",
+   "colour": 3,
+   "en": "No me agradezcas. Lo siento por haberte metido en un trabajo así",
+   "rows": [
+    "No me agradezcas. Lo siento",
+    "por haberte metido en un",
+    "trabajo así"
+   ],
+   "rows_plain": [
+    "No me agradezcas. Lo siento por",
+    "haberte metido en un trabajo así"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B260_f58_0_es2",
+   "line": 1025,
+   "act": 3,
+   "sector": 10952,
+   "offset": 1487,
+   "size": 45686,
+   "b0": 38801,
    "b1": 45686,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Don't thank me. Sorry I dragged you into such a big job.",
+   "en": "de grande.",
    "rows": [
-    "Don't thank me. Sorry I",
-    "dragged you into such a big",
-    "job."
+    "de grande."
    ],
    "rows_plain": [
-    "Don't thank me. Sorry I dragged you",
-    "into such a big job."
+    "de grande."
    ],
    "enabled": true
   },
@@ -7491,13 +8206,13 @@
    "b1": 28744,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Well done. You're a fine JUNKER.",
+   "en": "Bien hecho. Eres un gran agente.",
    "rows": [
-    "Well done. You're a fine",
-    "JUNKER."
+    "Bien hecho. Eres un gran",
+    "agente."
    ],
    "rows_plain": [
-    "Well done. You're a fine JUNKER."
+    "Bien hecho. Eres un gran agente."
    ],
    "enabled": true
   },
@@ -7512,13 +8227,12 @@
    "b1": 34302,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Three, two, one. Here it comes!",
+   "en": "Tres, dos, uno. ¡Allá va!",
    "rows": [
-    "Three, two, one. Here it",
-    "comes!"
+    "Tres, dos, uno. ¡Allá va!"
    ],
    "rows_plain": [
-    "Three, two, one. Here it comes!"
+    "Tres, dos, uno. ¡Allá va!"
    ],
    "enabled": true
   },
@@ -7533,12 +8247,12 @@
    "b1": 6637,
    "speaker": "Randam",
    "colour": 3,
-   "en": "So long!",
+   "en": "¡Hasta otra!",
    "rows": [
-    "So long!"
+    "¡Hasta otra!"
    ],
    "rows_plain": [
-    "So long!"
+    "¡Hasta otra!"
    ],
    "enabled": true
   },
@@ -7553,37 +8267,59 @@
    "b1": 45397,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true
   },
   {
-   "id": "B260_e_01",
+   "id": "B260_e_01_es1",
    "reel": 54,
    "sdaif": "SDAIF_54.AIF",
    "rate": 24000,
    "frames": 2905647,
    "b0": 1199742,
+   "b1": 1561707,
+   "size": 11622642,
+   "speaker": "Announcer",
+   "colour": 7,
+   "en": "División Aerotransportada 5, embarque completo. Infantería",
+   "rows": [
+    "División Aerotransportada 5,",
+    "embarque completo.",
+    "Infantería"
+   ],
+   "rows_plain": [
+    "División Aerotransportada 5,",
+    "embarque completo. Infantería"
+   ],
+   "enabled": true,
+   "label": "Locutor"
+  },
+  {
+   "id": "B260_e_01_es2",
+   "reel": 54,
+   "sdaif": "SDAIF_54.AIF",
+   "rate": 24000,
+   "frames": 2905647,
+   "b0": 1561707,
    "b1": 1641462,
    "size": 11622642,
    "speaker": "Announcer",
    "colour": 7,
-   "en": "5th Airborne Division, boarding complete. 7th Mechanized Infantry...",
+   "en": "Mecanizada 7...",
    "rows": [
-    "5th Airborne Division,",
-    "boarding complete. 7th",
-    "Mechanized Infantry..."
+    "Mecanizada 7..."
    ],
    "rows_plain": [
-    "5th Airborne Division, boarding",
-    "complete. 7th Mechanized Infantry..."
+    "Mecanizada 7..."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Locutor"
   },
   {
    "id": "B260_e_02",
@@ -7596,37 +8332,57 @@
    "size": 11622642,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "So you're really going.",
+   "en": "Así que al final te vas.",
    "rows": [
-    "So you're really going."
+    "Así que al final te vas."
    ],
    "rows_plain": [
-    "So you're really going."
+    "Así que al final te vas."
    ],
    "enabled": true,
    "face_char": 13
   },
   {
-   "id": "B260_e_03",
+   "id": "B260_e_03_es1",
    "reel": 54,
    "sdaif": "SDAIF_54.AIF",
    "rate": 24000,
    "frames": 2905647,
    "b0": 1823914,
+   "b1": 2365100,
+   "size": 11622642,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "También es culpa nuestra. Puede que en el Kremlin recupere la",
+   "rows": [
+    "También es culpa nuestra.",
+    "Puede que en el Kremlin",
+    "recupere la"
+   ],
+   "rows_plain": [
+    "También es culpa nuestra. Puede que",
+    "en el Kremlin recupere la"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B260_e_03_es2",
+   "reel": 54,
+   "sdaif": "SDAIF_54.AIF",
+   "rate": 24000,
+   "frames": 2905647,
+   "b0": 2365100,
    "b1": 2438482,
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We're responsible, too. And going to the Kremlin might bring my memory back.",
+   "en": "memoria.",
    "rows": [
-    "We're responsible, too. And",
-    "going to the Kremlin might",
-    "bring my memory back."
+    "memoria."
    ],
    "rows_plain": [
-    "We're responsible, too. And going to",
-    "the Kremlin might bring my memory",
-    "back."
+    "memoria."
    ],
    "enabled": true,
    "face_char": 1
@@ -7642,14 +8398,14 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then I could love you even more than I do now.",
+   "en": "Quizá entonces te quiera aún más que ahora.",
    "rows": [
-    "Then I could love you even",
-    "more than I do now."
+    "Quizá entonces te quiera aún",
+    "más que ahora."
    ],
    "rows_plain": [
-    "Then I could love you even more than",
-    "I do now."
+    "Quizá entonces te quiera aún más que",
+    "ahora."
    ],
    "enabled": true,
    "face_char": 1
@@ -7665,15 +8421,15 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wait for me. I'll destroy the factory beneath the Kremlin.",
+   "en": "Espérame. Destruiré la fábrica que hay bajo el Kremlin.",
    "rows": [
-    "Wait for me. I'll destroy",
-    "the factory beneath the",
+    "Espérame. Destruiré la",
+    "fábrica que hay bajo el",
     "Kremlin."
    ],
    "rows_plain": [
-    "Wait for me. I'll destroy the",
-    "factory beneath the Kremlin."
+    "Espérame. Destruiré la fábrica que",
+    "hay bajo el Kremlin."
    ],
    "enabled": true,
    "face_char": 1
@@ -7689,13 +8445,13 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's live together when I get back, Jamie.",
+   "en": "Cuando vuelva, vivamos juntos, Jamie.",
    "rows": [
-    "Let's live together when I",
-    "get back, Jamie."
+    "Cuando vuelva, vivamos",
+    "juntos, Jamie."
    ],
    "rows_plain": [
-    "Let's live together when I get back,",
+    "Cuando vuelva, vivamos juntos,",
     "Jamie."
    ],
    "enabled": true,
@@ -7712,16 +8468,18 @@
    "size": 11622642,
    "speaker": "Announcer",
    "colour": 7,
-   "en": "17th Special Operations Team, boarding complete.",
+   "en": "Equipo 17 de Operaciones Especiales, embarque completo.",
    "rows": [
-    "17th Special Operations",
-    "Team, boarding complete."
+    "Equipo 17 de Operaciones",
+    "Especiales, embarque",
+    "completo."
    ],
    "rows_plain": [
-    "17th Special Operations Team,",
-    "boarding complete."
+    "Equipo 17 de Operaciones Especiales,",
+    "embarque completo."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Locutor"
   },
   {
    "id": "B260_e_09",
@@ -7734,13 +8492,12 @@
    "size": 11622642,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Harry and I will be waiting for you.",
+   "en": "Harry y yo te esperaremos.",
    "rows": [
-    "Harry and I will be waiting",
-    "for you."
+    "Harry y yo te esperaremos."
    ],
    "rows_plain": [
-    "Harry and I will be waiting for you."
+    "Harry y yo te esperaremos."
    ],
    "enabled": true,
    "face_char": 13
@@ -7756,12 +8513,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Harry's hat.",
+   "en": "El sombrero de Harry.",
    "rows": [
-    "Harry's hat."
+    "El sombrero de Harry."
    ],
    "rows_plain": [
-    "Harry's hat."
+    "El sombrero de Harry."
    ],
    "enabled": true,
    "face_char": 1
@@ -7777,15 +8534,15 @@
    "size": 11622642,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "We'll make it work this time. A real marriage, with trust in each other.",
+   "en": "Esta vez saldrá bien. Un matrimonio de verdad, con confianza mutua.",
    "rows": [
-    "We'll make it work this",
-    "time. A real marriage, with",
-    "trust in each other."
+    "Esta vez saldrá bien. Un",
+    "matrimonio de verdad, con",
+    "confianza mutua."
    ],
    "rows_plain": [
-    "We'll make it work this time. A real",
-    "marriage, with trust in each other."
+    "Esta vez saldrá bien. Un matrimonio",
+    "de verdad, con confianza mutua."
    ],
    "enabled": true,
    "face_char": 13
@@ -7801,12 +8558,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I know, Jamie.",
+   "en": "Lo sé, Jamie.",
    "rows": [
-    "I know, Jamie."
+    "Lo sé, Jamie."
    ],
    "rows_plain": [
-    "I know, Jamie."
+    "Lo sé, Jamie."
    ],
    "enabled": true,
    "face_char": 1
@@ -7822,12 +8579,12 @@
    "size": 11622642,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Take care, Gillian.",
+   "en": "Cuídate, Gillian.",
    "rows": [
-    "Take care, Gillian."
+    "Cuídate, Gillian."
    ],
    "rows_plain": [
-    "Take care, Gillian."
+    "Cuídate, Gillian."
    ],
    "enabled": true,
    "face_char": 13
@@ -7843,12 +8600,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm off, Jamie.",
+   "en": "Me voy, Jamie.",
    "rows": [
-    "I'm off, Jamie."
+    "Me voy, Jamie."
    ],
    "rows_plain": [
-    "I'm off, Jamie."
+    "Me voy, Jamie."
    ],
    "enabled": true,
    "face_char": 1
@@ -7864,12 +8621,12 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Wait! Wait for me!",
+   "en": "¡Espera! ¡Espérame!",
    "rows": [
-    "Wait! Wait for me!"
+    "¡Espera! ¡Espérame!"
    ],
    "rows_plain": [
-    "Wait! Wait for me!"
+    "¡Espera! ¡Espérame!"
    ],
    "enabled": true,
    "face_char": 5
@@ -7885,12 +8642,12 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Take me with you!",
+   "en": "¡Llévame contigo!",
    "rows": [
-    "Take me with you!"
+    "¡Llévame contigo!"
    ],
    "rows_plain": [
-    "Take me with you!"
+    "¡Llévame contigo!"
    ],
    "enabled": true,
    "face_char": 5
@@ -7906,12 +8663,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal? Is that you?",
+   "en": "¿Metal? ¿Eres tú?",
    "rows": [
-    "Metal? Is that you?"
+    "¿Metal? ¿Eres tú?"
    ],
    "rows_plain": [
-    "Metal? Is that you?"
+    "¿Metal? ¿Eres tú?"
    ],
    "enabled": true,
    "face_char": 1
@@ -7927,15 +8684,16 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes, it's me. They had no proper frame, so this body's temporary.",
+   "en": "Sí, soy yo. No tenían un chasis adecuado. Este cuerpo es provisional.",
    "rows": [
-    "Yes, it's me. They had no",
-    "proper frame, so this body's",
-    "temporary."
+    "Sí, soy yo. No tenían un",
+    "chasis adecuado. Este cuerpo",
+    "es provisional."
    ],
    "rows_plain": [
-    "Yes, it's me. They had no proper",
-    "frame, so this body's temporary."
+    "Sí, soy yo. No tenían un chasis",
+    "adecuado. Este cuerpo es",
+    "provisional."
    ],
    "enabled": true,
    "face_char": 5
@@ -7951,12 +8709,12 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Call me Metal Gear Saturn.",
+   "en": "Llámame Metal Gear Saturn.",
    "rows": [
-    "Call me Metal Gear Saturn."
+    "Llámame Metal Gear Saturn."
    ],
    "rows_plain": [
-    "Call me Metal Gear Saturn."
+    "Llámame Metal Gear Saturn."
    ],
    "enabled": true,
    "face_char": 5
@@ -7972,13 +8730,13 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Looks like your chip survived.",
+   "en": "Por lo visto tu chip salió intacto.",
    "rows": [
-    "Looks like your chip",
-    "survived."
+    "Por lo visto tu chip salió",
+    "intacto."
    ],
    "rows_plain": [
-    "Looks like your chip survived."
+    "Por lo visto tu chip salió intacto."
    ],
    "enabled": true,
    "face_char": 1
@@ -7994,14 +8752,14 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Randam shielded my chip from the beam.",
+   "en": "Randam cubrió mi chip para protegerlo del rayo.",
    "rows": [
-    "Randam shielded my chip from",
-    "the beam."
+    "Randam cubrió mi chip para",
+    "protegerlo del rayo."
    ],
    "rows_plain": [
-    "Randam shielded my chip from the",
-    "beam."
+    "Randam cubrió mi chip para",
+    "protegerlo del rayo."
    ],
    "enabled": true,
    "face_char": 5
@@ -8017,12 +8775,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam?",
+   "en": "¿Randam?",
    "rows": [
-    "Randam?"
+    "¿Randam?"
    ],
    "rows_plain": [
-    "Randam?"
+    "¿Randam?"
    ],
    "enabled": true,
    "face_char": 1
@@ -8038,14 +8796,14 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Take me with you, Gillian! Please, please, please!",
+   "en": "¡Llévame contigo, Gillian! ¡Por favor, por favor!",
    "rows": [
-    "Take me with you, Gillian!",
-    "Please, please, please!"
+    "¡Llévame contigo, Gillian!",
+    "¡Por favor, por favor!"
    ],
    "rows_plain": [
-    "Take me with you, Gillian! Please,",
-    "please, please!"
+    "¡Llévame contigo, Gillian! ¡Por",
+    "favor, por favor!"
    ],
    "enabled": true,
    "face_char": 5
@@ -8061,12 +8819,12 @@
    "size": 11622642,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hurry aboard, partner.",
+   "en": "Sube, compañero. ¡Deprisa!",
    "rows": [
-    "Hurry aboard, partner."
+    "Sube, compañero. ¡Deprisa!"
    ],
    "rows_plain": [
-    "Hurry aboard, partner."
+    "Sube, compañero. ¡Deprisa!"
    ],
    "enabled": true,
    "face_char": 1
@@ -8082,12 +8840,12 @@
    "size": 11622642,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Right, Gillian!",
+   "en": "¡Entendido, Gillian!",
    "rows": [
-    "Right, Gillian!"
+    "¡Entendido, Gillian!"
    ],
    "rows_plain": [
-    "Right, Gillian!"
+    "¡Entendido, Gillian!"
    ],
    "enabled": true,
    "face_char": 5

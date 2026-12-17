@@ -15,131 +15,137 @@
   {
    "off": 4925,
    "budget": 23,
-   "en": "Out into the corridor.",
+   "en": "En el pasillo.",
    "src": "B200:4893",
    "carry": "exact",
-   "long": "We're in the hospital corridor."
+   "long": "Estamos en el pasillo del hospital."
   },
   {
    "off": 4948,
    "budget": 33,
-   "en": "They're surprisingly tidy.",
+   "en": "Son sorprendentemente ordenados.",
    "src": "B200:4916",
    "carry": "exact"
   },
   {
    "off": 4981,
    "budget": 35,
-   "en": "Nothing like the floor above.",
+   "en": "Nada como el piso de arriba.",
    "src": "B200:4949",
    "carry": "exact",
-   "long": "They clearly take better care of￥this floor than the one above."
+   "long": "Claramente cuidan mejor este piso que el￥de arriba."
   },
   {
    "off": 5016,
    "budget": 5,
    "en": "Move",
    "src": "B200:4984",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 5021,
    "budget": 5,
-   "en": "Dr 1",
+   "en": "El",
    "src": "B200:4989",
    "carry": "exact",
-   "long": "Door 1"
+   "long": "Puerta 1"
   },
   {
    "off": 5026,
    "budget": 33,
-   "en": "All right, let's try Room 1.",
+   "en": "Muy bien, probemos la habitación",
    "src": "B200:4994",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Muy bien, probemos la habitación 1."
   },
   {
    "off": 5059,
    "budget": 5,
-   "en": "Dr 2",
+   "en": "El",
    "src": "B200:5027",
    "carry": "exact",
-   "long": "Door 2"
+   "long": "Puerta 2"
   },
   {
    "off": 5064,
    "budget": 35,
-   "en": "Let's try Room 2, then.",
+   "en": "Intentemos la habitación 2,",
    "src": "B200:5032",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Intentemos la habitación 2, entonces."
   },
   {
    "off": 5099,
    "budget": 5,
-   "en": "Dr 3",
+   "en": "Dr.",
    "src": "B200:5067",
    "carry": "exact",
-   "long": "Door 3"
+   "long": "Puerta 3"
   },
   {
    "off": 5104,
    "budget": 55,
-   "en": "Ready, Randam? Let's enter the last￥room.",
+   "en": "Vamos a entrar a la última habitación.",
    "src": "B200:5072",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Listo, Randam? Vamos a entrar a la￥última habitación."
   },
   {
    "off": 5159,
    "budget": 29,
-   "en": "Take another room first.",
+   "en": "Toma otra habitación",
    "src": "B200:5127",
    "carry": "exact",
-   "long": "Let's try another room first."
+   "long": "Intentemos otra habitación primero."
   },
   {
    "off": 5188,
    "budget": 29,
-   "en": "Gillian, take another room.",
+   "en": "Gillian, toma otra",
    "src": "B200:5156",
    "carry": "exact",
-   "long": "Let's try another room, Gillian."
+   "long": "Intentemos otra habitación, Gillian."
   },
   {
    "off": 5217,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B200:5185",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 5222,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B200:5190",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 5229,
    "budget": 83,
-   "en": "As above, a booth at the centre.￥Three doors beyond.",
+   "en": "Como arriba, una cabina en el centro,￥tres puertas más allá.",
    "src": "B200:5197",
    "carry": "rebroken",
-   "long": "Just like upstairs, there's a￥reception booth in the center and￥three doors at the back.",
+   "long": "Al igual que arriba, hay una cabina de￥recepción en el centro y tres puertas en￥la parte trasera.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5312,
    "budget": 23,
-   "en": "All the same...",
+   "en": "Todo lo mismo...",
    "src": "B200:5278",
    "carry": "exact"
   },
   {
    "off": 5335,
    "budget": 33,
-   "en": "Feels like a trip through time.",
+   "en": "Parece un viaje en el tiempo.",
    "src": "B200:5301",
    "carry": "exact",
-   "long": "Feels like we've traveled through￥time."
+   "long": "Parece que hemos viajado en el tiempo."
   },
   {
    "off": 5368,
@@ -147,20 +153,20 @@
    "en": "Fl",
    "src": "B200:5334",
    "carry": "exact",
-   "long": "Floor"
+   "long": "Suelo"
   },
   {
    "off": 5371,
    "budget": 57,
-   "en": "Polished bright.￥Nothing like the corridor above.",
+   "en": "Brillante, nada como el pasillo de￥arriba.",
    "src": "B200:5337",
    "carry": "exact",
-   "long": "It's polished clean. Quite a￥difference from the corridor￥upstairs."
+   "long": "Está pulido limpio, muy distinto del￥pasillo de arriba."
   },
   {
    "off": 5428,
    "budget": 41,
-   "en": "So the floor was linoleum.",
+   "en": "Entonces el suelo era linóleo.",
    "src": "B200:5394",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -168,48 +174,51 @@
   {
    "off": 5469,
    "budget": 5,
-   "en": "Desk",
+   "en": "Escr",
    "src": "B200:5437",
    "carry": "exact",
-   "long": "Reception"
+   "long": "Recepción"
   },
   {
    "off": 5474,
    "budget": 49,
-   "en": "Monitors and consoles kept up.",
+   "en": "Los monitores y las consolas se mantuvieron al",
    "src": "B200:5442",
    "carry": "candidate_ok",
    "en_candidate": "Monitors and consoles kept up.",
    "sim": 0.96,
-   "long": "The monitors and consoles are well￥maintained."
+   "long": "Los monitores y consolas están bien￥mantenidos."
   },
   {
    "off": 5523,
    "budget": 57,
-   "en": "Which means their security is too.￥Let's be careful.",
+   "en": "Lo que significa que su seguridad￥también.",
    "src": "B200:5489",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "Lo que significa que su seguridad￥también lo está. Cuidado."
   },
   {
    "off": 5580,
    "budget": 9,
-   "en": "Monitor",
+   "en": "Monitore",
    "src": "B200:5548",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Monitor"
   },
   {
    "off": 5589,
    "budget": 61,
-   "en": "The monitor is off, but the main￥power light is on.",
+   "en": "El monitor está apagado, pero la luz principal está",
    "src": "B200:5557",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "El monitor está apagado, pero la luz￥principal está encendida."
   },
   {
    "off": 5650,
    "budget": 7,
-   "en": "Button",
+   "en": "Botón",
    "src": "B220:21924",
    "carry": "exact",
    "note": "from B220"
@@ -217,7 +226,7 @@
   {
    "off": 5657,
    "budget": 31,
-   "en": "There are two buttons.",
+   "en": "Hay dos botones.",
    "src": "B200:5625",
    "carry": "candidate_edit",
    "en_candidate": "There are two buttons.",
@@ -227,20 +236,21 @@
   {
    "off": 5688,
    "budget": 27,
-   "en": "The buttons are the same as￥upstairs.",
+   "en": "Los botones son los mismos",
    "src": "B200:5666",
    "carry": "candidate_edit",
    "en_candidate": "The same switches as above.",
    "sim": 0.84,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "Los botones son iguales que arriba."
   },
   {
    "off": 5715,
    "budget": 39,
-   "en": "Then￥it should open as above.",
+   "en": "Entonces debería abrirse como arriba.",
    "src": "B200:5703",
    "carry": "rebroken",
-   "long": "Then we should be able to open the￥doors the same way.",
+   "long": "Entonces deberíamos poder abrir las￥puertas igual que antes.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
@@ -249,54 +259,54 @@
    "en": "Dr",
    "src": "B200:5744",
    "carry": "exact",
-   "long": "Door"
+   "long": "Puerta"
   },
   {
    "off": 5757,
    "budget": 33,
-   "en": "Door 3 is like the others.",
+   "en": "La puerta 3 es como las otras.",
    "src": "B200:5747",
    "carry": "candidate_ok",
    "en_candidate": "Door 3 is like the others.",
    "sim": 0.97,
-   "long": "Door 3 is the same as the other￥doors."
+   "long": "La puerta 3 es igual que las demás."
   },
   {
    "off": 5790,
    "budget": 31,
-   "en": "The same as the doors above.",
+   "en": "Lo mismo que las puertas de",
    "src": "B200:5778",
    "carry": "exact",
-   "long": "It's the same as the doors upstairs￥too."
+   "long": "Igual que las puertas de arriba."
   },
   {
    "off": 5821,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B200:5809",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 5828,
    "budget": 55,
-   "en": "Corridor and rooms match the￥floor above exactly.",
+   "en": "El pasillo y las habitaciones coinciden exactamente",
    "src": "B200:5816",
    "carry": "rebroken",
-   "long": "The corridor and rooms are built￥exactly like the floor above.",
+   "long": "El pasillo y las habitaciones están￥construidos exactamente igual que el￥piso de arriba.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5883,
    "budget": 51,
-   "en": "No motion detected. We're the only￥ones here.",
+   "en": "No se detecta movimiento. Somos los￥únicos aquí.",
    "src": "B200:5869",
    "carry": "exact"
   },
   {
    "off": 5934,
    "budget": 45,
-   "en": "They've even waxed the floor.",
+   "en": "Incluso han encerado el suelo.",
    "src": "B200:5920",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -304,7 +314,7 @@
   {
    "off": 5979,
    "budget": 55,
-   "en": "I can't picture them waxing floors.",
+   "en": "No puedo imaginarlos encerando suelos.",
    "src": "B200:5963",
    "carry": "candidate_ok",
    "en_candidate": "I can't picture them waxing floors.",
@@ -313,7 +323,7 @@
   {
    "off": 6034,
    "budget": 39,
-   "en": "There are door buttons here too.",
+   "en": "Aquí también hay botones de puerta.",
    "src": "B200:6018",
    "carry": "candidate_edit",
    "en_candidate": "There are door switches here too.",
@@ -323,22 +333,22 @@
   {
    "off": 6073,
    "budget": 33,
-   "en": "The booth matches too.",
+   "en": "La cabina también coincide.",
    "src": "B200:6059",
    "carry": "exact",
-   "long": "The reception desk has the same￥design and controls as upstairs."
+   "long": "La recepción tiene el mismo diseño y￥controles que arriba."
   },
   {
    "off": 6106,
    "budget": 63,
-   "en": "It seems to have been used just now.￥The monitor is warm.",
+   "en": "Parece haber sido usado ahora, el￥monitor está caliente.",
    "src": "B200:6092",
    "carry": "exact"
   },
   {
    "off": 6169,
    "budget": 59,
-   "en": "Wait! There are only two buttons,￥unlike upstairs.",
+   "en": "¡Espera! Solo hay dos botones, a￥diferencia de arriba.",
    "src": "B200:6155",
    "carry": "candidate_ok",
    "en_candidate": "Wait! There are only two buttons,￥unlike upstairs.",
@@ -348,14 +358,14 @@
   {
    "off": 6228,
    "budget": 35,
-   "en": "Yes, there are only two buttons.",
+   "en": "Sí, solo hay dos botones.",
    "src": "B200:6214",
    "carry": "exact"
   },
   {
    "off": 6263,
    "budget": 29,
-   "en": "It says \"Morgue.\"",
+   "en": "Dice \"Morgue\".",
    "src": "B200:6249",
    "carry": "candidate_ok",
    "en_candidate": "It says \"Morgue.\"",
@@ -365,85 +375,88 @@
   {
    "off": 6292,
    "budget": 29,
-   "en": "Morgue?... A body store?",
+   "en": "¿Una tienda de cadáveres?",
    "src": "B200:6274",
    "carry": "rebroken",
-   "long": "Morgue? Where they keep bodies?",
+   "long": "¿Morgue? ¿Dónde guardan los cuerpos?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6321,
    "budget": 53,
-   "en": "There's no doorknob. It can't be￥opened by hand.",
+   "en": "No hay manilla, no se puede abrir a￥mano.",
    "src": "B200:6301",
    "carry": "exact"
   },
   {
    "off": 6374,
    "budget": 49,
-   "en": "A heavy door.￥Force alone won't open it.",
+   "en": "Una puerta pesada, solo la fuerza no la abrirá.",
    "src": "B200:6354",
    "carry": "exact",
-   "long": "It's a heavy door. I don't think we￥can force it open."
+   "long": "Es una puerta pesada, no creo que￥podamos forzarla."
   },
   {
    "off": 6423,
    "budget": 5,
-   "en": "Talk",
+   "en": "Habl",
    "src": "B200:6403",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hablar"
   },
   {
    "off": 6428,
    "budget": 55,
-   "en": "One was in the theatre. Are￥there others?",
+   "en": "Uno estaba en el teatro. ¿Hay otros?",
    "src": "B200:6408",
    "carry": "rebroken",
-   "long": "If there was one in the operating￥room, could there be others?",
+   "long": "Si había uno en la sala de operaciones,￥¿podrían haber otros?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6483,
    "budget": 47,
-   "en": "Who knows? They could be hiding￥somewhere.",
+   "en": "Podrían estar escondidos en algún lugar.",
    "src": "B200:6461",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Quién sabe, podrían estar escondidos en￥algún sitio."
   },
   {
    "off": 6530,
    "budget": 33,
-   "en": "Few for a hideout....",
+   "en": "Pocos para un escondite...",
    "src": "B200:6508",
    "carry": "exact",
-   "long": "There aren't many of them for a￥hideout."
+   "long": "No hay muchos para un escondite."
   },
   {
    "off": 6563,
    "budget": 11,
-   "en": "Press",
+   "en": "Presiones",
    "src": "B1F0:4293",
    "carry": "exact",
-   "long": "Press button",
+   "long": "Pulsar botón",
    "note": "from B1F0"
   },
   {
    "off": 6574,
    "budget": 9,
-   "en": "Button 1",
+   "en": "Botón 1",
    "src": "B200:6554",
    "carry": "exact"
   },
   {
    "off": 6583,
    "budget": 25,
-   "en": "I'll press number 1.",
+   "en": "Voy a presionar el",
    "src": "B200:6563",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a pulsar el número 1."
   },
   {
    "off": 6608,
    "budget": 31,
-   "en": "Door 1 has closed.",
+   "en": "La puerta 1 se ha cerrado.",
    "src": "B1E0:11621",
    "carry": "exact",
    "note": "from B1E0"
@@ -451,85 +464,87 @@
   {
    "off": 6639,
    "budget": 29,
-   "en": "Door 1 has opened.",
+   "en": "La puerta 1 se ha abierto.",
    "src": "B200:6588",
    "carry": "exact"
   },
   {
    "off": 6668,
    "budget": 9,
-   "en": "Button 2",
+   "en": "Botón 2",
    "src": "B200:6617",
    "carry": "exact"
   },
   {
    "off": 6677,
    "budget": 25,
-   "en": "I'll press number 2.",
+   "en": "Voy a presionar el",
    "src": "B200:6626",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a pulsar el número 2."
   },
   {
    "off": 6702,
    "budget": 31,
-   "en": "Door 2 has closed.",
+   "en": "La puerta 2 se ha cerrado.",
    "src": "B200:6651",
    "carry": "exact"
   },
   {
    "off": 6733,
    "budget": 29,
-   "en": "Door 2 has opened.",
+   "en": "La puerta 2 se ha abierto.",
    "src": "B200:6682",
    "carry": "exact"
   },
   {
    "off": 6762,
    "budget": 13,
-   "en": "1 and 2",
+   "en": "1 y 2",
    "src": "B200:6711",
    "carry": "exact",
-   "long": "1 and 2 together"
+   "long": "1 y 2 juntos"
   },
   {
    "off": 6775,
    "budget": 31,
-   "en": "Door 3 has closed.",
+   "en": "La puerta 3 se ha cerrado.",
    "src": "B200:6724",
    "carry": "exact"
   },
   {
    "off": 6806,
    "budget": 29,
-   "en": "Door 3 has opened.",
+   "en": "La puerta 3 se ha abierto.",
    "src": "B200:6755",
    "carry": "exact"
   },
   {
    "off": 6835,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B200:6784",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 6850,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B200:6799",
    "carry": "exact"
   },
   {
    "off": 6861,
    "budget": 37,
-   "en": "I'll save your progress now.",
+   "en": "Guardo tu progreso ahora.",
    "src": "B200:6810",
    "carry": "exact"
   },
   {
    "off": 6898,
    "budget": 55,
-   "en": "Could there be a button somewhere,￥like upstairs?",
+   "en": "¿Podría haber un botón por ahí, como￥arriba?",
    "src": "B200:6847",
    "carry": "candidate_edit",
    "en_candidate": "Could there be a switch somewhere,￥like upstairs?",
@@ -539,7 +554,7 @@
   {
    "off": 6953,
    "budget": 29,
-   "en": "Find the button, Gillian.",
+   "en": "Encuentra el botón, Gillian.",
    "src": "B200:6902",
    "carry": "candidate_edit",
    "en_candidate": "Find the switch, Gillian.",
@@ -549,7 +564,7 @@
   {
    "off": 6982,
    "budget": 79,
-   "en": "If there are only two buttons, maybe￥we can use both to open it.",
+   "en": "Si solo hay dos botones, tal vez podamos￥usar ambos para abrirla.",
    "src": "B200:6933",
    "carry": "candidate_ok",
    "en_candidate": "If there are only two buttons, maybe￥we can use both to open it.",
@@ -558,7 +573,7 @@
   {
    "off": 7061,
    "budget": 39,
-   "en": "How do we open the third door?",
+   "en": "¿Cómo abrimos la tercera puerta?",
    "src": "B200:7010",
    "carry": "candidate_ok",
    "en_candidate": "How do we open the third door?",
@@ -567,93 +582,96 @@
   {
    "off": 7100,
    "budget": 51,
-   "en": "There must be a trick.￥Only two buttons.",
+   "en": "Debe haber un truco, solo dos botones.",
    "src": "B200:7053",
    "carry": "candidate_ok",
    "en_candidate": "There must be a trick.￥Only two buttons.",
    "sim": 0.92,
-   "long": "There must be a trick to it. There￥are only two buttons."
+   "long": "Debe haber un truco, solo hay dos￥botones."
   },
   {
    "off": 7151,
    "budget": 53,
-   "en": "Take the other rooms until￥door 3 is clear.",
+   "en": "Tome las otras habitaciones hasta que la puerta 3",
    "src": "B200:7104",
    "carry": "candidate_ok",
    "en_candidate": "Take the other rooms until￥door 3 is clear.",
    "sim": 0.98,
-   "long": "Let's search the other rooms until￥we figure out how to open the third￥door."
+   "long": "Busquemos en las otras habitaciones￥hasta que descubramos cómo abrir la￥tercera puerta."
   },
   {
    "off": 7204,
    "budget": 77,
-   "en": "There has to be a way to open the￥third door. Let's search this floor￥some more.",
+   "en": "Tiene que haber una manera de abrir la￥tercera puerta.",
    "src": "B200:7157",
    "carry": "candidate_ok",
    "en_candidate": "There has to be a way to open the￥third door. Let's search this floor￥some more.",
-   "sim": 0.95
+   "sim": 0.95,
+   "long": "Tiene que haber una manera de abrir la￥tercera puerta. Vamos a revisar este￥piso más a fondo."
   },
   {
    "off": 7281,
    "budget": 23,
-   "en": "That door is open.",
+   "en": "Esa puerta está",
    "src": "B200:7242",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Esa puerta está abierta."
   },
   {
    "off": 7304,
    "budget": 25,
-   "en": "That door is closed.",
+   "en": "Esa puerta está cerrada.",
    "src": "B200:7265",
    "carry": "exact"
   },
   {
    "off": 7329,
    "budget": 21,
-   "en": "We're in Room 1.",
+   "en": "Estamos en la",
    "src": "B200:7290",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estamos en la habitación 1."
   },
   {
    "off": 7350,
    "budget": 29,
-   "en": "Unlike above, lights are on.",
+   "en": "A diferencia de arriba, las",
    "src": "B200:7311",
    "carry": "candidate_ok",
    "en_candidate": "Unlike above, lights are on.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "The lights are on, unlike upstairs."
+   "long": "Las luces están encendidas, a diferencia￥de arriba."
   },
   {
    "off": 7379,
    "budget": 9,
-   "en": "Go out",
+   "en": "Salir",
    "src": "B200:7342",
    "carry": "exact"
   },
   {
    "off": 7388,
    "budget": 21,
-   "en": "...To the corridor.",
+   "en": "...Al pasillo.",
    "src": "B200:7351",
    "carry": "exact",
-   "long": "Let's go into the corridor."
+   "long": "Vamos a entrar en el pasillo."
   },
   {
    "off": 7409,
    "budget": 49,
-   "en": "Others could be lurking￥like that one...",
+   "en": "Otros podrían estar acechando como￥ese...",
    "src": "B200:7372",
    "carry": "candidate_ok",
    "en_candidate": "Others could be lurking￥like that one...",
    "sim": 0.87,
-   "long": "They could be hiding anywhere, like￥that last one."
+   "long": "Podrían estar escondidos en cualquier￥lugar, como el último."
   },
   {
    "off": 7458,
    "budget": 51,
-   "en": "Be ready to draw your Blaster.",
+   "en": "Prepárese para sacar su bláster.",
    "src": "B200:7419",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -661,83 +679,84 @@
   {
    "off": 7509,
    "budget": 5,
-   "en": "Room",
+   "en": "Sala",
    "src": "B200:7468",
    "carry": "exact",
-   "long": "Inside"
+   "long": "Interior"
   },
   {
    "off": 7514,
    "budget": 59,
-   "en": "A table at the centre.￥The true consulting room.",
+   "en": "Una mesa en el centro, la verdadera sala￥de consulta.",
    "src": "B200:7473",
    "carry": "exact",
-   "long": "There's an operating table in the￥center. This seems to be the real￥examination room."
+   "long": "Hay una mesa de operaciones en el￥centro. Esto parece ser la sala de￥examen real."
   },
   {
    "off": 7573,
    "budget": 33,
-   "en": "With lights it looks a hospital.",
+   "en": "Con las luces parece un",
    "src": "B200:7532",
    "carry": "exact",
-   "long": "With the lights on, it looks like a￥hospital."
+   "long": "Con las luces encendidas, parece un￥hospital."
   },
   {
    "off": 7606,
    "budget": 5,
-   "en": "Roof",
+   "en": "Tech",
    "src": "B200:7565",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Techo"
   },
   {
    "off": 7611,
    "budget": 41,
-   "en": "A radiation set in the ceiling.",
+   "en": "Una radiación en el techo.",
    "src": "B200:7570",
    "carry": "candidate_ok",
    "en_candidate": "A radiation set in the ceiling.",
    "sim": 0.98,
-   "long": "There's a radiation device built￥into the ceiling."
+   "long": "Hay un dispositivo de radiación￥incorporado en el techo."
   },
   {
    "off": 7652,
    "budget": 41,
-   "en": "Medical monitors, still new.",
+   "en": "Los monitores médicos, todavía nuevos.",
    "src": "B200:7613",
    "carry": "exact",
-   "long": "These are various medical monitors,￥all still brand-new."
+   "long": "Estos son varios monitores médicos,￥todos todavía nuevos."
   },
   {
    "off": 7693,
    "budget": 7,
-   "en": "Table",
+   "en": "Cuadro",
    "src": "B200:7654",
    "carry": "exact",
-   "long": "Operating table"
+   "long": "Mesa de operaciones"
   },
   {
    "off": 7700,
    "budget": 73,
-   "en": "A quite ordinary table.￥Cables run to the gear around.",
+   "en": "Una mesa bastante ordinaria. Los cables￥corren al equipo alrededor.",
    "src": "B200:7661",
    "carry": "exact",
-   "long": "It's an ordinary operating table.￥Cables connect it to the equipment￥around it."
+   "long": "Es una mesa de operaciones ordinaria.￥Los cables la conectan al equipo que la￥rodea."
   },
   {
    "off": 7773,
    "budget": 5,
-   "en": "Bone",
+   "en": "Hues",
    "src": "B200:7734",
    "carry": "exact",
-   "long": "Skeleton"
+   "long": "Esqueleto"
   },
   {
    "off": 7778,
    "budget": 29,
-   "en": "A medical skeleton model.",
+   "en": "Un modelo de esqueleto",
    "src": "B200:7739",
    "carry": "exact",
-   "long": "It's a model human skeleton for￥medical use."
+   "long": "Es un esqueleto humano modelo para uso￥médico."
   },
   {
    "off": 7807,
@@ -749,131 +768,135 @@
   {
    "off": 7820,
    "budget": 25,
-   "en": "The wreck lies there.",
+   "en": "El naufragio está ahí.",
    "src": "B200:7781",
    "carry": "exact",
-   "long": "Its remains are lying on the floor."
+   "long": "Sus restos yacen en el suelo."
   },
   {
    "off": 7845,
    "budget": 39,
-   "en": "Nothing odd but medical gear.",
+   "en": "No hay nada extraño sino equipo",
    "src": "B200:7806",
    "carry": "candidate_ok",
    "en_candidate": "Nothing odd but medical gear.",
    "sim": 0.82,
-   "long": "There's nothing suspicious besides￥the medical equipment."
+   "long": "No hay nada sospechoso aparte del equipo￥médico."
   },
   {
    "off": 7884,
    "budget": 55,
-   "en": "It's a big room. Hard to take it all￥in. Look around.",
+   "en": "Es una habitación grande, difícil de￥llevar todo.",
    "src": "B200:7847",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "Es una habitación grande, difícil de￥asimilar. Mira a tu alrededor."
   },
   {
    "off": 7939,
    "budget": 63,
-   "en": "X-ray and gamma, and neutron and￥proton beams besides.",
+   "en": "Rayos X y gamma, y rayos de neutrones y￥protones además.",
    "src": "B200:7904",
    "carry": "candidate_ok",
    "en_candidate": "X-ray and gamma, and neutron and￥proton beams besides.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "It can emit X-rays and gamma rays,￥as well as neutron and proton beams."
+   "long": "Puede emitir rayos X y rayos gamma, así￥como haces de neutrones y protones."
   },
   {
    "off": 8002,
    "budget": 59,
-   "en": "It's probably used to treat cancer￥with radiation.",
+   "en": "Probablemente se utiliza para tratar el cáncer con",
    "src": "B200:7967",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Probablemente se use para tratar el￥cáncer con radiación."
   },
   {
    "off": 8061,
    "budget": 35,
-   "en": "The lens is carefully polished.",
+   "en": "La lente está cuidadosamente",
    "src": "B200:8024",
    "carry": "exact",
-   "long": "The lenses have been carefully￥polished too."
+   "long": "Las lentes también han sido￥cuidadosamente pulidas."
   },
   {
    "off": 8096,
    "budget": 85,
-   "en": "Monitors for ultrasound and￥electronic endoscopes.￥Already wired to the gear.",
+   "en": "Monitores de ultrasonido y endoscopios￥electrónicos ya conectados al equipo.",
    "src": "B200:8059",
    "carry": "rebroken",
-   "long": "These monitors are for ultrasound￥and electronic endoscopes. They're￥already connected to the equipment.",
+   "long": "Estos monitores son para ultrasonidos y￥endoscopios electrónicos. Ya están￥conectados al equipo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8181,
    "budget": 51,
-   "en": "The internal power is on. It's in￥standby mode.",
+   "en": "La energía interna está encendida, está en modo",
    "src": "B200:8142",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La energía interna está encendida, está￥en modo de espera."
   },
   {
    "off": 8232,
    "budget": 33,
-   "en": "There's nothing unusual.",
+   "en": "No hay nada inusual.",
    "src": "B200:8193",
    "carry": "exact"
   },
   {
    "off": 8265,
    "budget": 79,
-   "en": "The bed's surface is warm. Was￥someone lying here just now?",
+   "en": "La superficie de la cama está caliente.￥¿Alguien estaba acostado aquí?",
    "src": "B200:8226",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La superficie de la cama está caliente.￥¿Alguien estaba acostado aquí hace un￥momento?"
   },
   {
    "off": 8344,
    "budget": 9,
-   "en": "Motion",
+   "en": "Proposic",
    "src": "B200:8303",
    "carry": "exact",
-   "long": "Motion detector"
+   "long": "Sensor de movimiento"
   },
   {
    "off": 8353,
    "budget": 57,
-   "en": "No motion readings now.￥...Nothing here.",
+   "en": "No hay lecturas de movimiento ahora.",
    "src": "B200:8312",
    "carry": "exact",
-   "long": "No more motion readings. There￥doesn't seem to be anything here."
+   "long": "No hay más lecturas de movimiento. No￥parece haber nada aquí."
   },
   {
    "off": 8410,
    "budget": 77,
-   "en": "No motion detected. Wait, I picked￥something up, but it's gone.",
+   "en": "No se detectó movimiento. Espera, algo￥he pillado, pero ya se ha ido.",
    "src": "B200:8369",
    "carry": "exact"
   },
   {
    "off": 8487,
    "budget": 91,
-   "en": "Something is odd...￥The reading comes and goes.￥A sensor fault, likely.",
+   "en": "Algo es extraño... la lectura viene y￥va, probablemente una falla del sensor.",
    "src": "B200:8446",
    "carry": "exact",
-   "long": "Something's wrong. The reading keeps￥appearing and disappearing. Probably￥a faulty sensor."
+   "long": "Algo está mal, la lectura sigue￥apareciendo y desapareciendo.￥Probablemente un sensor defectuoso."
   },
   {
    "off": 8578,
    "budget": 89,
-   "en": "Unpleasant. A bit misshapen.￥Not accurate for a skeleton model.",
+   "en": "Desagradable, un poco deformado, no es￥preciso para un modelo esquelético.",
    "src": "B200:8537",
    "carry": "rebroken",
-   "long": "It's creepy. The shape is a little￥distorted. Not very accurate for a￥skeleton model.",
+   "long": "Es espeluznante. La forma está un poco￥distorsionada. No es muy precisa para un￥modelo esquelético.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8667,
    "budget": 63,
-   "en": "Humans and Snatchers don't look very￥different like this.",
+   "en": "Los humanos y los Snatchers no se ven￥muy diferentes así.",
    "src": "B200:8624",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -881,29 +904,31 @@
   {
    "off": 8730,
    "budget": 51,
-   "en": "It's completely shut down. It won't￥move again.",
+   "en": "Está completamente apagado, no se moverá de nuevo.",
    "src": "B200:8685",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Está completamente apagado. No se moverá￥de nuevo."
   },
   {
    "off": 8781,
    "budget": 7,
-   "en": "Survey",
+   "en": "Encues",
    "src": "B200:8736",
    "carry": "exact",
-   "long": "Look around"
+   "long": "Mirar alrededor"
   },
   {
    "off": 8788,
    "budget": 27,
-   "en": "I'll look around the room.",
+   "en": "Voy a echar un vistazo a",
    "src": "B200:8743",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a echar un vistazo a la habitación."
   },
   {
    "off": 8815,
    "budget": 35,
-   "en": "Huh? The skeleton's gone!",
+   "en": "¡El esqueleto se ha ido!",
    "src": "B200:8770",
    "carry": "candidate_ok",
    "en_candidate": "Huh? The skeleton's gone!",
@@ -913,43 +938,45 @@
   {
    "off": 8850,
    "budget": 25,
-   "en": "It was definitely there.",
+   "en": "Definitivamente estaba",
    "src": "B200:8805",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estaba ahí, sin duda."
   },
   {
    "off": 8875,
    "budget": 45,
-   "en": "Motion detected! It's in this room!＠Ｃ",
+   "en": "Se detectó movimiento, está en esta",
    "src": "B200:8830",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Se detectó movimiento, está en esta￥habitación.＠Ｃ"
   },
   {
    "off": 8920,
    "budget": 27,
-   "en": "Gillian, it's coming!!＠Ｃ",
+   "en": "¡Gillian, está llegando!!",
    "src": "B200:8875",
    "carry": "exact",
-   "long": "Here it comes, Gillian!＠Ｃ"
+   "long": "¡Aquí viene, Gillian!＠Ｃ"
   },
   {
    "off": 8947,
    "budget": 33,
-   "en": "There's a skeleton model.",
+   "en": "Hay un modelo esquelético.",
    "src": "B200:8902",
    "carry": "exact"
   },
   {
    "off": 8980,
    "budget": 19,
-   "en": "It's a Snatcher!",
+   "en": "¡Es un Snatcher!",
    "src": "B200:8935",
    "carry": "exact"
   },
   {
    "off": 8999,
    "budget": 37,
-   "en": "Don't scare me! It's just a model!",
+   "en": "¡No me asustes, es solo un modelo!",
    "src": "B200:8954",
    "carry": "candidate_ok",
    "en_candidate": "Don't scare me! It's just a model!",
@@ -959,132 +986,135 @@
   {
    "off": 9036,
    "budget": 23,
-   "en": "It's a skeleton model.",
+   "en": "Es un modelo",
    "src": "B200:8991",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es un modelo esquelético."
   },
   {
    "off": 9059,
    "budget": 43,
-   "en": "So this is where they get treated.",
+   "en": "Así que aquí es donde se les trata.",
    "src": "B200:9014",
    "carry": "exact"
   },
   {
    "off": 9102,
    "budget": 31,
-   "en": "The proof's lying right there.",
+   "en": "La prueba está ahí mismo.",
    "src": "B200:9057",
    "carry": "exact"
   },
   {
    "off": 9133,
    "budget": 47,
-   "en": "Stay alert. There could be more of￥them.",
+   "en": "Manténgase alerta, podría haber más.",
    "src": "B200:9088",
    "carry": "exact"
   },
   {
    "off": 9180,
    "budget": 35,
-   "en": "Do they get treated here?",
+   "en": "¿Se tratan aquí?",
    "src": "B200:9135",
    "carry": "exact"
   },
   {
    "off": 9215,
    "budget": 33,
-   "en": "Looks that way.",
+   "en": "Eso parece.",
    "src": "B200:9170",
    "carry": "exact"
   },
   {
    "off": 9248,
    "budget": 31,
-   "en": "Decided.￥Finish this place.",
+   "en": "Decidí terminar este lugar.",
    "src": "B200:9203",
    "carry": "exact",
-   "long": "That settles it. Let's destroy this￥place."
+   "long": "Eso lo arregla. Vamos a destruir este￥lugar."
   },
   {
    "off": 9279,
    "budget": 47,
-   "en": "No mistake.￥Their nest.￥Finish it.",
+   "en": "No se equivoque, su nido.",
    "src": "B200:9234",
    "carry": "exact",
-   "long": "No doubt about it. This is their￥nest. Let's destroy it."
+   "long": "No cabe duda. Esto es su nido. Vamos a￥destruirlo."
   },
   {
    "off": 9326,
    "budget": 55,
-   "en": "Don't rush...￥Let's search the other rooms.",
+   "en": "No te apresures... vamos a buscar en las otras",
    "src": "B200:9281",
    "carry": "exact",
-   "long": "Don't rush. Let's check the other￥rooms a little more."
+   "long": "No te apresures, vamos a revisar las￥otras habitaciones un poco más."
   },
   {
    "off": 9381,
    "budget": 57,
-   "en": "What's the hurry? This is fun. Let's￥try the next room.",
+   "en": "¿Por qué tienes prisa?",
    "src": "B200:9336",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Por qué tanta prisa? Esto es divertido.￥Probemos con la siguiente habitación."
   },
   {
    "off": 9438,
    "budget": 11,
-   "en": "Smell",
+   "en": "Oler",
    "src": "B200:9393",
    "carry": "exact"
   },
   {
    "off": 9449,
    "budget": 31,
-   "en": "Smells like burned machinery.",
+   "en": "Huele a máquinas quemadas.",
    "src": "B200:9404",
    "carry": "exact"
   },
   {
    "off": 9480,
    "budget": 39,
-   "en": "The Snatcher wreck still reeks.",
+   "en": "El naufragio de Snatcher todavía",
    "src": "B200:9435",
    "carry": "candidate_ok",
    "en_candidate": "The Snatcher wreck still reeks.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "The smell of the Snatcher's remains￥is still hanging in the air."
+   "long": "El olor de los restos del Snatcher sigue￥colgando en el aire."
   },
   {
    "off": 9519,
    "budget": 35,
-   "en": "Ugh! The drug smell is fierce...",
+   "en": "El olor a drogas es feroz...",
    "src": "B200:9476",
    "carry": "candidate_ok",
    "en_candidate": "Ugh! The drug smell is fierce...",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Ugh! The chemical smell is￥overpowering."
+   "long": "Ugh. El olor químico es abrumador."
   },
   {
    "off": 9554,
    "budget": 55,
-   "en": "Definitely smells like a hospital. A￥working one.",
+   "en": "Definitivamente huele a un hospital.",
    "src": "B200:9511",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Definitivamente huele a un hospital. Uno￥que funciona."
   },
   {
    "off": 9609,
    "budget": 63,
-   "en": "No sign of moving since.￥It's fine. Really dead.",
+   "en": "No hay señales de moverse desde￥entonces.",
    "src": "B200:9566",
    "carry": "rebroken",
-   "long": "It hasn't moved since. It's all￥right. It really seems dead.",
+   "long": "No se ha movido desde entonces. Está￥bien, parece muerto de verdad.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9672,
    "budget": 29,
-   "en": "Shoot! Aim for the head!＠Ｃ",
+   "en": "¡Tira hacia la cabeza!＠Ｃ",
    "src": "B200:9627",
    "carry": "candidate_ok",
    "en_candidate": "Shoot! Aim for the head!＠Ｃ",
@@ -1094,148 +1124,152 @@
   {
    "off": 9701,
    "budget": 39,
-   "en": "The forehead! Aim for the center!＠Ｃ",
+   "en": "¡La frente, apuntad hacia el centro!",
    "src": "B200:9656",
    "carry": "candidate_ok",
    "en_candidate": "The forehead! Aim for the center!＠Ｃ",
    "sim": 0.97,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "¡La frente, apuntad hacia el centro!＠Ｃ"
   },
   {
    "off": 9740,
    "budget": 45,
-   "en": "Really dead this time...￥or just stopped?",
+   "en": "¿Realmente muerto esta vez... o simplemente",
    "src": "B200:9695",
    "carry": "exact",
-   "long": "Is it really dead this time? I mean,￥shut down?"
+   "long": "¿De verdad está muerto esta vez? Quiero￥decir, apagado de verdad."
   },
   {
    "off": 9785,
    "budget": 69,
-   "en": "Yes. It's completely shut down. No￥energy readings.",
+   "en": "Sí, está completamente apagado, sin￥lecturas de energía.",
    "src": "B200:9740",
    "carry": "exact"
   },
   {
    "off": 9854,
    "budget": 31,
-   "en": "That was too close, Gillian.",
+   "en": "Eso fue demasiado cercano,",
    "src": "B200:9809",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso fue demasiado cercano, Gillian."
   },
   {
    "off": 9885,
    "budget": 47,
-   "en": "Five hits. One more would've done￥it.",
+   "en": "Cinco golpes, uno más lo habría hecho.",
    "src": "B200:9840",
    "carry": "exact"
   },
   {
    "off": 9932,
    "budget": 25,
-   "en": "That was close, Gillian.",
+   "en": "Eso estuvo cerca,",
    "src": "B200:9887",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso estuvo cerca, Gillian."
   },
   {
    "off": 9957,
    "budget": 53,
-   "en": "Four hits. I nearly died.",
+   "en": "Cuatro golpes, casi me muero.",
    "src": "B200:9912",
    "carry": "exact"
   },
   {
    "off": 10010,
    "budget": 25,
-   "en": "That was close, Gillian.",
+   "en": "Eso estuvo cerca,",
    "src": "B200:9965",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso estuvo cerca, Gillian."
   },
   {
    "off": 10035,
    "budget": 27,
-   "en": "Yeah. Three hits.",
+   "en": "Sí, tres golpes.",
    "src": "B200:9990",
    "carry": "exact"
   },
   {
    "off": 10062,
    "budget": 21,
-   "en": "Gillian, all well?",
+   "en": "Gillian, ¿estás",
    "src": "B200:10017",
    "carry": "exact",
-   "long": "Are you all right, Gillian?"
+   "long": "¿Estás bien, Gillian?"
   },
   {
    "off": 10083,
    "budget": 37,
-   "en": "Barely. Only two hits.",
+   "en": "Apenas, solo dos golpes.",
    "src": "B200:10038",
    "carry": "exact"
   },
   {
    "off": 10120,
    "budget": 25,
-   "en": "Were you hit, Gillian?",
+   "en": "¿Te golpearon, Gillian?",
    "src": "B200:10075",
    "carry": "exact"
   },
   {
    "off": 10145,
    "budget": 27,
-   "en": "Yeah. Just once.",
+   "en": "Sí, solo una vez.",
    "src": "B200:10100",
    "carry": "exact"
   },
   {
    "off": 10172,
    "budget": 25,
-   "en": "We finally won.",
+   "en": "Finalmente ganamos.",
    "src": "B200:10127",
    "carry": "exact"
   },
   {
    "off": 10197,
    "budget": 29,
-   "en": "Nearly died again.",
+   "en": "Casi muero otra vez.",
    "src": "B200:10152",
    "carry": "exact"
   },
   {
    "off": 10226,
    "budget": 39,
-   "en": "First aid.￥Stopping the bleeding.",
+   "en": "Primero auxiliar, para detener el",
    "src": "B200:10181",
    "carry": "rebroken",
-   "long": "I'll give you first aid and stop the￥bleeding, Gillian.",
+   "long": "Te daré primeros auxilios y detendré el￥sangrado, Gillian.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10265,
    "budget": 21,
-   "en": "Please, Metal.",
+   "en": "Por favor, Metal.",
    "src": "B200:10218",
    "carry": "exact"
   },
   {
    "off": 10286,
    "budget": 31,
-   "en": "...Bleeding stopped.￥Clean.",
+   "en": "...la hemorragia se detuvo.",
    "src": "B200:10239",
    "carry": "exact",
-   "long": "Bleeding stopped. Wounds￥disinfected."
+   "long": "El sangrado se ha detenido, las heridas￥desinfectadas."
   },
   {
    "off": 10317,
    "budget": 33,
-   "en": "J Blood and a painkiller.",
+   "en": "J Blood y un analgésico.",
    "src": "B200:10270",
    "carry": "exact"
   },
   {
    "off": 10350,
    "budget": 47,
-   "en": "Now I'll inject medical￥nanomachines.",
+   "en": "Ahora voy a inyectar nanomáquinas￥médicas.",
    "src": "B200:10303",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1243,58 +1277,59 @@
   {
    "off": 10397,
    "budget": 17,
-   "en": "Ugh!",
+   "en": "¡Ugh!",
    "src": "B200:10348",
    "carry": "exact"
   },
   {
    "off": 10414,
    "budget": 15,
-   "en": "Whew.",
+   "en": "¿Qué pasa?",
    "src": "B200:10365",
    "carry": "exact"
   },
   {
    "off": 10429,
    "budget": 29,
-   "en": "That will hold for a while.",
+   "en": "Eso durará un tiempo.",
    "src": "B200:10380",
    "carry": "exact",
-   "long": "You'll be all right for a while."
+   "long": "Estarás bien por un tiempo."
   },
   {
    "off": 10458,
    "budget": 31,
-   "en": "That was close. Better be careful.",
+   "en": "Eso estuvo cerca, mejor que",
    "src": "B200:10409",
    "carry": "candidate_ok",
    "en_candidate": "That was close. Better be careful.",
    "sim": 0.91,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Eso estuvo cerca, mejor que tengas￥cuidado."
   },
   {
    "off": 10489,
    "budget": 81,
-   "en": "A stubborn one.￥Tens of thousands of these￥and the Earth is finished.",
+   "en": "Decenas de miles y la Tierra está￥acabada.",
    "src": "B200:10448",
    "carry": "candidate_ok",
    "en_candidate": "A stubborn one.￥Tens of thousands of these￥and the Earth is finished.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "That thing was tough. If there were￥tens of thousands of them, Earth￥would be finished."
+   "long": "Si hubieran decenas de miles, la Tierra￥estaría acabada."
   },
   {
    "off": 10570,
    "budget": 41,
-   "en": "Gillian,￥let's press on.",
+   "en": "Gillian, vamos a seguir adelante.",
    "src": "B200:10525",
    "carry": "exact",
-   "long": "Let's continue the investigation,￥Gillian."
+   "long": "Sigamos con la investigación, Gillian."
   },
   {
    "off": 10611,
    "budget": 29,
-   "en": "Whew. This is a tough job.",
+   "en": "Es un trabajo duro.",
    "src": "B200:10566",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -1302,77 +1337,81 @@
   {
    "off": 10640,
    "budget": 21,
-   "en": "We're in Room 2.",
+   "en": "Estamos en la",
    "src": "B200:10597",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estamos en la habitación 2."
   },
   {
    "off": 10661,
    "budget": 37,
-   "en": "Hey! The lab equipment is running.",
+   "en": "El equipo de laboratorio está",
    "src": "B200:10618",
    "carry": "candidate_ok",
    "en_candidate": "Hey! The lab equipment is running.",
    "sim": 0.97,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Hey, el equipo del laboratorio está en￥funcionamiento."
   },
   {
    "off": 10698,
    "budget": 31,
-   "en": "That noise gets on my nerves.",
+   "en": "Ese ruido me pone nervioso.",
    "src": "B200:10655",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ese ruido me está volviendo loco."
   },
   {
    "off": 10729,
    "budget": 19,
-   "en": "...Let's go out.",
+   "en": "...Vamos a salir.",
    "src": "B200:10686",
    "carry": "exact",
-   "long": "Let's get out of here."
+   "long": "Vámonos de aquí."
   },
   {
    "off": 10748,
    "budget": 27,
-   "en": "Ugh. I feel sick.",
+   "en": "Uf, me duele el estómago.",
    "src": "B200:10705",
    "carry": "exact"
   },
   {
    "off": 10775,
    "budget": 37,
-   "en": "This is the real biology lab.",
+   "en": "Este es el verdadero laboratorio de",
    "src": "B200:10732",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Este es el verdadero laboratorio de￥biología."
   },
   {
    "off": 10812,
    "budget": 41,
-   "en": "As if Frankenstein might appear.",
+   "en": "Como si Frankenstein pudiera aparecer.",
    "src": "B200:10769",
    "carry": "exact",
-   "long": "Looks like Frankenstein could show￥up any minute."
+   "long": "Parece que Frankenstein podría aparecer￥en cualquier momento."
   },
   {
    "off": 10853,
    "budget": 59,
-   "en": "There are micromanipulators and￥various laser devices.",
+   "en": "Hay micromanipuladores y varios￥dispositivos láser.",
    "src": "B200:10810",
    "carry": "exact"
   },
   {
    "off": 10912,
    "budget": 47,
-   "en": "A microsurgery system and such.",
+   "en": "Un sistema de microcirugía y cosas así.",
    "src": "B200:10869",
    "carry": "rebroken",
-   "long": "And microsurgery systems, among￥other things.",
+   "long": "Y sistemas de microcirugía, entre otras￥cosas.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10959,
    "budget": 37,
-   "en": "No cobwebs this time.",
+   "en": "Esta vez no hay telarañas.",
    "src": "B200:10914",
    "carry": "exact"
   },
@@ -1382,62 +1421,63 @@
    "en": "Sh",
    "src": "B200:10951",
    "carry": "exact",
-   "long": "Shelf"
+   "long": "Estante"
   },
   {
    "off": 10999,
    "budget": 57,
-   "en": "Formalin jars and other drugs￥stand in a row.",
+   "en": "Los frascos de formalina y otras drogas￥están en fila.",
    "src": "B200:10954",
    "carry": "rebroken",
-   "long": "There are jars of specimens in￥formalin and other chemicals.",
+   "long": "Hay frascos de muestras en formalina y￥otros productos químicos.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11056,
    "budget": 29,
-   "en": "This many is like a museum.",
+   "en": "Estos son como un museo.",
    "src": "B200:11009",
    "carry": "exact",
-   "long": "There are enough to fill a museum."
+   "long": "Hay suficientes para llenar un museo."
   },
   {
    "off": 11085,
    "budget": 7,
-   "en": "Desk",
+   "en": "Escrit",
    "src": "B200:11038",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mesa"
   },
   {
    "off": 11092,
    "budget": 69,
-   "en": "Biotech gear of every sort.￥Quite the real thing.",
+   "en": "Equipos de biotecnología de todo tipo.",
    "src": "B200:11045",
    "carry": "rebroken",
-   "long": "There's all kinds of biotechnology￥equipment. This is a serious￥operation.",
+   "long": "Hay todo tipo de equipos de￥biotecnología. Esto es una operación￥seria.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11161,
    "budget": 45,
-   "en": "Proper, costly scopes￥and monitors.",
+   "en": "Específicos y monitores adecuados y",
    "src": "B200:11112",
    "carry": "rebroken",
-   "long": "These are all expensive,￥professional microscopes and￥monitors.",
+   "long": "Todos estos son microscopios y monitores￥profesionales caros.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11206,
    "budget": 5,
-   "en": "Jar",
+   "en": "Un",
    "src": "B200:11155",
    "carry": "exact",
-   "long": "Containers"
+   "long": "Contenedores"
   },
   {
    "off": 11211,
    "budget": 47,
-   "en": "Are they growing skin tissue?",
+   "en": "¿Están cultivando tejido de piel?",
    "src": "B200:11160",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1445,63 +1485,64 @@
   {
    "off": 11258,
    "budget": 47,
-   "en": "Mutated tissue and organs.￥I can't look.",
+   "en": "Tejidos y órganos mutados.",
    "src": "B200:11205",
    "carry": "exact",
-   "long": "Mutated tissues and organs. I can￥barely look."
+   "long": "Tejidos y órganos mutados. No puedo￥soportarlo."
   },
   {
    "off": 11305,
    "budget": 69,
-   "en": "The room is lit with red lights.￥It's creepy.",
+   "en": "La habitación está iluminada con luces￥rojas. Es espeluznante.",
    "src": "B200:11252",
    "carry": "exact"
   },
   {
    "off": 11374,
    "budget": 101,
-   "en": "What do they do here...?￥This gear and these samples are￥far beyond treating skin cancer.",
+   "en": "Este equipo y estas muestras están mucho￥más allá del tratamiento del cáncer de￥piel.",
    "src": "B200:11321",
    "carry": "rebroken",
-   "long": "What are they doing here? All this￥equipment and these samples can't￥just be for treating skin cancer.",
+   "long": "Todo este equipo y estas muestras no￥pueden ser solo para tratar el cáncer de￥piel.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11475,
    "budget": 53,
-   "en": "Argon lasers and argon dye lasers.",
+   "en": "Las láseres de argón y las láseres de colorantes de",
    "src": "B200:11420",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Láseres de argón y láseres de colorantes￥de argón."
   },
   {
    "off": 11528,
    "budget": 95,
-   "en": "Surgical gear to kill only certain￥tumours. And a gene gun of the￥newest kind besides.",
+   "en": "Equipo quirúrgico para matar solo￥ciertos tumores y un arma genética de￥nuevo tipo además.",
    "src": "B200:11471",
    "carry": "exact",
-   "long": "Surgical equipment to remove cancer￥cells by targeting specific tumors.￥They even have the latest gene gun."
+   "long": "Equipo quirúrgico para eliminar las￥células cancerosas apuntando a tumores￥específicos. Incluso tienen la última￥generación de pistola genética."
   },
   {
    "off": 11623,
    "budget": 33,
-   "en": "Neatly sorted and ordered.",
+   "en": "Cuidadosamente ordenados y",
    "src": "B200:11566",
    "carry": "exact",
-   "long": "Everything is neatly sorted and￥organized."
+   "long": "Todo está ordenado y organizado."
   },
   {
    "off": 11656,
    "budget": 31,
-   "en": "Monoclonal antibodies.",
+   "en": "Los anticuerpos monoclonales.",
    "src": "B200:11599",
    "carry": "exact",
-   "long": "There are monoclonal antibodies."
+   "long": "Hay anticuerpos monoclonales."
   },
   {
    "off": 11687,
    "budget": 21,
-   "en": "What are those?",
+   "en": "¿Qué es eso?",
    "src": "B200:11630",
    "carry": "candidate_ok",
    "en_candidate": "What are those?",
@@ -1511,15 +1552,15 @@
   {
    "off": 11708,
    "budget": 37,
-   "en": "Said to work on￥melanoma.",
+   "en": "Se dice que trabaja en el melanoma.",
    "src": "B200:11651",
    "carry": "exact",
-   "long": "Antibodies said to work against￥malignant melanoma."
+   "long": "Se dice que estos anticuerpos actúan￥contra el melanoma maligno."
   },
   {
    "off": 11745,
    "budget": 69,
-   "en": "Then there's no doubt. This is their￥maintenance hospital!",
+   "en": "Entonces no hay duda, ¡este es su￥hospital de mantenimiento!",
    "src": "B200:11688",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1527,65 +1568,67 @@
   {
    "off": 11814,
    "budget": 95,
-   "en": "Nucleic acid extractor,￥chromatography, DNA synthesiser,￥DNA sequencer, auto dispenser...",
+   "en": "Extractor de ácido nucleico, cromatografía, sintetizador de ADN, secuenciador de ADN,",
    "src": "B200:11755",
    "carry": "candidate_ok",
    "en_candidate": "Nucleic acid extractor,￥chromatography, DNA synthesiser,￥DNA sequencer, auto dispenser...",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "Nucleic acid extractors,￥chromatography equipment, DNA￥synthesizers, DNA sequencers,￥automatic dispensers."
+   "long": "Extractores de ácido nucleico, equipos￥de cromatografía, sintetizadores de ADN,￥secuenciadores de ADN, dispensadores￥automáticos."
   },
   {
    "off": 11909,
    "budget": 73,
-   "en": "And a heavy-ion accelerator.￥All on standby.",
+   "en": "Y un acelerador de iones pesados.",
    "src": "B200:11850",
    "carry": "rebroken",
-   "long": "And a heavy-ion accelerator to￥produce heavy-ion beams. Everything￥is on standby.",
+   "long": "Y un acelerador de iones pesados para￥producir haces de iones pesados. Todo￥está listo para funcionar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11982,
    "budget": 83,
-   "en": "So Snatchers not only strip cancer￥cells but regrow artificial skin...",
+   "en": "Así que los Snatchers no solo despojan las células cancerosas sino que regeneran",
    "src": "B200:11921",
    "carry": "rebroken",
-   "long": "So they don't just remove cancer￥cells. They also regenerate their￥artificial skin.",
+   "long": "Así que no solo eliminan las células￥cancerosas, sino que también regeneran￥su piel artificial.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12065,
    "budget": 57,
-   "en": "Fine gear. Better stocked than￥some university labs.",
+   "en": "Mejor equipado que algunos laboratorios universitarios.",
    "src": "B200:12002",
    "carry": "rebroken",
-   "long": "Impressive equipment. Better than￥some university research labs.",
+   "long": "Equipo impresionante. Mejor que algunos￥laboratorios universitarios.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12122,
    "budget": 81,
-   "en": "Nuclear magnetic resonance￥microscopes (NMR), scanning￥tunneling microscopes (STM),￥ultrahigh-voltage electron￥microscopes...",
+   "en": "Los microscopios de resonancia magnética nuclear (NMR), los microscopios de expl",
    "src": "B200:12057",
    "carry": "candidate_edit",
    "en_candidate": "NMR, magnetic resonance scope,￥scanning tunnelling scope,￥high-voltage electron scope,￥holography, streak camera...",
    "sim": 0.79,
-   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B200:12057"
+   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B200:12057",
+   "long": "Microscopios de resonancia magnética￥nuclear (RMN), microscopios de efecto￥túnel (STM), microscopios electrónicos￥de ultraalta tensión..."
   },
   {
    "off": 12203,
    "budget": 55,
-   "en": "Even electron holography and streak￥cameras...",
+   "en": "Incluso la holografía electrónica y las cámaras de",
    "src": "B200:12057",
    "carry": "candidate_edit",
    "en_candidate": "NMR, magnetic resonance scope,￥scanning tunnelling scope,￥high-voltage electron scope,￥holography, streak camera...",
    "sim": 0.52,
-   "note": "re-adapted 2026-09-30: fragment 2/2 of B200:12057 + まである (even)"
+   "note": "re-adapted 2026-09-30: fragment 2/2 of B200:12057 + まである (even)",
+   "long": "Incluso holografía electrónica y cámaras￥de rayas..."
   },
   {
    "off": 12258,
    "budget": 65,
-   "en": "The Snatchers seem to know more than￥we thought, Gillian.",
+   "en": "Los Snatchers parecen saber más de lo￥que pensábamos, Gillian.",
    "src": "B200:12186",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1593,7 +1636,7 @@
   {
    "off": 12323,
    "budget": 47,
-   "en": "But some of the technology seems￥dated.",
+   "en": "Pero algo de la tecnología parece￥desfasada.",
    "src": "B200:12249",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1601,14 +1644,15 @@
   {
    "off": 12370,
    "budget": 31,
-   "en": "Dated? What do you mean?",
+   "en": "¿Qué quieres decir?",
    "src": "B200:12294",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Desfasada? ¿Qué quieres decir?"
   },
   {
    "off": 12401,
    "budget": 87,
-   "en": "Some of the equipment and techniques￥are no longer used at all.",
+   "en": "Algunos equipos y técnicas ya no se usan￥en absoluto.",
    "src": "B200:12325",
    "carry": "candidate_edit",
    "en_candidate": "Some of the equipment and techniques￥are no longer used at all. This￥research doesn't follow current￥international practice.",
@@ -1618,45 +1662,47 @@
   {
    "off": 12488,
    "budget": 51,
-   "en": "This research doesn't follow current￥international practice.",
+   "en": "Esta investigación no sigue la práctica",
    "src": "B200:12325",
    "carry": "candidate_edit",
    "en_candidate": "Some of the equipment and techniques￥are no longer used at all. This￥research doesn't follow current￥international practice.",
    "sim": 0.55,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:12325"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:12325",
+   "long": "Esta investigación no sigue la práctica￥internacional actual."
   },
   {
    "off": 12539,
    "budget": 53,
-   "en": "Roughly 20 to 30 years behind.",
+   "en": "Aproximadamente 20 o 30 años atrás.",
    "src": "B200:12456",
    "carry": "rebroken",
-   "long": "At a glance, their methods are￥twenty to thirty years behind.",
+   "long": "En un vistazo, sus métodos están veinte￥o treinta años atrás.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12592,
    "budget": 65,
-   "en": "And going by the patchy data,￥research on a personal level.",
+   "en": "Y siguiendo los datos parcheados, la investigación a nivel",
    "src": "B200:12507",
    "carry": "rebroken",
-   "long": "The gaps in their research knowledge￥also suggest an individual's work.",
+   "long": "Las lagunas en sus conocimientos de￥investigación también sugieren el￥trabajo de un individuo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12657,
    "budget": 121,
-   "en": "So at least this Snatcher's artificial￥skin was developed by an individual?ω￥Not by a state research institute...",
+   "en": "¿Así que al menos la piel artificial de este Snatcher fue desarrollada por un individuo? No por un instituto de",
    "src": "B200:12570",
    "carry": "candidate_edit",
    "en_candidate": "So at least their artificial skin￥was developed by an individual,￥rather than a state research￥institute?",
    "sim": 0.99,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the question mark as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after ?"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the question mark as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after ?",
+   "long": "¿Así que al menos la piel artificial de￥este Snatcher fue desarrollada por un￥individuo?ω￥No por un instituto de investigación￥estatal..."
   },
   {
    "off": 12778,
    "budget": 95,
-   "en": "The lab's design ignores biosafety￥standards.",
+   "en": "El diseño del laboratorio ignora los￥estándares de bioseguridad.",
    "src": "B200:12691",
    "carry": "candidate_edit",
    "en_candidate": "The lab's design ignores biosafety￥standards. It has a safety cabinet,￥but no autoclave for steam￥sterilization or gas sterilizer.",
@@ -1666,111 +1712,112 @@
   {
    "off": 12873,
    "budget": 101,
-   "en": "It has a safety cabinet, but no￥autoclave for steam sterilization or￥gas sterilizer.",
+   "en": "Tiene un gabinete de seguridad, pero no hay autoclave para la esterilización de vapor o",
    "src": "B200:12691",
    "carry": "candidate_edit",
    "en_candidate": "The lab's design ignores biosafety￥standards. It has a safety cabinet,￥but no autoclave for steam￥sterilization or gas sterilizer.",
    "sim": 0.68,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:12691"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:12691",
+   "long": "Tiene un gabinete de seguridad, pero no￥hay autoclave para la esterilización de￥vapor ni esterilizador de gas."
   },
   {
    "off": 12974,
    "budget": 97,
-   "en": "Far from 'P4' level.￥Hardly a state or big organisation's.",
+   "en": "Lejos del nivel del P4. No es un estado￥ni una gran organización.",
    "src": "B200:12884",
    "carry": "rebroken",
-   "long": "It's nowhere near P4 level. I doubt￥this belongs to a government or a￥large research organization.",
+   "long": "No está cerca del nivel P4. Dudo que￥pertenezca a un gobierno o a una gran￥organización de investigación.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13071,
    "budget": 63,
-   "en": "Samples of many creatures and￥tissues... unpleasant.",
+   "en": "Muestras de muchas criaturas y￥tejidos... desagradables.",
    "src": "B200:12979",
    "carry": "rebroken",
-   "long": "There are samples of various￥organisms and tissues. It's creepy.",
+   "long": "Hay muestras de diversos organismos y￥tejidos.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13134,
    "budget": 49,
-   "en": "By the dates the samples are new.",
+   "en": "Para las fechas las muestras son nuevas.",
    "src": "B200:13040",
    "carry": "rebroken",
-   "long": "Judging by the dates, the samples￥are recent.",
+   "long": "A juzgar por las fechas, las muestras￥son recientes.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13183,
    "budget": 49,
-   "en": "Was that skeleton skinned here?",
+   "en": "¿Ese esqueleto fue desnudado aquí?",
    "src": "B200:13087",
    "carry": "exact",
-   "long": "Is this where they put skin on￥skeletons like that one?"
+   "long": "¿Es aquí donde ponen piel en esqueletos￥como ese?"
   },
   {
    "off": 13232,
    "budget": 37,
-   "en": "Only skin treatment here, I'd say?",
+   "en": "¿Sólo tratamiento de piel aquí,",
    "src": "B200:13136",
    "carry": "exact",
-   "long": "I think they only treat the skin￥here."
+   "long": "Creo que solo tratan la piel aquí."
   },
   {
    "off": 13269,
    "budget": 45,
-   "en": "Well? No doubt this is their base.",
+   "en": "No hay duda de que esta es su base.",
    "src": "B200:13173",
    "carry": "exact",
-   "long": "Well? This is definitely their￥hideout, right?"
+   "long": "Vamos, esto es definitivamente su￥escondite, ¿no?"
   },
   {
    "off": 13314,
    "budget": 25,
-   "en": "Let's see the next room.",
+   "en": "Veamos el cuarto al",
    "src": "B200:13218",
    "carry": "exact",
-   "long": "Let's check the next room."
+   "long": "Vamos a comprobar la habitación de al￥lado."
   },
   {
    "off": 13339,
    "budget": 21,
-   "en": "Their laboratory?",
+   "en": "¿Su laboratorio?",
    "src": "B200:13243",
    "carry": "exact",
-   "long": "Is this their laboratory?"
+   "long": "¿Este es su laboratorio?"
   },
   {
    "off": 13360,
    "budget": 51,
-   "en": "These samples are their failed￥skins, then.",
+   "en": "Estas muestras son sus pieles fallidas, entonces.",
    "src": "B200:13264",
    "carry": "candidate_ok",
    "en_candidate": "These samples are their failed￥skins, then.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "These samples must be failed￥attempts at their skin."
+   "long": "Estas muestras deben ser intentos￥fallidos en su piel."
   },
   {
    "off": 13411,
    "budget": 25,
-   "en": "So this is their base...",
+   "en": "Así que esta es su",
    "src": "B200:13313",
    "carry": "exact",
-   "long": "So this is their hideout."
+   "long": "Así que este es su escondite."
   },
   {
    "off": 13436,
    "budget": 37,
-   "en": "Gillian, check for￥anything missed.",
+   "en": "Gillian, revisa si hay algo perdido.",
    "src": "B200:13338",
    "carry": "exact",
-   "long": "Let's check that we haven't missed￥anything, Gillian."
+   "long": "Veamos si no nos hemos perdido nada,￥Gillian."
   },
   {
    "off": 13473,
    "budget": 33,
-   "en": "Ugh! What a stench!",
+   "en": "¡Qué olor!",
    "src": "B200:13375",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1778,58 +1825,59 @@
   {
    "off": 13506,
    "budget": 25,
-   "en": "Smells like rotten fish.",
+   "en": "Huele a pescado podrido.",
    "src": "B200:13406",
    "carry": "exact"
   },
   {
    "off": 13531,
    "budget": 35,
-   "en": "Probably decomposing protein.",
+   "en": "Probablemente descomponiendo",
    "src": "B200:13431",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Probablemente descomponiendo proteínas."
   },
   {
    "off": 13566,
    "budget": 55,
-   "en": "The smell of their cancer cells,￥as Gibson wrote?",
+   "en": "¿El olor de sus células cancerosas, como escribió",
    "src": "B200:13466",
    "carry": "rebroken",
-   "long": "The smell of their cancerous cells￥that Gibson wrote about?",
+   "long": "¿El olor de sus células cancerosas de￥las que escribió Gibson?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13621,
    "budget": 29,
-   "en": "I can't stand this smell.",
+   "en": "No soporto este olor.",
    "src": "B200:13519",
    "carry": "exact"
   },
   {
    "off": 13650,
    "budget": 29,
-   "en": "Ugh. I feel sick.",
+   "en": "Me siento mal.",
    "src": "B200:13548",
    "carry": "exact"
   },
   {
    "off": 13679,
    "budget": 57,
-   "en": "A mortuary once, it seems,￥but now a store room.",
+   "en": "Una vez un mortuorio, parece, pero ahora￥una tienda.",
    "src": "B200:13577",
    "carry": "candidate_ok",
    "en_candidate": "A mortuary once, it seems,￥but now a store room.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "It seems to have been a morgue, but￥now it's a storeroom."
+   "long": "Parece haber sido una morgue, pero ahora￥es un almacén."
   },
   {
    "off": 13736,
    "budget": 37,
-   "en": "A room only for hiding bodies.",
+   "en": "Una habitación solo para esconder",
    "src": "B200:13634",
    "carry": "exact",
-   "long": "It seems to be used only to hide￥bodies."
+   "long": "Parece que solo se usa para esconder￥cuerpos."
   },
   {
    "off": 13773,
@@ -1837,237 +1885,243 @@
    "en": "Wl",
    "src": "B200:13671",
    "carry": "exact",
-   "long": "Wall"
+   "long": "Pared"
   },
   {
    "off": 13776,
    "budget": 33,
-   "en": "An air duct for ventilation.",
+   "en": "Un conducto de aire para",
    "src": "B200:13674",
    "carry": "exact",
-   "long": "There's an air duct for ventilation."
+   "long": "Hay un conducto de aire para￥ventilación."
   },
   {
    "off": 13809,
    "budget": 41,
-   "en": "Nothing but the air duct.",
+   "en": "Nada más que el conducto de aire.",
    "src": "B200:13707",
    "carry": "candidate_ok",
    "en_candidate": "Nothing but the air duct.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "I don't see anything besides the air￥duct."
+   "long": "No veo nada más que el conducto de aire."
   },
   {
    "off": 13850,
    "budget": 5,
-   "en": "Body",
+   "en": "Cuer",
    "src": "B200:13750",
    "carry": "exact",
-   "long": "Corpse"
+   "long": "Cadáver"
   },
   {
    "off": 13855,
    "budget": 51,
-   "en": "One is rotting, three are￥nearly skeletons.",
+   "en": "Uno se pudre, tres son casi esqueletos.",
    "src": "B200:13755",
    "carry": "exact",
-   "long": "One body is decomposing. The other￥three are almost skeletons."
+   "long": "Un cuerpo se está descomponiendo, los￥otros tres son casi esqueletos."
   },
   {
    "off": 13906,
    "budget": 47,
-   "en": "From the state of the bodies, they￥seem to have been dumped here.",
+   "en": "Por el estado de los cuerpos, parecen haber",
    "src": "B200:13806",
    "carry": "candidate_edit",
    "en_candidate": "From how they lie, they￥were thrown in.",
    "sim": 0.78,
-   "note": "re-adapted 2026-09-30: new PS1 long; 様子 (state) for 位置"
+   "note": "re-adapted 2026-09-30: new PS1 long; 様子 (state) for 位置",
+   "long": "Por el estado de los cuerpos, parecen￥haber sido desechados aquí."
   },
   {
    "off": 13953,
    "budget": 7,
-   "en": "Duct",
+   "en": "El",
    "src": "B200:13855",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Conducto"
   },
   {
    "off": 13960,
    "budget": 45,
-   "en": "There's a lid, but rust has￥weakened it.",
+   "en": "Hay una tapa, pero la oxidación la ha",
    "src": "B200:13862",
    "carry": "rebroken",
-   "long": "There's a cover, but oxidation has￥weakened it.",
+   "long": "Hay una cubierta, pero la oxidación la￥ha debilitado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14005,
    "budget": 53,
-   "en": "The cover is rusted brittle.￥It would come away.",
+   "en": "La cubierta está oxidada y frágil.",
    "src": "B200:13905",
    "carry": "exact",
-   "long": "The cover is brittle with rust. It￥should come off easily."
+   "long": "La cubierta está frágil por el óxido.￥Seguro que se desprende fácil."
   },
   {
    "off": 14058,
    "budget": 55,
-   "en": "Apart from bodies, just rubbish,￥dust and insects.",
+   "en": "Aparte de los cuerpos, solo basura, polvo e insectos.",
    "src": "B200:13958",
    "carry": "candidate_ok",
    "en_candidate": "Apart from bodies, just rubbish,￥dust and insects.",
    "sim": 0.96,
-   "long": "Apart from the bodies, there's only￥garbage, dust, and insects feeding￥on the remains."
+   "long": "Además de los cuerpos, solo hay basura,￥polvo e insectos que se alimentan de los￥restos."
   },
   {
    "off": 14113,
    "budget": 41,
-   "en": "Rat droppings lie heaped.",
+   "en": "Los excrementos de ratas están",
    "src": "B200:14011",
    "carry": "exact",
-   "long": "There are piles of droppings from￥rats feeding on the bodies."
+   "long": "Hay montones de excrementos de ratas￥alimentándose de los cuerpos."
   },
   {
    "off": 14154,
    "budget": 67,
-   "en": "Several kinds of insect swarm it.￥Preserved as badly as can be.",
+   "en": "Varios tipos de insectos lo invaden, tan mal conservado como sea",
    "src": "B200:14052",
    "carry": "exact",
-   "long": "Several kinds of insects are￥swarming everywhere. The bodies are￥in terrible condition."
+   "long": "Varios tipos de insectos revolotean por￥todas partes. Los cuerpos están en un￥estado terrible."
   },
   {
    "off": 14221,
    "budget": 37,
-   "en": "But human remains, certainly.",
+   "en": "Pero los restos humanos,",
    "src": "B200:14119",
    "carry": "candidate_ok",
    "en_candidate": "But human remains, certainly.",
    "sim": 0.94,
-   "long": "But they're definitely human￥remains."
+   "long": "Pero definitivamente son restos humanos."
   },
   {
    "off": 14258,
    "budget": 13,
-   "en": "Time of dth",
+   "en": "Tiempo de la",
    "src": "B200:14156",
    "carry": "exact",
-   "long": "Time of death"
+   "long": "Hora de la muerte"
   },
   {
    "off": 14271,
    "budget": 57,
-   "en": "Insects on a rotting body fall￥into eight broad groups.",
+   "en": "Los insectos en un cuerpo en putrefacción se dividen en",
    "src": "B200:14169",
    "carry": "exact",
-   "long": "Insects that infest decomposing￥bodies fall into eight broad groups."
+   "long": "Los insectos que infestan cuerpos en￥descomposición se dividen en ocho￥grandes grupos."
   },
   {
    "off": 14328,
    "budget": 99,
-   "en": "Each takes 15 days over the body,￥so '15 x 8', four months to￥a cycle.",
+   "en": "Cada uno toma 15 días sobre el cuerpo,￥así que \"15 x 8\", cuatro meses para un￥ciclo.",
    "src": "B200:14226",
    "carry": "rebroken",
-   "long": "Each group feeds on the body for￥fifteen days. Fifteen times eight￥makes a four-month cycle, which then￥repeats.",
+   "long": "Cada grupo se alimenta del cuerpo￥durante quince días. Quince veces ocho￥da un ciclo de cuatro meses, que luego￥se repite.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 14427,
    "budget": 79,
-   "en": "We can identify the group from the￥insects' species, numbers, and size.",
+   "en": "Podemos identificar el grupo a partir de la especie, número y tamaño de los",
    "src": "B200:14321",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Podemos identificar el grupo según la￥especie, número y tamaño de los￥insectos."
   },
   {
    "off": 14506,
    "budget": 83,
-   "en": "So the time of death can be told￥without analysing the body itself.￥And?",
+   "en": "Así que la hora de la muerte se puede￥decir sin analizar el propio cuerpo.",
    "src": "B200:14400",
    "carry": "candidate_ok",
    "en_candidate": "So the time of death can be told￥without analysing the body itself.￥And?",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "So you can estimate when they died￥without analyzing the bodies￥themselves. Well?"
+   "long": "Así que puedes estimar cuándo murieron￥sin analizar los cuerpos. ¿Bien?"
   },
   {
    "off": 14589,
    "budget": 105,
-   "en": "Flies laid eggs on this decomposing￥body, and the maggots have developed￥into adult flies, so death was less￥than a month ago.",
+   "en": "Las moscas ponen huevos en este cuerpo en descomposición, y los gusanos se han convertido en moscas",
    "src": "B200:14481",
    "carry": "candidate_edit",
    "en_candidate": "As for this one, the rotting body,￥flies have laid and maggots hatched,￥so within a month...￥The other three have run a cycle,￥so over four months have passed.",
    "sim": 0.69,
-   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B200:14481"
+   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B200:14481",
+   "long": "Las moscas pusieron huevos en el cadáver￥y las larvas ya son adultas. Por tanto,￥murió hace menos de un mes."
   },
   {
    "off": 14694,
    "budget": 91,
-   "en": "The other three have gone through a￥full cycle, so at least four months￥have passed.",
+   "en": "Los otros tres han pasado por un ciclo completo, por lo que han pasado al menos cuatro",
    "src": "B200:14481",
    "carry": "candidate_edit",
    "en_candidate": "As for this one, the rotting body,￥flies have laid and maggots hatched,￥so within a month...￥The other three have run a cycle,￥so over four months have passed.",
    "sim": 0.64,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:14481"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:14481",
+   "long": "Los otros tres han pasado por un ciclo￥completo, así que han pasado al menos￥cuatro meses."
   },
   {
    "off": 14785,
    "budget": 5,
-   "en": "Why",
+   "en": "¿Por",
    "src": "B200:14674",
    "carry": "exact",
-   "long": "Cause of death"
+   "long": "Causa de la muerte"
   },
   {
    "off": 14790,
    "budget": 21,
-   "en": "The cause of death?",
+   "en": "¿La causa de la",
    "src": "B200:14679",
    "carry": "exact",
-   "long": "Can you tell what killed them?"
+   "long": "¿Puedes decir qué los mató?"
   },
   {
    "off": 14811,
    "budget": 47,
-   "en": "The damage is too severe￥to judge here.",
+   "en": "El daño es demasiado grave para juzgar￥aquí.",
    "src": "B200:14700",
    "carry": "candidate_ok",
    "en_candidate": "The damage is too severe￥to judge here.",
    "sim": 0.96,
-   "long": "The bodies are too badly damaged to￥determine that here."
+   "long": "Los cuerpos están demasiado dañados para￥saberlo aquí."
   },
   {
    "off": 14858,
    "budget": 5,
-   "en": "Who",
+   "en": "¿Qui",
    "src": "B200:14747",
    "carry": "exact",
-   "long": "Identity"
+   "long": "Identidad"
   },
   {
    "off": 14863,
    "budget": 15,
-   "en": "Who were they?",
+   "en": "¿Quiénes eran?",
    "src": "B200:14752",
    "carry": "exact",
-   "long": "Can you identify the victims?"
+   "long": "¿Puede identificar a las víctimas?"
   },
   {
    "off": 14878,
    "budget": 73,
-   "en": "There's nothing to identify them by.￥No hair, clothing, or even teeth.",
+   "en": "No hay nada para identificarlos, ni cabello, ni ropa, ni siquiera",
    "src": "B200:14767",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No hay nada para identificarlos: ni￥pelo, ni ropa, ni siquiera dientes."
   },
   {
    "off": 14951,
    "budget": 29,
-   "en": "Let's restore them, Gillian.",
+   "en": "Vamos a restaurarlos,",
    "src": "B200:14840",
    "carry": "exact",
-   "long": "Let's reconstruct them, Gillian."
+   "long": "Vamos a reconstruirlos, Gillian."
   },
   {
    "off": 14980,
    "budget": 45,
-   "en": "Damn Snatchers. They didn't want the￥bodies identified.",
+   "en": "Malditos Snatchers. No querían que se￥identificaran los cadáveres.",
    "src": "B200:14869",
    "carry": "candidate_edit",
    "en_candidate": "Damn Snatchers.￥Afraid of identification. With the￥teeth we might have matched them.",
@@ -2077,97 +2131,102 @@
   {
    "off": 15025,
    "budget": 49,
-   "en": "With dental records, we might have￥found a match.",
+   "en": "Con los registros dentales, podríamos haber",
    "src": "B200:14869",
    "carry": "candidate_edit",
    "en_candidate": "Damn Snatchers.￥Afraid of identification. With the￥teeth we might have matched them.",
    "sim": 0.69,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:14869"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B200:14869",
+   "long": "Con los registros dentales, podríamos￥haber encontrado una coincidencia."
   },
   {
    "off": 15074,
    "budget": 13,
-   "en": "These teeth?",
+   "en": "¿Estos dient",
    "src": "B200:14960",
    "carry": "exact",
-   "long": "What about these teeth?"
+   "long": "¿Y estos dientes?"
   },
   {
    "off": 15087,
    "budget": 45,
-   "en": "Worked on so the teeth can't￥be read.",
+   "en": "Trabajó para que los dientes no se puedan",
    "src": "B200:14973",
    "carry": "rebroken",
-   "long": "They've been tampered with to￥prevent identification.",
+   "long": "Han sido manipulados para evitar la￥identificación.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15132,
    "budget": 17,
-   "en": "All is lost...",
+   "en": "Todo está perdid",
    "src": "B200:15016",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Todo está perdido..."
   },
   {
    "off": 15149,
    "budget": 17,
-   "en": "There is a way.",
+   "en": "Hay una manera.",
    "src": "B200:15033",
    "carry": "exact"
   },
   {
    "off": 15166,
    "budget": 9,
-   "en": "Such as?",
+   "en": "¿Cómo?",
    "src": "B200:15050",
    "carry": "exact",
-   "long": "What is it?"
+   "long": "- ¿Qué es eso?"
   },
   {
    "off": 15175,
    "budget": 69,
-   "en": "＠赤Reconstruction＠白. Fortunately, the￥heads are still intact.",
+   "en": "ReconstrucciónAfortunadamente, las cabezas siguen intactas.",
    "src": "B200:15059",
    "carry": "candidate_ok",
    "en_candidate": "＠赤Reconstruction＠白. Fortunately, the￥heads are still intact.",
-   "sim": 0.97
+   "sim": 0.97,
+   "long": "＠赤Reconstrucción＠白Afortunadamente, las￥cabezas siguen￥intactas."
   },
   {
    "off": 15244,
    "budget": 23,
-   "en": "Restoration, I see...",
+   "en": "La restauración,",
    "src": "B200:15126",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La restauración, veo..."
   },
   {
    "off": 15267,
    "budget": 13,
-   "en": "Good idea!",
+   "en": "¡Qué buena",
    "src": "B200:15149",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Qué buena idea!"
   },
   {
    "off": 15280,
    "budget": 61,
-   "en": "Damp air comes from beyond.￥Quite a large vent, it seems.",
+   "en": "El aire húmedo proviene de más allá.",
    "src": "B200:15162",
    "carry": "exact",
-   "long": "Damp air is coming from the other￥side. It seems to be a large￥ventilation duct."
+   "long": "El aire húmedo viene del otro lado.￥Parece un conducto de ventilación￥grande."
   },
   {
    "off": 15341,
    "budget": 93,
-   "en": "It joins the underground air.￥It may join the tube liner too.",
+   "en": "Se une al aire subterráneo. También￥puede unirse al forro de tubos.",
    "src": "B200:15223",
    "carry": "candidate_ok",
    "en_candidate": "It joins the underground air.￥It may join the tube liner too.",
    "sim": 0.98,
-   "long": "It probably connects to the￥underground ventilation system. It￥may reach the Tube Liner too."
+   "long": "Probablemente se conecta con el sistema￥de ventilación subterránea. Tal vez￥llegue hasta el tren tubular también."
   },
   {
    "off": 15434,
    "budget": 29,
-   "en": "Ugh! The stench of death.",
+   "en": "¡Uf! El hedor de la muerte.",
    "src": "B200:15312",
    "carry": "candidate_ok",
    "en_candidate": "Ugh! The stench of death.",
@@ -2177,119 +2236,122 @@
   {
    "off": 15463,
    "budget": 55,
-   "en": "It's unbearable! Decomposing￥protein.",
+   "en": "Es insoportable, la descomposición de￥proteínas.",
    "src": "B200:15341",
    "carry": "exact"
   },
   {
    "off": 15518,
    "budget": 33,
-   "en": "Decomposition is releasing gas.",
+   "en": "La descomposición libera gas.",
    "src": "B200:15396",
    "carry": "exact"
   },
   {
    "off": 15551,
    "budget": 13,
-   "en": "Reconstruct",
+   "en": "Reconstrucci",
    "src": "B200:15429",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Reconstruir"
   },
   {
    "off": 15564,
    "budget": 31,
-   "en": "Metal, reconstruct the bodies.",
+   "en": "El metal, reconstruye los",
    "src": "B200:15442",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El metal, reconstruye los cuerpos."
   },
   {
    "off": 15595,
    "budget": 41,
-   "en": "Only Room 3 is left, Gillian.",
+   "en": "Sólo queda la habitación 3, Gillian.",
    "src": "B200:15473",
    "carry": "exact"
   },
   {
    "off": 15636,
    "budget": 25,
-   "en": "Room 3 is the last one.",
+   "en": "La habitación 3 es la",
    "src": "B200:15514",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La habitación 3 es la última."
   },
   {
    "off": 15661,
    "budget": 51,
-   "en": "Shh! Gillian, a noise and they hear!",
+   "en": "¡Gillian, un ruido y se escuchan!",
    "src": "B200:15539",
    "carry": "candidate_ok",
    "en_candidate": "Shh! Gillian, a noise and they hear!",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "Shh! They'll hear you if you make￥noise, Gillian!"
+   "long": "¡Te oirán si haces ruido, Gillian!"
   },
   {
    "off": 15712,
    "budget": 63,
-   "en": "Foes may lurk anywhere.￥Keep talk to the least.",
+   "en": "Los enemigos pueden acecharse en￥cualquier lugar.",
    "src": "B200:15590",
    "carry": "exact",
-   "long": "They could be hiding anywhere. Let's￥keep the talking to a minimum."
+   "long": "Podrían estar escondidos en cualquier￥lugar. Mantengamos el ruido al mínimo."
   },
   {
    "off": 15775,
    "budget": 55,
-   "en": "Quiet, Gillian! Someone will find￥us.",
+   "en": "¡Cállate, Gillian! Alguien nos￥encontrará.",
    "src": "B200:15653",
    "carry": "exact"
   },
   {
    "off": 15830,
    "budget": 35,
-   "en": "Sniff, sniff. Chemicals.",
+   "en": "Olor, olor... productos químicos.",
    "src": "B200:15708",
    "carry": "exact"
   },
   {
    "off": 15865,
    "budget": 51,
-   "en": "Sniff... drugs, is it,￥and oddly nostalgic...",
+   "en": "Al olor... drogas, ¿verdad, y extrañamente",
    "src": "B200:15743",
    "carry": "exact",
-   "long": "Chemicals? That smell seems familiar￥for some reason."
+   "long": "¿Productos químicos? Ese olor me suena￥de algo."
   },
   {
    "off": 15916,
    "budget": 45,
-   "en": "I like the smell of chemicals.",
+   "en": "Me gusta el olor a productos químicos.",
    "src": "B200:15794",
    "carry": "exact"
   },
   {
    "off": 15961,
    "budget": 13,
-   "en": "Continue",
+   "en": "Continuar",
    "src": "B200:15839",
    "carry": "exact"
   },
   {
    "off": 15974,
    "budget": 31,
-   "en": "Then... we continue the case.",
+   "en": "Entonces... continuamos el",
    "src": "B200:15852",
    "carry": "exact",
-   "long": "Let's continue the investigation."
+   "long": "Vamos a continuar con la investigación."
   },
   {
    "off": 16005,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "src": "B200:15883",
    "carry": "exact"
   },
   {
    "off": 16018,
    "budget": 33,
-   "en": "Let's end the investigation.",
+   "en": "Terminemos la investigación.",
    "src": "B200:15896",
    "carry": "exact"
   },

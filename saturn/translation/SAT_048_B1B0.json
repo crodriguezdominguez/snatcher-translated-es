@@ -15,22 +15,22 @@
   {
    "off": 2900,
    "budget": 59,
-   "en": "This is...￥the ＠黄Oleen Hospital＠白 Napoleon spoke of.",
+   "en": "Esto es... el El Hospital Oleen Napoleón habló de él.",
    "src": "B1B0:2720",
    "carry": "exact",
-   "long": "This is ＠黄Oleen Hospital＠白, the place￥Napoleon told us about."
+   "long": "Este es ＠黄El Hospital Oleen,＠白 el lugar del￥que Napoleón nos habló."
   },
   {
    "off": 2959,
    "budget": 33,
-   "en": "＠黄Oleen Hospital＠白.",
+   "en": "＠黄El Hospital Oleen.＠白",
    "src": "B1B0:2779",
    "carry": "exact"
   },
   {
    "off": 2992,
    "budget": 89,
-   "en": "Could this be the Snatcher￥maintenance hospital Gibson￥mentioned?",
+   "en": "¿Podría ser el hospital de mantenimiento￥de Snatcher del que habló Gibson?",
    "src": "B1B0:2812",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -40,36 +40,37 @@
    "budget": 5,
    "en": "Move",
    "src": "B1B0:2899",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 3086,
    "budget": 9,
-   "en": "Get in",
+   "en": "Subir",
    "src": "B1B0:2904",
    "carry": "exact",
-   "long": "Board Tricycle"
+   "long": "Subir al triciclo"
   },
   {
    "off": 3095,
    "budget": 9,
-   "en": "Go in",
+   "en": "Entrar",
    "src": "B1B0:2913",
    "carry": "exact",
-   "long": "Go inside"
+   "long": "Entrar"
   },
   {
    "off": 3104,
    "budget": 47,
-   "en": "The hospital door.￥Shall I open it now?",
+   "en": "La puerta del hospital. ¿La abro ahora?",
    "src": "B1B0:2922",
    "carry": "exact",
-   "long": "This is the hospital door. I'll open￥it. Ready?"
+   "long": "Esta es la puerta del hospital. La￥abriré. ¿Listo?"
   },
   {
    "off": 3151,
    "budget": 23,
-   "en": "Go ahead!",
+   "en": "¡Vamos, adelante!",
    "src": "B1B0:2969",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -77,158 +78,163 @@
   {
    "off": 3174,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B1B0:2990",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 3179,
    "budget": 5,
-   "en": "Bldg",
+   "en": "Edif",
    "src": "B1B0:2995",
    "carry": "exact",
-   "long": "Building"
+   "long": "Edificio"
   },
   {
    "off": 3184,
    "budget": 61,
-   "en": "A neon sign on the roof.￥The entrance is at the front.",
+   "en": "Una señal de neón en el techo, la entrada está en la parte",
    "src": "B1B0:3000",
    "carry": "candidate_ok",
    "en_candidate": "A neon sign on the roof.￥The entrance is at the front.",
    "sim": 0.98,
-   "long": "There's a neon sign on the roof. The￥entrance seems to be at the front."
+   "long": "Hay una señal de neón en el techo. La￥entrada parece estar en el frente."
   },
   {
    "off": 3245,
    "budget": 37,
-   "en": "Looks every inch a black clinic.",
+   "en": "Parece cada centímetro una clínica",
    "src": "B1B0:3061",
    "carry": "exact",
-   "long": "It certainly looks like an￥underground clinic."
+   "long": "Ciertamente parece una clínica￥clandestina."
   },
   {
    "off": 3282,
    "budget": 5,
-   "en": "Sign",
+   "en": "Firm",
    "src": "B1B0:3098",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Letrero"
   },
   {
    "off": 3287,
    "budget": 47,
-   "en": "What sort of hospital?￥Nothing is written.",
+   "en": "¿Qué tipo de hospital?",
    "src": "B1B0:3103",
    "carry": "exact",
-   "long": "What kind of hospital is this? It￥doesn't say."
+   "long": "¿Qué tipo de hospital es este? No pone￥nada."
   },
   {
    "off": 3334,
    "budget": 25,
-   "en": "It's a black clinic...",
+   "en": "Es una clínica negra...",
    "src": "B1B0:3150",
    "carry": "exact",
-   "long": "Probably because it's illegal."
+   "long": "Probablemente porque es ilegal."
   },
   {
    "off": 3359,
    "budget": 61,
-   "en": "No proper signage.￥Not a registered hospital.",
+   "en": "No hay señales adecuadas, ni un hospital￥registrado.",
    "src": "B1B0:3175",
    "carry": "exact",
-   "long": "There are no proper signs. It￥probably isn't a licensed hospital."
+   "long": "No hay señales adecuadas. Seguramente no￥sea un hospital con licencia."
   },
   {
    "off": 3420,
    "budget": 3,
-   "en": "Wn",
+   "en": "Ve",
    "src": "B1B0:3236",
    "carry": "exact",
-   "long": "Window"
+   "long": "Ventana"
   },
   {
    "off": 3423,
    "budget": 67,
-   "en": "Lights are on.￥Figures too...￥In consultation, it seems.",
+   "en": "Las luces están encendidas y las cifras también... en consulta,",
    "src": "B1B0:3239",
    "carry": "exact",
-   "long": "The lights are on. I can see people￥inside. They seem to be seeing￥patients."
+   "long": "Las luces están encendidas. Puedo ver a￥la gente adentro. Parecen estar￥atendiendo pacientes."
   },
   {
    "off": 3490,
    "budget": 33,
-   "en": "They appear to be open.",
+   "en": "Parecen estar abiertas.",
    "src": "B1B0:3306",
    "carry": "exact"
   },
   {
    "off": 3523,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B1B0:3339",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 3530,
    "budget": 65,
-   "en": "A bit off the slum, but this￥is no brighter either.",
+   "en": "Un poco fuera del barrio pobre, pero esto tampoco es más",
    "src": "B1B0:3346",
    "carry": "rebroken",
-   "long": "We're a little way from the slums,￥but this place isn't much better.",
+   "long": "Estamos un poco lejos de los barrios￥bajos, pero este lugar no es mucho￥mejor.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3595,
    "budget": 33,
-   "en": "Illegal parking blocks the road.",
+   "en": "El estacionamiento ilegal",
    "src": "B1B0:3409",
    "carry": "exact",
-   "long": "Illegally parked cars are blocking￥the road."
+   "long": "Los coches estacionados ilegalmente￥están bloqueando la carretera."
   },
   {
    "off": 3628,
    "budget": 37,
-   "en": "Not abandoned. Parked, it seems.",
+   "en": "No está abandonada, parece que está",
    "src": "B1B0:3442",
    "carry": "exact",
-   "long": "The cars seem to be parked, rather￥than abandoned."
+   "long": "Los coches parecen estar estacionados,￥en lugar de abandonados."
   },
   {
    "off": 3665,
    "budget": 53,
-   "en": "If they're not scrap, they probably￥belong to patients.",
+   "en": "Si no son chatarra, probablemente pertenecen a",
    "src": "B1B0:3479",
    "carry": "candidate_edit",
    "en_candidate": "Not scrap, so patients' cars,￥I'd guess.",
    "sim": 0.91,
-   "note": "re-adapted 2026-09-30: new PS1 long + おそらく"
+   "note": "re-adapted 2026-09-30: new PS1 long + おそらく",
+   "long": "Si no son chatarra, probablemente￥pertenecen a pacientes."
   },
   {
    "off": 3718,
    "budget": 59,
-   "en": "Many fine cars.￥The patients' here, perhaps?",
+   "en": "Muchos coches bonitos. ¿Los pacientes￥aquí, quizás?",
    "src": "B1B0:3522",
    "carry": "exact",
-   "long": "Lots of expensive cars. Do they￥belong to people visiting this￥hospital?"
+   "long": "Muchos coches caros. ¿Pertenecen a las￥personas que visitan este hospital?"
   },
   {
    "off": 3777,
    "budget": 13,
-   "en": "Neon sign",
+   "en": "Signo de",
    "src": "B1B0:3581",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Letrero de neón"
   },
   {
    "off": 3790,
    "budget": 75,
-   "en": "It says Oleen Hospital. HOSPITAL￥OLEEN.",
+   "en": "Dice Hospital Oleen. HOSPITAL OLEEN.",
    "src": "B1B0:3594",
    "carry": "exact"
   },
   {
    "off": 3865,
    "budget": 39,
-   "en": "What? ＠黄Oleen＠白 Hospital?",
+   "en": "¿Qué? ＠黄Oleen＠白 ¿El hospital?",
    "src": "B1B0:3669",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -236,10 +242,10 @@
   {
    "off": 3904,
    "budget": 37,
-   "en": "Is this place really the hospital?",
+   "en": "¿Este lugar es realmente el",
    "src": "B1B0:3706",
    "carry": "exact",
-   "long": "Are you sure this is the right￥hospital?"
+   "long": "¿Estás seguro de que este es el hospital￥adecuado?"
   },
   {
    "off": 3941,
@@ -247,62 +253,63 @@
    "en": "Dr",
    "src": "B1B0:3743",
    "carry": "exact",
-   "long": "Door"
+   "long": "Puerta"
   },
   {
    "off": 3944,
    "budget": 23,
-   "en": "A double auto door.",
+   "en": "Una puerta doble de",
    "src": "B1B0:3746",
    "carry": "exact",
-   "long": "It's an automatic double door."
+   "long": "Es una puerta doble automática."
   },
   {
    "off": 3967,
    "budget": 53,
-   "en": "I can just see inside. It looks warm￥in the hospital.",
+   "en": "Sólo puedo ver adentro, parece caliente en el",
    "src": "B1B0:3769",
    "carry": "candidate_edit",
    "en_candidate": "The inside shows faintly.￥Warm within.",
    "sim": 0.94,
-   "note": "re-adapted 2026-09-30: new PS1 long; 病院の中"
+   "note": "re-adapted 2026-09-30: new PS1 long; 病院の中",
+   "long": "Sólo puedo ver adentro. Parece cálido￥dentro del hospital."
   },
   {
    "off": 4020,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B1B0:3816",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 4027,
    "budget": 37,
-   "en": "Odd cries come from the building.",
+   "en": "Los gritos extraños vienen del",
    "src": "B1B0:3823",
    "carry": "exact",
-   "long": "I hear strange animal cries from￥inside."
+   "long": "Escucho gritos extraños de animales￥desde dentro."
   },
   {
    "off": 4064,
    "budget": 33,
-   "en": "Wire mesh over windows and gaps.",
+   "en": "La malla de alambre sobre",
    "src": "B1B0:3860",
    "carry": "exact",
-   "long": "Wire mesh covers the windows and￥gaps."
+   "long": "La malla de alambre cubre las ventanas y￥los huecos."
   },
   {
    "off": 4097,
    "budget": 29,
-   "en": "Stout wire mesh.",
+   "en": "Es una malla de alambre.",
    "src": "B1B0:3893",
    "carry": "exact",
-   "long": "There's sturdy wire mesh over them."
+   "long": "Hay una malla de alambre robusta sobre￥ellos."
   },
   {
    "off": 4126,
    "budget": 49,
-   "en": "We'd find out more by going inside.",
+   "en": "Sabríamos más entrando.",
    "src": "B1B0:3922",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -310,24 +317,24 @@
   {
    "off": 4175,
    "budget": 49,
-   "en": "Small-animal droppings all￥over the road.",
+   "en": "Hay excrementos de animales pequeños por todo el",
    "src": "B1B0:3969",
    "carry": "candidate_ok",
    "en_candidate": "Small-animal droppings all￥over the road.",
    "sim": 0.95,
-   "long": "The street is covered in droppings￥and urine from small animals."
+   "long": "La calle está cubierta de excrementos y￥orina de animales pequeños."
   },
   {
    "off": 4224,
    "budget": 57,
-   "en": "I don't see anyone. A lonely place￥for a hospital.",
+   "en": "No veo a nadie. Un lugar solitario para￥un hospital.",
    "src": "B1B0:4012",
    "carry": "exact"
   },
   {
    "off": 4281,
    "budget": 65,
-   "en": "It doesn't look quite like the neon￥sign in that memory.",
+   "en": "No se parece mucho al letrero de neón de￥esa memoria.",
    "src": "B1B0:4069",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -335,48 +342,48 @@
   {
    "off": 4346,
    "budget": 31,
-   "en": "Is this the only neon?",
+   "en": "¿Este es el único neón?",
    "src": "B1B0:4132",
    "carry": "exact",
-   "long": "Is this the only neon sign around?"
+   "long": "¿Este es el único letrero de neón por￥aquí?"
   },
   {
    "off": 4377,
    "budget": 71,
-   "en": "Odd?￥Not infrared. An old pressure￥sensor, it seems.",
+   "en": "No es infrarrojo, parece un antiguo￥sensor de presión.",
    "src": "B1B0:4163",
    "carry": "rebroken",
-   "long": "Strange. The door seems to use an￥old pressure sensor instead of￥infrared.",
+   "long": "Curioso. La puerta parece usar un￥antiguo sensor de presión en lugar de￥infrarrojo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4448,
    "budget": 47,
-   "en": "So it's open for business,￥and boldly so.",
+   "en": "Así que está abierto a los negocios, y",
    "src": "B1B0:4232",
    "carry": "rebroken",
-   "long": "So they're openly doing business.￥Pretty bold.",
+   "long": "Así que están haciendo negocios￥abiertamente. Muy osado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4495,
    "budget": 45,
-   "en": "Not locked.￥It opens as you near it.",
+   "en": "No está cerrada, se abre cuando te￥acercas.",
    "src": "B1B0:4277",
    "carry": "exact",
-   "long": "It's unlocked. It will open when we￥approach."
+   "long": "Está desbloqueado, se abrirá cuando nos￥acerquemos."
   },
   {
    "off": 4540,
    "budget": 11,
-   "en": "Smell",
+   "en": "Oler",
    "src": "B1B0:4322",
    "carry": "exact"
   },
   {
    "off": 4551,
    "budget": 69,
-   "en": "It smells more like animal waste￥than a hospital.",
+   "en": "Huele más a residuos de animales que a￥un hospital.",
    "src": "B1B0:4333",
    "carry": "candidate_ok",
    "en_candidate": "It smells more like animal waste￥than a hospital.",
@@ -386,24 +393,24 @@
   {
    "off": 4620,
    "budget": 63,
-   "en": "We won't know until we go inside. Be￥careful, Gillian.",
+   "en": "No lo sabremos hasta que vayamos￥adentro. Cuidado, Gillian.",
    "src": "B1B0:4394",
    "carry": "exact"
   },
   {
    "off": 4683,
    "budget": 19,
-   "en": "It does reek...",
+   "en": "Es un olor...",
    "src": "B1B0:4457",
    "carry": "exact"
   },
   {
    "off": 4702,
    "budget": 41,
-   "en": "Yes,￥this is an animal smell.",
+   "en": "Sí, es un olor de animal.",
    "src": "B1B0:4476",
    "carry": "exact",
-   "long": "Yes. It does appear to be an animal￥smell."
+   "long": "Sí, parece un olor de animal."
   },
   {
    "off": 4743,
@@ -415,222 +422,230 @@
   {
    "off": 4756,
    "budget": 37,
-   "en": "My odor sensor can't identify it.",
+   "en": "Mi sensor de olor no puede",
    "src": "B1B0:4530",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mi sensor de olor no puede￥identificarlo."
   },
   {
    "off": 4793,
    "budget": 5,
-   "en": "Item",
+   "en": "Obje",
    "src": "B1B0:4567",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Objeto"
   },
   {
    "off": 4798,
    "budget": 7,
-   "en": "Lookω",
+   "en": "Mirar",
    "src": "B1B0:2990",
    "carry": "candidate_edit",
    "en_candidate": "Look",
    "sim": 0.8,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label",
+   "long": "Mirarω"
   },
   {
    "off": 4805,
    "budget": 9,
-   "en": "Investigateω",
+   "en": "Investig",
    "src": "B1B0:3816",
    "carry": "candidate_edit",
    "en_candidate": "Check",
    "sim": 0.86,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it",
+   "long": "Investigarω"
   },
   {
    "off": 4814,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B1B0:4572",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 4829,
    "budget": 13,
-   "en": "Videophone",
+   "en": "Videoteléfon",
    "src": "B1B0:4587",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Videoteléfono"
   },
   {
    "off": 4842,
    "budget": 33,
-   "en": "Let's investigate inside first.",
+   "en": "Investiguemos el interior",
    "src": "B1B0:4600",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Investiguemos el interior primero."
   },
   {
    "off": 4875,
    "budget": 31,
-   "en": "Can the videophone wait?",
+   "en": "¿Puede esperar el videoteléfono?",
    "src": "B1B0:4633",
    "carry": "exact"
   },
   {
    "off": 4906,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B1B0:4664",
    "carry": "exact"
   },
   {
    "off": 4917,
    "budget": 37,
-   "en": "I'll save our progress so far.",
+   "en": "Salvaré nuestro progreso hasta",
    "src": "B1B0:4675",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Salvaré nuestro progreso hasta ahora."
   },
   {
    "off": 4954,
    "budget": 45,
-   "en": "Gillian, we can't turn back now.",
+   "en": "Gillian, no podemos volver atrás ahora.",
    "src": "B1B0:4712",
    "carry": "rebroken",
-   "long": "We've come this far, Gillian. We￥shouldn't leave now.",
+   "long": "Hemos llegado tan lejos, Gillian. No￥deberíamos irnos ahora.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4999,
    "budget": 31,
-   "en": "Let's get to the bottom of it.",
+   "en": "Vamos a llegar al fondo.",
    "src": "B1B0:4755",
    "carry": "exact",
-   "long": "Let's find out what this hospital￥really is."
+   "long": "Averigüemos lo que es este hospital."
   },
   {
    "off": 5030,
    "budget": 33,
-   "en": "Let's ask the patients here.",
+   "en": "Pregúntenos a los pacientes",
    "src": "B1B0:4786",
    "carry": "exact",
-   "long": "Let's talk to the hospital's￥visitors."
+   "long": "Hablemos con los visitantes del￥hospital."
   },
   {
    "off": 5063,
    "budget": 41,
-   "en": "Why not show them Little￥John's memory?",
+   "en": "¿Por qué no les muestras la memoria de",
    "src": "B1B0:4819",
    "carry": "exact",
-   "long": "Why not show them Little John's￥memory?"
+   "long": "¿Por qué no les muestras la memoria de￥Little John?"
   },
   {
    "off": 5104,
    "budget": 27,
-   "en": "Let's find reception.",
+   "en": "Encontremos la recepción.",
    "src": "B1B0:4860",
    "carry": "exact"
   },
   {
    "off": 5131,
    "budget": 45,
-   "en": "In the hospital.￥...The front desk.",
+   "en": "En el hospital, en la recepción.",
    "src": "B1B0:4887",
    "carry": "exact",
-   "long": "We're inside the hospital. This￥looks like reception."
+   "long": "Estamos dentro del hospital. Parece una￥recepción."
   },
   {
    "off": 5176,
    "budget": 9,
-   "en": "Go out",
+   "en": "Salir",
    "src": "B1B0:4932",
    "carry": "exact"
   },
   {
    "off": 5185,
    "budget": 5,
-   "en": "Room",
+   "en": "Sala",
    "src": "B1B0:4941",
    "carry": "exact",
-   "long": "Inside"
+   "long": "Interior"
   },
   {
    "off": 5190,
    "budget": 35,
-   "en": "This space seems a waiting room.",
+   "en": "Este espacio parece una sala de",
    "src": "B1B0:4946",
    "carry": "exact",
-   "long": "This appears to be the waiting room."
+   "long": "Parece que esta es la sala de espera."
   },
   {
    "off": 5225,
    "budget": 33,
-   "en": "Smaller than I thought.",
+   "en": "Es más pequeño de lo que",
    "src": "B1B0:4981",
    "carry": "exact",
-   "long": "The hospital seems smaller than I￥expected."
+   "long": "El hospital parece más pequeño de lo que￥esperaba."
   },
   {
    "off": 5258,
    "budget": 13,
-   "en": "Passersby",
+   "en": "Transeúntes",
    "src": "B1B0:5014",
    "carry": "exact"
   },
   {
    "off": 5271,
    "budget": 35,
-   "en": "Hm? They all hold small animals.",
+   "en": "Todos tienen animales pequeños.",
    "src": "B1B0:5027",
    "carry": "candidate_ok",
    "en_candidate": "Hm? They all hold small animals.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Huh? Everyone's holding a small￥animal."
+   "long": "¿Huh? Todo el mundo tiene un pequeño￥animal."
   },
   {
    "off": 5306,
    "budget": 61,
-   "en": "All with small animals.￥They look quite well off.",
+   "en": "Todos con animales pequeños, se ven muy￥bien.",
    "src": "B1B0:5062",
    "carry": "exact",
-   "long": "They all have small animals with￥them. They look quite wealthy."
+   "long": "Todos tienen animales pequeños con￥ellos. Parecen bastante adinerados."
   },
   {
    "off": 5367,
    "budget": 5,
-   "en": "Desk",
+   "en": "Escr",
    "src": "B1B0:5123",
    "carry": "exact",
-   "long": "Reception"
+   "long": "Recepción"
   },
   {
    "off": 5372,
    "budget": 55,
-   "en": "There's a receptionist registering￥patients.",
+   "en": "Hay una recepcionista registrando￥pacientes.",
    "src": "B1B0:5128",
    "carry": "exact"
   },
   {
    "off": 5427,
    "budget": 27,
-   "en": "Insurance covers it...",
+   "en": "El seguro lo cubre...",
    "src": "B1B0:5183",
    "carry": "exact",
-   "long": "Looks like they take insurance."
+   "long": "Parece que aceptan seguros."
   },
   {
    "off": 5454,
    "budget": 31,
-   "en": "Not a black clinic, then...",
+   "en": "No es una clínica negra,",
    "src": "B1B0:5210",
    "carry": "exact",
-   "long": "This doesn't seem to be an illegal￥clinic."
+   "long": "Esto no parece ser una clínica ilegal."
   },
   {
    "off": 5485,
    "budget": 31,
-   "en": "Taking consultations.",
+   "en": "Tomando consultas.",
    "src": "B1B0:5241",
    "carry": "exact",
-   "long": "She appears to be checking in￥patients."
+   "long": "Parece que está revisando pacientes."
   },
   {
    "off": 5516,
@@ -638,85 +653,87 @@
    "en": "Animal",
    "src": "B1B0:5272",
    "carry": "exact",
-   "long": "Small animals"
+   "long": "Animales pequeños"
   },
   {
    "off": 5523,
    "budget": 7,
-   "en": "Parrot",
+   "en": "Loro",
    "src": "B1B0:5279",
    "carry": "exact"
   },
   {
    "off": 5530,
    "budget": 63,
-   "en": "A ＠黄'big-capacity Parrot'＠白￥with expanded word memory.",
+   "en": "A \"Papaguas de gran capacidad\" con mayor memoria de palabras.",
    "src": "B1B0:5286",
    "carry": "rebroken",
-   "long": "It's a ＠黄High-Capacity Parrot＠白, bred￥to remember more words.",
+   "long": "Es una＠黄 Papagayo de gran capacidad＠白,￥criado para recordar más palabras.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5593,
    "budget": 65,
-   "en": "A breed used for playback when￥learning English and such.",
+   "en": "Una raza utilizada para reproducir cuando se aprende inglés y",
    "src": "B1B0:5347",
    "carry": "rebroken",
-   "long": "They were often used to repeat￥English lessons and other material￥people wanted to memorize.",
+   "long": "A menudo se utilizaban para repetir￥lecciones de inglés y otros materiales￥que la gente quería memorizar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5658,
    "budget": 69,
-   "en": "It's saying something very￥private.￥Come to have its memory wiped.",
+   "en": "Es decir algo muy privado, venga a￥limpiar su memoria.",
    "src": "B1B0:5410",
    "carry": "candidate_ok",
    "en_candidate": "It's saying something very￥private.￥Come to have its memory wiped.",
    "sim": 0.99,
-   "long": "It's saying some very personal￥things. They probably brought it to￥have its memory erased."
+   "long": "Está diciendo cosas muy personales.￥Probablemente lo trajeron para borrarle￥la memoria."
   },
   {
    "off": 5727,
    "budget": 9,
-   "en": "Penguin",
+   "en": "El pingü",
    "src": "B1B0:5483",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pingüino"
   },
   {
    "off": 5736,
    "budget": 101,
-   "en": "A Magellantic Kobe Penguin. A￥synthetic breed developed by Aborits￥in 2033 for temperate regions.",
+   "en": "Es una raza sintética desarrollada por￥Aboritas en 2033 para regiones￥templadas.",
    "src": "B1B0:5492",
    "carry": "candidate_ok",
    "en_candidate": "A Magellantic Kobe Penguin. A￥synthetic breed developed by Aborits￥in 2033 for temperate regions.",
-   "sim": 0.99
+   "sim": 0.99,
+   "long": "Es un pingüino Magellántico de Kobe.￥Raza sintética desarrollada por Aboritas￥en 2033 para zonas templadas."
   },
   {
    "off": 5837,
    "budget": 49,
-   "en": "Even in this climate it hops￥about briskly.",
+   "en": "Incluso en este clima salta rápidamente.",
    "src": "B1B0:5595",
    "carry": "exact",
-   "long": "It's hopping around happily, even in￥this climate."
+   "long": "Está saltando felizmente, incluso en￥este clima."
   },
   {
    "off": 5886,
    "budget": 39,
-   "en": "Was that a somersault kick?",
+   "en": "¿Fue una patada de salto?",
    "src": "B1B0:5644",
    "carry": "exact"
   },
   {
    "off": 5925,
    "budget": 11,
-   "en": "What?",
+   "en": "¿Qué?",
    "src": "B1B0:5683",
    "carry": "exact"
   },
   {
    "off": 5936,
    "budget": 21,
-   "en": "Nothing.",
+   "en": "Nada.",
    "src": "B1B0:5694",
    "carry": "exact"
   },
@@ -726,34 +743,36 @@
    "en": "Do",
    "src": "B1B0:5715",
    "carry": "exact",
-   "long": "Dog"
+   "long": "Perro"
   },
   {
    "off": 5960,
    "budget": 49,
-   "en": "It's a ＠黄Humming Dog＠白 with modified￥vocal cords.",
+   "en": "Es una Perro de humido con cuerdas vocales",
    "src": "B1B0:5718",
    "carry": "candidate_ok",
    "en_candidate": "A ＠黄'humming dog'＠白,￥vocal cords remade.",
    "sim": 0.98,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: new PS1 long"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: new PS1 long",
+   "long": "Es un ＠黄Perro zumbón＠白 con cuerdas vocales￥modificadas."
   },
   {
    "off": 6009,
    "budget": 69,
-   "en": "Famously that remaking ended￥'dog noise pollution'.",
+   "en": "Es famoso que ese remaking terminó con la \"pollución por ruido de",
    "src": "B1B0:5769",
    "carry": "rebroken",
-   "long": "Those modified vocal cords famously￥solved the problem of noise from￥dogs.",
+   "long": "Esas cuerdas vocales modificadas￥resolvieron el problema del ruido de los￥perros.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6078,
    "budget": 49,
-   "en": "As expected of a Humming Dog, it's￥quiet.",
+   "en": "Como se esperaba de un Humming Dog, es",
    "src": "B1B0:5836",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Como buen perro cantor, no hace ningún￥ruido."
   },
   {
    "off": 6127,
@@ -761,133 +780,137 @@
    "en": "Ca",
    "src": "B1B0:5883",
    "carry": "exact",
-   "long": "Cat"
+   "long": "Gato"
   },
   {
    "off": 6130,
    "budget": 103,
-   "en": "A ＠黄'pochette pet'＠白.￥A pouched synthetic that was all￥the rage last year as bag and pet.",
+   "en": "A \"Mascota de polvo\"Un producto sintético en bolsas que fue muy popular el año pasado como bolsa y",
    "src": "B1B0:5886",
    "carry": "exact",
-   "long": "A ＠黄Purse Pet＠白. These synthetic￥marsupials doubled as handbags and￥pets, and were hugely popular with￥women last year."
+   "long": "Una ＠黄mascota-bolso＠白. Estos marsupiales￥sintéticos sirven de mascota y de bolso.￥El año pasado se pusieron de moda entre￥las mujeres."
   },
   {
    "off": 6233,
    "budget": 35,
-   "en": "This must be the feline variety.",
+   "en": "Esto debe ser la variedad felina.",
    "src": "B1B0:5989",
    "carry": "exact"
   },
   {
    "off": 6268,
    "budget": 79,
-   "en": "It seems hurt inside the pouch.￥A common thing with pochette pets.",
+   "en": "Parece herido dentro de la bolsa, algo￥común con las mascotas.",
    "src": "B1B0:6024",
    "carry": "rebroken",
-   "long": "It seems to have an injury inside￥its pouch. That's common with Purse￥Pets.",
+   "long": "Parece que tiene una herida en la bolsa.￥Es habitual en las mascotas-bolso.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6347,
    "budget": 47,
-   "en": "Women's cosmetics seem to injure the￥inside of their pouches.",
+   "en": "Los cosméticos de las mujeres parecen dañar el",
    "src": "B1B0:6101",
    "carry": "candidate_edit",
    "en_candidate": "Women's cosmetics wound the belly.",
    "sim": 0.9,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "Los cosméticos de las mujeres parecen￥dañar el interior de sus bolsas."
   },
   {
    "off": 6394,
    "budget": 59,
-   "en": "Poor thing. Women go crazy over￥cosmetics.",
+   "en": "Las mujeres se vuelven locas por los￥cosméticos.",
    "src": "B1B0:6142",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Pobre animal. Las mujeres pierden la￥cabeza por los cosméticos."
   },
   {
    "off": 6453,
    "budget": 53,
-   "en": "Talk like that hurts women.",
+   "en": "Hablar así hace daño a las mujeres.",
    "src": "B1B0:6199",
    "carry": "rebroken",
-   "long": "Remarks like that are what hurt￥women's feelings.",
+   "long": "Comentarios como ese son los que￥lastiman los sentimientos de las￥mujeres.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6506,
    "budget": 25,
-   "en": "The front desk is ahead.",
+   "en": "La recepción está por",
    "src": "B1B0:6250",
    "carry": "exact",
-   "long": "Reception is straight ahead."
+   "long": "La recepción está justo por delante."
   },
   {
    "off": 6531,
    "budget": 27,
-   "en": "Consulting room beyond.",
+   "en": "Sala de consultas más",
    "src": "B1B0:6275",
    "carry": "exact",
-   "long": "The examination room seems to be￥further back."
+   "long": "La sala de exámenes parece estar más￥atrás."
   },
   {
    "off": 6558,
    "budget": 63,
-   "en": "All carry IDs.￥Proper Neo Kobe citizens.",
+   "en": "Todos tienen identidad, ciudadanos de￥Neo Kobe.",
    "src": "B1B0:6302",
    "carry": "exact",
-   "long": "They all have IDs. They appear to be￥registered Neo Kobe citizens."
+   "long": "Todos tienen identificación. Parecen ser￥ciudadanos registrados de Neo Kobe."
   },
   {
    "off": 6621,
    "budget": 25,
-   "en": "Nobody looks suspicious.",
+   "en": "Nadie parece sospechoso.",
    "src": "B1B0:6365",
    "carry": "exact"
   },
   {
    "off": 6646,
    "budget": 63,
-   "en": "The animals wear collars and tags.￥They seem to be pets.",
+   "en": "Los animales llevan collares y￥etiquetas.",
    "src": "B1B0:6390",
    "carry": "candidate_ok",
    "en_candidate": "The animals wear collars and tags.￥They seem to be pets.",
    "sim": 0.92,
-   "long": "The animals have collars and￥registration tags. They seem to be￥pets."
+   "long": "Los animales tienen collares y etiquetas￥de registro. Parecen mascotas."
   },
   {
    "off": 6709,
    "budget": 89,
-   "en": "The sign says aggressive pets must be￥kept on a chain or brought in a cage.",
+   "en": "El letrero dice que las mascotas agresivas deben ser mantenidas en una cadena o llevadas",
    "src": "B1B0:6502",
    "carry": "candidate_edit",
    "en_candidate": "or be brought in a cage.",
    "sim": 0.71,
-   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: PS1 pair B1B0:6453+6502 merged; 鎖で繋ぐ (chain)"
+   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: PS1 pair B1B0:6453+6502 merged; 鎖で繋ぐ (chain)",
+   "long": "El letrero dice que las mascotas￥agresivas deben ir atadas a una cadena o￥transportadas en una jaula."
   },
   {
    "off": 6798,
    "budget": 51,
-   "en": "Notices on pet insurance and￥inoculations.",
+   "en": "Notificaciones sobre seguros de mascotas y",
    "src": "B1B0:6551",
    "carry": "rebroken",
-   "long": "There are notices about pet￥insurance and vaccinations.",
+   "long": "Hay avisos sobre seguros de mascotas y￥vacunas.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6849,
    "budget": 89,
-   "en": "＠赤It's your fault! You barely earn a￥living! ＠水Then get out, you airhead!",
+   "en": "＠赤¡Es tu culpa, apenas ganas la vida!￥＠水¡Entonces sal de aquí, cabeza de aire!",
    "src": "B1B0:6600",
    "carry": "candidate_ok",
    "en_candidate": "＠赤It's your fault! You barely earn a￥living! ＠水Then get out, you airhead!",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "＠赤¡Es tu culpa, apenas ganas la vida!￥＠水¡Entonces sal de aquí, cabeza de￥chorlito!"
   },
   {
    "off": 6938,
    "budget": 53,
-   "en": "Its owners don't seem to have a￥happy marriage.",
+   "en": "Sus dueños no parecen tener una relación￥feliz.",
    "src": "B1B0:6685",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -895,16 +918,16 @@
   {
    "off": 6991,
    "budget": 47,
-   "en": "A parrot with too good a￥memory is trouble.",
+   "en": "Un loro con una memoria demasiado buena es un",
    "src": "B1B0:6736",
    "carry": "rebroken",
-   "long": "A parrot with too good a memory can￥be trouble.",
+   "long": "Un loro con una memoria demasiado buena￥puede ser un problema.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7038,
    "budget": 75,
-   "en": "＠水Ha! Leave me if you want. No other￥man would have you!",
+   "en": "＠水¡Déjame si quieres, ¡ningún otro hombre￥te querría!",
    "src": "B1B0:6781",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -912,47 +935,49 @@
   {
    "off": 7113,
    "budget": 67,
-   "en": "＠赤You wouldn't know, but I was￥quite the thing when young!!",
+   "en": "＠赤¡No lo sabrías, pero yo era muy buena￥cuando era joven!!",
    "src": "B1B0:6854",
    "carry": "exact",
-   "long": "＠赤You don't know this, but I got￥plenty of action when I was young!"
+   "long": "＠赤¡No sabes esto, pero yo tenía mucha￥acción cuando era joven!"
   },
   {
    "off": 7180,
    "budget": 39,
-   "en": "(Really? That woman with the long￥face?)",
+   "en": "(Realmente, esa mujer con la cara",
    "src": "B1B0:6921",
    "carry": "candidate_ok",
    "en_candidate": "(Really? That woman with the long￥face?)",
    "sim": 0.93,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "(¿En serio, esa mujer con la cara￥larga?)"
   },
   {
    "off": 7219,
    "budget": 59,
-   "en": "＠赤I can't live with you!!￥Separate rooms, separate!!",
+   "en": "¡No puedo vivir contigo! ¡Cámaras separadas, separadas!!",
    "src": "B1B0:6966",
    "carry": "rebroken",
-   "long": "＠赤I can't live with you! I'm leaving!￥We're separating!",
+   "long": "＠赤¡No puedo vivir contigo, me voy, nos￥separamos!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7278,
    "budget": 55,
-   "en": "(Don't say separate so.￥I'm separated myself...)",
+   "en": "(No digas separado así. Yo mismo estoy￥separado...)",
    "src": "B1B0:7023",
    "carry": "candidate_ok",
    "en_candidate": "(Don't say separate so.￥I'm separated myself...)",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "(Stop going on about separation. I'm￥separated, too.)"
+   "long": "(Deja de hablar de separación. Yo￥también estoy separado.)"
   },
   {
    "off": 7333,
    "budget": 5,
-   "en": "Ask",
+   "en": "Preg",
    "src": "B1B0:7076",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Preguntar"
   },
   {
    "off": 7338,
@@ -964,16 +989,16 @@
   {
    "off": 7351,
    "budget": 47,
-   "en": "Heard talk of Snatchers about￥here?",
+   "en": "¿Has oído hablar de los Snatchers aquí?",
    "src": "B1B0:7094",
    "carry": "rebroken",
-   "long": "Heard any rumors about Snatchers￥around here?",
+   "long": "¿Has oído algún rumor sobre los￥Snatchers por aquí?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7398,
    "budget": 47,
-   "en": "We're safe. We have a dog.",
+   "en": "Estamos a salvo, tenemos un perro.",
    "src": "B1B0:7139",
    "carry": "candidate_edit",
    "en_candidate": "We're safe. We have a dog. This￥hospital should be safe, too.￥Snatchers hate dogs, don't they?",
@@ -983,57 +1008,60 @@
   {
    "off": 7445,
    "budget": 63,
-   "en": "This hospital should be safe, too.￥Snatchers hate dogs, don't they?",
+   "en": "Este hospital también debería estar a salvo. ¿Los raptores",
    "src": "B1B0:7139",
    "carry": "candidate_edit",
    "en_candidate": "We're safe. We have a dog. This￥hospital should be safe, too.￥Snatchers hate dogs, don't they?",
    "sim": 0.73,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B1B0:7139"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment 2/2 of B1B0:7139",
+   "long": "Este hospital también debería estar a￥salvo. ¿Los Snatchers odian a los￥perros?"
   },
   {
    "off": 7508,
    "budget": 63,
-   "en": "Unproven, but animals with a￥keen nose can tell, they say.",
+   "en": "No se ha probado, pero dicen que los animales con una nariz",
    "src": "B1B0:7246",
    "carry": "exact",
-   "long": "It's unconfirmed, but animals with a￥keen sense of smell can supposedly￥tell them apart."
+   "long": "No está confirmado, pero los animales￥con un fuerte sentido del olfato￥supuestamente pueden distinguirlos."
   },
   {
    "off": 7571,
    "budget": 59,
-   "en": "That's right. I hear that's why more￥households are getting pets lately.",
+   "en": "Es cierto, he oído que es por eso que más hogares reciben",
    "src": "B1B0:7309",
    "carry": "candidate_edit",
    "en_candidate": "Right.￥So more homes keep pets, they say.",
    "sim": 0.96,
-   "note": "re-adapted 2026-09-30: new PS1 long + 最近"
+   "note": "re-adapted 2026-09-30: new PS1 long + 最近",
+   "long": "Es cierto, he oído que es por eso que￥más hogares están adoptando mascotas￥últimamente."
   },
   {
    "off": 7630,
    "budget": 53,
-   "en": "Snatchers? Do those things really￥exist?",
+   "en": "¿Los Snatchers? ¿Esas cosas realmente￥existen?",
    "src": "B1B0:7362",
    "carry": "exact"
   },
   {
    "off": 7683,
    "budget": 51,
-   "en": "They won't show up￥in front of animals?",
+   "en": "¿No aparecerán frente a los animales?",
    "src": "B1B0:7415",
    "carry": "exact",
-   "long": "We're safe, aren't we? They wouldn't￥show themselves around animals."
+   "long": "Estamos a salvo, ¿no? No se mostrarían￥alrededor de animales."
   },
   {
    "off": 7734,
    "budget": 15,
-   "en": "OLEEN Hospital",
+   "en": "El Hospital",
    "src": "B1B0:7466",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hospital OLEEN"
   },
   {
    "off": 7749,
    "budget": 75,
-   "en": "Excuse me. Do you know anything￥about OLEEN Hospital?",
+   "en": "Disculpe, ¿sabe algo sobre el Hospital￥OLEEN?",
    "src": "B1B0:7481",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1041,139 +1069,141 @@
   {
    "off": 7824,
    "budget": 65,
-   "en": "OLEEN? This is Oleen Hospital. Isn't￥that what you mean?",
+   "en": "Este es el Hospital Oleen, ¿no es eso lo￥que quieres decir?",
    "src": "B1B0:7554",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "OLEEN... Este es el Hospital Oleen, ¿no￥es eso lo que quiere decir?"
   },
   {
    "off": 7889,
    "budget": 47,
-   "en": "OLEEN? That's not here.",
+   "en": "Eso no está aquí.",
    "src": "B1B0:7619",
    "carry": "exact"
   },
   {
    "off": 7936,
    "budget": 37,
-   "en": "Hm... some other hospital?",
+   "en": "¿Algún otro hospital?",
    "src": "B1B0:7666",
    "carry": "exact",
-   "long": "I don't know. Some other hospital,￥perhaps?"
+   "long": "¿Otro hospital, quizá?"
   },
   {
    "off": 7973,
    "budget": 11,
-   "en": "Its line",
+   "en": "Su línea",
    "src": "B1B0:7703",
    "carry": "exact",
-   "long": "Its specialty"
+   "long": "Su especialidad"
   },
   {
    "off": 7984,
    "budget": 25,
-   "en": "What hospital is this?",
+   "en": "¿Qué hospital es este?",
    "src": "B1B0:7714",
    "carry": "exact",
-   "long": "What kind of hospital is this?"
+   "long": "¿Qué clase de hospital es este?"
   },
   {
    "off": 8009,
    "budget": 89,
-   "en": "Oh, you came not knowing?￥This is a pet hospital.￥Sorry, but robots won't do.",
+   "en": "Es un hospital para mascotas, lo siento,￥pero los robots no funcionan.",
    "src": "B1B0:7739",
    "carry": "exact",
-   "long": "You came here without knowing? It's￥a pet hospital. Sorry, I don't think￥they treat robots."
+   "long": "Es un hospital de mascotas. Lo siento,￥no creo que traten robots."
   },
   {
    "off": 8098,
    "budget": 39,
-   "en": "I am not ill. I am perfectly normal!",
+   "en": "¡No estoy enfermo, soy perfectamente",
    "src": "B1B0:7828",
    "carry": "rebroken",
-   "long": "I'm not sick! I'm functioning￥normally!",
+   "long": "¡No estoy enfermo, estoy funcionando￥normalmente!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8137,
    "budget": 75,
-   "en": "The doctor here has a fine name.￥Good vets are scarce of late.",
+   "en": "El doctor de aquí tiene un buen nombre. Los buenos veterinarios rara vez",
    "src": "B1B0:7865",
    "carry": "rebroken",
-   "long": "The doctor here has an excellent￥reputation. Good vets are hard to￥find these days.",
+   "long": "El médico tiene una excelente￥reputación. Los buenos veterinarios son￥difíciles de encontrar en estos días.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8212,
    "budget": 87,
-   "en": "No gene work direct, but the￥treatment is sound.￥An Aborits service shop as well.",
+   "en": "Ningún gen funciona directamente, pero￥el tratamiento es saludable.",
    "src": "B1B0:7938",
    "carry": "exact",
-   "long": "They don't do genetic modifications￥here, but you can trust their￥treatment. They're an Aborits￥service center, too."
+   "long": "Aquí no hacen modificaciones genéticas,￥pero puedes confiar en su tratamiento.￥Además, es centro de servicio Aborits."
   },
   {
    "off": 8299,
    "budget": 47,
-   "en": "The hospital is also certified by￥the Bioethics Oversight Association.",
+   "en": "El hospital también está certificado por la",
    "src": "B1B0:8025",
    "carry": "candidate_ok",
    "en_candidate": "Certified by the Bioethics￥Watch too.",
    "sim": 0.98,
-   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 long"
+   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 long",
+   "long": "El hospital también está certificado por￥la Asociación de Supervisión de￥Bioética."
   },
   {
    "off": 8346,
    "budget": 11,
-   "en": "The doctor",
+   "en": "El doctor",
    "src": "B1B0:8068",
    "carry": "exact",
-   "long": "Hospital doctor"
+   "long": "Médico del hospital"
   },
   {
    "off": 8357,
    "budget": 25,
-   "en": "What's the doctor like?",
+   "en": "¿Cómo es el doctor?",
    "src": "B1B0:8079",
    "carry": "exact",
-   "long": "What's the doctor here like?"
+   "long": "¿Cómo es el doctor aquí?"
   },
   {
    "off": 8382,
    "budget": 93,
-   "en": "A licensed doctor with gene-work￥licence. Only here do they see￥these ones unbooked.",
+   "en": "Un doctor licenciado con licencia de￥trabajo genérico.",
    "src": "B1B0:8104",
    "carry": "rebroken",
-   "long": "He's a certified doctor with a￥genetic engineering license. This is￥about the only place that sees our￥pets without an appointment.",
+   "long": "Es un médico certificado con licencia de￥ingeniería genética. Este es el único￥lugar que atiende a nuestras mascotas￥sin cita.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 8475,
    "budget": 27,
-   "en": "A licensed doctor, then.",
+   "en": "Un médico con licencia,",
    "src": "B1B0:8193",
    "carry": "exact",
-   "long": "A certified, licensed doctor."
+   "long": "Un médico certificado y licenciado."
   },
   {
    "off": 8502,
    "budget": 49,
-   "en": "A fine doctor, fond of animals.￥Sound too...",
+   "en": "Un buen doctor, amante de los animales.",
    "src": "B1B0:8220",
    "carry": "exact",
-   "long": "A wonderful doctor who loves￥animals. Very skilled, too."
+   "long": "Un médico maravilloso que ama a los￥animales. Muy hábil también."
   },
   {
    "off": 8551,
    "budget": 33,
-   "en": "Sniff... yaah! It stinks!",
+   "en": "Sniff... ¡Apesta!",
    "src": "B1B0:8269",
    "carry": "rebroken",
-   "long": "Sniff, sniff. Ugh! That stinks!",
+   "long": "Sniff, sniff. ¡Uf! ¡Eso apesta!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8584,
    "budget": 25,
-   "en": "Huh? That reeks!",
+   "en": "¿Eh? ¡Eso huele mal!",
    "src": "B1B0:8300",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1181,100 +1211,104 @@
   {
    "off": 8609,
    "budget": 23,
-   "en": "It's the animals.",
+   "en": "Son los animales.",
    "src": "B1B0:8323",
    "carry": "exact"
   },
   {
    "off": 8632,
    "budget": 31,
-   "en": "So that's what I smelled.",
+   "en": "Así que eso es lo que olía.",
    "src": "B1B0:8346",
    "carry": "exact"
   },
   {
    "off": 8663,
    "budget": 19,
-   "en": "A pollution.",
+   "en": "Una contaminación.",
    "src": "B1B0:8377",
    "carry": "exact",
-   "long": "A kind of pollution."
+   "long": "Una especie de contaminación."
   },
   {
    "off": 8682,
    "budget": 7,
-   "en": "Show",
+   "en": "Mostra",
    "src": "B1B0:8396",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mostrar"
   },
   {
    "off": 8689,
    "budget": 15,
-   "en": "JUNKER ID",
+   "en": "IDENTIFICACIÓN",
    "src": "B1B0:8403",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Carné de JUNKER"
   },
   {
    "off": 8704,
    "budget": 21,
-   "en": "Are you police?",
+   "en": "¿Eres policía?",
    "src": "B1B0:8418",
    "carry": "exact",
-   "long": "Are you with the police?"
+   "long": "¿Eres de la policía?"
   },
   {
    "off": 8725,
    "budget": 29,
-   "en": "Did something really happen?",
+   "en": "¿De verdad sucedió algo?",
    "src": "B1B0:8439",
    "carry": "exact",
-   "long": "Really, has something happened?"
+   "long": "¿De verdad ha ocurrido algo?"
   },
   {
    "off": 8754,
    "budget": 5,
-   "en": "Drop",
+   "en": "Deja",
    "src": "B1B0:8468",
    "carry": "exact",
-   "long": "Candy"
+   "long": "Caramelos"
   },
   {
    "off": 8759,
    "budget": 21,
-   "en": "Candy for pets?",
+   "en": "¿Candy para",
    "src": "B1B0:8473",
    "carry": "exact",
-   "long": "Is that candy for pets?"
+   "long": "¿Es eso un caramelo para mascotas?"
   },
   {
    "off": 8780,
    "budget": 11,
-   "en": "Chess man",
+   "en": "Hombre de",
    "src": "B1B0:8494",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 8791,
    "budget": 37,
-   "en": "What's that? A new pet gum?",
+   "en": "¿Qué es eso, un nuevo chicle para",
    "src": "B1B0:8505",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Qué es eso, un nuevo chicle para￥mascotas?"
   },
   {
    "off": 8828,
    "budget": 23,
-   "en": "What about it?",
+   "en": "¿Y qué?",
    "src": "B1B0:8540",
    "carry": "exact"
   },
   {
    "off": 8851,
    "budget": 13,
-   "en": "Video memory",
+   "en": "Memoria de",
    "src": "B1B0:8563",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Memoria de vídeo"
   },
   {
    "off": 8864,
@@ -1286,18 +1320,18 @@
   {
    "off": 8877,
    "budget": 41,
-   "en": "I'm after the hospital with￥this neon?",
+   "en": "¿Estoy tras el hospital con este neón?",
    "src": "B1B0:8589",
    "carry": "candidate_ok",
    "en_candidate": "I'm after the hospital with￥this neon?",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "I'm looking for the hospital with￥this neon sign."
+   "long": "Estoy buscando el hospital con este￥letrero de neón."
   },
   {
    "off": 8918,
    "budget": 63,
-   "en": "That's not our sign. It does look￥similar, though.",
+   "en": "No es nuestra señal. Pero se parece.",
    "src": "B1B0:8632",
    "carry": "candidate_ok",
    "en_candidate": "That's not our sign. It does look￥similar, though.",
@@ -1307,45 +1341,47 @@
   {
    "off": 8981,
    "budget": 49,
-   "en": "Really alike...￥but not the same, surely?",
+   "en": "Realmente parecido... pero no lo mismo,",
    "src": "B1B0:8699",
    "carry": "exact",
-   "long": "It really does look similar. But￥isn't it different?"
+   "long": "Realmente se parece, pero ¿no es￥distinta?"
   },
   {
    "off": 9030,
    "budget": 31,
-   "en": "A different hospital?",
+   "en": "¿Un hospital diferente?",
    "src": "B1B0:8748",
    "carry": "exact",
-   "long": "Isn't that a different hospital?"
+   "long": "¿No será un hospital distinto?"
   },
   {
    "off": 9061,
    "budget": 21,
-   "en": "Animals scare me.",
+   "en": "Los animales me",
    "src": "B1B0:8779",
    "carry": "exact",
-   "long": "I'm not good with animals."
+   "long": "No soy bueno con los animales."
   },
   {
    "off": 9082,
    "budget": 39,
-   "en": "Please don't. I can't handle￥animals.",
+   "en": "Por favor no lo hagas, no puedo",
    "src": "B1B0:8800",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Por favor, no lo hagas. No aguanto los￥animales."
   },
   {
    "off": 9121,
    "budget": 49,
-   "en": "I'll pass. Animals are robots'￥natural enemies.",
+   "en": "Los animales son enemigos naturales de los",
    "src": "B1B0:8839",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Paso. Los animales son enemigos￥naturales de los robots."
   },
   {
    "off": 9170,
    "budget": 53,
-   "en": "The sign in the memory used the￥alphabet.",
+   "en": "El signo en la memoria usó el alfabeto.",
    "src": "B1B0:8888",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1353,157 +1389,161 @@
   {
    "off": 9223,
    "budget": 33,
-   "en": "The sign here is in kanji...",
+   "en": "El letrero aquí está en kanji...",
    "src": "B1B0:8939",
    "carry": "exact",
-   "long": "This sign uses Chinese characters."
+   "long": "Este letrero usa caracteres chinos."
   },
   {
    "off": 9256,
    "budget": 73,
-   "en": "The ID card proving all JUNKER￥authority. Keep it safe.",
+   "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B1B0:8972",
    "carry": "rebroken",
-   "long": "This ID card certifies all your￥JUNKER authority. Take good care of￥it.",
+   "long": "Esta tarjeta de identidad certifica toda￥su autoridad JUNKER. Cuídela bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 9329,
    "budget": 7,
-   "en": "Funds",
+   "en": "Fondos",
    "src": "B1B0:9041",
    "carry": "exact"
   },
   {
    "off": 9336,
    "budget": 35,
-   "en": "Money provided by JUNKER.",
+   "en": "Dinero proporcionado por JUNKER.",
    "src": "B1B0:9048",
    "carry": "exact"
   },
   {
    "off": 9371,
    "budget": 35,
-   "en": "Candy found in Jean's pocket.",
+   "en": "Un dulce encontrado en el bolsillo",
    "src": "B1B0:9083",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Un dulce encontrado en el bolsillo de￥Jean."
   },
   {
    "off": 9406,
    "budget": 7,
-   "en": "Proof",
+   "en": "Prueba",
    "src": "B1B0:9118",
    "carry": "exact",
-   "long": "Evidence"
+   "long": "Pruebas"
   },
   {
    "off": 9413,
    "budget": 3,
-   "en": "Pc",
+   "en": "PC",
    "src": "B1B0:9125",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 9416,
    "budget": 67,
-   "en": "The chess piece Gibson carried, a￥clue to Queen Hospital's name.",
+   "en": "La pieza de ajedrez que llevaba Gibson, una pista del nombre del",
    "src": "B1B0:9128",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pieza de ajedrez que llevaba Gibson,￥una pista del nombre del Hospital Queen."
   },
   {
    "off": 9483,
    "budget": 37,
-   "en": "The chess piece Gibson carried.",
+   "en": "La pieza de ajedrez que llevaba",
    "src": "B1B0:9195",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pieza de ajedrez que llevaba Gibson."
   },
   {
    "off": 9520,
    "budget": 49,
-   "en": "An image recovered from Little￥John's memory.",
+   "en": "Una imagen recuperada de la memoria de Little",
    "src": "B1B0:9232",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Una imagen recuperada de la memoria de￥Little John."
   },
   {
    "off": 9569,
    "budget": 9,
-   "en": "Red Sq.",
+   "en": "Plaza",
    "src": "B1B0:9279",
    "carry": "exact",
-   "long": "Red Square"
+   "long": "Plaza Roja"
   },
   {
    "off": 9578,
    "budget": 41,
-   "en": "A still photo hidden in￥the Chief's rm",
+   "en": "Una foto escondida en el cuartel del",
    "src": "B1B0:9288",
    "carry": "exact",
-   "long": "The photograph hidden in the chief's￥office."
+   "long": "La fotografía escondida en la oficina￥del jefe."
   },
   {
    "off": 9619,
    "budget": 5,
-   "en": "Hall",
+   "en": "Vest",
    "src": "B1B0:9329",
    "carry": "exact",
-   "long": "Temple"
+   "long": "Templo"
   },
   {
    "off": 9624,
    "budget": 49,
-   "en": "Temple painting from a￥Queen Hospital room.",
+   "en": "Pintura del templo de una habitación del",
    "src": "B1B0:9334",
    "carry": "rebroken",
-   "long": "The cathedral picture that hung in a￥room at Queen Hospital.",
+   "long": "La imagen de la catedral que colgaba en￥una habitación del Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9673,
    "budget": 67,
-   "en": "Its built-in chip contains all of￥your data, Gillian.",
+   "en": "Su chip incorporado contiene todos sus￥datos, Gillian.",
    "src": "B1B0:9381",
    "carry": "exact"
   },
   {
    "off": 9740,
    "budget": 51,
-   "en": "Case expenses are covered￥as work requires.",
+   "en": "Los gastos del caso se cubren según lo requiera el",
    "src": "B1B0:9448",
    "carry": "rebroken",
-   "long": "In principle, there's no limit on￥necessary investigation expenses.",
+   "long": "En principio, no hay límite en los￥gastos de investigación necesarios.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9791,
    "budget": 47,
-   "en": "The candy Jean handed out￥to the orphans.",
+   "en": "Los dulces que Jean distribuyó a los",
    "src": "B1B0:9497",
    "carry": "rebroken",
-   "long": "The candy Jean handed out to￥children at the orphanage.",
+   "long": "Los dulces que Jean repartió a los niños￥del orfanato.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9838,
    "budget": 59,
-   "en": "So the piece pointed to the name￥of Queen Hospital.",
+   "en": "Así que la pieza apuntaba al nombre del￥Hospital Queen.",
    "src": "B1B0:9542",
    "carry": "rebroken",
-   "long": "The piece seems to have been a clue￥to the name Queen Hospital.",
+   "long": "La pieza parece haber sido una pista￥para el nombre Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9897,
    "budget": 57,
-   "en": "A wooden chess piece. The queen.",
+   "en": "Una pieza de ajedrez de madera. La￥reina.",
    "src": "B1B0:9599",
    "carry": "exact"
   },
   {
    "off": 9954,
    "budget": 53,
-   "en": "An image of the QUEEN Hospital neon￥sign.",
+   "en": "Una imagen del letrero de neón del￥Hospital Queen.",
    "src": "B1B0:9656",
    "carry": "candidate_ok",
    "en_candidate": "An image of the QUEEN Hospital neon￥sign.",
@@ -1513,27 +1553,29 @@
   {
    "off": 10007,
    "budget": 67,
-   "en": "It reads Hospital OLEEN. It must be￥a hospital's neon sign.",
+   "en": "Lee el Hospital OLEEN, debe ser el signo￥de neón del hospital.",
    "src": "B1B0:9709",
    "carry": "candidate_ok",
    "en_candidate": "It reads Hospital OLEEN. It must be￥a hospital's neon sign.",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Pone Hospital OLEEN. Debe de ser el￥letrero de neón de un hospital."
   },
   {
    "off": 10074,
    "budget": 65,
-   "en": "A photograph of Red Square in Moscow￥before the Catastrophe.",
+   "en": "Una fotografía de la Plaza Roja en Moscú antes de la Catástrofe.",
    "src": "B1B0:9776",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Una fotografía de la Plaza Roja en Moscú￥antes de la Catástrofe."
   },
   {
    "off": 10139,
    "budget": 69,
-   "en": "Saint Basil's. A famous temple￥in Moscow before the￥Catastrophe.",
+   "en": "San Basilio, un famoso templo en Moscú￥antes de la Catástrofe.",
    "src": "B1B0:9841",
    "carry": "rebroken",
-   "long": "St. Basil's Cathedral, a famous￥cathedral in Moscow before the￥Catastrophe.",
+   "long": "La catedral de San Basilio, una famosa￥catedral en Moscú antes de la￥Catástrofe.",
    "note": "Saturn jp has 1 more break"
   },
   {

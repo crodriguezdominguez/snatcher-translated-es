@@ -63,6 +63,12 @@ LEDGER = os.path.join(WORK, "saturn", "build", "exec_alloc.json")
 HOLE_LO, HOLE_HI = 0x060E71F0, 0x060E7BAE     # the outer bounds: table entries 0x83C0..0x889E, zero in the pristine table
 TABLE_ADDR, TABLE_LO = 0x060E6CF0, 0x8140
 TABLE_N = 0x1734
+# Invalid Shift-JIS entries used by the wallpaper menu's executable stubs.
+SPARE_RUNS = [(0x060E806A + 0x200 * k, 0x060E80F0 + 0x200 * k) for k in range(8)]
+SPARE_CODES = {
+    TABLE_LO + (address - TABLE_ADDR) // 2
+    for lo, hi in SPARE_RUNS for address in range(lo, hi, 2)
+}
 TR = os.path.join(ROOT, "saturn", "translation")
 PAIR_TABLE = os.path.join(WORK, "saturn", "pair_table_sat.json")
 ALIGN = 4
@@ -82,6 +88,7 @@ def _text_codes(s, table):
     `table` (pair -> [slot, code]; a pair without one = two fullwidth letters),
     everything non-ASCII through textcodec (colour codes, ￥, ▽, kana, kanji)."""
     from textcodec import char_to_code
+    from satglyphs import is_pair_char
     out = set()
     run = ""
 
@@ -99,7 +106,7 @@ def _text_codes(s, table):
                     out.add(code_to_sjis(c if c is not None else char_to_code("？")))
 
     for ch in s:
-        if ord(ch) < 0x80:
+        if is_pair_char(ch):
             run += ch
         else:
             flush(run)
@@ -170,7 +177,7 @@ def used_codes(exe=None, table=None):
                     used |= _text_codes(n[key], table)
     for path in sorted(glob.glob(os.path.join(TR, "subs_*.json"))):
         for c in json.load(open(path, encoding="utf-8")).get("cues", []):
-            for t in (c.get("rows") or []) + (c.get("rows_plain") or []) + [c.get("speaker") or "", c.get("en") or ""]:
+            for t in (c.get("rows") or []) + (c.get("rows_plain") or []) + [c.get("label", c.get("speaker")), c.get("en")]:
                 if t:
                     used |= _text_codes(t, table)
     used |= _exec_codes(exe)

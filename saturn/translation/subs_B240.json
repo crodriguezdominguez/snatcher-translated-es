@@ -21,14 +21,14 @@
    "size": 2203246,
    "speaker": "TV",
    "colour": 7,
-   "en": "With twelve hours until the Kyoto Summit,",
+   "en": "Con doce horas hasta la Cumbre de Kioto,",
    "rows": [
-    "With twelve hours until the",
-    "Kyoto Summit,"
+    "Con doce horas hasta la",
+    "Cumbre de Kioto,"
    ],
    "rows_plain": [
-    "With twelve hours until the Kyoto",
-    "Summit,"
+    "Con doce horas hasta la Cumbre de",
+    "Kioto,"
    ],
    "enabled": true
   },
@@ -43,38 +43,60 @@
    "size": 2203246,
    "speaker": "TV",
    "colour": 7,
-   "en": "delegates from around the world are arriving in Kyoto.",
+   "en": "los delegados de todo el mundo están llegando a Kioto.",
    "rows": [
-    "delegates from around the",
-    "world are arriving in Kyoto."
+    "los delegados de todo el",
+    "mundo están llegando a",
+    "Kioto."
    ],
    "rows_plain": [
-    "delegates from around the world are",
-    "arriving in Kyoto."
+    "los delegados de todo el mundo",
+    "están llegando a Kioto."
    ],
    "enabled": true
   },
   {
-   "id": "B240_c5f24c",
+   "id": "B240_c5f24c_es1",
    "reel": 139,
    "sdaif": "SDAIF_D9.AIF",
    "rate": 22050,
    "frames": 550798,
    "b0": 1322818,
+   "b1": 1648349,
+   "size": 2203246,
+   "speaker": "TV",
+   "colour": 7,
+   "en": "Las encuestas recientes en el país y en el extranjero muestran un creciente",
+   "rows": [
+    "Las encuestas recientes en",
+    "el país y en el extranjero",
+    "muestran un creciente"
+   ],
+   "rows_plain": [
+    "Las encuestas recientes en el país y",
+    "en el extranjero muestran un",
+    "creciente"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_c5f24c_es2",
+   "reel": 139,
+   "sdaif": "SDAIF_D9.AIF",
+   "rate": 22050,
+   "frames": 550798,
+   "b0": 1648349,
    "b1": 1782129,
    "size": 2203246,
    "speaker": "TV",
    "colour": 7,
-   "en": "Recent polls at home and abroad show growing support for a complete quarantine",
+   "en": "apoyo a una cuarentena completa.",
    "rows": [
-    "Recent polls at home and",
-    "abroad show growing support",
-    "for a complete quarantine"
+    "apoyo a una cuarentena",
+    "completa."
    ],
    "rows_plain": [
-    "Recent polls at home and abroad show",
-    "growing support for a complete",
-    "quarantine"
+    "apoyo a una cuarentena completa."
    ],
    "enabled": true
   },
@@ -89,39 +111,65 @@
    "size": 2203246,
    "speaker": "TV",
    "colour": 7,
-   "en": "of Neo Kobe, apparently driven by fears of Snatcher infiltration.",
+   "en": "de Neo Kobe, aparentemente movido por el miedo a la infiltración de Snatcher.",
    "rows": [
-    "of Neo Kobe, apparently",
-    "driven by fears of Snatcher",
-    "infiltration."
+    "de Neo Kobe, aparentemente",
+    "movido por el miedo a la",
+    "infiltración de Snatcher."
    ],
    "rows_plain": [
-    "of Neo Kobe, apparently driven by",
-    "fears of Snatcher infiltration."
+    "de Neo Kobe, aparentemente movido",
+    "por el miedo a la infiltración de",
+    "Snatcher."
    ],
    "enabled": true
   },
   {
-   "id": "B240_f72",
+   "id": "B240_f72_es1",
    "line": 628,
    "act": 3,
    "sector": 79,
    "offset": 154,
    "size": 61390,
    "b0": 0,
+   "b1": 53094,
+   "speaker": "Mika",
+   "colour": 3,
+   "en": "Ahora que se confirma la muerte del jefe, JUNKER pronto perderá su",
+   "rows": [
+    "Ahora que se confirma la",
+    "muerte del jefe, JUNKER",
+    "pronto perderá su"
+   ],
+   "rows_plain": [
+    "Ahora que se confirma la muerte",
+    "del jefe, JUNKER pronto perderá su"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B240_f72_es2",
+   "line": 628,
+   "act": 3,
+   "sector": 79,
+   "offset": 154,
+   "size": 61390,
+   "b0": 53094,
    "b1": 61390,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Now that the chief's death is confirmed, JUNKER will soon lose its authority.",
+   "en": "autoridad.",
    "rows": [
-    "Now that the chief's death",
-    "is confirmed, JUNKER will",
-    "soon lose its authority."
+    "autoridad."
    ],
    "rows_plain": [
-    "Now that the chief's death is",
-    "confirmed, JUNKER will soon lose its",
-    "authority."
+    "autoridad."
    ],
    "enabled": true,
    "face": [
@@ -142,14 +190,15 @@
    "b1": 43592,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The summit will decide Neo Kobe's fate in twelve hours.",
+   "en": "La cumbre decidirá el destino de Neo Kobe en doce horas.",
    "rows": [
-    "The summit will decide Neo",
-    "Kobe's fate in twelve hours."
+    "La cumbre decidirá el",
+    "destino de Neo Kobe en",
+    "doce horas."
    ],
    "rows_plain": [
-    "The summit will decide Neo Kobe's",
-    "fate in twelve hours."
+    "La cumbre decidirá el destino de",
+    "Neo Kobe en doce horas."
    ],
    "enabled": true
   },
@@ -164,15 +213,16 @@
    "b1": 49810,
    "speaker": "Mika",
    "colour": 3,
-   "en": "They say a nuclear bomb will wipe out the city and its Snatchers.",
+   "en": "Dicen que una bomba nuclear acabará con la ciudad y sus Snatchers.",
    "rows": [
-    "They say a nuclear bomb will",
-    "wipe out the city and its",
-    "Snatchers."
+    "Dicen que una bomba",
+    "nuclear acabará con la",
+    "ciudad y sus Snatchers."
    ],
    "rows_plain": [
-    "They say a nuclear bomb will wipe",
-    "out the city and its Snatchers."
+    "Dicen que una bomba nuclear",
+    "acabará con la ciudad y sus",
+    "Snatchers."
    ],
    "enabled": true
   },
@@ -187,12 +237,12 @@
    "b1": 19049,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Insane! In the 21st century?",
+   "en": "¿En el siglo XXI?",
    "rows": [
-    "Insane! In the 21st century?"
+    "¿En el siglo XXI?"
    ],
    "rows_plain": [
-    "Insane! In the 21st century?"
+    "¿En el siglo XXI?"
    ],
    "enabled": true,
    "face": [
@@ -213,15 +263,15 @@
    "b1": 69318,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's not just a rumor. Every country fears the spread of Snatchers.",
+   "en": "No es solo un rumor: cada país teme la propagación de Snatchers.",
    "rows": [
-    "It's not just a rumor. Every",
-    "country fears the spread of",
+    "No es solo un rumor: cada",
+    "país teme la propagación de",
     "Snatchers."
    ],
    "rows_plain": [
-    "It's not just a rumor. Every country",
-    "fears the spread of Snatchers."
+    "No es solo un rumor: cada país teme",
+    "la propagación de Snatchers."
    ],
    "enabled": true
   },
@@ -236,15 +286,16 @@
    "b1": 46211,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The chief was going to the summit to stop that. But now there's no hope.",
+   "en": "El jefe iba a la cumbre para detener eso, pero ahora no hay esperanza.",
    "rows": [
-    "The chief was going to the",
-    "summit to stop that. But now",
-    "there's no hope."
+    "El jefe iba a la cumbre",
+    "para detener eso, pero",
+    "ahora no hay esperanza."
    ],
    "rows_plain": [
-    "The chief was going to the summit to",
-    "stop that. But now there's no hope."
+    "El jefe iba a la cumbre para",
+    "detener eso, pero ahora no hay",
+    "esperanza."
    ],
    "enabled": true
   },
@@ -259,15 +310,15 @@
    "b1": 43561,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The government began pressuring JUNKER several months ago.",
+   "en": "El gobierno comenzó a presionar a JUNKER hace varios meses.",
    "rows": [
-    "The government began",
-    "pressuring JUNKER several",
-    "months ago."
+    "El gobierno comenzó a",
+    "presionar a JUNKER hace",
+    "varios meses."
    ],
    "rows_plain": [
-    "The government began pressuring",
-    "JUNKER several months ago."
+    "El gobierno comenzó a presionar a",
+    "JUNKER hace varios meses."
    ],
    "enabled": true
   },
@@ -282,38 +333,59 @@
    "b1": 46628,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Your transfer to JUNKER was our last chance, Gillian.",
+   "en": "Tu traslado a JUNKER fue nuestra última oportunidad, Gillian.",
    "rows": [
-    "Your transfer to JUNKER was",
-    "our last chance, Gillian."
+    "Tu traslado a JUNKER fue",
+    "nuestra última",
+    "oportunidad, Gillian."
    ],
    "rows_plain": [
-    "Your transfer to JUNKER was our last",
-    "chance, Gillian."
+    "Tu traslado a JUNKER fue nuestra",
+    "última oportunidad, Gillian."
    ],
    "enabled": true
   },
   {
-   "id": "B240_f80",
+   "id": "B240_f80_es1",
    "line": 636,
    "act": 3,
    "sector": 242,
    "offset": 901,
    "size": 54887,
    "b0": 0,
+   "b1": 48352,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Ahora que incluso el jefe fue secuestrado, tienen menos razones para confiar",
+   "rows": [
+    "Ahora que incluso el jefe",
+    "fue secuestrado, tienen",
+    "menos razones para confiar"
+   ],
+   "rows_plain": [
+    "Ahora que incluso el jefe fue",
+    "secuestrado, tienen menos razones",
+    "para confiar"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_f80_es2",
+   "line": 636,
+   "act": 3,
+   "sector": 242,
+   "offset": 901,
+   "size": 54887,
+   "b0": 48352,
    "b1": 54887,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Now that even the chief was snatched, they have even less reason to trust JUNKER.",
+   "en": "en JUNKER.",
    "rows": [
-    "Now that even the chief was",
-    "snatched, they have even",
-    "less reason to trust JUNKER."
+    "en JUNKER."
    ],
    "rows_plain": [
-    "Now that even the chief was",
-    "snatched, they have even less reason",
-    "to trust JUNKER."
+    "en JUNKER."
    ],
    "enabled": true
   },
@@ -328,14 +400,14 @@
    "b1": 38755,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The military and FBI will apparently take over.",
+   "en": "Parece que el ejército y el FBI se harán cargo.",
    "rows": [
-    "The military and FBI will",
-    "apparently take over."
+    "Parece que el ejército y el",
+    "FBI se harán cargo."
    ],
    "rows_plain": [
-    "The military and FBI will",
-    "apparently take over."
+    "Parece que el ejército y el FBI se",
+    "harán cargo."
    ],
    "enabled": true
   },
@@ -350,14 +422,14 @@
    "b1": 33791,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. That will also be decided in twelve hours.",
+   "en": "Eso también se decidirá en doce horas.",
    "rows": [
-    "Yes. That will also be",
-    "decided in twelve hours."
+    "Eso también se decidirá en",
+    "doce horas."
    ],
    "rows_plain": [
-    "Yes. That will also be decided in",
-    "twelve hours."
+    "Eso también se decidirá en doce",
+    "horas."
    ],
    "enabled": true
   },
@@ -372,13 +444,14 @@
    "b1": 35237,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Twelve hours to find their hideout.",
+   "en": "Doce horas para encontrar su escondite.",
    "rows": [
-    "Twelve hours to find their",
-    "hideout."
+    "Doce horas para encontrar",
+    "su escondite."
    ],
    "rows_plain": [
-    "Twelve hours to find their hideout."
+    "Doce horas para encontrar su",
+    "escondite."
    ],
    "enabled": true,
    "face": [
@@ -399,14 +472,14 @@
    "b1": 25130,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Or we're dead, along with everyone in the city.",
+   "en": "O estamos muertos, junto con todos en la ciudad.",
    "rows": [
-    "Or we're dead, along with",
-    "everyone in the city."
+    "O estamos muertos, junto",
+    "con todos en la ciudad."
    ],
    "rows_plain": [
-    "Or we're dead, along with everyone",
-    "in the city."
+    "O estamos muertos, junto con todos",
+    "en la ciudad."
    ],
    "enabled": true
   },
@@ -421,15 +494,15 @@
    "b1": 39626,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "To them, this city's a tumor. Cut it out and sink it.",
+   "en": "Para ellos la ciudad es un tumor. Quieren extirparlo y hundirla.",
    "rows": [
-    "To them, this city's a",
-    "tumor. Cut it out and sink",
-    "it."
+    "Para ellos la ciudad es un",
+    "tumor. Quieren extirparlo y",
+    "hundirla."
    ],
    "rows_plain": [
-    "To them, this city's a tumor. Cut it",
-    "out and sink it."
+    "Para ellos la ciudad es un tumor.",
+    "Quieren extirparlo y hundirla."
    ],
    "enabled": true
   },
@@ -444,14 +517,15 @@
    "b1": 30675,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We have to strike the Snatchers' base before that.",
+   "en": "Tenemos que atacar la base de los Snatchers antes de eso.",
    "rows": [
-    "We have to strike the",
-    "Snatchers' base before that."
+    "Tenemos que atacar la base",
+    "de los Snatchers antes de",
+    "eso."
    ],
    "rows_plain": [
-    "We have to strike the Snatchers'",
-    "base before that."
+    "Tenemos que atacar la base de los",
+    "Snatchers antes de eso."
    ],
    "enabled": true
   },
@@ -466,12 +540,12 @@
    "b1": 12090,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Can you do it, Gillian?",
+   "en": "¿Puedes hacerlo, Gillian?",
    "rows": [
-    "Can you do it, Gillian?"
+    "¿Puedes hacerlo, Gillian?"
    ],
    "rows_plain": [
-    "Can you do it, Gillian?"
+    "¿Puedes hacerlo, Gillian?"
    ],
    "enabled": true
   },
@@ -486,13 +560,13 @@
    "b1": 18316,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "If we can find their hideout.",
+   "en": "Si podemos encontrar su escondite.",
    "rows": [
-    "If we can find their",
-    "hideout."
+    "Si podemos encontrar su",
+    "escondite."
    ],
    "rows_plain": [
-    "If we can find their hideout."
+    "Si podemos encontrar su escondite."
    ],
    "enabled": true
   },
@@ -507,16 +581,15 @@
    "b1": 60352,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Attacking places like Queen Hospital won't help. We have to hit their main base.",
+   "en": "Atacar el Hospital Queen no basta. Hay que destruir su base principal.",
    "rows": [
-    "Attacking places like Queen",
-    "Hospital won't help. We have",
-    "to hit their main base."
+    "Atacar el Hospital Queen no",
+    "basta. Hay que destruir su",
+    "base principal."
    ],
    "rows_plain": [
-    "Attacking places like Queen Hospital",
-    "won't help. We have to hit their",
-    "main base."
+    "Atacar el Hospital Queen no basta.",
+    "Hay que destruir su base principal."
    ],
    "enabled": true
   },
@@ -531,14 +604,14 @@
    "b1": 22086,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What about the chief Snatcher's memory?",
+   "en": "¿Qué hay de la memoria del jefe Snatcher?",
    "rows": [
-    "What about the chief",
-    "Snatcher's memory?"
+    "¿Qué hay de la memoria del",
+    "jefe Snatcher?"
    ],
    "rows_plain": [
-    "What about the chief Snatcher's",
-    "memory?"
+    "¿Qué hay de la memoria del jefe",
+    "Snatcher?"
    ],
    "enabled": true
   },
@@ -553,15 +626,15 @@
    "b1": 48219,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Completely erased, as before. A form of self-destruction.",
+   "en": "Completamente borrada, como antes: una forma de autodestrucción.",
    "rows": [
-    "Completely erased, as",
-    "before. A form of",
-    "self-destruction."
+    "Completamente borrada, como",
+    "antes: una forma de",
+    "autodestrucción."
    ],
    "rows_plain": [
-    "Completely erased, as before. A form",
-    "of self-destruction."
+    "Completamente borrada, como antes:",
+    "una forma de autodestrucción."
    ],
    "enabled": true
   },
@@ -576,38 +649,65 @@
    "b1": 36639,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal! What about tracing Jamie's videophone call?",
+   "en": "Metal. ¿Qué tal rastrear la llamada de Jamie por videoteléfono?",
    "rows": [
-    "Metal! What about tracing",
-    "Jamie's videophone call?"
+    "Metal. ¿Qué tal rastrear la",
+    "llamada de Jamie por",
+    "videoteléfono?"
    ],
    "rows_plain": [
-    "Metal! What about tracing Jamie's",
-    "videophone call?"
+    "Metal. ¿Qué tal rastrear la llamada",
+    "de Jamie por videoteléfono?"
    ],
    "enabled": true
   },
   {
-   "id": "B240_f93",
+   "id": "B240_f93_es1",
    "line": 649,
    "act": 3,
    "sector": 438,
    "offset": 1200,
    "size": 62410,
    "b0": 0,
+   "b1": 41606,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "No había tiempo suficiente, pero definitivamente vino de",
+   "rows": [
+    "No había tiempo",
+    "suficiente, pero",
+    "definitivamente vino de"
+   ],
+   "rows_plain": [
+    "No había tiempo suficiente, pero",
+    "definitivamente vino de"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B240_f93_es2",
+   "line": 649,
+   "act": 3,
+   "sector": 438,
+   "offset": 1200,
+   "size": 62410,
+   "b0": 41606,
    "b1": 62410,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "There wasn't enough time. But it definitely came from somewhere in this city.",
+   "en": "alguna parte de esta ciudad.",
    "rows": [
-    "There wasn't enough time.",
-    "But it definitely came from",
-    "somewhere in this city."
+    "alguna parte de esta",
+    "ciudad."
    ],
    "rows_plain": [
-    "There wasn't enough time. But it",
-    "definitely came from somewhere in",
-    "this city."
+    "alguna parte de esta ciudad."
    ],
    "enabled": true,
    "face": [
@@ -628,13 +728,13 @@
    "b1": 30542,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Damn it! Where? Where are they?",
+   "en": "¡Maldita sea! ¿Dónde se esconde?",
    "rows": [
-    "Damn it! Where? Where are",
-    "they?"
+    "¡Maldita sea! ¿Dónde se",
+    "esconde?"
    ],
    "rows_plain": [
-    "Damn it! Where? Where are they?"
+    "¡Maldita sea! ¿Dónde se esconde?"
    ],
    "enabled": true,
    "face": [
@@ -655,14 +755,13 @@
    "b1": 28052,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Can't you remember anything, Gillian?",
+   "en": "¿No puedes recordar nada, Gillian?",
    "rows": [
-    "Can't you remember anything,",
+    "¿No puedes recordar nada,",
     "Gillian?"
    ],
    "rows_plain": [
-    "Can't you remember anything,",
-    "Gillian?"
+    "¿No puedes recordar nada, Gillian?"
    ],
    "enabled": true
   },
@@ -677,15 +776,15 @@
    "b1": 63781,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Did Jamie say anything about a connection to the Snatchers?",
+   "en": "¿Dijo Jamie algo sobre una conexión con los Snatchers?",
    "rows": [
-    "Did Jamie say anything about",
-    "a connection to the",
+    "¿Dijo Jamie algo sobre una",
+    "conexión con los",
     "Snatchers?"
    ],
    "rows_plain": [
-    "Did Jamie say anything about a",
-    "connection to the Snatchers?"
+    "¿Dijo Jamie algo sobre una",
+    "conexión con los Snatchers?"
    ],
    "enabled": true
   },
@@ -700,36 +799,55 @@
    "b1": 32707,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I can't remember a thing.",
+   "en": "No recuerdo nada.",
    "rows": [
-    "I can't remember a thing."
+    "No recuerdo nada."
    ],
    "rows_plain": [
-    "I can't remember a thing."
+    "No recuerdo nada."
    ],
    "enabled": true
   },
   {
-   "id": "B240_f97",
+   "id": "B240_f97_es1",
    "line": 653,
    "act": 3,
    "sector": 520,
    "offset": 72,
    "size": 88664,
    "b0": 0,
+   "b1": 43657,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Metal, dime todo lo que sabes acerca de quién soy.",
+   "rows": [
+    "Metal, dime todo lo que",
+    "sabes acerca de quién soy."
+   ],
+   "rows_plain": [
+    "Metal, dime todo lo que sabes",
+    "acerca de quién soy."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_f97_es2",
+   "line": 653,
+   "act": 3,
+   "sector": 520,
+   "offset": 72,
+   "size": 88664,
+   "b0": 43657,
    "b1": 69496,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, tell me everything you know about who I am! Why was I sent to JUNKER?",
+   "en": "¿Por qué me enviaron a JUNKER?",
    "rows": [
-    "Metal, tell me everything",
-    "you know about who I am! Why",
-    "was I sent to JUNKER?"
+    "¿Por qué me enviaron a",
+    "JUNKER?"
    ],
    "rows_plain": [
-    "Metal, tell me everything you know",
-    "about who I am! Why was I sent to",
-    "JUNKER?"
+    "¿Por qué me enviaron a JUNKER?"
    ],
    "enabled": true
   },
@@ -744,12 +862,12 @@
    "b1": 88664,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where did I come from?",
+   "en": "¿De dónde he venido?",
    "rows": [
-    "Where did I come from?"
+    "¿De dónde he venido?"
    ],
    "rows_plain": [
-    "Where did I come from?"
+    "¿De dónde he venido?"
    ],
    "enabled": true
   },
@@ -784,14 +902,14 @@
    "b1": 33851,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The chief's gone! Tell me what you know, Metal!",
+   "en": "¡El jefe se ha ido! Dime lo que sabes, Metal.",
    "rows": [
-    "The chief's gone! Tell me",
-    "what you know, Metal!"
+    "¡El jefe se ha ido! Dime lo",
+    "que sabes, Metal."
    ],
    "rows_plain": [
-    "The chief's gone! Tell me what you",
-    "know, Metal!"
+    "¡El jefe se ha ido! Dime lo que",
+    "sabes, Metal."
    ],
    "enabled": true,
    "face": [
@@ -812,12 +930,12 @@
    "b1": 13356,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Well, you see...",
+   "en": "Bueno, ya ves...",
    "rows": [
-    "Well, you see..."
+    "Bueno, ya ves..."
    ],
    "rows_plain": [
-    "Well, you see..."
+    "Bueno, ya ves..."
    ],
    "enabled": true
   },
@@ -832,12 +950,12 @@
    "b1": 6281,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true
   },
@@ -852,14 +970,15 @@
    "b1": 60839,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood. With the chief dead, you're in command now.",
+   "en": "Entendido. Con el jefe muerto, ahora estás al mando.",
    "rows": [
-    "Understood. With the chief",
-    "dead, you're in command now."
+    "Entendido. Con el jefe",
+    "muerto, ahora estás al",
+    "mando."
    ],
    "rows_plain": [
-    "Understood. With the chief dead,",
-    "you're in command now."
+    "Entendido. Con el jefe muerto, ahora",
+    "estás al mando."
    ],
    "enabled": true
   },
@@ -874,12 +993,12 @@
    "b1": 15618,
    "speaker": "Mika",
    "colour": 3,
-   "en": "You knew?",
+   "en": "¿Lo sabías?",
    "rows": [
-    "You knew?"
+    "¿Lo sabías?"
    ],
    "rows_plain": [
-    "You knew?"
+    "¿Lo sabías?"
    ],
    "enabled": true
   },
@@ -894,12 +1013,12 @@
    "b1": 9774,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Of course.",
+   "en": "Por supuesto.",
    "rows": [
-    "Of course."
+    "Por supuesto."
    ],
    "rows_plain": [
-    "Of course."
+    "Por supuesto."
    ],
    "enabled": true
   },
@@ -914,58 +1033,98 @@
    "b1": 18297,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where were we rescued?",
+   "en": "¿Dónde nos rescataron?",
    "rows": [
-    "Where were we rescued?"
+    "¿Dónde nos rescataron?"
    ],
    "rows_plain": [
-    "Where were we rescued?"
+    "¿Dónde nos rescataron?"
    ],
    "enabled": true
   },
   {
-   "id": "B240_c9f8",
+   "id": "B240_c9f8_es1",
    "line": 662,
    "act": 3,
    "sector": 632,
    "offset": 1347,
    "size": 114485,
    "b0": 0,
-   "b1": 65504,
+   "b1": 60825,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You and Jamie were rescued three years ago, on September 25, 2039,",
+   "en": "Tú y Jamie fueron rescatados hace tres años, el 25 de septiembre de",
    "rows": [
-    "You and Jamie were rescued",
-    "three years ago, on",
-    "September 25, 2039,"
+    "Tú y Jamie fueron",
+    "rescatados hace tres años,",
+    "el 25 de septiembre de"
    ],
    "rows_plain": [
-    "You and Jamie were rescued three",
-    "years ago, on September 25, 2039,"
+    "Tú y Jamie fueron rescatados hace",
+    "tres años, el 25 de septiembre de"
    ],
    "enabled": true
   },
   {
-   "id": "B240_c9f8b",
+   "id": "B240_c9f8_es2",
+   "line": 662,
+   "act": 3,
+   "sector": 632,
+   "offset": 1347,
+   "size": 114485,
+   "b0": 60825,
+   "b1": 65504,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "2039,",
+   "rows": [
+    "2039,"
+   ],
+   "rows_plain": [
+    "2039,"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_c9f8b_es1",
    "line": 662,
    "act": 3,
    "sector": 632,
    "offset": 1347,
    "size": 114485,
    "b0": 65504,
+   "b1": 107386,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "de la zona neutral siberiana por la décimo séptima expedición",
+   "rows": [
+    "de la zona neutral siberiana",
+    "por la décimo séptima",
+    "expedición"
+   ],
+   "rows_plain": [
+    "de la zona neutral siberiana por la",
+    "décimo séptima expedición"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_c9f8b_es2",
+   "line": 662,
+   "act": 3,
+   "sector": 632,
+   "offset": 1347,
+   "size": 114485,
+   "b0": 107386,
    "b1": 114485,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "from the Siberian neutral zone by the seventeenth Siberian expedition.",
+   "en": "siberiana.",
    "rows": [
-    "from the Siberian neutral",
-    "zone by the seventeenth",
-    "Siberian expedition."
+    "siberiana."
    ],
    "rows_plain": [
-    "from the Siberian neutral zone by",
-    "the seventeenth Siberian expedition."
+    "siberiana."
    ],
    "enabled": true
   },
@@ -980,14 +1139,15 @@
    "b1": 38327,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "To be precise, you were found in cryogenic pods",
+   "en": "Para ser exactos, os encontraron en cápsulas criogénicas",
    "rows": [
-    "To be precise, you were",
-    "found in cryogenic pods"
+    "Para ser exactos, os",
+    "encontraron en cápsulas",
+    "criogénicas"
    ],
    "rows_plain": [
-    "To be precise, you were found in",
-    "cryogenic pods"
+    "Para ser exactos, os encontraron en",
+    "cápsulas criogénicas"
    ],
    "enabled": true
   },
@@ -1002,14 +1162,14 @@
    "b1": 70286,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "in an underground shelter near Moscow.",
+   "en": "en un refugio subterráneo cerca de Moscú.",
    "rows": [
-    "in an underground shelter",
-    "near Moscow."
+    "en un refugio subterráneo",
+    "cerca de Moscú."
    ],
    "rows_plain": [
-    "in an underground shelter near",
-    "Moscow."
+    "en un refugio subterráneo cerca de",
+    "Moscú."
    ],
    "enabled": true
   },
@@ -1024,14 +1184,14 @@
    "b1": 30083,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Cryogenic sleep? Artificial hibernation?",
+   "en": "¿Sueño criogénico? ¿Hibernación artificial?",
    "rows": [
-    "Cryogenic sleep? Artificial",
-    "hibernation?"
+    "¿Sueño criogénico?",
+    "¿Hibernación artificial?"
    ],
    "rows_plain": [
-    "Cryogenic sleep? Artificial",
-    "hibernation?"
+    "¿Sueño criogénico? ¿Hibernación",
+    "artificial?"
    ],
    "enabled": true
   },
@@ -1046,13 +1206,14 @@
    "b1": 19492,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This photo was taken at the time.",
+   "en": "Esta foto fue tomada en ese momento.",
    "rows": [
-    "This photo was taken at the",
-    "time."
+    "Esta foto fue tomada en",
+    "ese momento."
    ],
    "rows_plain": [
-    "This photo was taken at the time."
+    "Esta foto fue tomada en ese",
+    "momento."
    ],
    "enabled": true
   },
@@ -1067,14 +1228,14 @@
    "b1": 36047,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We don't know how long you'd been asleep there.",
+   "en": "No sabemos cuánto tiempo habías dormido allí.",
    "rows": [
-    "We don't know how long you'd",
-    "been asleep there."
+    "No sabemos cuánto tiempo",
+    "habías dormido allí."
    ],
    "rows_plain": [
-    "We don't know how long you'd been",
-    "asleep there."
+    "No sabemos cuánto tiempo habías",
+    "dormido allí."
    ],
    "enabled": true
   },
@@ -1089,14 +1250,14 @@
    "b1": 72976,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A third, empty pod was found with you.",
+   "en": "Una tercera cápsula vacía fue encontrada contigo.",
    "rows": [
-    "A third, empty pod was found",
-    "with you."
+    "Una tercera cápsula vacía",
+    "fue encontrada contigo."
    ],
    "rows_plain": [
-    "A third, empty pod was found with",
-    "you."
+    "Una tercera cápsula vacía fue",
+    "encontrada contigo."
    ],
    "enabled": true
   },
@@ -1111,12 +1272,12 @@
    "b1": 12651,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Three pods?",
+   "en": "¿Tres cápsulas?",
    "rows": [
-    "Three pods?"
+    "¿Tres cápsulas?"
    ],
    "rows_plain": [
-    "Three pods?"
+    "¿Tres cápsulas?"
    ],
    "enabled": true
   },
@@ -1131,38 +1292,58 @@
    "b1": 45861,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You were revived and placed under military protection.",
+   "en": "Fuiste revivido y puesto bajo protección militar.",
    "rows": [
-    "You were revived and placed",
-    "under military protection."
+    "Fuiste revivido y puesto",
+    "bajo protección militar."
    ],
    "rows_plain": [
-    "You were revived and placed under",
-    "military protection."
+    "Fuiste revivido y puesto bajo",
+    "protección militar."
    ],
    "enabled": true
   },
   {
-   "id": "B240_c9f14b",
+   "id": "B240_c9f14b_es1",
    "line": 668,
    "act": 3,
    "sector": 770,
    "offset": 608,
    "size": 106004,
    "b0": 45861,
+   "b1": 97936,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Ambos habíais perdido todos vuestros recuerdos, tal vez por un sueño criogénico",
+   "rows": [
+    "Ambos habíais perdido todos",
+    "vuestros recuerdos, tal vez",
+    "por un sueño criogénico"
+   ],
+   "rows_plain": [
+    "Ambos habíais perdido todos vuestros",
+    "recuerdos, tal vez por un sueño",
+    "criogénico"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_c9f14b_es2",
+   "line": 668,
+   "act": 3,
+   "sector": 770,
+   "offset": 608,
+   "size": 106004,
+   "b0": 97936,
    "b1": 106004,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You had both lost all your memories, perhaps from prolonged cryogenic sleep.",
+   "en": "prolongado.",
    "rows": [
-    "You had both lost all your",
-    "memories, perhaps from",
-    "prolonged cryogenic sleep."
+    "prolongado."
    ],
    "rows_plain": [
-    "You had both lost all your memories,",
-    "perhaps from prolonged cryogenic",
-    "sleep."
+    "prolongado."
    ],
    "enabled": true
   },
@@ -1177,13 +1358,12 @@
    "b1": 28494,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Or perhaps they'd been erased.",
+   "en": "O quizá los habían borrado.",
    "rows": [
-    "Or perhaps they'd been",
-    "erased."
+    "O quizá los habían borrado."
    ],
    "rows_plain": [
-    "Or perhaps they'd been erased."
+    "O quizá los habían borrado."
    ],
    "enabled": true,
    "face": [
@@ -1204,15 +1384,14 @@
    "b1": 33522,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This was your only possession when you were rescued.",
+   "en": "Esta fue tu única posesión cuando te rescataron.",
    "rows": [
-    "This was your only",
-    "possession when you were",
-    "rescued."
+    "Esta fue tu única posesión",
+    "cuando te rescataron."
    ],
    "rows_plain": [
-    "This was your only possession when",
-    "you were rescued."
+    "Esta fue tu única posesión cuando",
+    "te rescataron."
    ],
    "enabled": true
   },
@@ -1227,14 +1406,14 @@
    "b1": 40443,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Isn't that a picture of Harry as a child?",
+   "en": "¿No es una foto de Harry de cuando era niño?",
    "rows": [
-    "Isn't that a picture of",
-    "Harry as a child?"
+    "¿No es una foto de Harry de",
+    "cuando era niño?"
    ],
    "rows_plain": [
-    "Isn't that a picture of Harry as a",
-    "child?"
+    "¿No es una foto de Harry de cuando",
+    "era niño?"
    ],
    "enabled": true
   },
@@ -1249,15 +1428,14 @@
    "b1": 76894,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. Harry is your son, yours and Jamie's. DNA tests confirmed it.",
+   "en": "Sí, Harry es tu hijo, el tuyo y el de Jamie.",
    "rows": [
-    "Yes. Harry is your son,",
-    "yours and Jamie's. DNA tests",
-    "confirmed it."
+    "Sí, Harry es tu hijo, el",
+    "tuyo y el de Jamie."
    ],
    "rows_plain": [
-    "Yes. Harry is your son, yours and",
-    "Jamie's. DNA tests confirmed it."
+    "Sí, Harry es tu hijo, el tuyo y el",
+    "de Jamie."
    ],
    "enabled": true
   },
@@ -1272,36 +1450,56 @@
    "b1": 19429,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The old man was my son?",
+   "en": "¿El viejo era mi hijo?",
    "rows": [
-    "The old man was my son?"
+    "¿El viejo era mi hijo?"
    ],
    "rows_plain": [
-    "The old man was my son?"
+    "¿El viejo era mi hijo?"
    ],
    "enabled": true
   },
   {
-   "id": "B240_c9f20",
+   "id": "B240_c9f20_es1",
    "line": 674,
    "act": 3,
    "sector": 901,
    "offset": 950,
    "size": 89788,
    "b0": 0,
+   "b1": 79427,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Usando los datos de la foto, te identificamos como Gillian Seed y Jamie",
+   "rows": [
+    "Usando los datos de la",
+    "foto, te identificamos",
+    "como Gillian Seed y Jamie"
+   ],
+   "rows_plain": [
+    "Usando los datos de la foto, te",
+    "identificamos como Gillian Seed y",
+    "Jamie"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B240_c9f20_es2",
+   "line": 674,
+   "act": 3,
+   "sector": 901,
+   "offset": 950,
+   "size": 89788,
+   "b0": 79427,
    "b1": 89788,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Using the photo's data, we identified you as Gillian Seed and Jamie Lorraine.",
+   "en": "Lorraine.",
    "rows": [
-    "Using the photo's data, we",
-    "identified you as Gillian",
-    "Seed and Jamie Lorraine."
+    "Lorraine."
    ],
    "rows_plain": [
-    "Using the photo's data, we",
-    "identified you as Gillian Seed and",
-    "Jamie Lorraine."
+    "Lorraine."
    ],
    "enabled": true
   },
@@ -1316,14 +1514,15 @@
    "b1": 51406,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Both American citizens, born in the 1970s.",
+   "en": "Ambos son ciudadanos americanos, nacidos en la década de 1970.",
    "rows": [
-    "Both American citizens, born",
-    "in the 1970s."
+    "Ambos son ciudadanos",
+    "americanos, nacidos en la",
+    "década de 1970."
    ],
    "rows_plain": [
-    "Both American citizens, born in the",
-    "1970s."
+    "Ambos son ciudadanos americanos,",
+    "nacidos en la década de 1970."
    ],
    "enabled": true
   },
@@ -1338,12 +1537,12 @@
    "b1": 27842,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The 1970s?",
+   "en": "¿La década de 1970?",
    "rows": [
-    "The 1970s?"
+    "¿La década de 1970?"
    ],
    "rows_plain": [
-    "The 1970s?"
+    "¿La década de 1970?"
    ],
    "enabled": true
   },
@@ -1358,15 +1557,15 @@
    "b1": 72695,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You both disappeared in 1985. There are no records of you after that.",
+   "en": "Desaparecieron en 1985. No hay registros de ustedes después.",
    "rows": [
-    "You both disappeared in",
-    "1985. There are no records",
-    "of you after that."
+    "Desaparecieron en 1985. No",
+    "hay registros de ustedes",
+    "después."
    ],
    "rows_plain": [
-    "You both disappeared in 1985. There",
-    "are no records of you after that."
+    "Desaparecieron en 1985. No hay",
+    "registros de ustedes después."
    ],
    "enabled": true,
    "face": [
@@ -1407,14 +1606,14 @@
    "b1": 45554,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. You come from the world of fifty years ago.",
+   "en": "Vienes del mundo de hace cincuenta años.",
    "rows": [
-    "Yes. You come from the world",
-    "of fifty years ago."
+    "Vienes del mundo de hace",
+    "cincuenta años."
    ],
    "rows_plain": [
-    "Yes. You come from the world of",
-    "fifty years ago."
+    "Vienes del mundo de hace cincuenta",
+    "años."
    ],
    "enabled": true
   },
@@ -1429,14 +1628,14 @@
    "b1": 34247,
    "speaker": "Mika",
    "colour": 3,
-   "en": "But what does that have to do with the Snatchers?",
+   "en": "¿Pero qué tiene que ver eso con los Snatchers?",
    "rows": [
-    "But what does that have to",
-    "do with the Snatchers?"
+    "¿Pero qué tiene que ver",
+    "eso con los Snatchers?"
    ],
    "rows_plain": [
-    "But what does that have to do with",
-    "the Snatchers?"
+    "¿Pero qué tiene que ver eso con",
+    "los Snatchers?"
    ],
    "enabled": true
   },
@@ -1451,15 +1650,16 @@
    "b1": 65430,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Well, the expedition that rescued you had an accident on the way back.",
+   "en": "Bueno, la expedición que te salvó tuvo un accidente en el camino de regreso.",
    "rows": [
-    "Well, the expedition that",
-    "rescued you had an accident",
-    "on the way back."
+    "Bueno, la expedición que",
+    "te salvó tuvo un accidente",
+    "en el camino de regreso."
    ],
    "rows_plain": [
-    "Well, the expedition that rescued",
-    "you had an accident on the way back."
+    "Bueno, la expedición que te salvó",
+    "tuvo un accidente en el camino de",
+    "regreso."
    ],
    "enabled": true
   },
@@ -1474,14 +1674,14 @@
    "b1": 102336,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You both survived, but most of the team died.",
+   "en": "Ambos sobrevivieron, pero la mayoría del equipo murió.",
    "rows": [
-    "You both survived, but most",
-    "of the team died."
+    "Ambos sobrevivieron, pero la",
+    "mayoría del equipo murió."
    ],
    "rows_plain": [
-    "You both survived, but most of the",
-    "team died."
+    "Ambos sobrevivieron, pero la mayoría",
+    "del equipo murió."
    ],
    "enabled": true
   },
@@ -1496,37 +1696,61 @@
    "b1": 25462,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "There was a Snatcher among them.",
+   "en": "Había un Snatcher entre ellos.",
    "rows": [
-    "There was a Snatcher among",
-    "them."
+    "Había un Snatcher entre",
+    "ellos."
    ],
    "rows_plain": [
-    "There was a Snatcher among them."
+    "Había un Snatcher entre ellos."
    ],
    "enabled": true
   },
   {
-   "id": "B240_c9f29",
+   "id": "B240_c9f29_es1",
    "line": 683,
    "act": 3,
    "sector": 1099,
    "offset": 710,
    "size": 67969,
    "b0": 0,
+   "b1": 55063,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Antes de partir los examinaron a fondo. Si los",
+   "rows": [
+    "Antes de partir los",
+    "examinaron a fondo. Si los"
+   ],
+   "rows_plain": [
+    "Antes de partir los examinaron a",
+    "fondo. Si los"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B240_c9f29_es2",
+   "line": 683,
+   "act": 3,
+   "sector": 1099,
+   "offset": 710,
+   "size": 67969,
+   "b0": 55063,
    "b1": 67969,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They'd all been thoroughly examined before departure. So if they were snatched...",
+   "en": "suplantaron...",
    "rows": [
-    "They'd all been thoroughly",
-    "examined before departure.",
-    "So if they were snatched..."
+    "suplantaron..."
    ],
    "rows_plain": [
-    "They'd all been thoroughly examined",
-    "before departure. So if they were",
-    "snatched..."
+    "suplantaron..."
    ],
    "enabled": true,
    "face": [
@@ -1547,12 +1771,12 @@
    "b1": 14982,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Somewhere in Siberia.",
+   "en": "En algún lugar de Siberia.",
    "rows": [
-    "Somewhere in Siberia."
+    "En algún lugar de Siberia."
    ],
    "rows_plain": [
-    "Somewhere in Siberia."
+    "En algún lugar de Siberia."
    ],
    "enabled": true
   },
@@ -1567,12 +1791,12 @@
    "b1": 10373,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes.",
+   "en": "Sí.",
    "rows": [
-    "Yes."
+    "Sí."
    ],
    "rows_plain": [
-    "Yes."
+    "Sí."
    ],
    "enabled": true
   },
@@ -1587,13 +1811,13 @@
    "b1": 44985,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The government sent you both to JUNKER",
+   "en": "El gobierno los envió a ambos a JUNKER",
    "rows": [
-    "The government sent you both",
-    "to JUNKER"
+    "El gobierno los envió a",
+    "ambos a JUNKER"
    ],
    "rows_plain": [
-    "The government sent you both to",
+    "El gobierno los envió a ambos a",
     "JUNKER"
    ],
    "enabled": true
@@ -1609,15 +1833,15 @@
    "b1": 89459,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "to learn your identities and uncover the truth about Snatchers.",
+   "en": "para descubrir sus identidades y la verdad sobre los Snatchers.",
    "rows": [
-    "to learn your identities and",
-    "uncover the truth about",
-    "Snatchers."
+    "para descubrir sus",
+    "identidades y la verdad",
+    "sobre los Snatchers."
    ],
    "rows_plain": [
-    "to learn your identities and uncover",
-    "the truth about Snatchers."
+    "para descubrir sus identidades y la",
+    "verdad sobre los Snatchers."
    ],
    "enabled": true
   },
@@ -1632,15 +1856,15 @@
    "b1": 41223,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They hoped contact with Snatchers would restore your memories.",
+   "en": "Esperaban que el contacto con los Snatchers restaurara sus recuerdos.",
    "rows": [
-    "They hoped contact with",
-    "Snatchers would restore your",
-    "memories."
+    "Esperaban que el contacto",
+    "con los Snatchers restaurara",
+    "sus recuerdos."
    ],
    "rows_plain": [
-    "They hoped contact with Snatchers",
-    "would restore your memories."
+    "Esperaban que el contacto con los",
+    "Snatchers restaurara sus recuerdos."
    ],
    "enabled": true
   },
@@ -1655,12 +1879,13 @@
    "b1": 14498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Moscow, fifty years ago.",
+   "en": "Moscú, hace cincuenta años.",
    "rows": [
-    "Moscow, fifty years ago."
+    "Moscú, hace cincuenta",
+    "años."
    ],
    "rows_plain": [
-    "Moscow, fifty years ago."
+    "Moscú, hace cincuenta años."
    ],
    "enabled": true
   },
@@ -1675,15 +1900,15 @@
    "b1": 47706,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Almost everyone who knew Moscow then died in the outbreak.",
+   "en": "Casi todos los que conocían Moscú murieron en el brote.",
    "rows": [
-    "Almost everyone who knew",
-    "Moscow then died in the",
-    "outbreak."
+    "Casi todos los que",
+    "conocían Moscú murieron en",
+    "el brote."
    ],
    "rows_plain": [
-    "Almost everyone who knew Moscow then",
-    "died in the outbreak."
+    "Casi todos los que conocían Moscú",
+    "murieron en el brote."
    ],
    "enabled": true
   },
@@ -1698,14 +1923,14 @@
    "b1": 28588,
    "speaker": "Mika",
    "colour": 3,
-   "en": "So you two are the only living witnesses.",
+   "en": "Así que sois los únicos testigos que quedan.",
    "rows": [
-    "So you two are the only",
-    "living witnesses."
+    "Así que sois los únicos",
+    "testigos que quedan."
    ],
    "rows_plain": [
-    "So you two are the only living",
-    "witnesses."
+    "Así que sois los únicos testigos que",
+    "quedan."
    ],
    "enabled": true
   },
@@ -1720,13 +1945,13 @@
    "b1": 34364,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The old man. Harry was our son.",
+   "en": "El viejo, Harry, era nuestro hijo.",
    "rows": [
-    "The old man. Harry was our",
-    "son."
+    "El viejo, Harry, era",
+    "nuestro hijo."
    ],
    "rows_plain": [
-    "The old man. Harry was our son."
+    "El viejo, Harry, era nuestro hijo."
    ],
    "enabled": true
   },
@@ -1741,12 +1966,12 @@
    "b1": 10993,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Did he know?",
+   "en": "¿Lo sabía?",
    "rows": [
-    "Did he know?"
+    "¿Lo sabía?"
    ],
    "rows_plain": [
-    "Did he know?"
+    "¿Lo sabía?"
    ],
    "enabled": true
   },
@@ -1761,14 +1986,14 @@
    "b1": 45227,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No. It was top secret. He was told nothing.",
+   "en": "No. Era alto secreto. No le dijeron nada.",
    "rows": [
-    "No. It was top secret. He",
-    "was told nothing."
+    "No. Era alto secreto. No le",
+    "dijeron nada."
    ],
    "rows_plain": [
-    "No. It was top secret. He was told",
-    "nothing."
+    "No. Era alto secreto. No le dijeron",
+    "nada."
    ],
    "enabled": true
   },
@@ -1783,14 +2008,14 @@
    "b1": 51519,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "My God. I couldn't do anything for him.",
+   "en": "Dios mío, no podía hacer nada por él.",
    "rows": [
-    "My God. I couldn't do",
-    "anything for him."
+    "Dios mío, no podía hacer",
+    "nada por él."
    ],
    "rows_plain": [
-    "My God. I couldn't do anything for",
-    "him."
+    "Dios mío, no podía hacer nada por",
+    "él."
    ],
    "enabled": true
   },
@@ -1805,15 +2030,15 @@
    "b1": 60632,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Wait, Gillian. Didn't Jamie say they were holding her child hostage?",
+   "en": "Espera, Gillian. ¿No dijo Jamie que tenían a su hijo como rehén?",
    "rows": [
-    "Wait, Gillian. Didn't Jamie",
-    "say they were holding her",
-    "child hostage?"
+    "Espera, Gillian. ¿No dijo",
+    "Jamie que tenían a su hijo",
+    "como rehén?"
    ],
    "rows_plain": [
-    "Wait, Gillian. Didn't Jamie say they",
-    "were holding her child hostage?"
+    "Espera, Gillian. ¿No dijo Jamie",
+    "que tenían a su hijo como rehén?"
    ],
    "enabled": true,
    "face": [
@@ -1834,14 +2059,14 @@
    "b1": 60804,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's it! They're using Harry to threaten Jamie.",
+   "en": "¡Eso es! Están usando a Harry para amenazar a Jamie.",
    "rows": [
-    "That's it! They're using",
-    "Harry to threaten Jamie."
+    "¡Eso es! Están usando a",
+    "Harry para amenazar a Jamie."
    ],
    "rows_plain": [
-    "That's it! They're using Harry to",
-    "threaten Jamie."
+    "¡Eso es! Están usando a Harry para",
+    "amenazar a Jamie."
    ],
    "enabled": true
   },
@@ -1856,13 +2081,14 @@
    "b1": 21245,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We must find their hideout, fast!",
+   "en": "¡Hay que encontrar su escondite cuanto antes!",
    "rows": [
-    "We must find their hideout,",
-    "fast!"
+    "¡Hay que encontrar su",
+    "escondite cuanto antes!"
    ],
    "rows_plain": [
-    "We must find their hideout, fast!"
+    "¡Hay que encontrar su escondite",
+    "cuanto antes!"
    ],
    "enabled": true
   },
@@ -1877,12 +2103,12 @@
    "b1": 12346,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We have twelve hours.",
+   "en": "Tenemos doce horas.",
    "rows": [
-    "We have twelve hours."
+    "Tenemos doce horas."
    ],
    "rows_plain": [
-    "We have twelve hours."
+    "Tenemos doce horas."
    ],
    "enabled": true
   },
@@ -1897,15 +2123,16 @@
    "b1": 52019,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Let's review what we know, Gillian. We might find a clue.",
+   "en": "Vamos a repasar lo que sabemos, Gillian. Quizás encontramos una pista.",
    "rows": [
-    "Let's review what we know,",
-    "Gillian. We might find a",
-    "clue."
+    "Vamos a repasar lo que",
+    "sabemos, Gillian. Quizás",
+    "encontramos una pista."
    ],
    "rows_plain": [
-    "Let's review what we know, Gillian.",
-    "We might find a clue."
+    "Vamos a repasar lo que sabemos,",
+    "Gillian. Quizás encontramos una",
+    "pista."
    ],
    "enabled": true,
    "face": [
@@ -1926,14 +2153,14 @@
    "b1": 34139,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Right. Their behavior might tell us something.",
+   "en": "Su comportamiento podría decirnos algo.",
    "rows": [
-    "Right. Their behavior might",
-    "tell us something."
+    "Su comportamiento podría",
+    "decirnos algo."
    ],
    "rows_plain": [
-    "Right. Their behavior might tell us",
-    "something."
+    "Su comportamiento podría decirnos",
+    "algo."
    ],
    "enabled": true
   },
@@ -1948,14 +2175,15 @@
    "b1": 35087,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's go over what we've learned about the Snatchers.",
+   "en": "Vamos a repasar lo que hemos aprendido sobre los Snatchers.",
    "rows": [
-    "Let's go over what we've",
-    "learned about the Snatchers."
+    "Vamos a repasar lo que",
+    "hemos aprendido sobre los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "Let's go over what we've learned",
-    "about the Snatchers."
+    "Vamos a repasar lo que hemos",
+    "aprendido sobre los Snatchers."
    ],
    "enabled": true
   },
@@ -1970,13 +2198,13 @@
    "b1": 31368,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First, what is their weakness?",
+   "en": "Primero, ¿cuál es su debilidad?",
    "rows": [
-    "First, what is their",
-    "weakness?"
+    "Primero, ¿cuál es su",
+    "debilidad?"
    ],
    "rows_plain": [
-    "First, what is their weakness?"
+    "Primero, ¿cuál es su debilidad?"
    ],
    "enabled": true
   },
@@ -1991,13 +2219,14 @@
    "b1": 33095,
    "speaker": "Mika",
    "colour": 3,
-   "en": "It may be a kind of homing instinct.",
+   "en": "Quizá sea una especie de instinto de retorno.",
    "rows": [
-    "It may be a kind of homing",
-    "instinct."
+    "Quizá sea una especie de",
+    "instinto de retorno."
    ],
    "rows_plain": [
-    "It may be a kind of homing instinct."
+    "Quizá sea una especie de instinto de",
+    "retorno."
    ],
    "enabled": true,
    "face": [
@@ -2018,15 +2247,15 @@
    "b1": 81797,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Their base might be somewhere that reminds them of their creator.",
+   "en": "Su base podría estar en algún lugar que les recuerde a su creador.",
    "rows": [
-    "Their base might be",
-    "somewhere that reminds them",
-    "of their creator."
+    "Su base podría estar en",
+    "algún lugar que les recuerde",
+    "a su creador."
    ],
    "rows_plain": [
-    "Their base might be somewhere that",
-    "reminds them of their creator."
+    "Su base podría estar en algún lugar",
+    "que les recuerde a su creador."
    ],
    "enabled": true,
    "face": [
@@ -2047,14 +2276,15 @@
    "b1": 139162,
    "speaker": "Mika",
    "colour": 3,
-   "en": "I've seen many similar cases in criminal psychology.",
+   "en": "He visto muchos casos similares en psicología criminal.",
    "rows": [
-    "I've seen many similar cases",
-    "in criminal psychology."
+    "He visto muchos casos",
+    "similares en psicología",
+    "criminal."
    ],
    "rows_plain": [
-    "I've seen many similar cases in",
-    "criminal psychology."
+    "He visto muchos casos similares en",
+    "psicología criminal."
    ],
    "enabled": true,
    "face": [
@@ -2075,14 +2305,15 @@
    "b1": 24092,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Somewhere in this city that resembles Moscow.",
+   "en": "En algún lugar de esta ciudad que se parece a Moscú.",
    "rows": [
-    "Somewhere in this city that",
-    "resembles Moscow."
+    "En algún lugar de esta",
+    "ciudad que se parece a",
+    "Moscú."
    ],
    "rows_plain": [
-    "Somewhere in this city that",
-    "resembles Moscow."
+    "En algún lugar de esta ciudad que",
+    "se parece a Moscú."
    ],
    "enabled": true
   },
@@ -2097,14 +2328,13 @@
    "b1": 51626,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Moscow's cold, isn't it? It snows there in winter?",
+   "en": "Moscú tiene frío, ¿no es así?",
    "rows": [
-    "Moscow's cold, isn't it? It",
-    "snows there in winter?"
+    "Moscú tiene frío, ¿no es",
+    "así?"
    ],
    "rows_plain": [
-    "Moscow's cold, isn't it? It snows",
-    "there in winter?"
+    "Moscú tiene frío, ¿no es así?"
    ],
    "enabled": true,
    "face": [
@@ -2125,12 +2355,12 @@
    "b1": 3813,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Snow?",
+   "en": "¿La nieve?",
    "rows": [
-    "Snow?"
+    "¿La nieve?"
    ],
    "rows_plain": [
-    "Snow?"
+    "¿La nieve?"
    ],
    "enabled": true
   },
@@ -2145,14 +2375,14 @@
    "b1": 36076,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It hasn't snowed in Neo Kobe for years.",
+   "en": "No ha neado en Neo Kobe desde hace años.",
    "rows": [
-    "It hasn't snowed in Neo Kobe",
-    "for years."
+    "No ha neado en Neo Kobe",
+    "desde hace años."
    ],
    "rows_plain": [
-    "It hasn't snowed in Neo Kobe for",
-    "years."
+    "No ha neado en Neo Kobe desde hace",
+    "años."
    ],
    "enabled": true
   },
@@ -2167,12 +2397,12 @@
    "b1": 15046,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Then that's not it.",
+   "en": "Entonces no es eso.",
    "rows": [
-    "Then that's not it."
+    "Entonces no es eso."
    ],
    "rows_plain": [
-    "Then that's not it."
+    "Entonces no es eso."
    ],
    "enabled": true
   },
@@ -2187,14 +2417,14 @@
    "b1": 37966,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wait. What about that pollen? Snow Cedar!",
+   "en": "Espera, ¿qué pasa con ese polen? ¡Cedro de las nieves!",
    "rows": [
-    "Wait. What about that",
-    "pollen? Snow Cedar!"
+    "Espera, ¿qué pasa con ese",
+    "polen? ¡Cedro de las nieves!"
    ],
    "rows_plain": [
-    "Wait. What about that pollen? Snow",
-    "Cedar!"
+    "Espera, ¿qué pasa con ese polen?",
+    "¡Cedro de las nieves!"
    ],
    "enabled": true
   },
@@ -2209,14 +2439,14 @@
    "b1": 49814,
    "speaker": "Mika",
    "colour": 3,
-   "en": "There was snow in Jamie's videophone call, too.",
+   "en": "También hubo nieve en la llamada de Jamie.",
    "rows": [
-    "There was snow in Jamie's",
-    "videophone call, too."
+    "También hubo nieve en la",
+    "llamada de Jamie."
    ],
    "rows_plain": [
-    "There was snow in Jamie's videophone",
-    "call, too."
+    "También hubo nieve en la llamada",
+    "de Jamie."
    ],
    "enabled": true,
    "face": [
@@ -2237,15 +2467,15 @@
    "b1": 43167,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's it! Their hideout is somewhere along the Ina River.",
+   "en": "¡Ahí está! Su escondite está en algún lugar a lo largo del río Ina.",
    "rows": [
-    "That's it! Their hideout is",
-    "somewhere along the Ina",
-    "River."
+    "¡Ahí está! Su escondite está",
+    "en algún lugar a lo largo",
+    "del río Ina."
    ],
    "rows_plain": [
-    "That's it! Their hideout is",
-    "somewhere along the Ina River."
+    "¡Ahí está! Su escondite está en",
+    "algún lugar a lo largo del río Ina."
    ],
    "enabled": true,
    "face": [
@@ -2266,14 +2496,14 @@
    "b1": 38395,
    "speaker": "Mika",
    "colour": 3,
-   "en": "But the Ina River covers too much ground.",
+   "en": "Pero el río Ina cubre demasiado terreno.",
    "rows": [
-    "But the Ina River covers too",
-    "much ground."
+    "Pero el río Ina cubre",
+    "demasiado terreno."
    ],
    "rows_plain": [
-    "But the Ina River covers too much",
-    "ground."
+    "Pero el río Ina cubre demasiado",
+    "terreno."
    ],
    "enabled": true
   },
@@ -2288,14 +2518,15 @@
    "b1": 41069,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's put everything we've discussed on a map, Gillian.",
+   "en": "Vamos a poner todo lo que hemos discutido en un mapa, Gillian.",
    "rows": [
-    "Let's put everything we've",
-    "discussed on a map, Gillian."
+    "Vamos a poner todo lo que",
+    "hemos discutido en un mapa,",
+    "Gillian."
    ],
    "rows_plain": [
-    "Let's put everything we've discussed",
-    "on a map, Gillian."
+    "Vamos a poner todo lo que hemos",
+    "discutido en un mapa, Gillian."
    ],
    "enabled": true
   },
@@ -2310,14 +2541,14 @@
    "b1": 25610,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This is an enlarged map of the Ina River area",
+   "en": "Este es un mapa ampliado de la zona del río Ina",
    "rows": [
-    "This is an enlarged map of",
-    "the Ina River area"
+    "Este es un mapa ampliado",
+    "de la zona del río Ina"
    ],
    "rows_plain": [
-    "This is an enlarged map of the Ina",
-    "River area"
+    "Este es un mapa ampliado de la",
+    "zona del río Ina"
    ],
    "enabled": true
   },
@@ -2332,13 +2563,14 @@
    "b1": 53758,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "in southwestern Neo Kobe City.",
+   "en": "en el suroeste de la ciudad de Neo Kobe.",
    "rows": [
-    "in southwestern Neo Kobe",
-    "City."
+    "en el suroeste de la",
+    "ciudad de Neo Kobe."
    ],
    "rows_plain": [
-    "in southwestern Neo Kobe City."
+    "en el suroeste de la ciudad de Neo",
+    "Kobe."
    ],
    "enabled": true
   },
@@ -2353,14 +2585,15 @@
    "b1": 38680,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The blue areas show where Snow Cedar grows.",
+   "en": "Las áreas azules muestran dónde crece el cedro de las nieves.",
    "rows": [
-    "The blue areas show where",
-    "Snow Cedar grows."
+    "Las áreas azules muestran",
+    "dónde crece el cedro de las",
+    "nieves."
    ],
    "rows_plain": [
-    "The blue areas show where Snow Cedar",
-    "grows."
+    "Las áreas azules muestran dónde",
+    "crece el cedro de las nieves."
    ],
    "enabled": true
   },
@@ -2375,14 +2608,14 @@
    "b1": 42667,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now I'll overlay the Tube Liner routes.",
+   "en": "Ahora superpondré las líneas del metro.",
    "rows": [
-    "Now I'll overlay the Tube",
-    "Liner routes."
+    "Ahora superpondré las líneas",
+    "del metro."
    ],
    "rows_plain": [
-    "Now I'll overlay the Tube Liner",
-    "routes."
+    "Ahora superpondré las líneas del",
+    "metro."
    ],
    "enabled": true
   },
@@ -2397,15 +2630,15 @@
    "b1": 39546,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll isolate the areas where the routes and cedars overlap.",
+   "en": "Isolaré las áreas donde las rutas y los cedros se superponen.",
    "rows": [
-    "I'll isolate the areas where",
-    "the routes and cedars",
-    "overlap."
+    "Isolaré las áreas donde",
+    "las rutas y los cedros se",
+    "superponen."
    ],
    "rows_plain": [
-    "I'll isolate the areas where the",
-    "routes and cedars overlap."
+    "Isolaré las áreas donde las rutas",
+    "y los cedros se superponen."
    ],
    "enabled": true
   },
@@ -2420,14 +2653,15 @@
    "b1": 45095,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's still too big. All that ground in twelve hours?",
+   "en": "Aún es demasiado grande. ¿Todo ese terreno en doce horas?",
    "rows": [
-    "It's still too big. All that",
-    "ground in twelve hours?"
+    "Aún es demasiado grande.",
+    "¿Todo ese terreno en doce",
+    "horas?"
    ],
    "rows_plain": [
-    "It's still too big. All that ground",
-    "in twelve hours?"
+    "Aún es demasiado grande. ¿Todo ese",
+    "terreno en doce horas?"
    ],
    "enabled": true
   },
@@ -2442,12 +2676,12 @@
    "b1": 21222,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Don't give up, Gillian.",
+   "en": "No te rindas, Gillian.",
    "rows": [
-    "Don't give up, Gillian."
+    "No te rindas, Gillian."
    ],
    "rows_plain": [
-    "Don't give up, Gillian."
+    "No te rindas, Gillian."
    ],
    "enabled": true
   },
@@ -2462,15 +2696,15 @@
    "b1": 93522,
    "speaker": "Mika",
    "colour": 3,
-   "en": "If it reminds them of home, perhaps the geography is similar, too.",
+   "en": "Si les recuerda su hogar, tal vez la geografía también lo haga.",
    "rows": [
-    "If it reminds them of home,",
-    "perhaps the geography is",
-    "similar, too."
+    "Si les recuerda su hogar,",
+    "tal vez la geografía también",
+    "lo haga."
    ],
    "rows_plain": [
-    "If it reminds them of home, perhaps",
-    "the geography is similar, too."
+    "Si les recuerda su hogar, tal vez la",
+    "geografía también lo haga."
    ],
    "enabled": true
   },
@@ -2485,14 +2719,14 @@
    "b1": 123020,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The same terrain would give them the same view.",
+   "en": "El mismo terreno les daría la misma vista.",
    "rows": [
-    "The same terrain would give",
-    "them the same view."
+    "El mismo terreno les daría",
+    "la misma vista."
    ],
    "rows_plain": [
-    "The same terrain would give them the",
-    "same view."
+    "El mismo terreno les daría la",
+    "misma vista."
    ],
    "enabled": true
   },
@@ -2507,14 +2741,13 @@
    "b1": 35322,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll display a map of Moscow beside it.",
+   "en": "Pondré al lado un plano de Moscú.",
    "rows": [
-    "I'll display a map of Moscow",
-    "beside it."
+    "Pondré al lado un plano de",
+    "Moscú."
    ],
    "rows_plain": [
-    "I'll display a map of Moscow beside",
-    "it."
+    "Pondré al lado un plano de Moscú."
    ],
    "enabled": true
   },
@@ -2529,12 +2762,12 @@
    "b1": 14219,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh? Look at that!",
+   "en": "¡Mira eso!",
    "rows": [
-    "Huh? Look at that!"
+    "¡Mira eso!"
    ],
    "rows_plain": [
-    "Huh? Look at that!"
+    "¡Mira eso!"
    ],
    "enabled": true
   },
@@ -2549,14 +2782,14 @@
    "b1": 28108,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Look! The rivers have the same shape!",
+   "en": "¡Mira, los ríos tienen la misma forma!",
    "rows": [
-    "Look! The rivers have the",
-    "same shape!"
+    "¡Mira, los ríos tienen la",
+    "misma forma!"
    ],
    "rows_plain": [
-    "Look! The rivers have the same",
-    "shape!"
+    "¡Mira, los ríos tienen la misma",
+    "forma!"
    ],
    "enabled": true
   },
@@ -2571,13 +2804,12 @@
    "b1": 24085,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This one is the Moskva River.",
+   "en": "Este es el río Moskva.",
    "rows": [
-    "This one is the Moskva",
-    "River."
+    "Este es el río Moskva."
    ],
    "rows_plain": [
-    "This one is the Moskva River."
+    "Este es el río Moskva."
    ],
    "enabled": true
   },
@@ -2592,16 +2824,15 @@
    "b1": 72372,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Looks like our theory was right. Metal, show us where Jamie and I were rescued.",
+   "en": "Metal, muéstranos dónde Jamie y yo fuimos rescatados.",
    "rows": [
-    "Looks like our theory was",
-    "right. Metal, show us where",
-    "Jamie and I were rescued."
+    "Metal, muéstranos dónde",
+    "Jamie y yo fuimos",
+    "rescatados."
    ],
    "rows_plain": [
-    "Looks like our theory was right.",
-    "Metal, show us where Jamie and I",
-    "were rescued."
+    "Metal, muéstranos dónde Jamie y yo",
+    "fuimos rescatados."
    ],
    "enabled": true
   },
@@ -2616,12 +2847,12 @@
    "b1": 7486,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood.",
+   "en": "Entendido.",
    "rows": [
-    "Understood."
+    "Entendido."
    ],
    "rows_plain": [
-    "Understood."
+    "Entendido."
    ],
    "enabled": true
   },
@@ -2636,12 +2867,12 @@
    "b1": 6534,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Here.",
+   "en": "Toma.",
    "rows": [
-    "Here."
+    "Toma."
    ],
    "rows_plain": [
-    "Here."
+    "Toma."
    ],
    "enabled": true
   },
@@ -2656,14 +2887,14 @@
    "b1": 33573,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, what was here before the Catastrophe?",
+   "en": "Metal, ¿qué había aquí antes de la Catástrofe?",
    "rows": [
-    "Metal, what was here before",
-    "the Catastrophe?"
+    "Metal, ¿qué había aquí antes",
+    "de la Catástrofe?"
    ],
    "rows_plain": [
-    "Metal, what was here before the",
-    "Catastrophe?"
+    "Metal, ¿qué había aquí antes de la",
+    "Catástrofe?"
    ],
    "enabled": true
   },
@@ -2678,14 +2909,15 @@
    "b1": 25248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The Kremlin. The nerve center of the Soviet Union.",
+   "en": "El Kremlin, el centro nervioso de la Unión Soviética.",
    "rows": [
-    "The Kremlin. The nerve",
-    "center of the Soviet Union."
+    "El Kremlin, el centro",
+    "nervioso de la Unión",
+    "Soviética."
    ],
    "rows_plain": [
-    "The Kremlin. The nerve center of the",
-    "Soviet Union."
+    "El Kremlin, el centro nervioso de",
+    "la Unión Soviética."
    ],
    "enabled": true
   },
@@ -2700,15 +2932,14 @@
    "b1": 47114,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The Kremlin? The Snatcher said he was taking Jamie to the Kremlin!",
+   "en": "¡El Snatcher dijo que iba a llevar a Jamie al Kremlin!",
    "rows": [
-    "The Kremlin? The Snatcher",
-    "said he was taking Jamie to",
-    "the Kremlin!"
+    "¡El Snatcher dijo que iba a",
+    "llevar a Jamie al Kremlin!"
    ],
    "rows_plain": [
-    "The Kremlin? The Snatcher said he",
-    "was taking Jamie to the Kremlin!"
+    "¡El Snatcher dijo que iba a llevar a",
+    "Jamie al Kremlin!"
    ],
    "enabled": true
   },
@@ -2723,15 +2954,15 @@
    "b1": 32415,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, what part of this city corresponds to the Kremlin?",
+   "en": "Metal, ¿qué parte de esta ciudad corresponde al Kremlin?",
    "rows": [
-    "Metal, what part of this",
-    "city corresponds to the",
+    "Metal, ¿qué parte de esta",
+    "ciudad corresponde al",
     "Kremlin?"
    ],
    "rows_plain": [
-    "Metal, what part of this city",
-    "corresponds to the Kremlin?"
+    "Metal, ¿qué parte de esta ciudad",
+    "corresponde al Kremlin?"
    ],
    "enabled": true
   },
@@ -2746,12 +2977,12 @@
    "b1": 7233,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood.",
+   "en": "Entendido.",
    "rows": [
-    "Understood."
+    "Entendido."
    ],
    "rows_plain": [
-    "Understood."
+    "Entendido."
    ],
    "enabled": true
   },
@@ -2766,12 +2997,13 @@
    "b1": 30366,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Found it. An old church.",
+   "en": "La encontré, una antigua iglesia.",
    "rows": [
-    "Found it. An old church."
+    "La encontré, una antigua",
+    "iglesia."
    ],
    "rows_plain": [
-    "Found it. An old church."
+    "La encontré, una antigua iglesia."
    ],
    "enabled": true
   },
@@ -2786,15 +3018,16 @@
    "b1": 44738,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A huge, empty church. It's been in ruins for twenty years.",
+   "en": "Una iglesia enorme y vacía, ha estado en ruinas durante veinte años.",
    "rows": [
-    "A huge, empty church. It's",
-    "been in ruins for twenty",
-    "years."
+    "Una iglesia enorme y",
+    "vacía, ha estado en ruinas",
+    "durante veinte años."
    ],
    "rows_plain": [
-    "A huge, empty church. It's been in",
-    "ruins for twenty years."
+    "Una iglesia enorme y vacía, ha",
+    "estado en ruinas durante veinte",
+    "años."
    ],
    "enabled": true
   },
@@ -2809,14 +3042,15 @@
    "b1": 41515,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Right where the Snow Cedars and subway routes overlap!",
+   "en": "¡Justo donde los Cedros de Nieve y las rutas del metro se superponen!",
    "rows": [
-    "Right where the Snow Cedars",
-    "and subway routes overlap!"
+    "¡Justo donde los Cedros de",
+    "Nieve y las rutas del",
+    "metro se superponen!"
    ],
    "rows_plain": [
-    "Right where the Snow Cedars and",
-    "subway routes overlap!"
+    "¡Justo donde los Cedros de Nieve y",
+    "las rutas del metro se superponen!"
    ],
    "enabled": true
   },
@@ -2831,13 +3065,13 @@
    "b1": 44718,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's it! Their main base. A second Kremlin!",
+   "en": "¡Es su base principal, un segundo Kremlin!",
    "rows": [
-    "That's it! Their main base.",
-    "A second Kremlin!"
+    "¡Es su base principal, un",
+    "segundo Kremlin!"
    ],
    "rows_plain": [
-    "That's it! Their main base. A second",
+    "¡Es su base principal, un segundo",
     "Kremlin!"
    ],
    "enabled": true
@@ -2853,12 +3087,12 @@
    "b1": 15395,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's hurry, Gillian!",
+   "en": "¡Damos prisa, Gillian!",
    "rows": [
-    "Let's hurry, Gillian!"
+    "¡Damos prisa, Gillian!"
    ],
    "rows_plain": [
-    "Let's hurry, Gillian!"
+    "¡Damos prisa, Gillian!"
    ],
    "enabled": true,
    "face": [
@@ -2879,12 +3113,12 @@
    "b1": 17498,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Wait, Gillian!",
+   "en": "¡Espera, Gillian!",
    "rows": [
-    "Wait, Gillian!"
+    "¡Espera, Gillian!"
    ],
    "rows_plain": [
-    "Wait, Gillian!"
+    "¡Espera, Gillian!"
    ],
    "enabled": true
   },
@@ -2899,12 +3133,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "I'm coming, too!",
+   "en": "¡Yo también voy!",
    "rows": [
-    "I'm coming, too!"
+    "¡Yo también voy!"
    ],
    "rows_plain": [
-    "I'm coming, too!"
+    "¡Yo también voy!"
    ],
    "enabled": true,
    "face_char": 2
@@ -2920,12 +3154,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No!",
+   "en": "¡No!",
    "rows": [
-    "No!"
+    "¡No!"
    ],
    "rows_plain": [
-    "No!"
+    "¡No!"
    ],
    "enabled": true,
    "face_char": 1
@@ -2941,12 +3175,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "I'm a JUNKER, too!",
+   "en": "¡Yo también soy un JUNKER!",
    "rows": [
-    "I'm a JUNKER, too!"
+    "¡Yo también soy un JUNKER!"
    ],
    "rows_plain": [
-    "I'm a JUNKER, too!"
+    "¡Yo también soy un JUNKER!"
    ],
    "enabled": true,
    "face_char": 2
@@ -2962,12 +3196,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I know! And a good one!",
+   "en": "¡Lo sé, y una buena!",
    "rows": [
-    "I know! And a good one!"
+    "¡Lo sé, y una buena!"
    ],
    "rows_plain": [
-    "I know! And a good one!"
+    "¡Lo sé, y una buena!"
    ],
    "enabled": true,
    "face_char": 1
@@ -2983,36 +3217,58 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Then let me!",
+   "en": "¡Entonces déjame!",
    "rows": [
-    "Then let me!"
+    "¡Entonces déjame!"
    ],
    "rows_plain": [
-    "Then let me!"
+    "¡Entonces déjame!"
    ],
    "enabled": true,
    "face_char": 2
   },
   {
-   "id": "B240_m_05",
+   "id": "B240_m_05_es1",
    "reel": 134,
    "sdaif": "SDAIF_D4.AIF",
    "rate": 30000,
    "frames": 2381252,
    "b0": 440274,
+   "b1": 695379,
+   "size": 4762558,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Guarden a los delegados en la cumbre. Dudo que los Snatchers hayan abandonado",
+   "rows": [
+    "Guarden a los delegados en",
+    "la cumbre. Dudo que los",
+    "Snatchers hayan abandonado"
+   ],
+   "rows_plain": [
+    "Guarden a los delegados en la",
+    "cumbre. Dudo que los Snatchers hayan",
+    "abandonado"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B240_m_05_es2",
+   "reel": 134,
+   "sdaif": "SDAIF_D4.AIF",
+   "rate": 30000,
+   "frames": 2381252,
+   "b0": 695379,
    "b1": 739226,
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Guard the delegates at the summit. I doubt the Snatchers have given up.",
+   "en": "la misión.",
    "rows": [
-    "Guard the delegates at the",
-    "summit. I doubt the",
-    "Snatchers have given up."
+    "la misión."
    ],
    "rows_plain": [
-    "Guard the delegates at the summit. I",
-    "doubt the Snatchers have given up."
+    "la misión."
    ],
    "enabled": true,
    "face_char": 1
@@ -3028,14 +3284,14 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "The summit's in Kyoto! I can't just run away!",
+   "en": "¡La cumbre es en Kioto! ¡No puedo largarme sin más!",
    "rows": [
-    "The summit's in Kyoto! I",
-    "can't just run away!"
+    "¡La cumbre es en Kioto! ¡No",
+    "puedo largarme sin más!"
    ],
    "rows_plain": [
-    "The summit's in Kyoto! I can't just",
-    "run away!"
+    "¡La cumbre es en Kioto! ¡No puedo",
+    "largarme sin más!"
    ],
    "enabled": true,
    "face_char": 2
@@ -3051,16 +3307,16 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Convince them not to drop a nuclear bomb on the city! We've found their hideout!",
+   "en": "¡Convéncelos de que no bombardeen la ciudad! ¡Hemos encontrado el escondite!",
    "rows": [
-    "Convince them not to drop a",
-    "nuclear bomb on the city!",
-    "We've found their hideout!"
+    "¡Convéncelos de que no",
+    "bombardeen la ciudad! ¡Hemos",
+    "encontrado el escondite!"
    ],
    "rows_plain": [
-    "Convince them not to drop a nuclear",
-    "bomb on the city! We've found their",
-    "hideout!"
+    "¡Convéncelos de que no bombardeen la",
+    "ciudad! ¡Hemos encontrado el",
+    "escondite!"
    ],
    "enabled": true,
    "face_char": 1
@@ -3076,13 +3332,14 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No need to sink the whole island!",
+   "en": "¡No hay necesidad de hundir toda la isla!",
    "rows": [
-    "No need to sink the whole",
-    "island!"
+    "¡No hay necesidad de",
+    "hundir toda la isla!"
    ],
    "rows_plain": [
-    "No need to sink the whole island!"
+    "¡No hay necesidad de hundir toda",
+    "la isla!"
    ],
    "enabled": true,
    "face_char": 1
@@ -3098,12 +3355,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "But...",
+   "en": "Pero...",
    "rows": [
-    "But..."
+    "Pero..."
    ],
    "rows_plain": [
-    "But..."
+    "Pero..."
    ],
    "enabled": true,
    "face_char": 2
@@ -3119,13 +3376,13 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It won't be easy. Can you do it?",
+   "en": "No será fácil. ¿Puedes hacerlo?",
    "rows": [
-    "It won't be easy. Can you do",
-    "it?"
+    "No será fácil. ¿Puedes",
+    "hacerlo?"
    ],
    "rows_plain": [
-    "It won't be easy. Can you do it?"
+    "No será fácil. ¿Puedes hacerlo?"
    ],
    "enabled": true,
    "face_char": 1
@@ -3141,13 +3398,14 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "All right, Gillian. I'll find a way.",
+   "en": "Está bien, Gillian, encontraré una manera.",
    "rows": [
-    "All right, Gillian. I'll",
-    "find a way."
+    "Está bien, Gillian,",
+    "encontraré una manera."
    ],
    "rows_plain": [
-    "All right, Gillian. I'll find a way."
+    "Está bien, Gillian, encontraré una",
+    "manera."
    ],
    "enabled": true,
    "face_char": 2
@@ -3163,12 +3421,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Thank you, Mika.",
+   "en": "Gracias, Mika.",
    "rows": [
-    "Thank you, Mika."
+    "Gracias, Mika."
    ],
    "rows_plain": [
-    "Thank you, Mika."
+    "Gracias, Mika."
    ],
    "enabled": true,
    "face_char": 1
@@ -3184,12 +3442,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Don't say that.",
+   "en": "No digas eso.",
    "rows": [
-    "Don't say that."
+    "No digas eso."
    ],
    "rows_plain": [
-    "Don't say that."
+    "No digas eso."
    ],
    "enabled": true,
    "face_char": 2
@@ -3205,12 +3463,12 @@
    "size": 4762558,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Come on. Let's go!",
+   "en": "¡Vamos!",
    "rows": [
-    "Come on. Let's go!"
+    "¡Vamos!"
    ],
    "rows_plain": [
-    "Come on. Let's go!"
+    "¡Vamos!"
    ],
    "enabled": true,
    "face_char": 5
@@ -3226,12 +3484,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Gillian!",
+   "en": "¡Gillian!",
    "rows": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "rows_plain": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "enabled": true,
    "face_char": 2
@@ -3247,12 +3505,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What?",
+   "en": "¿Qué?",
    "rows": [
-    "What?"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?"
+    "¿Qué?"
    ],
    "enabled": true,
    "face_char": 1
@@ -3268,12 +3526,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Well...",
+   "en": "Bueno...",
    "rows": [
-    "Well..."
+    "Bueno..."
    ],
    "rows_plain": [
-    "Well..."
+    "Bueno..."
    ],
    "enabled": true,
    "face_char": 2
@@ -3289,12 +3547,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What is it?",
+   "en": "¿Qué es eso?",
    "rows": [
-    "What is it?"
+    "¿Qué es eso?"
    ],
    "rows_plain": [
-    "What is it?"
+    "¿Qué es eso?"
    ],
    "enabled": true,
    "face_char": 1
@@ -3310,12 +3568,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "How about dinner sometime?",
+   "en": "¿Qué tal cenar alguna vez?",
    "rows": [
-    "How about dinner sometime?"
+    "¿Qué tal cenar alguna vez?"
    ],
    "rows_plain": [
-    "How about dinner sometime?"
+    "¿Qué tal cenar alguna vez?"
    ],
    "enabled": true,
    "face_char": 2
@@ -3331,12 +3589,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Dinner?",
+   "en": "¿La cena?",
    "rows": [
-    "Dinner?"
+    "¿La cena?"
    ],
    "rows_plain": [
-    "Dinner?"
+    "¿La cena?"
    ],
    "enabled": true,
    "face_char": 1
@@ -3352,12 +3610,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Yes. Dinner!",
+   "en": "Sí, la cena.",
    "rows": [
-    "Yes. Dinner!"
+    "Sí, la cena."
    ],
    "rows_plain": [
-    "Yes. Dinner!"
+    "Sí, la cena."
    ],
    "enabled": true,
    "face_char": 2
@@ -3373,12 +3631,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Mika...",
+   "en": "Mika... ¿qué es eso?",
    "rows": [
-    "Mika..."
+    "Mika... ¿qué es eso?"
    ],
    "rows_plain": [
-    "Mika..."
+    "Mika... ¿qué es eso?"
    ],
    "enabled": true,
    "face_char": 1
@@ -3394,14 +3652,13 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Why not? We can dress up. It's Christmas!",
+   "en": "¡Podemos vestirnos, es Navidad!",
    "rows": [
-    "Why not? We can dress up.",
-    "It's Christmas!"
+    "¡Podemos vestirnos, es",
+    "Navidad!"
    ],
    "rows_plain": [
-    "Why not? We can dress up. It's",
-    "Christmas!"
+    "¡Podemos vestirnos, es Navidad!"
    ],
    "enabled": true,
    "face_char": 2
@@ -3417,13 +3674,13 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Christmas. I'll be back by then.",
+   "en": "Navidad, volveré para entonces.",
    "rows": [
-    "Christmas. I'll be back by",
-    "then."
+    "Navidad, volveré para",
+    "entonces."
    ],
    "rows_plain": [
-    "Christmas. I'll be back by then."
+    "Navidad, volveré para entonces."
    ],
    "enabled": true,
    "face_char": 1
@@ -3439,12 +3696,12 @@
    "size": 4762558,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's hurry, Gillian!",
+   "en": "¡Dámonos prisa, Gillian!",
    "rows": [
-    "Let's hurry, Gillian!"
+    "¡Dámonos prisa, Gillian!"
    ],
    "rows_plain": [
-    "Let's hurry, Gillian!"
+    "¡Dámonos prisa, Gillian!"
    ],
    "enabled": true,
    "face_char": 5
@@ -3460,12 +3717,13 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Promise me! It's a date!",
+   "en": "¡Prométeme que es una cita!",
    "rows": [
-    "Promise me! It's a date!"
+    "¡Prométeme que es una",
+    "cita!"
    ],
    "rows_plain": [
-    "Promise me! It's a date!"
+    "¡Prométeme que es una cita!"
    ],
    "enabled": true,
    "face_char": 2
@@ -3481,14 +3739,14 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right! I'll go ahead and say a prayer.",
+   "en": "¡De acuerdo! Voy delante y de paso rezo.",
    "rows": [
-    "All right! I'll go ahead and",
-    "say a prayer."
+    "¡De acuerdo! Voy delante y",
+    "de paso rezo."
    ],
    "rows_plain": [
-    "All right! I'll go ahead and say a",
-    "prayer."
+    "¡De acuerdo! Voy delante y de paso",
+    "rezo."
    ],
    "enabled": true,
    "face_char": 1
@@ -3504,12 +3762,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "See you soon, Gillian!",
+   "en": "¡Te veo pronto, Gillian!",
    "rows": [
-    "See you soon, Gillian!"
+    "¡Te veo pronto, Gillian!"
    ],
    "rows_plain": [
-    "See you soon, Gillian!"
+    "¡Te veo pronto, Gillian!"
    ],
    "enabled": true,
    "face_char": 2
@@ -3525,12 +3783,12 @@
    "size": 4762558,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's go, Metal.",
+   "en": "Vamos, Metal.",
    "rows": [
-    "Let's go, Metal."
+    "Vamos, Metal."
    ],
    "rows_plain": [
-    "Let's go, Metal."
+    "Vamos, Metal."
    ],
    "enabled": true,
    "face_char": 1

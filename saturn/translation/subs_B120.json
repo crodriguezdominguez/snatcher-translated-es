@@ -21,14 +21,14 @@
    "b1": 41052,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "So that's what you're like? Get out! Don't come back!",
+   "en": "¿Así es como eres? ¡Fuera! ¡No vuelvas!",
    "rows": [
-    "So that's what you're like?",
-    "Get out! Don't come back!"
+    "¿Así es como eres? ¡Fuera!",
+    "¡No vuelvas!"
    ],
    "rows_plain": [
-    "So that's what you're like? Get out!",
-    "Don't come back!"
+    "¿Así es como eres? ¡Fuera! ¡No",
+    "vuelvas!"
    ],
    "enabled": true
   },
@@ -43,15 +43,15 @@
    "b1": 43473,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'll give you my address and videophone number, just in case.",
+   "en": "Te daré mi dirección y número de videoteléfono, por si acaso.",
    "rows": [
-    "I'll give you my address and",
-    "videophone number, just in",
-    "case."
+    "Te daré mi dirección y",
+    "número de videoteléfono, por",
+    "si acaso."
    ],
    "rows_plain": [
-    "I'll give you my address and",
-    "videophone number, just in case."
+    "Te daré mi dirección y número de",
+    "videoteléfono, por si acaso."
    ],
    "enabled": true
   },
@@ -66,12 +66,12 @@
    "b1": 57964,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Call me if anything happens.",
+   "en": "Llámame si pasa algo.",
    "rows": [
-    "Call me if anything happens."
+    "Llámame si pasa algo."
    ],
    "rows_plain": [
-    "Call me if anything happens."
+    "Llámame si pasa algo."
    ],
    "enabled": true
   },
@@ -86,12 +86,12 @@
    "b1": 14875,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "Thank you. Goodbye.",
+   "en": "Gracias, adiós.",
    "rows": [
-    "Thank you. Goodbye."
+    "Gracias, adiós."
    ],
    "rows_plain": [
-    "Thank you. Goodbye."
+    "Gracias, adiós."
    ],
    "enabled": true
   },
@@ -106,14 +106,13 @@
    "b1": 44830,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "JUNKER? All right. I'll open the door.",
+   "en": "JUNKER. Bien, voy a abrir la puerta.",
    "rows": [
-    "JUNKER? All right. I'll open",
-    "the door."
+    "JUNKER. Bien, voy a abrir la",
+    "puerta."
    ],
    "rows_plain": [
-    "JUNKER? All right. I'll open the",
-    "door."
+    "JUNKER. Bien, voy a abrir la puerta."
    ],
    "enabled": true
   },
@@ -128,12 +127,12 @@
    "b1": 21075,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Be careful, Gillian.",
+   "en": "Tenga cuidado, Gillian.",
    "rows": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "rows_plain": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "enabled": true,
    "face": [
@@ -154,12 +153,12 @@
    "b1": 21640,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Oh, it's a woman.",
+   "en": "Es una mujer.",
    "rows": [
-    "Oh, it's a woman."
+    "Es una mujer."
    ],
    "rows_plain": [
-    "Oh, it's a woman."
+    "Es una mujer."
    ],
    "enabled": true,
    "face": [
@@ -180,15 +179,15 @@
    "b1": 61338,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hmm. This alone does not prove that Freddy Nielsen is a Snatcher.",
+   "en": "Hmm. Esto solo no prueba que Freddy Nielsen sea un Snatcher.",
    "rows": [
-    "Hmm. This alone does not",
-    "prove that Freddy Nielsen is",
-    "a Snatcher."
+    "Hmm. Esto solo no prueba que",
+    "Freddy Nielsen sea un",
+    "Snatcher."
    ],
    "rows_plain": [
-    "Hmm. This alone does not prove that",
-    "Freddy Nielsen is a Snatcher."
+    "Hmm. Esto solo no prueba que Freddy",
+    "Nielsen sea un Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -209,14 +208,15 @@
    "b1": 44409,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Right. We need evidence to get a scanning warrant.",
+   "en": "Correcto. Necesitamos pruebas para obtener una orden de exploración.",
    "rows": [
-    "Right. We need evidence to",
-    "get a scanning warrant."
+    "Correcto. Necesitamos",
+    "pruebas para obtener una",
+    "orden de exploración."
    ],
    "rows_plain": [
-    "Right. We need evidence to get a",
-    "scanning warrant."
+    "Correcto. Necesitamos pruebas para",
+    "obtener una orden de exploración."
    ],
    "enabled": true,
    "face": [
@@ -237,13 +237,12 @@
    "b1": 17219,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'd like to see the bathroom.",
+   "en": "Me gustaría ver el baño.",
    "rows": [
-    "I'd like to see the",
-    "bathroom."
+    "Me gustaría ver el baño."
    ],
    "rows_plain": [
-    "I'd like to see the bathroom."
+    "Me gustaría ver el baño."
    ],
    "enabled": true,
    "face": [
@@ -264,12 +263,12 @@
    "b1": 10873,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "Oh, need the toilet?",
+   "en": "¿Necesitas el baño?",
    "rows": [
-    "Oh, need the toilet?"
+    "¿Necesitas el baño?"
    ],
    "rows_plain": [
-    "Oh, need the toilet?"
+    "¿Necesitas el baño?"
    ],
    "enabled": true
   },
@@ -284,14 +283,14 @@
    "b1": 44446,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No, no. We'd like to inspect your bathroom.",
+   "en": "No, nos gustaría inspeccionar su baño.",
    "rows": [
-    "No, no. We'd like to inspect",
-    "your bathroom."
+    "No, nos gustaría",
+    "inspeccionar su baño."
    ],
    "rows_plain": [
-    "No, no. We'd like to inspect your",
-    "bathroom."
+    "No, nos gustaría inspeccionar su",
+    "baño."
    ],
    "enabled": true,
    "face": [
@@ -312,12 +311,12 @@
    "b1": 15358,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "Go ahead.",
+   "en": "Vamos, por favor.",
    "rows": [
-    "Go ahead."
+    "Vamos, por favor."
    ],
    "rows_plain": [
-    "Go ahead."
+    "Vamos, por favor."
    ],
    "enabled": true
   },
@@ -332,14 +331,14 @@
    "b1": 45942,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "There's no doubt. Freddy Nielsen is a Snatcher.",
+   "en": "No hay duda, Freddy Nielsen es un Snatcher.",
    "rows": [
-    "There's no doubt. Freddy",
-    "Nielsen is a Snatcher."
+    "No hay duda, Freddy",
+    "Nielsen es un Snatcher."
    ],
    "rows_plain": [
-    "There's no doubt. Freddy Nielsen is",
-    "a Snatcher."
+    "No hay duda, Freddy Nielsen es un",
+    "Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -360,14 +359,14 @@
    "b1": 85985,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "With this much circumstantial evidence,",
+   "en": "Con tanta evidencia circunstancial,",
    "rows": [
-    "With this much",
-    "circumstantial evidence,"
+    "Con tanta evidencia",
+    "circunstancial,"
    ],
    "rows_plain": [
-    "With this much circumstantial",
-    "evidence,"
+    "Con tanta evidencia",
+    "circunstancial,"
    ],
    "enabled": true,
    "face": [
@@ -388,14 +387,15 @@
    "b1": 122709,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "we can get a warrant to scan Freddy, Gillian.",
+   "en": "podemos obtener una orden para escanear a Freddy, Gillian.",
    "rows": [
-    "we can get a warrant to scan",
-    "Freddy, Gillian."
+    "podemos obtener una orden",
+    "para escanear a Freddy,",
+    "Gillian."
    ],
    "rows_plain": [
-    "we can get a warrant to scan Freddy,",
-    "Gillian."
+    "podemos obtener una orden para",
+    "escanear a Freddy, Gillian."
    ],
    "enabled": true,
    "face": [
@@ -416,13 +416,14 @@
    "b1": 23481,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I've finally found you, Snatcher!",
+   "en": "¡Por fin te he encontrado, Snatcher!",
    "rows": [
-    "I've finally found you,",
+    "¡Por fin te he encontrado,",
     "Snatcher!"
    ],
    "rows_plain": [
-    "I've finally found you, Snatcher!"
+    "¡Por fin te he encontrado,",
+    "Snatcher!"
    ],
    "enabled": true,
    "face": [
@@ -443,12 +444,12 @@
    "b1": 6475,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "You saw it.",
+   "en": "Ya lo has visto.",
    "rows": [
-    "You saw it."
+    "Ya lo has visto."
    ],
    "rows_plain": [
-    "You saw it."
+    "Ya lo has visto."
    ],
    "enabled": true
   },
@@ -463,12 +464,12 @@
    "b1": 3476,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who's there?!",
+   "en": "¿Quién está ahí?",
    "rows": [
-    "Who's there?!"
+    "¿Quién está ahí?"
    ],
    "rows_plain": [
-    "Who's there?!"
+    "¿Quién está ahí?"
    ],
    "enabled": true
   },
@@ -483,12 +484,12 @@
    "b1": 12414,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "You saw it, JUNKER!",
+   "en": "¡Lo has visto, JUNKER!",
    "rows": [
-    "You saw it, JUNKER!"
+    "¡Lo has visto, JUNKER!"
    ],
    "rows_plain": [
-    "You saw it, JUNKER!"
+    "¡Lo has visto, JUNKER!"
    ],
    "enabled": true
   },
@@ -503,12 +504,12 @@
    "b1": 10151,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Those scratches!",
+   "en": "¡Estos rasguños!",
    "rows": [
-    "Those scratches!"
+    "¡Estos rasguños!"
    ],
    "rows_plain": [
-    "Those scratches!"
+    "¡Estos rasguños!"
    ],
    "enabled": true,
    "face": [
@@ -529,12 +530,12 @@
    "b1": 15935,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Jean made those!",
+   "en": "¡Jean los hizo!",
    "rows": [
-    "Jean made those!"
+    "¡Jean los hizo!"
    ],
    "rows_plain": [
-    "Jean made those!"
+    "¡Jean los hizo!"
    ],
    "enabled": true,
    "face": [
@@ -555,12 +556,12 @@
    "b1": 18852,
    "speaker": "Lisa",
    "colour": 2,
-   "en": "You're going to die, JUNKER!",
+   "en": "¡Vas a morir, JUNKER!",
    "rows": [
-    "You're going to die, JUNKER!"
+    "¡Vas a morir, JUNKER!"
    ],
    "rows_plain": [
-    "You're going to die, JUNKER!"
+    "¡Vas a morir, JUNKER!"
    ],
    "enabled": true
   },
@@ -575,14 +576,13 @@
    "b1": 35823,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Tough bastard. So this is a Snatcher.",
+   "en": "¿Así que este es un Snatcher?",
    "rows": [
-    "Tough bastard. So this is a",
-    "Snatcher."
+    "¿Así que este es un",
+    "Snatcher?"
    ],
    "rows_plain": [
-    "Tough bastard. So this is a",
-    "Snatcher."
+    "¿Así que este es un Snatcher?"
    ],
    "enabled": true,
    "face": [
@@ -603,12 +603,12 @@
    "b1": 24593,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Is it really dead?",
+   "en": "¿Realmente está muerto?",
    "rows": [
-    "Is it really dead?"
+    "¿Realmente está muerto?"
    ],
    "rows_plain": [
-    "Is it really dead?"
+    "¿Realmente está muerto?"
    ],
    "enabled": true,
    "face": [
@@ -629,13 +629,13 @@
    "b1": 29776,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Did Lisa and Freddy kill Jean?",
+   "en": "¿Lisa y Freddy mataron a Jean?",
    "rows": [
-    "Did Lisa and Freddy kill",
+    "¿Lisa y Freddy mataron a",
     "Jean?"
    ],
    "rows_plain": [
-    "Did Lisa and Freddy kill Jean?"
+    "¿Lisa y Freddy mataron a Jean?"
    ],
    "enabled": true,
    "face": [
@@ -656,12 +656,12 @@
    "b1": 22904,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Freddy? Where is he?",
+   "en": "¿Dónde está Freddy?",
    "rows": [
-    "Freddy? Where is he?"
+    "¿Dónde está Freddy?"
    ],
    "rows_plain": [
-    "Freddy? Where is he?"
+    "¿Dónde está Freddy?"
    ],
    "enabled": true,
    "face": [
@@ -682,15 +682,16 @@
    "b1": 38736,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We'll call the junk disposal team later. Let's go outside for now.",
+   "en": "Llamaremos al equipo de eliminación de basura más tarde. Por ahora salgamos.",
    "rows": [
-    "We'll call the junk disposal",
-    "team later. Let's go outside",
-    "for now."
+    "Llamaremos al equipo de",
+    "eliminación de basura más",
+    "tarde. Por ahora salgamos."
    ],
    "rows_plain": [
-    "We'll call the junk disposal team",
-    "later. Let's go outside for now."
+    "Llamaremos al equipo de eliminación",
+    "de basura más tarde. Por ahora",
+    "salgamos."
    ],
    "enabled": true,
    "face": [
@@ -711,12 +712,12 @@
    "b1": 10783,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We're outside.",
+   "en": "Estamos afuera.",
    "rows": [
-    "We're outside."
+    "Estamos afuera."
    ],
    "rows_plain": [
-    "We're outside."
+    "Estamos afuera."
    ],
    "enabled": true,
    "face": [
@@ -737,14 +738,14 @@
    "b1": 51945,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The lights came on! No one's supposed to be inside.",
+   "en": "¡Las luces se encendieron! Nadie debería estar adentro.",
    "rows": [
-    "The lights came on! No one's",
-    "supposed to be inside."
+    "¡Las luces se encendieron!",
+    "Nadie debería estar adentro."
    ],
    "rows_plain": [
-    "The lights came on! No one's",
-    "supposed to be inside."
+    "¡Las luces se encendieron! Nadie",
+    "debería estar adentro."
    ],
    "enabled": true,
    "face": [
@@ -765,12 +766,14 @@
    "b1": 27011,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Could Freddy have come home?",
+   "en": "¿Podría Freddy haber vuelto a casa?",
    "rows": [
-    "Could Freddy have come home?"
+    "¿Podría Freddy haber",
+    "vuelto a casa?"
    ],
    "rows_plain": [
-    "Could Freddy have come home?"
+    "¿Podría Freddy haber vuelto a",
+    "casa?"
    ],
    "enabled": true,
    "face": [
@@ -791,15 +794,15 @@
    "b1": 45256,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "This should be the only way in or out. How did he get inside?",
+   "en": "Esta debería ser la única salida o entrada. ¿Cómo entró?",
    "rows": [
-    "This should be the only way",
-    "in or out. How did he get",
-    "inside?"
+    "Esta debería ser la única",
+    "salida o entrada. ¿Cómo",
+    "entró?"
    ],
    "rows_plain": [
-    "This should be the only way in or",
-    "out. How did he get inside?"
+    "Esta debería ser la única salida o",
+    "entrada. ¿Cómo entró?"
    ],
    "enabled": true,
    "face": [
@@ -820,12 +823,12 @@
    "b1": 9595,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's check it out!",
+   "en": "¡Vamos a comprobarlo!",
    "rows": [
-    "Let's check it out!"
+    "¡Vamos a comprobarlo!"
    ],
    "rows_plain": [
-    "Let's check it out!"
+    "¡Vamos a comprobarlo!"
    ],
    "enabled": true,
    "face": [
@@ -846,12 +849,13 @@
    "b1": 20595,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, force the lock!",
+   "en": "¡Metal, fuerza la cerradura!",
    "rows": [
-    "Metal, force the lock!"
+    "¡Metal, fuerza la",
+    "cerradura!"
    ],
    "rows_plain": [
-    "Metal, force the lock!"
+    "¡Metal, fuerza la cerradura!"
    ],
    "enabled": true,
    "face": [
@@ -862,26 +866,51 @@
    "face_src": "own"
   },
   {
-   "id": "B120_f13_0",
+   "id": "B120_f13_0_es1",
    "line": 245,
    "act": 1,
    "sector": 4717,
    "offset": 1187,
    "size": 58045,
    "b0": 0,
+   "b1": 45146,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Buscaré en Alphaville el código de bloqueo electrónico del",
+   "rows": [
+    "Buscaré en Alphaville el",
+    "código de bloqueo",
+    "electrónico del"
+   ],
+   "rows_plain": [
+    "Buscaré en Alphaville el código de",
+    "bloqueo electrónico del"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B120_f13_0_es2",
+   "line": 245,
+   "act": 1,
+   "sector": 4717,
+   "offset": 1187,
+   "size": 58045,
+   "b0": 45146,
    "b1": 58045,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood. I will search Alphaville for apartment 202's electronic lock code.",
+   "en": "apartamento 202.",
    "rows": [
-    "Understood. I will search",
-    "Alphaville for apartment",
-    "202's electronic lock code."
+    "apartamento 202."
    ],
    "rows_plain": [
-    "Understood. I will search Alphaville",
-    "for apartment 202's electronic lock",
-    "code."
+    "apartamento 202."
    ],
    "enabled": true,
    "face": [
@@ -902,12 +931,12 @@
    "b1": 12025,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hurry, Metal!",
+   "en": "¡Rápido, Metal!",
    "rows": [
-    "Hurry, Metal!"
+    "¡Rápido, Metal!"
    ],
    "rows_plain": [
-    "Hurry, Metal!"
+    "¡Rápido, Metal!"
    ],
    "enabled": true,
    "face": [
@@ -928,15 +957,16 @@
    "b1": 73406,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Almost there. Entering Alphaville's MR district management area.",
+   "en": "Casi ahí. Entrando en el área de gestión del distrito MR de Alphaville.",
    "rows": [
-    "Almost there. Entering",
-    "Alphaville's MR district",
-    "management area."
+    "Casi ahí. Entrando en el",
+    "área de gestión del distrito",
+    "MR de Alphaville."
    ],
    "rows_plain": [
-    "Almost there. Entering Alphaville's",
-    "MR district management area."
+    "Casi ahí. Entrando en el área de",
+    "gestión del distrito MR de",
+    "Alphaville."
    ],
    "enabled": true,
    "face": [
@@ -957,13 +987,14 @@
    "b1": 22070,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Code found. Opening the door.",
+   "en": "Código encontrado. Abriendo la puerta.",
    "rows": [
-    "Code found. Opening the",
-    "door."
+    "Código encontrado. Abriendo",
+    "la puerta."
    ],
    "rows_plain": [
-    "Code found. Opening the door."
+    "Código encontrado. Abriendo la",
+    "puerta."
    ],
    "enabled": true
   },
@@ -978,12 +1009,12 @@
    "b1": 6725,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Good!",
+   "en": "¡Bien!",
    "rows": [
-    "Good!"
+    "¡Bien!"
    ],
    "rows_plain": [
-    "Good!"
+    "¡Bien!"
    ],
    "enabled": true,
    "face": [
@@ -1004,14 +1035,15 @@
    "b1": 56681,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The tub's empty! It was full of water a moment ago.",
+   "en": "¡La bañera está vacía! Hace un momento estaba llena de agua.",
    "rows": [
-    "The tub's empty! It was full",
-    "of water a moment ago."
+    "¡La bañera está vacía! Hace",
+    "un momento estaba llena de",
+    "agua."
    ],
    "rows_plain": [
-    "The tub's empty! It was full of",
-    "water a moment ago."
+    "¡La bañera está vacía! Hace un",
+    "momento estaba llena de agua."
    ],
    "enabled": true,
    "face": [
@@ -1032,14 +1064,14 @@
    "b1": 24088,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Movement detected! It's in this room.",
+   "en": "¡Detecto movimiento! Está en esta habitación.",
    "rows": [
-    "Movement detected! It's in",
-    "this room."
+    "¡Detecto movimiento! Está en",
+    "esta habitación."
    ],
    "rows_plain": [
-    "Movement detected! It's in this",
-    "room."
+    "¡Detecto movimiento! Está en esta",
+    "habitación."
    ],
    "enabled": true,
    "face": [
@@ -1060,13 +1092,13 @@
    "b1": 17479,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where is it? Where is that thing?",
+   "en": "¿Dónde está? ¿Dónde está esa cosa?",
    "rows": [
-    "Where is it? Where is that",
-    "thing?"
+    "¿Dónde está? ¿Dónde está esa",
+    "cosa?"
    ],
    "rows_plain": [
-    "Where is it? Where is that thing?"
+    "¿Dónde está? ¿Dónde está esa cosa?"
    ],
    "enabled": true,
    "face": [
@@ -1087,12 +1119,12 @@
    "b1": 10455,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, look out!",
+   "en": "¡Gillian, ten cuidado!",
    "rows": [
-    "Gillian, look out!"
+    "¡Gillian, ten cuidado!"
    ],
    "rows_plain": [
-    "Gillian, look out!"
+    "¡Gillian, ten cuidado!"
    ],
    "enabled": true,
    "face": [
@@ -1113,12 +1145,12 @@
    "b1": 10635,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ow!",
+   "en": "¡Ay!",
    "rows": [
-    "Ow!"
+    "¡Ay!"
    ],
    "rows_plain": [
-    "Ow!"
+    "¡Ay!"
    ],
    "enabled": true
   }

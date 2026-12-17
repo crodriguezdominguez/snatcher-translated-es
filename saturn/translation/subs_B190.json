@@ -21,12 +21,12 @@
    "b1": 19203,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hey, it's you!",
+   "en": "¡Es usted!",
    "rows": [
-    "Hey, it's you!"
+    "¡Es usted!"
    ],
    "rows_plain": [
-    "Hey, it's you!"
+    "¡Es usted!"
    ],
    "enabled": true,
    "face": [
@@ -47,12 +47,12 @@
    "b1": 24974,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "You recognized me, huh?",
+   "en": "Me reconoces, ¿eh?",
    "rows": [
-    "You recognized me, huh?"
+    "Me reconoces, ¿eh?"
    ],
    "rows_plain": [
-    "You recognized me, huh?"
+    "Me reconoces, ¿eh?"
    ],
    "enabled": true
   },
@@ -67,13 +67,13 @@
    "b1": 25109,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Napoleon, what's with that outfit?",
+   "en": "Napoleón, ¿qué pasa con ese traje?",
    "rows": [
-    "Napoleon, what's with that",
-    "outfit?"
+    "Napoleón, ¿qué pasa con",
+    "ese traje?"
    ],
    "rows_plain": [
-    "Napoleon, what's with that outfit?"
+    "Napoleón, ¿qué pasa con ese traje?"
    ],
    "enabled": true
   },
@@ -88,16 +88,14 @@
    "b1": 73008,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "What do you mean, what's with it? I'm quitting. This work's too dangerous.",
+   "en": "Me voy, este trabajo es demasiado peligroso.",
    "rows": [
-    "What do you mean, what's",
-    "with it? I'm quitting. This",
-    "work's too dangerous."
+    "Me voy, este trabajo es",
+    "demasiado peligroso."
    ],
    "rows_plain": [
-    "What do you mean, what's with it?",
-    "I'm quitting. This work's too",
-    "dangerous."
+    "Me voy, este trabajo es demasiado",
+    "peligroso."
    ],
    "enabled": true
   },
@@ -112,15 +110,15 @@
    "b1": 148971,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I think someone's after me. I'll be killed just like Gibson.",
+   "en": "Creo que alguien me persigue. Me matarán como a Gibson.",
    "rows": [
-    "I think someone's after me.",
-    "I'll be killed just like",
+    "Creo que alguien me",
+    "persigue. Me matarán como a",
     "Gibson."
    ],
    "rows_plain": [
-    "I think someone's after me. I'll be",
-    "killed just like Gibson."
+    "Creo que alguien me persigue. Me",
+    "matarán como a Gibson."
    ],
    "enabled": true
   },
@@ -135,14 +133,12 @@
    "b1": 35185,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I've had enough. Let's call it quits.",
+   "en": "Ya he tenido suficiente.",
    "rows": [
-    "I've had enough. Let's call",
-    "it quits."
+    "Ya he tenido suficiente."
    ],
    "rows_plain": [
-    "I've had enough. Let's call it",
-    "quits."
+    "Ya he tenido suficiente."
    ],
    "enabled": true,
    "face": [
@@ -163,14 +159,15 @@
    "b1": 35331,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wait, Napoleon. I'll protect you from the Snatchers.",
+   "en": "Espera, Napoleón, te protegeré de los Snatchers.",
    "rows": [
-    "Wait, Napoleon. I'll protect",
-    "you from the Snatchers."
+    "Espera, Napoleón, te",
+    "protegeré de los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "Wait, Napoleon. I'll protect you",
-    "from the Snatchers."
+    "Espera, Napoleón, te protegeré de",
+    "los Snatchers."
    ],
    "enabled": true
   },
@@ -185,14 +182,14 @@
    "b1": 46909,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "We're both targets. Watch out for the Snatchers.",
+   "en": "Ambos somos objetivos. Cuidado con los Snatchers.",
    "rows": [
-    "We're both targets. Watch",
-    "out for the Snatchers."
+    "Ambos somos objetivos.",
+    "Cuidado con los Snatchers."
    ],
    "rows_plain": [
-    "We're both targets. Watch out for",
-    "the Snatchers."
+    "Ambos somos objetivos. Cuidado con",
+    "los Snatchers."
    ],
    "enabled": true
   },
@@ -207,14 +204,13 @@
    "b1": 43047,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Here, take this. A Christmas present.",
+   "en": "Toma esto, un regalo de Navidad.",
    "rows": [
-    "Here, take this. A Christmas",
-    "present."
+    "Toma esto, un regalo de",
+    "Navidad."
    ],
    "rows_plain": [
-    "Here, take this. A Christmas",
-    "present."
+    "Toma esto, un regalo de Navidad."
    ],
    "enabled": true
   },
@@ -229,12 +225,12 @@
    "b1": 15973,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What? Tissues?",
+   "en": "¿Qué, pañuelos?",
    "rows": [
-    "What? Tissues?"
+    "¿Qué, pañuelos?"
    ],
    "rows_plain": [
-    "What? Tissues?"
+    "¿Qué, pañuelos?"
    ],
    "enabled": true
   },
@@ -249,12 +245,13 @@
    "b1": 26968,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "See you. Merry Christmas!",
+   "en": "Hasta luego, Feliz Navidad.",
    "rows": [
-    "See you. Merry Christmas!"
+    "Hasta luego, Feliz",
+    "Navidad."
    ],
    "rows_plain": [
-    "See you. Merry Christmas!"
+    "Hasta luego, Feliz Navidad."
    ],
    "enabled": true
   },
@@ -269,12 +266,12 @@
    "b1": 20953,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Napoleon has gone home.",
+   "en": "Napoleón se ha ido a casa.",
    "rows": [
-    "Napoleon has gone home."
+    "Napoleón se ha ido a casa."
    ],
    "rows_plain": [
-    "Napoleon has gone home."
+    "Napoleón se ha ido a casa."
    ],
    "enabled": true,
    "face": [
@@ -295,15 +292,15 @@
    "b1": 56604,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Can't blame him for being scared. We got the answers we needed, anyway.",
+   "en": "Normal que tenga miedo. Al menos ya sabemos lo que necesitábamos.",
    "rows": [
-    "Can't blame him for being",
-    "scared. We got the answers",
-    "we needed, anyway."
+    "Normal que tenga miedo. Al",
+    "menos ya sabemos lo que",
+    "necesitábamos."
    ],
    "rows_plain": [
-    "Can't blame him for being scared. We",
-    "got the answers we needed, anyway."
+    "Normal que tenga miedo. Al menos ya",
+    "sabemos lo que necesitábamos."
    ],
    "enabled": true
   },
@@ -318,14 +315,14 @@
    "b1": 26196,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "There's an ad on the back of the tissues.",
+   "en": "Hay un anuncio en la parte trasera de los pañuelos.",
    "rows": [
-    "There's an ad on the back of",
-    "the tissues."
+    "Hay un anuncio en la parte",
+    "trasera de los pañuelos."
    ],
    "rows_plain": [
-    "There's an ad on the back of the",
-    "tissues."
+    "Hay un anuncio en la parte trasera",
+    "de los pañuelos."
    ],
    "enabled": true
   },
@@ -340,14 +337,14 @@
    "b1": 53669,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "An ad for Outer Heaven! He does this too?",
+   "en": "¡Un anuncio de Outer Heaven! ¿También hace esto?",
    "rows": [
-    "An ad for Outer Heaven! He",
-    "does this too?"
+    "¡Un anuncio de Outer Heaven!",
+    "¿También hace esto?"
    ],
    "rows_plain": [
-    "An ad for Outer Heaven! He does this",
-    "too?"
+    "¡Un anuncio de Outer Heaven!",
+    "¿También hace esto?"
    ],
    "enabled": true
   },
@@ -362,12 +359,13 @@
    "b1": 19573,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Oh, there's an udon stand!",
+   "en": "¡Vaya, hay un puesto de udon!",
    "rows": [
-    "Oh, there's an udon stand!"
+    "¡Vaya, hay un puesto de",
+    "udon!"
    ],
    "rows_plain": [
-    "Oh, there's an udon stand!"
+    "¡Vaya, hay un puesto de udon!"
    ],
    "enabled": true
   },
@@ -382,12 +380,12 @@
    "b1": 12305,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's get something to eat.",
+   "en": "Vamos a comer algo.",
    "rows": [
-    "Let's get something to eat."
+    "Vamos a comer algo."
    ],
    "rows_plain": [
-    "Let's get something to eat."
+    "Vamos a comer algo."
    ],
    "enabled": true
   },
@@ -402,14 +400,15 @@
    "b1": 36936,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No seats free. We'll have to wait a little.",
+   "en": "No hay asientos libres. Tendremos que esperar un poco.",
    "rows": [
-    "No seats free. We'll have to",
-    "wait a little."
+    "No hay asientos libres.",
+    "Tendremos que esperar un",
+    "poco."
    ],
    "rows_plain": [
-    "No seats free. We'll have to wait a",
-    "little."
+    "No hay asientos libres. Tendremos",
+    "que esperar un poco."
    ],
    "enabled": true
   },
@@ -424,15 +423,18 @@
    "b1": 44298,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Seats open! Come on in! Welcome!",
+   "en": "¡Los asientos están abiertos! Vamos, entra. Bienvenido.",
    "rows": [
-    "Seats open! Come on in!",
-    "Welcome!"
+    "¡Los asientos están",
+    "abiertos! Vamos, entra.",
+    "Bienvenido."
    ],
    "rows_plain": [
-    "Seats open! Come on in! Welcome!"
+    "¡Los asientos están abiertos! Vamos,",
+    "entra. Bienvenido."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Cocinero"
   },
   {
    "id": "B190_c4f53_0",
@@ -445,14 +447,14 @@
    "b1": 25644,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Looks like a seat opened up. Let's go.",
+   "en": "Parece que se ha abierto un asiento. Vamos.",
    "rows": [
-    "Looks like a seat opened up.",
-    "Let's go."
+    "Parece que se ha abierto un",
+    "asiento. Vamos."
    ],
    "rows_plain": [
-    "Looks like a seat opened up. Let's",
-    "go."
+    "Parece que se ha abierto un asiento.",
+    "Vamos."
    ],
    "enabled": true
   },
@@ -467,14 +469,15 @@
    "b1": 23569,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Come on, what'll you have?",
+   "en": "Vamos, ¿qué quieres?",
    "rows": [
-    "Come on, what'll you have?"
+    "Vamos, ¿qué quieres?"
    ],
    "rows_plain": [
-    "Come on, what'll you have?"
+    "Vamos, ¿qué quieres?"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Cocinero"
   },
   {
    "id": "B190_c4f55_0",
@@ -487,12 +490,12 @@
    "b1": 12537,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Give me four of those.",
+   "en": "Dame cuatro de esos.",
    "rows": [
-    "Give me four of those."
+    "Dame cuatro de esos."
    ],
    "rows_plain": [
-    "Give me four of those."
+    "Dame cuatro de esos."
    ],
    "enabled": true
   },
@@ -507,14 +510,15 @@
    "b1": 17887,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Two is plenty.",
+   "en": "Dos es suficiente.",
    "rows": [
-    "Two is plenty."
+    "Dos es suficiente."
    ],
    "rows_plain": [
-    "Two is plenty."
+    "Dos es suficiente."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Cocinero"
   },
   {
    "id": "B190_c4f57_0",
@@ -527,12 +531,12 @@
    "b1": 10274,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No, four.",
+   "en": "No, cuatro.",
    "rows": [
-    "No, four."
+    "No, cuatro."
    ],
    "rows_plain": [
-    "No, four."
+    "No, cuatro."
    ],
    "enabled": true
   },
@@ -547,14 +551,15 @@
    "b1": 20039,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Two is plenty!",
+   "en": "¡Dos es suficiente!",
    "rows": [
-    "Two is plenty!"
+    "¡Dos es suficiente!"
    ],
    "rows_plain": [
-    "Two is plenty!"
+    "¡Dos es suficiente!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Cocinero"
   },
   {
    "id": "B190_c4f59_0",
@@ -567,12 +572,12 @@
    "b1": 8798,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "And udon!",
+   "en": "¡Y Udon!",
    "rows": [
-    "And udon!"
+    "¡Y Udon!"
    ],
    "rows_plain": [
-    "And udon!"
+    "¡Y Udon!"
    ],
    "enabled": true
   },
@@ -587,14 +592,15 @@
    "b1": 21058,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Come on, be reasonable!",
+   "en": "¡Vamos, sé razonable!",
    "rows": [
-    "Come on, be reasonable!"
+    "¡Vamos, sé razonable!"
    ],
    "rows_plain": [
-    "Come on, be reasonable!"
+    "¡Vamos, sé razonable!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Cocinero"
   },
   {
    "id": "B190_c4f61_0",
@@ -607,13 +613,14 @@
    "b1": 29749,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "My wife used to say I ate a lot.",
+   "en": "Mi esposa solía decir que comía mucho.",
    "rows": [
-    "My wife used to say I ate a",
-    "lot."
+    "Mi esposa solía decir que",
+    "comía mucho."
    ],
    "rows_plain": [
-    "My wife used to say I ate a lot."
+    "Mi esposa solía decir que comía",
+    "mucho."
    ],
    "enabled": true
   },
@@ -628,14 +635,14 @@
    "b1": 21701,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, hurry up and eat. We should go.",
+   "en": "Gillian, déjate de comer. Tenemos que irnos.",
    "rows": [
-    "Gillian, hurry up and eat.",
-    "We should go."
+    "Gillian, déjate de comer.",
+    "Tenemos que irnos."
    ],
    "rows_plain": [
-    "Gillian, hurry up and eat. We should",
-    "go."
+    "Gillian, déjate de comer. Tenemos",
+    "que irnos."
    ],
    "enabled": true
   },
@@ -650,12 +657,12 @@
    "b1": 60232,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Come on, hurry. Come on.",
+   "en": "Vamos, déjame ir.",
    "rows": [
-    "Come on, hurry. Come on."
+    "Vamos, déjame ir."
    ],
    "rows_plain": [
-    "Come on, hurry. Come on."
+    "Vamos, déjame ir."
    ],
    "enabled": true
   },
@@ -670,12 +677,12 @@
    "b1": 24756,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right. Let's go.",
+   "en": "Está bien, vamos.",
    "rows": [
-    "All right. Let's go."
+    "Está bien, vamos."
    ],
    "rows_plain": [
-    "All right. Let's go."
+    "Está bien, vamos."
    ],
    "enabled": true
   },
@@ -690,13 +697,13 @@
    "b1": 50678,
    "speaker": "Teller",
    "colour": 3,
-   "en": "You again! I knew you'd come back.",
+   "en": "¡Otra vez tú! Sabía que volverías.",
    "rows": [
-    "You again! I knew you'd come",
-    "back."
+    "¡Otra vez tú! Sabía que",
+    "volverías."
    ],
    "rows_plain": [
-    "You again! I knew you'd come back."
+    "¡Otra vez tú! Sabía que volverías."
    ],
    "enabled": true
   },
@@ -711,12 +718,12 @@
    "b1": 11810,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Not because I wanted to.",
+   "en": "No porque lo quisiera.",
    "rows": [
-    "Not because I wanted to."
+    "No porque lo quisiera."
    ],
    "rows_plain": [
-    "Not because I wanted to."
+    "No porque lo quisiera."
    ],
    "enabled": true
   },
@@ -731,15 +738,14 @@
    "b1": 43390,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Coming back proves you believe me. What is it today?",
+   "en": "Volver demuestra que me crees. ¿Qué es hoy?",
    "rows": [
-    "Coming back proves you",
-    "believe me. What is it",
-    "today?"
+    "Volver demuestra que me",
+    "crees. ¿Qué es hoy?"
    ],
    "rows_plain": [
-    "Coming back proves you believe me.",
-    "What is it today?"
+    "Volver demuestra que me crees.",
+    "¿Qué es hoy?"
    ],
    "enabled": true
   },
@@ -754,12 +760,12 @@
    "b1": 10021,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A missing person.",
+   "en": "Una persona desaparecida.",
    "rows": [
-    "A missing person."
+    "Una persona desaparecida."
    ],
    "rows_plain": [
-    "A missing person."
+    "Una persona desaparecida."
    ],
    "enabled": true
   },
@@ -774,15 +780,15 @@
    "b1": 49359,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Who? Do you have a photo, a retinal pattern, an ID, anything?",
+   "en": "¿Tienes una foto, un patrón de retina, una identificación, algo?",
    "rows": [
-    "Who? Do you have a photo, a",
-    "retinal pattern, an ID,",
-    "anything?"
+    "¿Tienes una foto, un",
+    "patrón de retina, una",
+    "identificación, algo?"
    ],
    "rows_plain": [
-    "Who? Do you have a photo, a retinal",
-    "pattern, an ID, anything?"
+    "¿Tienes una foto, un patrón de",
+    "retina, una identificación, algo?"
    ],
    "enabled": true
   },
@@ -797,15 +803,14 @@
    "b1": 54082,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I have her data. I'll transfer it to your terminal.",
+   "en": "Tengo sus datos, los transferiré a su terminal.",
    "rows": [
-    "I have her data. I'll",
-    "transfer it to your",
-    "terminal."
+    "Tengo sus datos, los",
+    "transferiré a su terminal."
    ],
    "rows_plain": [
-    "I have her data. I'll transfer it to",
-    "your terminal."
+    "Tengo sus datos, los transferiré a",
+    "su terminal."
    ],
    "enabled": true
   },
@@ -820,12 +825,12 @@
    "b1": 9566,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Just a little.",
+   "en": "Sólo un poco.",
    "rows": [
-    "Just a little."
+    "Sólo un poco."
    ],
    "rows_plain": [
-    "Just a little."
+    "Sólo un poco."
    ],
    "enabled": true
   },
@@ -840,14 +845,13 @@
    "b1": 68387,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Got it. Catherine, is it? Let me read her fortune.",
+   "en": "Catherine, déjame leer su suerte.",
    "rows": [
-    "Got it. Catherine, is it?",
-    "Let me read her fortune."
+    "Catherine, déjame leer su",
+    "suerte."
    ],
    "rows_plain": [
-    "Got it. Catherine, is it? Let me",
-    "read her fortune."
+    "Catherine, déjame leer su suerte."
    ],
    "enabled": true
   },
@@ -862,12 +866,12 @@
    "b1": 12273,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, let's just leave!",
+   "en": "¡Vamos, Metal!",
    "rows": [
-    "Metal, let's just leave!"
+    "¡Vamos, Metal!"
    ],
    "rows_plain": [
-    "Metal, let's just leave!"
+    "¡Vamos, Metal!"
    ],
    "enabled": true
   },
@@ -882,12 +886,12 @@
    "b1": 52402,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Quiet! Hnnnnngh! I have it.",
+   "en": "¡Quieto, lo tengo!",
    "rows": [
-    "Quiet! Hnnnnngh! I have it."
+    "¡Quieto, lo tengo!"
    ],
    "rows_plain": [
-    "Quiet! Hnnnnngh! I have it."
+    "¡Quieto, lo tengo!"
    ],
    "enabled": true
   },
@@ -902,12 +906,12 @@
    "b1": 11989,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where is she?",
+   "en": "¿Dónde está ella?",
    "rows": [
-    "Where is she?"
+    "¿Dónde está ella?"
    ],
    "rows_plain": [
-    "Where is she?"
+    "¿Dónde está ella?"
    ],
    "enabled": true
   },
@@ -922,13 +926,12 @@
    "b1": 47754,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Right near you. She's very close.",
+   "en": "Está muy cerca de ti.",
    "rows": [
-    "Right near you. She's very",
-    "close."
+    "Está muy cerca de ti."
    ],
    "rows_plain": [
-    "Right near you. She's very close."
+    "Está muy cerca de ti."
    ],
    "enabled": true
   },
@@ -943,12 +946,12 @@
    "b1": 8583,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Don't talk nonsense!",
+   "en": "¡No hables tonterías!",
    "rows": [
-    "Don't talk nonsense!"
+    "¡No hables tonterías!"
    ],
    "rows_plain": [
-    "Don't talk nonsense!"
+    "¡No hables tonterías!"
    ],
    "enabled": true
   },
@@ -963,12 +966,12 @@
    "b1": 14982,
    "speaker": "Teller",
    "colour": 3,
-   "en": "I'm not lying!",
+   "en": "¡No estoy mintiendo!",
    "rows": [
-    "I'm not lying!"
+    "¡No estoy mintiendo!"
    ],
    "rows_plain": [
-    "I'm not lying!"
+    "¡No estoy mintiendo!"
    ],
    "enabled": true
   },
@@ -983,12 +986,12 @@
    "b1": 10333,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What proof?",
+   "en": "¿Qué prueba?",
    "rows": [
-    "What proof?"
+    "¿Qué prueba?"
    ],
    "rows_plain": [
-    "What proof?"
+    "¿Qué prueba?"
    ],
    "enabled": true
   },
@@ -1003,37 +1006,56 @@
    "b1": 47854,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Would you believe me if I put it this way?",
+   "en": "¿Me creerías si lo pusiera así?",
    "rows": [
-    "Would you believe me if I",
-    "put it this way?"
+    "¿Me creerías si lo pusiera",
+    "así?"
    ],
    "rows_plain": [
-    "Would you believe me if I put it",
-    "this way?"
+    "¿Me creerías si lo pusiera así?"
    ],
    "enabled": true
   },
   {
-   "id": "B190_c4f79_0b",
+   "id": "B190_c4f79_0b_es1",
    "line": 311,
    "act": 2,
    "sector": 983,
    "offset": 986,
    "size": 133519,
    "b0": 47854,
+   "b1": 94626,
+   "speaker": "Teller",
+   "colour": 3,
+   "en": "Hace unas horas, esta chica usó una terminal pública cerca de su",
+   "rows": [
+    "Hace unas horas, esta",
+    "chica usó una terminal",
+    "pública cerca de su"
+   ],
+   "rows_plain": [
+    "Hace unas horas, esta chica usó",
+    "una terminal pública cerca de su"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B190_c4f79_0b_es2",
+   "line": 311,
+   "act": 2,
+   "sector": 983,
+   "offset": 986,
+   "size": 133519,
+   "b0": 94626,
    "b1": 103679,
    "speaker": "Teller",
    "colour": 3,
-   "en": "A few hours ago, this girl used a public terminal near your apartment.",
+   "en": "apartamento.",
    "rows": [
-    "A few hours ago, this girl",
-    "used a public terminal near",
-    "your apartment."
+    "apartamento."
    ],
    "rows_plain": [
-    "A few hours ago, this girl used a",
-    "public terminal near your apartment."
+    "apartamento."
    ],
    "enabled": true
   },
@@ -1048,12 +1070,12 @@
    "b1": 133519,
    "speaker": "Teller",
    "colour": 3,
-   "en": "There's a record of it.",
+   "en": "Hay un registro de ello.",
    "rows": [
-    "There's a record of it."
+    "Hay un registro de ello."
    ],
    "rows_plain": [
-    "There's a record of it."
+    "Hay un registro de ello."
    ],
    "enabled": true
   },
@@ -1068,14 +1090,14 @@
    "b1": 49237,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Could that be when Catherine called headquarters?",
+   "en": "¿Podría haber sido cuando Catherine llamó a la sede?",
    "rows": [
-    "Could that be when Catherine",
-    "called headquarters?"
+    "¿Podría haber sido cuando",
+    "Catherine llamó a la sede?"
    ],
    "rows_plain": [
-    "Could that be when Catherine called",
-    "headquarters?"
+    "¿Podría haber sido cuando",
+    "Catherine llamó a la sede?"
    ],
    "enabled": true
   },
@@ -1090,13 +1112,14 @@
    "b1": 27224,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where did you get that information?",
+   "en": "¿De dónde has sacado esa información?",
    "rows": [
-    "Where did you get that",
-    "information?"
+    "¿De dónde has sacado esa",
+    "información?"
    ],
    "rows_plain": [
-    "Where did you get that information?"
+    "¿De dónde has sacado esa",
+    "información?"
    ],
    "enabled": true
   },
@@ -1111,13 +1134,14 @@
    "b1": 30730,
    "speaker": "Teller",
    "colour": 3,
-   "en": "The phone company. Satisfied?",
+   "en": "La compañía telefónica. ¿Satisfecho?",
    "rows": [
-    "The phone company.",
-    "Satisfied?"
+    "La compañía telefónica.",
+    "¿Satisfecho?"
    ],
    "rows_plain": [
-    "The phone company. Satisfied?"
+    "La compañía telefónica.",
+    "¿Satisfecho?"
    ],
    "enabled": true
   },
@@ -1132,14 +1156,14 @@
    "b1": 39141,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm impressed. Better informed than headquarters!",
+   "en": "Me impresiona, mejor informado que la sede.",
    "rows": [
-    "I'm impressed. Better",
-    "informed than headquarters!"
+    "Me impresiona, mejor",
+    "informado que la sede."
    ],
    "rows_plain": [
-    "I'm impressed. Better informed than",
-    "headquarters!"
+    "Me impresiona, mejor informado que",
+    "la sede."
    ],
    "enabled": true
   },
@@ -1154,14 +1178,14 @@
    "b1": 61954,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Fortune telling is all in the mind! Hmph! Come again!",
+   "en": "La adivinación está en la mente. ¡Ven otra vez!",
    "rows": [
-    "Fortune telling is all in",
-    "the mind! Hmph! Come again!"
+    "La adivinación está en la",
+    "mente. ¡Ven otra vez!"
    ],
    "rows_plain": [
-    "Fortune telling is all in the mind!",
-    "Hmph! Come again!"
+    "La adivinación está en la mente.",
+    "¡Ven otra vez!"
    ],
    "enabled": true
   },
@@ -1176,14 +1200,14 @@
    "b1": 36857,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Some fortune teller. She's a hacker selling information!",
+   "en": "Es una adivina, una hacker que vende información.",
    "rows": [
-    "Some fortune teller. She's a",
-    "hacker selling information!"
+    "Es una adivina, una hacker",
+    "que vende información."
    ],
    "rows_plain": [
-    "Some fortune teller. She's a hacker",
-    "selling information!"
+    "Es una adivina, una hacker que vende",
+    "información."
    ],
    "enabled": true
   },
@@ -1198,14 +1222,14 @@
    "b1": 34605,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "She may be more reliable than Napoleon.",
+   "en": "Puede que sea más fiable que Napoleón.",
    "rows": [
-    "She may be more reliable",
-    "than Napoleon."
+    "Puede que sea más fiable que",
+    "Napoleón."
    ],
    "rows_plain": [
-    "She may be more reliable than",
-    "Napoleon."
+    "Puede que sea más fiable que",
+    "Napoleón."
    ],
    "enabled": true
   }

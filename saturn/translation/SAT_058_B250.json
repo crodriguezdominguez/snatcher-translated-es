@@ -15,36 +15,36 @@
   {
    "off": 4855,
    "budget": 33,
-   "en": "This is the last Tricycle.",
+   "en": "Este es el último triciclo.",
    "src": "B250:4758",
    "carry": "exact"
   },
   {
    "off": 4888,
    "budget": 9,
-   "en": "Get in",
+   "en": "Subir",
    "src": "B250:4791",
    "carry": "exact",
-   "long": "Board Tricycle"
+   "long": "Subir al triciclo"
   },
   {
    "off": 4897,
    "budget": 35,
-   "en": "Let's get into the Tricycle.",
+   "en": "Entremos en el triciclo.",
    "src": "B250:4800",
    "carry": "exact"
   },
   {
    "off": 4932,
    "budget": 49,
-   "en": "We're in the Tricycle. Where shall￥we go?",
+   "en": "Estamos en el triciclo. ¿A dónde vamos?",
    "src": "B250:4835",
    "carry": "exact"
   },
   {
    "off": 4981,
    "budget": 59,
-   "en": "Though we already know where we're￥headed.",
+   "en": "Aunque ya sabemos hacia dónde nos￥dirigimos.",
    "src": "B250:4884",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -52,176 +52,187 @@
   {
    "off": 5040,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B250:4941",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 5045,
    "budget": 5,
-   "en": "Body",
+   "en": "Cuer",
    "src": "B250:4946",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuerpo"
   },
   {
    "off": 5050,
    "budget": 81,
-   "en": "A spare tricycle, so unpainted, but￥it runs well enough.",
+   "en": "Un triciclo de repuesto, tan sin pintar,￥pero funciona bastante bien.",
    "src": "B250:4951",
    "carry": "candidate_ok",
    "en_candidate": "A spare tricycle, so unpainted, but￥it runs well enough.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "It's a spare Tricycle, so it hasn't￥been painted. It runs perfectly￥well."
+   "long": "Es un triciclo de repuesto, así que no￥ha sido pintado. Funciona perfectamente."
   },
   {
    "off": 5131,
    "budget": 65,
-   "en": "Take a good look. In 12 hours￥this vehicle's finished too.",
+   "en": "En 12 horas este vehículo también estará￥terminado.",
    "src": "B250:5028",
    "carry": "rebroken",
-   "long": "Take a good look. In twelve hours,￥we won't be able to use this vehicle￥either.",
+   "long": "Míralo bien. En doce horas, tampoco￥podremos usar este vehículo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5196,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B250:5091",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 5203,
    "budget": 35,
-   "en": "This parking lot looks bleak now.",
+   "en": "Este estacionamiento parece",
    "src": "B250:5098",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Este aparcamiento parece desolado ahora."
   },
   {
    "off": 5238,
    "budget": 27,
-   "en": "No car or soul but us...",
+   "en": "No hay coche ni alma sino",
    "src": "B250:5133",
    "carry": "exact",
-   "long": "Ours is the only vehicle. We're the￥only ones here."
+   "long": "Nuestro es el único vehículo. Nosotros￥somos los únicos aquí."
   },
   {
    "off": 5265,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B250:5160",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 5272,
    "budget": 43,
-   "en": "It seems sound.￥Nothing done to it.",
+   "en": "Parece sólido, no se le ha hecho nada.",
    "src": "B250:5167",
    "carry": "exact",
-   "long": "It looks safe. It hasn't been￥tampered with."
+   "long": "Parece seguro. No ha sido manipulado."
   },
   {
    "off": 5315,
    "budget": 37,
-   "en": "No worry. Nothing amiss.",
+   "en": "No te preocupes, no hay nada mal.",
    "src": "B250:5210",
    "carry": "rebroken",
-   "long": "Don't worry. Nothing is wrong with￥it.",
+   "long": "No te preocupes. No hay nada malo en él.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5352,
    "budget": 57,
-   "en": "No movement detected. You and I are￥alone here.",
+   "en": "No se detectó ningún movimiento.",
    "src": "B250:5245",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No se detecta ningún movimiento. Tú y yo￥estamos solos aquí."
   },
   {
    "off": 5409,
    "budget": 33,
-   "en": "Nobody here. It's quiet.",
+   "en": "No hay nadie aquí, está",
    "src": "B250:5302",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No hay nadie. Está todo en silencio."
   },
   {
    "off": 5442,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B250:5333",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 5457,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B250:5348",
    "carry": "exact"
   },
   {
    "off": 5468,
    "budget": 27,
-   "en": "We're nearing the end.",
+   "en": "Nos acercamos al final.",
    "src": "B250:5359",
    "carry": "exact"
   },
   {
    "off": 5495,
    "budget": 37,
-   "en": "I'll save our progress so far.",
+   "en": "Salvaré nuestro progreso hasta",
    "src": "B250:5386",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a guardar nuestro progreso hasta￥ahora."
   },
   {
    "off": 5532,
    "budget": 23,
-   "en": "Hurry to the church!!",
+   "en": "¡Donde está la",
    "src": "B250:5423",
    "carry": "exact",
-   "long": "Let's hurry to the church!"
+   "long": "¡Dámonos prisa hacia la iglesia!"
   },
   {
    "off": 5555,
    "budget": 37,
-   "en": "We can't waste time, Gillian!",
+   "en": "¡No podemos perder el tiempo,",
    "src": "B250:5446",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡No podemos perder el tiempo, Gillian!"
   },
   {
    "off": 5592,
    "budget": 17,
-   "en": "Hurry, Gillian!",
+   "en": "¡Dejate prisa,",
    "src": "B250:5483",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Ánimo, Gillian!"
   },
   {
    "off": 5609,
    "budget": 5,
-   "en": "Chur",
+   "en": "-",
    "src": "B250:5500",
    "carry": "exact",
-   "long": "Church"
+   "long": "Iglesia"
   },
   {
    "off": 5614,
    "budget": 11,
-   "en": "Get out",
+   "en": "Bajar",
    "src": "B250:5505",
    "carry": "exact",
-   "long": "Exit Tricycle"
+   "long": "Salir del triciclo"
   },
   {
    "off": 5625,
    "budget": 17,
-   "en": "JUNKER HQ",
+   "en": "Sede de JUNKER",
    "src": "B250:5516",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuartel de JUNKER"
   },
   {
    "off": 5642,
    "budget": 41,
-   "en": "Going in by ourselves is crazy.",
+   "en": "Entrar solos es una locura.",
    "src": "B250:5533",
    "carry": "candidate_ok",
    "en_candidate": "Going in by ourselves is crazy.",
@@ -231,57 +242,57 @@
   {
    "off": 5683,
    "budget": 19,
-   "en": "At the church.",
+   "en": "En la iglesia.",
    "src": "B250:5576",
    "carry": "exact",
-   "long": "We've reached the church."
+   "long": "Hemos llegado a la iglesia."
   },
   {
    "off": 5702,
    "budget": 27,
-   "en": "It really is the Kremlin!",
+   "en": "¡Realmente es el Kremlin!",
    "src": "B250:5595",
    "carry": "exact"
   },
   {
    "off": 5729,
    "budget": 9,
-   "en": "Go in",
+   "en": "Entrar",
    "src": "B250:5622",
    "carry": "exact",
-   "long": "Go inside"
+   "long": "Entrar"
   },
   {
    "off": 5738,
    "budget": 5,
-   "en": "Bldg",
+   "en": "Edif",
    "src": "B250:5631",
    "carry": "exact",
-   "long": "Building"
+   "long": "Edificio"
   },
   {
    "off": 5743,
    "budget": 55,
-   "en": "An old church... rather like Saint￥Basil's.",
+   "en": "Una antigua iglesia... más bien como la de San",
    "src": "B250:5636",
    "carry": "rebroken",
-   "long": "An old church. It looks a little￥like St. Basil's Cathedral.",
+   "long": "Una antigua iglesia, que se parece un￥poco a la Catedral de San Basilio.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5798,
    "budget": 37,
-   "en": "They must have thought so, too.",
+   "en": "Deben haber pensado lo mismo.",
    "src": "B250:5689",
    "carry": "exact"
   },
   {
    "off": 5835,
    "budget": 59,
-   "en": "Built after a Russian Orthodox￥church?￥Quite old.",
+   "en": "¿Construido después de una iglesia￥ortodoxa rusa?",
    "src": "B250:5726",
    "carry": "rebroken",
-   "long": "It may be modeled on a Russian￥Orthodox church. It looks very old.",
+   "long": "Puede que esté inspirada en una iglesia￥ortodoxa rusa. Se ve muy vieja.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
@@ -290,115 +301,117 @@
    "en": "Sn",
    "src": "B250:5787",
    "carry": "exact",
-   "long": "Snow"
+   "long": "Nieve"
   },
   {
    "off": 5897,
    "budget": 79,
-   "en": "It looks like snow but is Snow￥Cedar. Take care not to breathe it.",
+   "en": "Parece nieve pero es cedro de las￥nieves. Cuídate de no respirarlo.",
    "src": "B250:5790",
    "carry": "rebroken",
-   "long": "It looks like snow, but it's Snow￥Cedar pollen. Be careful not to￥breathe it in.",
+   "long": "Parece nieve, pero es polen de cedro de￥las nieves. Ten cuidado de no￥respirarlo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5976,
    "budget": 37,
-   "en": "Pollen, so far finer than snow.",
+   "en": "Polen, hasta ahora más fino que la",
    "src": "B250:5867",
    "carry": "exact",
-   "long": "Since it's pollen, it's much finer￥than snow."
+   "long": "Ya que es polen, es mucho más fino que￥la nieve."
   },
   {
    "off": 6013,
    "budget": 31,
-   "en": "Ringed by tall cedar woods.",
+   "en": "Rodeado por altos árboles de",
    "src": "B250:5904",
    "carry": "exact",
-   "long": "We're surrounded by tall cedar￥trees."
+   "long": "Estamos rodeados de altos cedros."
   },
   {
    "off": 6044,
    "budget": 37,
-   "en": "No homeless will come near this.",
+   "en": "Ningún desamparado se acercará a",
    "src": "B250:5935",
    "carry": "exact",
-   "long": "Even the homeless would stay away￥from this."
+   "long": "Incluso los sin techo se alejarían de￥esto."
   },
   {
    "off": 6081,
    "budget": 49,
-   "en": "Christmas lights would suit the￥season.",
+   "en": "Las luces navideñas se adaptarían a la",
    "src": "B250:5972",
    "carry": "exact",
-   "long": "Christmas lights would look nice￥here this time of year."
+   "long": "Las luces navideñas se verían bien aquí￥en esta época del año."
   },
   {
    "off": 6130,
    "budget": 49,
-   "en": "You can't see this church￥except from above.",
+   "en": "No se puede ver esta iglesia excepto desde",
    "src": "B250:6021",
    "carry": "rebroken",
-   "long": "The church seems to be visible only￥from above.",
+   "long": "La iglesia parece visible solo desde￥arriba.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6179,
    "budget": 57,
-   "en": "Half a century old, but braced here￥and there.",
+   "en": "Media edad, pero se preparó aquí y allá.",
    "src": "B250:6068",
    "carry": "rebroken",
-   "long": "The building is half a century old,￥but some parts have been reinforced.",
+   "long": "El edificio tiene medio siglo de￥antigüedad, pero algunas partes han sido￥reforzadas.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6236,
    "budget": 9,
-   "en": "Where's the entrance?",
+   "en": "¿Dónde",
    "src": "B250:6123",
    "carry": "candidate_edit",
    "en_candidate": "Entrance?",
    "sim": 0.89,
-   "note": "re-adapted 2026-09-30: new PS1 long (label)"
+   "note": "re-adapted 2026-09-30: new PS1 long (label)",
+   "long": "¿Dónde está la entrada?"
   },
   {
    "off": 6245,
    "budget": 11,
-   "en": "In front.",
+   "en": "En el fren",
    "src": "B250:6134",
    "carry": "exact",
-   "long": "At the front."
+   "long": "En la fachada."
   },
   {
    "off": 6256,
    "budget": 41,
-   "en": "The carving is eaten by acid rain.",
+   "en": "La talla es comida por la lluvia ácida.",
    "src": "B250:6145",
    "carry": "candidate_ok",
    "en_candidate": "The carving is eaten by acid rain.",
    "sim": 0.88,
-   "long": "Acid rain has eaten away the￥carvings on the surface."
+   "long": "La lluvia ácida ha erosionado las tallas￥en la superficie."
   },
   {
    "off": 6297,
    "budget": 43,
-   "en": "These are definitely Snow Cedars.",
+   "en": "Estos son definitivamente Cedros de Nieve.",
    "src": "B250:6188",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estos son sin duda Cedros de Nieve."
   },
   {
    "off": 6340,
    "budget": 49,
-   "en": "Hard to believe it breeds so in the￥city.",
+   "en": "Es difícil de creer que se reproduzca así en la",
    "src": "B250:6231",
    "carry": "rebroken",
-   "long": "I can't believe so many are growing￥in the city.",
+   "long": "No puedo creer que tantos crezcan en la￥ciudad.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6389,
    "budget": 75,
-   "en": "My scan shows the Tube Liner runs￥beneath us.",
+   "en": "Mi escaneo indica que el Tubo de Línea￥discurre bajo nuestros pies.",
    "src": "B250:6278",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -406,63 +419,65 @@
   {
    "off": 6464,
    "budget": 33,
-   "en": "So... no mistake, then.",
+   "en": "Así que... no hay error,",
    "src": "B250:6351",
    "carry": "exact",
-   "long": "As I thought. This must be the￥place."
+   "long": "Como esperaba. Este debe ser el lugar."
   },
   {
    "off": 6497,
    "budget": 53,
-   "en": "Above ground there is nothing but￥this church.",
+   "en": "Sobre la tierra no hay nada más que esta￥iglesia.",
    "src": "B250:6384",
    "carry": "candidate_ok",
    "en_candidate": "Above ground there is nothing but￥this church.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "The church seems to be the only￥structure above ground."
+   "long": "La iglesia parece la única estructura￥sobre el suelo."
   },
   {
    "off": 6550,
    "budget": 9,
-   "en": "Motion",
+   "en": "Proposic",
    "src": "B250:6433",
    "carry": "exact",
-   "long": "Motion detector"
+   "long": "Sensor de movimiento"
   },
   {
    "off": 6559,
    "budget": 5,
-   "en": "Hear",
+   "en": "Escu",
    "src": "B250:6442",
    "carry": "exact",
-   "long": "Listen"
+   "long": "Escuchar"
   },
   {
    "off": 6564,
    "budget": 25,
-   "en": "Only the wind.",
+   "en": "Sólo el viento.",
    "src": "B250:6447",
    "carry": "exact",
-   "long": "All I can hear is the wind."
+   "long": "Todo lo que oigo es el viento."
   },
   {
    "off": 6589,
    "budget": 13,
-   "en": "Videophone",
+   "en": "Videoteléfon",
    "src": "B250:6472",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Videoteléfono"
   },
   {
    "off": 6602,
    "budget": 61,
-   "en": "Gillian, the Snow Cedar level here￥is too high to save.",
-   "carry": "new"
+   "en": "Gillian, el nivel de Cedar de Nieve aquí es demasiado alto",
+   "carry": "new",
+   "long": "Gillian, el nivel de cedro de las nieves￥aquí es demasiado alto para salvar."
   },
   {
    "off": 6663,
    "budget": 15,
-   "en": "What?!",
+   "en": "¿Qué?",
    "src": "B1F0:3065",
    "carry": "exact",
    "note": "from B1F0"
@@ -470,84 +485,88 @@
   {
    "off": 6678,
    "budget": 29,
-   "en": "Let's go inside for now.",
+   "en": "Vamos a entrar por ahora.",
    "carry": "new"
   },
   {
    "off": 6707,
    "budget": 29,
-   "en": "Snow Cedar level too high.",
-   "carry": "new"
+   "en": "El nivel de Cedar de Nieve",
+   "carry": "new",
+   "long": "El nivel de cedro de las nieves es￥demasiado alto."
   },
   {
    "off": 6736,
    "budget": 25,
-   "en": "Let's enter the church.",
-   "carry": "new"
+   "en": "Vamos a entrar en la",
+   "carry": "new",
+   "long": "Vamos a entrar en la iglesia."
   },
   {
    "off": 6761,
    "budget": 27,
-   "en": "Gillian, running away?",
+   "en": "Gillian, ¿se ha escapado?",
    "src": "B250:6512",
    "carry": "exact",
-   "long": "Are you running away, Gillian?"
+   "long": "¿Te estás escapando, Gillian?"
   },
   {
    "off": 6788,
    "budget": 39,
-   "en": "What's wrong? Be brave.",
+   "en": "Sé valiente.",
    "src": "B250:6539",
    "carry": "exact"
   },
   {
    "off": 6827,
    "budget": 37,
-   "en": "Where are you going, Gillian?",
+   "en": "¿A dónde vas, Gillian?",
    "src": "B250:6578",
    "carry": "exact"
   },
   {
    "off": 6864,
    "budget": 41,
-   "en": "So the videophone is no use here.",
+   "en": "Así que el videofón no sirve aquí.",
    "src": "B250:6615",
    "carry": "exact",
-   "long": "As expected, the videophone won't￥work here."
+   "long": "Como era de esperar, el videoteléfono no￥funcionará aquí."
   },
   {
    "off": 6905,
    "budget": 23,
-   "en": "No readings at all.",
+   "en": "No hay lecturas.",
    "src": "B250:6656",
    "carry": "exact"
   },
   {
    "off": 6928,
    "budget": 29,
-   "en": "Nothing unusual so far.",
+   "en": "No hay nada inusual hasta",
    "src": "B250:6679",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hasta ahora no hay nada inusual."
   },
   {
    "off": 6957,
    "budget": 33,
-   "en": "Large motion readings... none.",
+   "en": "Lecturas de movimiento",
    "src": "B250:6708",
    "carry": "exact",
-   "long": "No significant movement detected."
+   "long": "No se detectó ningún movimiento￥significativo."
   },
   {
    "off": 6990,
    "budget": 23,
-   "en": "I can't hear a sound.",
+   "en": "No puedo oír un",
    "src": "B250:6741",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No puedo oír ningún sonido."
   },
   {
    "off": 7013,
    "budget": 37,
-   "en": "I hear nothing. It's quiet.",
+   "en": "No escucho nada, está tranquilo.",
    "src": "B250:6764",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -555,56 +574,56 @@
   {
    "off": 7050,
    "budget": 29,
-   "en": "It's completely silent.",
+   "en": "Es completamente silencioso.",
    "src": "B250:6799",
    "carry": "exact"
   },
   {
    "off": 7079,
    "budget": 15,
-   "en": "This place...?",
+   "en": "¿Este lugar...",
    "src": "B250:6828",
    "carry": "exact",
-   "long": "What is this place?"
+   "long": "¿Qué es este lugar?"
   },
   {
    "off": 7094,
    "budget": 35,
-   "en": "A chapel for the Snatchers?",
+   "en": "¿Una capilla para los Snatchers?",
    "src": "B250:6843",
    "carry": "exact"
   },
   {
    "off": 7129,
    "budget": 39,
-   "en": "You think they pray? To what?",
+   "en": "¿Crees que rezan? ¿A quién?",
    "src": "B250:6878",
    "carry": "exact"
   },
   {
    "off": 7168,
    "budget": 67,
-   "en": "See, a portrait hangs at the front.￥Do they pray to that man?",
+   "en": "Verás, hay un retrato colgado en el￥frente. ¿Rezan a ese hombre?",
    "src": "B250:6917",
    "carry": "rebroken",
-   "long": "Look. There's a portrait at the￥front. Do they pray to that man?",
+   "long": "Mira, hay un retrato en la parte￥delantera. ¿Rezan a ese hombre?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7235,
    "budget": 9,
-   "en": "Go in",
+   "en": "Entrar",
    "src": "B250:6982",
    "carry": "exact",
-   "long": "Go further in"
+   "long": "Adentrarse"
   },
   {
    "off": 7244,
    "budget": 25,
-   "en": "Into the inner room...",
+   "en": "En la habitación",
    "src": "B250:6991",
    "carry": "exact",
-   "long": "Let's enter the room at the back."
+   "long": "Vamos a entrar a la habitación de atrás."
   },
   {
    "off": 7269,
@@ -612,28 +631,28 @@
    "en": "Portrt",
    "src": "B250:7016",
    "carry": "exact",
-   "long": "Portrait"
+   "long": "Retrato"
   },
   {
    "off": 7276,
    "budget": 53,
-   "en": "Is this the creator the Snatchers￥speak of?",
+   "en": "¿Este es el creador del que hablan los￥Snatchers?",
    "src": "B250:7023",
    "carry": "rebroken",
-   "long": "Could this be the creator the￥Snatchers spoke of?",
+   "long": "¿Podría ser este el creador del que￥hablaron los Snatchers?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7329,
    "budget": 45,
-   "en": "Isn't that ＠黄Randam＠白?",
+   "en": "¿No es así? ＠黄Randam＠白?",
    "src": "B250:7074",
    "carry": "exact"
   },
   {
    "off": 7374,
    "budget": 51,
-   "en": "Wait. I'll compare the portrait with￥our data.",
+   "en": "Espera, compararé el retrato con￥nuestros datos.",
    "src": "B250:7119",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -641,112 +660,113 @@
   {
    "off": 7425,
    "budget": 91,
-   "en": "The frame ratios do match Randam's￥own data, but it's no photograph, so￥I can't be sure.",
+   "en": "Las proporciones de los cuadros coinciden con los datos de Randam, pero no es una",
    "src": "B250:7168",
    "carry": "exact",
-   "long": "The bone proportions and other￥features match Randam's, but it's a￥painting, so I can't be certain."
+   "long": "Las proporciones óseas y otras￥características coinciden con las de￥Randam, pero es una pintura, así que no￥puedo estar seguro."
   },
   {
    "off": 7516,
    "budget": 29,
-   "en": "That's no chance likeness...",
+   "en": "No es una coincidencia...",
    "src": "B250:7259",
    "carry": "exact",
-   "long": "That's too close to be a￥coincidence."
+   "long": "Eso es demasiado cercano para ser una￥coincidencia."
   },
   {
    "off": 7545,
    "budget": 51,
-   "en": "Come to think...￥it looks like Randam Hajile.",
+   "en": "Si lo pienso... parece a Randam Hajile.",
    "src": "B250:7288",
    "carry": "exact",
-   "long": "Now that you mention it, he does￥look like Randam Hajile."
+   "long": "Ahora que lo mencionas, se parece a￥Randam Hajile."
   },
   {
    "off": 7596,
    "budget": 5,
-   "en": "Seat",
+   "en": "Asie",
    "src": "B250:7339",
    "carry": "exact",
-   "long": "Chair"
+   "long": "Silla"
   },
   {
    "off": 7601,
    "budget": 27,
-   "en": "Seats for worshippers.",
+   "en": "Asientos para los fieles.",
    "src": "B250:7344",
    "carry": "exact",
-   "long": "These must be seats for worshippers."
+   "long": "Estos deben ser asientos para￥adoradores."
   },
   {
    "off": 7628,
    "budget": 55,
-   "en": "There's no dust on them. They seem￥to be used often.",
+   "en": "No hay polvo en ellos, parecen usarse a￥menudo.",
    "src": "B250:7371",
    "carry": "exact"
   },
   {
    "off": 7683,
    "budget": 21,
-   "en": "Tidy place...",
+   "en": "Un lugar ordenado...",
    "src": "B250:7426",
    "carry": "exact"
   },
   {
    "off": 7704,
    "budget": 41,
-   "en": "The old USSR before its fall,￥rebuilt.",
+   "en": "La antigua URSS antes de su caída,",
    "src": "B250:7447",
    "carry": "candidate_ok",
    "en_candidate": "The old USSR before its fall,￥rebuilt.",
    "sim": 0.93,
-   "long": "It looks like a recreation of the￥Soviet Union before its collapse."
+   "long": "Parece una recreación de la Unión￥Soviética antes de su colapso."
   },
   {
    "off": 7745,
    "budget": 29,
-   "en": "Not church ornament.",
+   "en": "No son adornos de la",
    "src": "B250:7490",
    "carry": "exact",
-   "long": "These don't look like church￥decorations."
+   "long": "Esto no se parece a las decoraciones de￥la iglesia."
   },
   {
    "off": 7774,
    "budget": 47,
-   "en": "It's labeled ＠赤Madnar, Our Creator＠白.",
+   "en": "Está etiquetado Madnar, nuestro Creador.",
    "src": "B250:7519",
    "carry": "candidate_edit",
    "en_candidate": "The picture reads ＠赤'Creator Madnar'＠白.",
    "sim": 0.96,
-   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment of B250:7519 (no 絵に)"
+   "note": "part of the PS1 line; re-adapted 2026-09-30: fragment of B250:7519 (no 絵に)",
+   "long": "Está etiquetado ＠赤Madnar, nuestro￥Creador.＠白"
   },
   {
    "off": 7821,
    "budget": 25,
-   "en": "That's Dr. Madnar?",
+   "en": "¿Ese es el Dr. Madnar?",
    "src": "B250:7570",
    "carry": "exact"
   },
   {
    "off": 7846,
    "budget": 29,
-   "en": "The one they spoke of?",
+   "en": "¿La de la que hablaron?",
    "src": "B250:7595",
    "carry": "exact",
-   "long": "The one the Snatchers mentioned?"
+   "long": "¿El que los Snatchers mencionaron?"
   },
   {
    "off": 7875,
    "budget": 35,
-   "en": "A portrait of that man...",
+   "en": "Un retrato de ese hombre...",
    "src": "B250:7624",
    "carry": "exact",
-   "long": "It appears to be a portrait of him."
+   "long": "Parece ser un retrato de él."
   },
   {
    "off": 7910,
    "budget": 91,
-   "en": "Judging by the paint and canvas, it￥was painted about half a century￥ago.",
+   "en": "A juzgar por la pintura y el lienzo, fue￥pintado hace unos cincuenta años.",
    "src": "B250:7659",
    "carry": "candidate_ok",
    "en_candidate": "Judging by the paint and canvas, it￥was painted about half a century￥ago.",
@@ -755,7 +775,7 @@
   {
    "off": 8001,
    "budget": 79,
-   "en": "There are many scratches on the￥surface. Could they be from￥Snatchers?",
+   "en": "Hay muchos rasguños en la superficie.￥¿Podrían ser de los Snatchers?",
    "src": "B250:7742",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -763,101 +783,103 @@
   {
    "off": 8080,
    "budget": 59,
-   "en": "Something very heavy stood on it.￥Quite worn.",
+   "en": "Algo muy pesado estaba en él, bastante￥gastado.",
    "src": "B250:7819",
    "carry": "rebroken",
-   "long": "It must have held something very￥heavy. It's badly worn.",
+   "long": "Debió soportar algo muy pesado. Está muy￥desgastado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8139,
    "budget": 69,
-   "en": "Oddly tidy, with no human feel. Oh,￥a room lies beyond.",
+   "en": "Extrañamente ordenado, sin sentido￥humano.",
    "src": "B250:7876",
    "carry": "rebroken",
-   "long": "It's so orderly it doesn't feel￥human. Oh, there's a room at the￥back.",
+   "long": "Es tan ordenado que no se siente humano.￥Oye, hay una habitación al fondo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8208,
    "budget": 49,
-   "en": "Not a speck of dust. It's too clean.",
+   "en": "No hay un pedazo de polvo, está demasiado",
    "src": "B250:7943",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No hay ni un grano de polvo. Está￥demasiado limpio."
   },
   {
    "off": 8257,
    "budget": 33,
-   "en": "They... all out at the summit?",
+   "en": "¿Están todos en la cumbre?",
    "src": "B250:7992",
    "carry": "exact",
-   "long": "Have they all gone to the summit?"
+   "long": "¿Han ido todos a la cumbre?"
   },
   {
    "off": 8290,
    "budget": 17,
-   "en": "What is this?",
+   "en": "¿Qué es esto?",
    "src": "B250:8025",
    "carry": "exact",
-   "long": "What is this place?"
+   "long": "¿Qué es este lugar?"
   },
   {
    "off": 8307,
    "budget": 57,
-   "en": "＠赤Insectors! Use your Blaster!＠Ｃ",
+   "en": "＠赤¡Insectos, usa tu bláster!＠Ｃ",
    "src": "B250:8042",
    "carry": "exact"
   },
   {
    "off": 8364,
    "budget": 13,
-   "en": "Here!　＠Ｃ",
+   "en": "¡Aquí!　＠Ｃ",
    "src": "B250:8099",
    "carry": "exact",
-   "long": "Here they come!＠Ｃ"
+   "long": "¡Aquí vienen!＠Ｃ"
   },
   {
    "off": 8377,
    "budget": 29,
-   "en": "All right this time?　　＠Ｃ",
+   "en": "¿Está bien esta vez?　　＠Ｃ",
    "src": "B250:8112",
    "carry": "exact",
-   "long": "Can you handle them this time?＠Ｃ"
+   "long": "¿Puedes manejarlos esta vez?＠Ｃ"
   },
   {
    "off": 8406,
    "budget": 15,
-   "en": "Leave it!＠Ｃ",
+   "en": "¡No lo hagas!",
    "src": "B250:8141",
    "carry": "exact",
-   "long": "Leave it to me!＠Ｃ"
+   "long": "¡Deje esto a mí!＠Ｃ"
   },
   {
    "off": 8421,
    "budget": 35,
-   "en": "Surely all right this time?　＠Ｃ",
+   "en": "¿Seguro que está bien esta vez?",
    "src": "B250:8156",
    "carry": "exact",
-   "long": "Are you sure you can handle them￥this time?＠Ｃ"
+   "long": "¿Estás seguro de poder manejarlos esta￥vez?＠Ｃ"
   },
   {
    "off": 8456,
    "budget": 17,
-   "en": "Shut up!＠Ｃ",
+   "en": "¡Cállate!＠Ｃ",
    "src": "B250:8191",
    "carry": "exact"
   },
   {
    "off": 8473,
    "budget": 29,
-   "en": "No more movement detected.",
+   "en": "No se detectó más",
    "src": "B250:8208",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No se detectó más movimiento."
   },
   {
    "off": 8502,
    "budget": 55,
-   "en": "There's no doubt Snatchers are￥hiding here.",
+   "en": "No hay duda de que los Snatchers se￥esconden aquí.",
    "src": "B250:8237",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -865,70 +887,71 @@
   {
    "off": 8557,
    "budget": 57,
-   "en": "Aye, and that many of them.￥This must be a major base.",
+   "en": "Sí, y muchos de ellos, esto debe ser una base",
    "src": "B250:8290",
    "carry": "exact",
-   "long": "Yeah. With that many guards, this￥must be an important base."
+   "long": "Sí. Con tantos guardias, esta debe ser￥una base importante."
   },
   {
    "off": 8614,
    "budget": 21,
-   "en": "Let's go carefully.",
+   "en": "Vamos con cuidado.",
    "src": "B250:8347",
    "carry": "exact",
-   "long": "Let's proceed carefully."
+   "long": "Procedamos con cuidado."
   },
   {
    "off": 8635,
    "budget": 25,
-   "en": "Snatchers!",
+   "en": "¡Snatchers!",
    "src": "B250:8368",
    "carry": "exact"
   },
   {
    "off": 8660,
    "budget": 19,
-   "en": "So many!",
+   "en": "¡Tantos!",
    "src": "B250:8393",
    "carry": "exact"
   },
   {
    "off": 8679,
    "budget": 73,
-   "en": "No energy readings. They're all￥inactive, in storage.",
+   "en": "No hay lecturas de energía. Están￥inactivos, almacenados.",
    "src": "B250:8412",
    "carry": "exact"
   },
   {
    "off": 8752,
    "budget": 23,
-   "en": "Their storeroom?",
+   "en": "¿Su almacén?",
    "src": "B250:8485",
    "carry": "exact",
-   "long": "Is this their storage facility?"
+   "long": "¿Es este su almacén?"
   },
   {
    "off": 8775,
    "budget": 51,
-   "en": "Hundreds, it seems.￥They stretch far back.",
+   "en": "Cientos, parece, se extienden hacia￥atrás.",
    "src": "B250:8508",
    "carry": "rebroken",
-   "long": "There must be hundreds. They go all￥the way to the back.",
+   "long": "Deben de haber cientos. Llegan hasta el￥fondo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8826,
    "budget": 45,
-   "en": "But this doesn't look like a￥factory.",
+   "en": "Pero esto no parece una fábrica.",
    "src": "B250:8557",
    "carry": "exact"
   },
   {
    "off": 8871,
    "budget": 41,
-   "en": "Ready? Let's move into the next￥room.",
+   "en": "Vamos a ir a la habitación de al lado.",
    "src": "B250:8602",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Listo? Vamos a entrar en la siguiente￥habitación."
   },
   {
    "off": 8912,
@@ -940,100 +963,101 @@
   {
    "off": 8925,
    "budget": 107,
-   "en": "Endoskeletons, before the skin goes￥on. The frames are shrunk to least￥size at the slits.",
+   "en": "Los esqueletos, antes de que la piel￥continúe, los marcos se reducen al menor￥tamaño en las grietas.",
    "src": "B250:8656",
    "carry": "exact",
-   "long": "They're endoskeletons without￥artificial skin. The adjustable￥slots in their frames are contracted￥to the smallest size."
+   "long": "Son endosqueletos sin piel artificial.￥Las ranuras ajustables de sus marcos￥están contraídas al mínimo."
   },
   {
    "off": 9032,
    "budget": 77,
-   "en": "They haven't chosen their victims￥yet. Waiting their turn to snatch￥someone?",
+   "en": "Aún no han elegido a sus víctimas. ¿A espera de su turno para secuestrar a",
    "src": "B250:8763",
    "carry": "candidate_ok",
    "en_candidate": "They haven't chosen their victims￥yet. Waiting their turn to snatch￥someone?",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Aún no han elegido a sus víctimas.￥¿Esperando su turno para atrapar a￥alguien?"
   },
   {
    "off": 9109,
    "budget": 89,
-   "en": "They look ready to move.￥If this many moved at once, nothing￥could be done.",
+   "en": "Si tantos se movieran a la vez, no se￥podía hacer nada.",
    "src": "B250:8844",
    "carry": "rebroken",
-   "long": "They look ready to move at any￥moment. If they all started at once,￥we'd be helpless.",
+   "long": "Parecen listos para moverse en cualquier￥momento. Si todos se lanzaran a la vez,￥estaríamos perdidos.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9198,
    "budget": 49,
-   "en": "Containers are stacked at the back.",
+   "en": "Los contenedores están apilados en la parte",
    "src": "B250:8931",
    "carry": "rebroken",
-   "long": "There are several containers stacked￥at the back.",
+   "long": "Hay varios contenedores apilados al￥fondo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9247,
    "budget": 35,
-   "en": "Nothing but containers here.",
+   "en": "Sólo hay contenedores aquí.",
    "src": "B250:8978",
    "carry": "exact",
-   "long": "There's nothing else here besides￥the containers."
+   "long": "No hay nada más aquí aparte de los￥contenedores."
   },
   {
    "off": 9282,
    "budget": 25,
-   "en": "Letters on the floor.",
+   "en": "Las cartas en el suelo.",
    "src": "B250:9013",
    "carry": "exact",
-   "long": "There's writing on the floor."
+   "long": "Hay escritura en el suelo."
   },
   {
    "off": 9307,
    "budget": 23,
-   "en": "Russian letters.",
+   "en": "Las cartas rusas.",
    "src": "B250:9038",
    "carry": "exact",
-   "long": "It appears to be Russian."
+   "long": "Parece ser ruso."
   },
   {
    "off": 9330,
    "budget": 9,
-   "en": "Crate",
+   "en": "Caja",
    "src": "B250:9061",
    "carry": "exact",
-   "long": "Container"
+   "long": "Contenedor"
   },
   {
    "off": 9339,
    "budget": 15,
-   "en": "This size?",
+   "en": "¿De este",
    "src": "B250:9070",
    "carry": "exact",
-   "long": "What about the size?"
+   "long": "¿Y el tamaño?"
   },
   {
    "off": 9354,
    "budget": 89,
-   "en": "By its volume, this container surely￥carried the Snatchers here.",
+   "en": "Por su volumen, este contenedor￥seguramente llevó a los Snatchers aquí.",
    "src": "B250:9085",
    "carry": "candidate_ok",
    "en_candidate": "By its volume, this container surely￥carried the Snatchers here.",
    "sim": 0.99,
-   "long": "Judging by their capacity, these￥containers must have brought the￥Snatchers here."
+   "long": "A juzgar por su capacidad, estos￥contenedores deben haber traído a los￥Snatchers aquí."
   },
   {
    "off": 9443,
    "budget": 71,
-   "en": "All these endoskeletons arrived in￥those containers.",
+   "en": "Todos estos endosqueletos llegaron en￥esos contenedores.",
    "src": "B250:9168",
    "carry": "exact"
   },
   {
    "off": 9514,
    "budget": 67,
-   "en": "Nothing is broken. They only need￥power to function.",
+   "en": "Nada está roto, solo necesitan energía￥para funcionar.",
    "src": "B250:9239",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1041,181 +1065,188 @@
   {
    "off": 9581,
    "budget": 49,
-   "en": "They haven't had sex units installed￥yet.",
+   "en": "Aún no han instalado unidades sexuales.",
    "src": "B250:9304",
    "carry": "candidate_ok",
    "en_candidate": "They haven't had sex units installed￥yet.",
-   "sim": 0.89
+   "sim": 0.89,
+   "long": "Aún no les han instalado unidades￥sexuales."
   },
   {
    "off": 9630,
    "budget": 63,
-   "en": "Well kept, too. Maintained￥regularly, it seems.",
+   "en": "También está bien mantenido, parece que lo hace regularmente.",
    "src": "B250:9347",
    "carry": "rebroken",
-   "long": "They're well preserved. They seem to￥receive regular maintenance.",
+   "long": "Están bien conservados y parecen recibir￥mantenimiento regular.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9693,
    "budget": 95,
-   "en": "No maintenance gear or tools to be￥seen. This is only a Snatcher store.",
+   "en": "No hay equipo de mantenimiento ni￥herramientas que se vean.",
    "src": "B250:9408",
    "carry": "candidate_ok",
    "en_candidate": "No maintenance gear or tools to be￥seen. This is only a Snatcher store.",
    "sim": 0.97,
-   "long": "I see no maintenance equipment or￥tools. This seems to be only a￥Snatcher storage facility."
+   "long": "No veo ningún equipo de mantenimiento ni￥herramientas, esto parece ser solo un￥almacén de Snatchers."
   },
   {
    "off": 9788,
    "budget": 47,
-   "en": "Unlike the chapel, it's dusty in￥here.",
+   "en": "A diferencia de la capilla, aquí está",
    "src": "B250:9497",
    "carry": "candidate_ok",
    "en_candidate": "Unlike the chapel, it's dusty in￥here.",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "A diferencia de la capilla, aquí está￥polvoriento."
   },
   {
    "off": 9835,
    "budget": 33,
-   "en": "There's a label on it.",
+   "en": "Hay una etiqueta en ella.",
    "src": "B250:9540",
    "carry": "exact"
   },
   {
    "off": 9868,
    "budget": 41,
-   "en": "＠黄Nineteenth Siberian Expedition＠白.",
+   "en": "Expedición siberiana de décimo noveno.",
    "src": "B250:9573",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠黄Expedición siberiana de décimo noveno.＠白"
   },
   {
    "off": 9909,
    "budget": 31,
-   "en": "＠黄Siberia Survey Team＠白?",
+   "en": "Equipo de encuestas de",
    "src": "B250:9614",
    "carry": "exact",
-   "long": "The ＠黄Siberian expedition＠白?"
+   "long": "El ＠黄Expedición en Siberia?＠白"
   },
   {
    "off": 9940,
    "budget": 45,
-   "en": "So, from the neutral zone to this￥city...",
+   "en": "Así que, desde la zona neutral hasta esta",
    "src": "B250:9645",
    "carry": "exact",
-   "long": "It looks like they came from the￥neutral zone to this city."
+   "long": "Parece que vinieron de la zona neutral a￥esta ciudad."
   },
   {
    "off": 9985,
    "budget": 47,
-   "en": "The expedition teams appear to be￥transporting Snatchers.",
+   "en": "Los equipos de la expedición parecen estar",
    "src": "B250:9690",
    "carry": "candidate_ok",
    "en_candidate": "The survey team carries the￥Snatchers.",
    "sim": 0.98,
-   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 long"
+   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 long",
+   "long": "Los equipos de la expedición parecen￥estar transportando a los Snatchers."
   },
   {
    "off": 10032,
    "budget": 75,
-   "en": "So, as with us, the survey team is￥being snatched.",
+   "en": "Así que, como con nosotros, el equipo de￥encuesta está siendo arrebatado.",
    "src": "B250:9733",
    "carry": "rebroken",
-   "long": "So the team members are being￥snatched, just like when we were￥rescued.",
+   "long": "Así que los miembros del equipo están￥siendo secuestrados, como cuando nos￥rescataron.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10107,
    "budget": 93,
-   "en": "No doubt the Siberia team brought￥them. Soil peculiar to that region￥clings to it.",
+   "en": "Sin duda, el equipo de Siberia los￥trajo. Suelo peculiar a esa región se￥aferra a ella.",
    "src": "B250:9806",
    "carry": "rebroken",
-   "long": "The Siberian expedition definitely￥brought them here. They're covered￥in contaminated soil unique to that￥region.",
+   "long": "La expedición siberiana los trajo aquí,￥están cubiertos de suelo contaminado￥único en esa región.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10200,
    "budget": 77,
-   "en": "I see. The Siberian expeditions￥bring Snatchers here to be stored.",
+   "en": "Las expediciones siberianas traen a los￥Snatchers aquí para almacenarlos.",
    "src": "B250:9897",
    "carry": "exact"
   },
   {
    "off": 10277,
    "budget": 83,
-   "en": "So it seems.￥Here they wait their turn to snatch,￥kept idle till then.",
+   "en": "Aquí esperan su turno para secuestrar,￥permanecen inactivos hasta entonces.",
    "src": "B250:9974",
    "carry": "rebroken",
-   "long": "Apparently. They wait here for their￥turn to snatch someone, kept￥inactive until then.",
+   "long": "Al parecer, esperan aquí su turno para￥secuestrar a alguien, se mantienen￥inactivos hasta entonces.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10360,
    "budget": 57,
-   "en": "Efficient. But where do they do the￥snatching?",
+   "en": "Eficiente, pero ¿dónde hacen el￥secuestro?",
    "src": "B250:10055",
    "carry": "exact"
   },
   {
    "off": 10417,
    "budget": 33,
-   "en": "Maybe we'll find out further in.",
+   "en": "Tal vez lo averigüemos más",
    "src": "B250:10112",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tal vez lo averigüemos más adelante."
   },
   {
    "off": 10450,
    "budget": 35,
-   "en": "A Snatcher cultivation room.",
+   "en": "Una sala de cultivo de Snatcher.",
    "src": "B250:10145",
    "carry": "exact"
   },
   {
    "off": 10485,
    "budget": 27,
-   "en": "The equipment is running.",
+   "en": "El equipo está",
    "src": "B250:10180",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El equipo está en funcionamiento."
   },
   {
    "off": 10512,
    "budget": 11,
-   "en": "Cylinder",
+   "en": "El cilindr",
    "src": "B250:10207",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cilindro"
   },
   {
    "off": 10523,
    "budget": 69,
-   "en": "Gillian, within you can see the skin￥being laid on a Snatcher.",
+   "en": "Gillian, dentro de ti puedes ver la piel que se coloca en un",
    "src": "B250:10218",
    "carry": "candidate_ok",
    "en_candidate": "Gillian, within you can see the skin￥being laid on a Snatcher.",
    "sim": 0.97,
-   "long": "Gillian, you can see artificial skin￥being applied to the Snatchers￥inside."
+   "long": "Gillian, puedes ver cómo se aplica la￥piel artificial a los Snatchers dentro."
   },
   {
    "off": 10592,
    "budget": 49,
-   "en": "A Snatcher in the snatch process is￥inside.",
+   "en": "Un secuestrador en el proceso de secuestro está",
    "src": "B250:10287",
    "carry": "rebroken",
-   "long": "There are Snatchers inside,￥undergoing the snatching process.",
+   "long": "Hay Snatchers dentro, pasando por el￥proceso de extracción.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10641,
    "budget": 13,
-   "en": "Snatch proc",
+   "en": "¿Qué es eso?",
    "src": "B250:10334",
    "carry": "exact",
-   "long": "Snatch process"
+   "long": "Proceso Snatcher"
   },
   {
    "off": 10654,
    "budget": 65,
-   "en": "Each cylinder has a computer￥terminal attached.",
+   "en": "Cada cilindro tiene un terminal de￥computadora conectado.",
    "src": "B250:10347",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1223,7 +1254,7 @@
   {
    "off": 10719,
    "budget": 77,
-   "en": "Tubes and cables run everywhere.￥Watch your step.",
+   "en": "Los tubos y cables corren por todas￥partes. Ten cuidado al caminar.",
    "src": "B250:10410",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -1234,128 +1265,132 @@
    "en": "Dr",
    "src": "B250:10483",
    "carry": "exact",
-   "long": "Door"
+   "long": "Puerta"
   },
   {
    "off": 10799,
    "budget": 37,
-   "en": "It's a small iron door with a knob.",
+   "en": "Es una pequeña puerta de hierro con",
    "src": "B250:10486",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una pequeña puerta de hierro con un￥pomo."
   },
   {
    "off": 10836,
    "budget": 31,
-   "en": "A room lies beyond this.",
+   "en": "Hay una habitación más allá de",
    "src": "B250:10523",
    "carry": "exact",
-   "long": "There must be a room beyond it."
+   "long": "Debe haber una habitación más allá."
   },
   {
    "off": 10867,
    "budget": 5,
-   "en": "Term",
+   "en": "Térm",
    "src": "B250:10554",
    "carry": "exact",
-   "long": "Terminal"
+   "long": "El terminal"
   },
   {
    "off": 10872,
    "budget": 93,
-   "en": "A terminal linked to the host￥computer. It runs the cylinders too,￥it seems.",
+   "en": "Una terminal conectada a la computadora￥anfitriona.",
    "src": "B250:10559",
    "carry": "exact",
-   "long": "This terminal is probably connected￥to a host computer. It also seems to￥control the cylinder."
+   "long": "Este terminal está probablemente￥conectado a una computadora anfitriona.￥También parece controlar el cilindro."
   },
   {
    "off": 10965,
    "budget": 55,
-   "en": "Data, charts and figures show on the￥monitor.",
+   "en": "Los datos, gráficos y cifras se muestran en el",
    "src": "B250:10652",
    "carry": "exact",
-   "long": "The monitor displays various data,￥diagrams and shapes."
+   "long": "La pantalla muestra diversos datos,￥diagramas y formas."
   },
   {
    "off": 11020,
    "budget": 93,
-   "en": "It's a cylinder for growing￥artificial skin. You can see an￥endoskeleton submerged inside.",
+   "en": "Es un cilindro para el crecimiento de piel artificial. Puedes ver un esqueleto",
    "src": "B250:10707",
    "carry": "candidate_edit",
    "en_candidate": "A cylinder for culturing the skin.￥An endoskeleton soaks within.",
    "sim": 0.94,
-   "note": "re-adapted 2026-09-30: new PS1 long + 見える"
+   "note": "re-adapted 2026-09-30: new PS1 long + 見える",
+   "long": "Es un cilindro para el crecimiento de￥piel artificial. Puedes ver un esqueleto￥endosquelético sumergido dentro."
   },
   {
    "off": 11113,
    "budget": 69,
-   "en": "It's made of thick, reinforced￥glass. It won't break easily.",
+   "en": "Está hecho de vidrio espeso y reforzado,￥no se rompe fácilmente.",
    "src": "B250:10790",
    "carry": "exact"
   },
   {
    "off": 11182,
    "budget": 5,
-   "en": "Roof",
+   "en": "Tech",
    "src": "B250:10859",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Techo"
   },
   {
    "off": 11187,
    "budget": 41,
-   "en": "Weak ultraviolet is cast from above.",
+   "en": "El ultravioleta débil se proyecta desde",
    "src": "B250:10864",
    "carry": "exact",
-   "long": "Weak ultraviolet light appears to￥shine down from above."
+   "long": "La luz ultravioleta débil parece brillar￥desde arriba."
   },
   {
    "off": 11228,
    "budget": 45,
-   "en": "Serious... a cut above￥Queen Hospital.",
+   "en": "En serio... un corte por encima del Hospital",
    "src": "B250:10905",
    "carry": "rebroken",
-   "long": "A serious operation. Queen Hospital￥had nothing like this.",
+   "long": "El Hospital Queen no tenía nada como￥esto.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11273,
    "budget": 65,
-   "en": "The entire room is a clean room.￥There's a door at the back.",
+   "en": "Toda la habitación es limpia, hay una puerta en la parte",
    "src": "B250:10948",
    "carry": "candidate_ok",
    "en_candidate": "The entire room is a clean room.￥There's a door at the back.",
-   "sim": 0.98
+   "sim": 0.98,
+   "long": "Toda la habitación es una zona estéril,￥hay una puerta en la parte trasera."
   },
   {
    "off": 11338,
    "budget": 67,
-   "en": "Fine gear. It surprises me they have￥so much.",
+   "en": "Me sorprende que tengan tanto.",
    "src": "B250:11017",
    "carry": "candidate_ok",
    "en_candidate": "Fine gear. It surprises me they have￥so much.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "Remarkable equipment. I'm surprised￥they managed to assemble all this."
+   "long": "Equipo impresionante. Me sorprende que￥hayan logrado montar todo esto."
   },
   {
    "off": 11405,
    "budget": 31,
-   "en": "Where do they get the money?",
+   "en": "¿De dónde sacan el dinero?",
    "src": "B250:11078",
    "carry": "exact"
   },
   {
    "off": 11436,
    "budget": 61,
-   "en": "Snatchers are likely sent into the￥money sources too.",
+   "en": "Es probable que también se envíen ladrones a las fuentes de",
    "src": "B250:11109",
    "carry": "rebroken",
-   "long": "They've probably placed Snatchers￥wherever they get their funding,￥too.",
+   "long": "Probablemente han colocado a los￥Snatchers dondequiera que obtengan su￥financiación, también.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11497,
    "budget": 53,
-   "en": "It's locked, but we can open it from￥this side.",
+   "en": "Está cerrado, pero podemos abrirla desde￥este lado.",
    "src": "B250:11168",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1363,133 +1398,136 @@
   {
    "off": 11550,
    "budget": 49,
-   "en": "It seems it cannot be opened from￥within.",
+   "en": "Parece que no se puede abrir desde￥adentro.",
    "src": "B250:11219",
    "carry": "rebroken",
-   "long": "It seems designed so it can't be￥opened from inside.",
+   "long": "Parece diseñado para que no se pueda￥abrir desde dentro.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11599,
    "budget": 89,
-   "en": "The power is on. Look! It contains￥data on the people they're going to￥snatch.",
+   "en": "La energía está encendida, mira, contiene datos sobre las personas que van a secuestrar.",
    "src": "B250:11266",
    "carry": "candidate_ok",
    "en_candidate": "The power is on. Look! It contains￥data on the people they're going to￥snatch.",
    "sim": 0.97,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "La energía está encendida. Mira,￥contiene datos sobre las personas que￥van a secuestrar."
   },
   {
    "off": 11688,
    "budget": 51,
-   "en": "From this data the skin is￥reproduced, it seems.",
+   "en": "A partir de estos datos la piel se reproduce,",
    "src": "B250:11355",
    "carry": "exact",
-   "long": "They appear to use this data to￥reproduce the victims' skin."
+   "long": "Parece que usan estos datos para￥reproducir la piel de las víctimas."
   },
   {
    "off": 11739,
    "budget": 41,
-   "en": "Nothing but bubbling in the￥cylinders.",
+   "en": "Nada más que burbujear en los cilindros.",
    "src": "B250:11406",
    "carry": "exact",
-   "long": "All I can hear is bubbling from the￥cylinders."
+   "long": "Todo lo que oigo es el burbujeo de los￥cilindros."
   },
   {
    "off": 11780,
    "budget": 57,
-   "en": "For now, only the steady sounds of￥the gear here.",
+   "en": "Por ahora, solo los sonidos constantes￥del equipo aquí.",
    "src": "B250:11447",
    "carry": "exact",
-   "long": "So far, all I hear is the steady￥sound of the equipment."
+   "long": "Hasta ahora, todo lo que oigo es el￥sonido constante del equipo."
   },
   {
    "off": 11837,
    "budget": 37,
-   "en": "This may be our last chance to save.",
+   "en": "Esta puede ser nuestra última",
    "src": "B250:11504",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Esta puede ser nuestra última￥oportunidad de salvarlos."
   },
   {
    "off": 11874,
    "budget": 55,
-   "en": "The signal won't hold. No sending￥from this area.",
+   "en": "La señal no aguanta, no hay envío desde￥esta zona.",
    "src": "B250:11541",
    "carry": "rebroken",
-   "long": "The signal is unstable. We can't￥transmit from this area.",
+   "long": "La señal es inestable. No podemos￥transmitir desde esta zona.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11929,
    "budget": 17,
-   "en": "Snow Cedar?",
+   "en": "¿cedro de las",
    "src": "B250:11594",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Cedro de las nieves?"
   },
   {
    "off": 11946,
    "budget": 35,
-   "en": "Snow Cedar is extremely dense.",
+   "en": "cedro de las nieves es",
    "src": "B250:11611",
    "carry": "exact",
-   "long": "The Snow Cedar pollen concentration￥is extremely high."
+   "long": "La concentración de polen de cedro de￥las nieves es extremadamente alta."
   },
   {
    "off": 11981,
    "budget": 25,
-   "en": "No calling for backup.",
+   "en": "No hay llamada de",
    "src": "B250:11646",
    "carry": "exact",
-   "long": "We can't call for help, then."
+   "long": "Entonces no podemos pedir ayuda."
   },
   {
    "off": 12006,
    "budget": 21,
-   "en": "That's right.",
+   "en": "Así es.",
    "src": "B250:11671",
    "carry": "exact"
   },
   {
    "off": 12027,
    "budget": 49,
-   "en": "But how did Jamie's videophone reach￥us?",
+   "en": "Pero ¿cómo llegó el videofón de Jamie a",
    "src": "B250:11692",
    "carry": "rebroken",
-   "long": "Then how did Jamie's videophone call￥get through?",
+   "long": "¿Entonces cómo llegó la llamada del￥videoteléfono de Jamie?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12076,
    "budget": 57,
-   "en": "By a large high-output transmitter,￥likely.",
+   "en": "Por un gran transmisor de alta potencia,￥probablemente.",
    "src": "B250:11739",
    "carry": "rebroken",
-   "long": "They probably used a large,￥high-powered transmitter.",
+   "long": "Probablemente usaron un gran transmisor￥de alta potencia.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12133,
    "budget": 39,
-   "en": "No sending at all from this area.",
+   "en": "No hay envíos desde esta zona.",
    "src": "B250:11794",
    "carry": "candidate_ok",
    "en_candidate": "No sending at all from this area.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "We can't transmit anything from this￥area."
+   "long": "No podemos transmitir nada desde esta￥zona."
   },
   {
    "off": 12172,
    "budget": 53,
-   "en": "Snow Cedar is too dense for the￥videophone.",
+   "en": "cedro de las nieves es demasiado denso para el",
    "src": "B250:11835",
    "carry": "exact",
-   "long": "The Snow Cedar pollen is too dense￥for the videophone to work."
+   "long": "El polen de cedro de las nieves es￥demasiado denso para que el￥videoteléfono funcione."
   },
   {
    "off": 12225,
    "budget": 37,
-   "en": "Huh? Another room?＠Ｃ",
+   "en": "¿Otra habitación?＠Ｃ",
    "src": "B250:11888",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1497,44 +1535,44 @@
   {
    "off": 12262,
    "budget": 11,
-   "en": "Huh!＠Ｃ",
+   "en": "¡Eh!＠Ｃ",
    "src": "B250:11923",
    "carry": "exact"
   },
   {
    "off": 12273,
    "budget": 25,
-   "en": "Whew. Did we get them?",
+   "en": "¿Los conseguimos?",
    "src": "B250:11934",
    "carry": "exact"
   },
   {
    "off": 12298,
    "budget": 33,
-   "en": "They don't let us pass easily.",
+   "en": "No nos dejan pasar fácilmente.",
    "src": "B250:11959",
    "carry": "exact",
-   "long": "They're not letting us through￥easily."
+   "long": "No nos están dejando pasar fácilmente."
   },
   {
    "off": 12331,
    "budget": 11,
-   "en": "Next door.",
+   "en": "La puerta",
    "src": "B250:11992",
    "carry": "exact",
-   "long": "The next door."
+   "long": "La puerta de al lado."
   },
   {
    "off": 12342,
    "budget": 13,
-   "en": "Continue",
+   "en": "Continuar",
    "src": "B250:12003",
    "carry": "exact"
   },
   {
    "off": 12355,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "src": "B250:12016",
    "carry": "exact"
   },

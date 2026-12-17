@@ -23,47 +23,47 @@
   {
    "off": 2170,
    "budget": 19,
-   "en": "Put your feet out",
+   "en": "Sacar los pies",
    "src": "B1F0:2120",
    "carry": "exact"
   },
   {
    "off": 2189,
    "budget": 51,
-   "en": "We're in the Tricycle. Where shall￥we go?",
+   "en": "Estamos en el triciclo. ¿A dónde vamos?",
    "src": "B1F0:2139",
    "carry": "exact"
   },
   {
    "off": 2240,
    "budget": 11,
-   "en": "Get out",
+   "en": "Bajar",
    "src": "B1F0:2190",
    "carry": "exact",
-   "long": "Exit Tricycle"
+   "long": "Salir del triciclo"
   },
   {
    "off": 2251,
    "budget": 37,
-   "en": "Let's search headquarters again.",
+   "en": "Busquemos de nuevo la sede.",
    "src": "B1F0:2201",
    "carry": "exact"
   },
   {
    "off": 2288,
    "budget": 11,
-   "en": "Gillian's",
+   "en": "La de Gill",
    "src": "B1F0:2238",
    "carry": "exact",
-   "long": "Gillian's home"
+   "long": "Casa de Gillian"
   },
   {
    "off": 2299,
    "budget": 23,
-   "en": "Stop at my place.",
+   "en": "Pára en mi casa.",
    "src": "B1F0:2249",
    "carry": "exact",
-   "long": "Let's stop by my place."
+   "long": "Vamos a pasar por mi casa."
   },
   {
    "off": 2322,
@@ -75,44 +75,46 @@
   {
    "off": 2335,
    "budget": 33,
-   "en": "Let's stop at Altamira first.",
+   "en": "Vamos a parar en Altamira",
    "src": "B1F0:2285",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a parar en Altamira primero."
   },
   {
    "off": 2368,
    "budget": 13,
-   "en": "Queen Hosp",
+   "en": "Reina Hosp",
    "src": "B1F0:2318",
    "carry": "exact",
-   "long": "Queen Hospital"
+   "long": "Hospital Queen"
   },
   {
    "off": 2381,
    "budget": 35,
-   "en": "Heading to Queen Hospital.",
+   "en": "Me dirijo al hospital Queen.",
    "src": "B1F0:2331",
    "carry": "exact"
   },
   {
    "off": 2416,
    "budget": 63,
-   "en": "Gillian, where are you going!￥Hurry to Queen Hospital!!",
+   "en": "Gillian, ¿a dónde vas? ¡Donde vas!",
    "src": "B1F0:2366",
    "carry": "exact",
-   "long": "Where are you going, Gillian? We￥need to hurry to Queen Hospital!"
+   "long": "¿Adónde vas, Gillian? ¡Debemos￥apresurarnos al hospital Queen!"
   },
   {
    "off": 2479,
    "budget": 41,
-   "en": "It's too late to get cold feet now!",
+   "en": "¡Es demasiado tarde para enfriarte",
    "src": "B1F0:2429",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Ahora es tarde para echarse atrás!"
   },
   {
    "off": 2520,
    "budget": 47,
-   "en": "Let's head for the Snatchers' base!",
+   "en": "¡Vamos hacia la base de los Snatchers!",
    "src": "B1F0:2470",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -120,7 +122,7 @@
   {
    "off": 2567,
    "budget": 69,
-   "en": "There's no time, Gillian! Let's go￥straight to Queen Hospital.",
+   "en": "No hay tiempo, Gillian. Vamos￥directamente al hospital Queen.",
    "src": "B1F0:2515",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -128,85 +130,86 @@
   {
    "off": 2636,
    "budget": 29,
-   "en": "It's no good! It's over!",
+   "en": "¡No es bueno, se acabó!",
    "src": "B1F0:2582",
    "carry": "candidate_ok",
    "en_candidate": "It's no good! It's over!",
    "sim": 0.96,
    "note": "differs only in punctuation/spacing",
-   "long": "It's hopeless! We're finished!"
+   "long": "¡No hay esperanza, ya hemos acabado!"
   },
   {
    "off": 2665,
    "budget": 53,
-   "en": "Don't give up yet! There has to be a￥way out!",
+   "en": "¡No te rindas todavía, hay que encontrar una salida!",
    "src": "B1F0:2611",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡No te rindas todavía, tiene que haber￥una salida!"
   },
   {
    "off": 2718,
    "budget": 25,
-   "en": "What will you do?",
+   "en": "¿Qué vas a hacer?",
    "src": "B1F0:2664",
    "carry": "exact",
-   "long": "What are you going to do?"
+   "long": "¿Qué vas a hacer?"
   },
   {
    "off": 2743,
    "budget": 45,
-   "en": "No good! Gillian!￥A short while, but...",
+   "en": "No es bueno, Gillian, un poco, pero...",
    "src": "B1F0:2689",
    "carry": "candidate_ok",
    "en_candidate": "No good! Gillian!￥A short while, but...",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "It's no use, Gillian! We haven't￥known each other long, but"
+   "long": "No sirve de nada, Gillian. No nos￥conocemos mucho tiempo, pero"
   },
   {
    "off": 2788,
    "budget": 31,
-   "en": "Quiet! There must be a way!",
+   "en": "¡Debe haber una manera!",
    "src": "B1F0:2734",
    "carry": "candidate_ok",
    "en_candidate": "Quiet! There must be a way!",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Shut up! There has to be a way!"
+   "long": "¡Cállate! ¡Tiene que haber una manera!"
   },
   {
    "off": 2819,
    "budget": 73,
-   "en": "Impossible.￥We're at 250 kph...￥There's no surviving it!",
+   "en": "Imposible, estamos a 250 kph... ¡No hay￥supervivencia!",
    "src": "B1F0:2765",
    "carry": "exact",
-   "long": "Impossible! We're going over 250￥kilometers an hour. We can't survive￥this!"
+   "long": "Vamos a más de 250 kilómetros por hora.￥No podemos sobrevivir."
   },
   {
    "off": 2892,
    "budget": 31,
-   "en": "Damn! Faster and faster.",
+   "en": "¡Maldita sea!",
    "src": "B1F0:2838",
    "carry": "candidate_ok",
    "en_candidate": "Damn! Faster and faster.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Damn it! We're going faster and￥faster!"
+   "long": "¡Maldita sea, vamos más y más rápido!"
   },
   {
    "off": 2923,
    "budget": 45,
-   "en": "It won't stop!￥I'm out of ideas...!",
+   "en": "No se detendrá, estoy sin ideas.",
    "src": "B1F0:2869",
    "carry": "candidate_ok",
    "en_candidate": "It won't stop!￥I'm out of ideas...!",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "I can't stop! I can't take this! I￥don't know anymore!"
+   "long": "¡No puedo parar! ¡No puedo aguantarlo￥más!"
   },
   {
    "off": 2968,
    "budget": 31,
-   "en": "Is this it? Jamie!",
+   "en": "¿Esto es todo? ¡Jamie!",
    "src": "B1F0:2914",
    "carry": "candidate_ok",
    "en_candidate": "Is this it? Jamie!",
@@ -216,43 +219,46 @@
   {
    "off": 2999,
    "budget": 37,
-   "en": "I'll do anything to stay alive!",
+   "en": "¡Haré cualquier cosa para mantenerme",
    "src": "B1F0:2945",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Haré cualquier cosa para mantenerme con￥vida!"
   },
   {
    "off": 3036,
    "budget": 11,
-   "en": "Jump off",
+   "en": "Salta de",
    "src": "B1F0:2982",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Saltar"
   },
   {
    "off": 3047,
    "budget": 23,
-   "en": "That won't work now.",
+   "en": "Eso no funcionará",
    "src": "B1F0:2993",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso no funcionará ahora."
   },
   {
    "off": 3070,
    "budget": 49,
-   "en": "No good!￥The door is rigged and won't open!",
+   "en": "¡La puerta está cerrada y no se abre!",
    "src": "B1F0:3016",
    "carry": "exact",
-   "long": "No! The door's been tampered with￥too. It won't open!"
+   "long": "¡No! La puerta también ha sido￥manipulada. No se abre."
   },
   {
    "off": 3119,
    "budget": 15,
-   "en": "What?!",
+   "en": "¿Qué es eso?",
    "src": "B1F0:3065",
    "carry": "exact"
   },
   {
    "off": 3134,
    "budget": 75,
-   "en": "Even if it opened, we'd be torn￥apart at this speed!",
+   "en": "¡Incluso si se abriera, estaríamos￥destrozados a esta velocidad!",
    "src": "B1F0:3080",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -260,32 +266,32 @@
   {
    "off": 3209,
    "budget": 53,
-   "en": "Blast the lock and the door￥should open!",
+   "en": "¡Vale la cerradura y la puerta debe￥abrirse!",
    "src": "B1F0:3153",
    "carry": "exact",
-   "long": "If I shoot the lock with my Blaster,￥the door should open!"
+   "long": "Si disparo la cerradura con mi bláster,￥la puerta debería abrirse."
   },
   {
    "off": 3262,
    "budget": 59,
-   "en": "Open or not, jumping at this￥speed is certain death!!",
+   "en": "¡Abrido o no, saltar a esta velocidad es una muerte",
    "src": "B1F0:3206",
    "carry": "exact",
-   "long": "Even if it opens, jumping out at￥this speed would kill you!"
+   "long": "¡Incluso si se abre, saltar a esta￥velocidad te mataría!"
   },
   {
    "off": 3321,
    "budget": 51,
-   "en": "Breaking the door only adds￥danger!!",
+   "en": "¡Romper la puerta solo agrega peligro!!",
    "src": "B1F0:3265",
    "carry": "rebroken",
-   "long": "Destroying the door will only make￥things more dangerous!",
+   "long": "¡Destruir la puerta solo hará que las￥cosas sean más peligrosas!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3372,
    "budget": 83,
-   "en": "Don't do anything reckless! That's￥really taking a leap of faith!",
+   "en": "¡No hagas nada imprudente! ¡Eso es un￥salto de fe!",
    "src": "B1F0:3314",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -293,81 +299,83 @@
   {
    "off": 3455,
    "budget": 25,
-   "en": "Am I using it wrong?",
+   "en": "¿Lo estoy usando mal?",
    "src": "B1F0:3395",
    "carry": "exact",
-   "long": "Isn't that the wrong expression?"
+   "long": "¿No es esa la expresión equivocada?"
   },
   {
    "off": 3480,
    "budget": 9,
-   "en": "Glide",
+   "en": "Deslizam",
    "src": "B1F0:3420",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Planear"
   },
   {
    "off": 3489,
    "budget": 69,
-   "en": "No good.￥Past 80 kph the safety trips￥and we can't lift off.",
+   "en": "Pasaron los viajes de seguridad a 80 kilómetros por hora y no",
    "src": "B1F0:3429",
    "carry": "rebroken",
-   "long": "No. The safety system prevents￥takeoff above 80 kilometers an hour.",
+   "long": "No. El sistema de seguridad impide el￥despegue a más de 80 kilómetros por￥hora.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3558,
    "budget": 53,
-   "en": "What! Some safety!￥Sticking useless junk on it!",
+   "en": "¡Qué seguridad, colgar basura inútil en￥ella!",
    "src": "B1F0:3496",
    "carry": "rebroken",
-   "long": "What? Some safety system! Why'd they￥put that damn thing in?",
+   "long": "¿Qué? ¡Algo de seguridad! ¿Por qué￥diablos pusieron esa maldita cosa?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3611,
    "budget": 49,
-   "en": "Releasing the safety needs￥a special tool!",
+   "en": "¡Para liberar la seguridad se necesita una",
    "src": "B1F0:3547",
    "carry": "rebroken",
-   "long": "We need special tools to disable the￥safety system!",
+   "long": "¡Necesitamos herramientas especiales￥para desactivar el sistema de seguridad!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3660,
    "budget": 25,
-   "en": "No tool, so it's no go.",
+   "en": "No hay herramienta, así",
    "src": "B1F0:3594",
    "carry": "exact",
-   "long": "We can't without the tools."
+   "long": "No podemos sin las herramientas."
   },
   {
    "off": 3685,
    "budget": 51,
-   "en": "Why didn't you bring the tools,￥＠赤idiot?!",
+   "en": "¿Por qué no trajo las herramientas? ¿Qué idiota?",
    "src": "B1F0:3619",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Por qué no trajo las herramientas,＠赤 ?￥¡Qué idiota!"
   },
   {
    "off": 3736,
    "budget": 55,
-   "en": "The one saying fool is a fool!￥Gillian, ＠赤fool!",
+   "en": "¡El que dice que el tonto es un tonto!￥＠赤¡Tonto!",
    "src": "B1F0:3668",
    "carry": "exact",
-   "long": "Takes one to know one! You're the￥＠赤idiot, Gillian!"
+   "long": "¡Se necesita uno para conocer uno!￥＠赤¡Idiota, Gillian!"
   },
   {
    "off": 3791,
    "budget": 7,
-   "en": "Quit",
+   "en": "Salir",
    "src": "B1F0:3723",
    "carry": "exact",
-   "long": "Give up"
+   "long": "Rendirse"
   },
   {
    "off": 3798,
    "budget": 29,
-   "en": "What? You're giving up?",
+   "en": "¿Te estás rindiendo?",
    "src": "B1F0:3730",
    "carry": "candidate_ok",
    "en_candidate": "What? You're giving up?",
@@ -377,7 +385,7 @@
   {
    "off": 3827,
    "budget": 59,
-   "en": "Gillian's given up! We're doomed!",
+   "en": "¡Gillian se ha rendido, estamos￥condenados!",
    "src": "B1F0:3759",
    "carry": "candidate_ok",
    "en_candidate": "Gillian's given up! We're doomed!",
@@ -387,21 +395,22 @@
   {
    "off": 3886,
    "budget": 57,
-   "en": "Shut up, will you? All right, I'll￥do something!",
+   "en": "Cállate, ¿quieres? Está bien, voy a￥hacer algo.",
    "src": "B1F0:3818",
    "carry": "exact"
   },
   {
    "off": 3943,
    "budget": 17,
-   "en": "Pull the lever",
+   "en": "Tira de la",
    "src": "B1F0:3875",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tirar de la palanca"
   },
   {
    "off": 3960,
    "budget": 37,
-   "en": "Metal! Pull that lever!",
+   "en": "¡Metal, tira de esa palanca!",
    "src": "B1F0:3892",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -409,78 +418,81 @@
   {
    "off": 3997,
    "budget": 19,
-   "en": "Right! Pulling it!",
+   "en": "¡Sí, lo estoy",
    "src": "B1F0:3927",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Sí, lo estoy tirando!"
   },
   {
    "off": 4016,
    "budget": 27,
-   "en": "It came off.",
+   "en": "Se deshizo.",
    "src": "B1F0:3946",
    "carry": "exact"
   },
   {
    "off": 4043,
    "budget": 25,
-   "en": "Oh, give me a break!",
+   "en": "¡Dame un descanso!",
    "src": "B1F0:3973",
    "carry": "exact",
-   "long": "You've got to be kidding me!"
+   "long": "¡No me lo puedo creer!"
   },
   {
    "off": 4068,
    "budget": 11,
-   "en": "Hit wall",
+   "en": "Pared de",
    "src": "B1F0:3998",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Golpear la pared"
   },
   {
    "off": 4079,
    "budget": 47,
-   "en": "Right! We hit the wall!￥Metal, hold on!",
+   "en": "¡Hemos golpeado la pared!",
    "src": "B1F0:4009",
    "carry": "candidate_ok",
    "en_candidate": "Right! We hit the wall!￥Metal, hold on!",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "All right! I'm hitting the wall!￥Hold on, Metal!"
+   "long": "¡Allá voy, directo a la pared!￥¡Agárrate, Metal!"
   },
   {
    "off": 4126,
    "budget": 45,
-   "en": "I'll hit the wall again! Here goes!",
+   "en": "¡Voy a golpear la pared otra vez!",
    "src": "B1F0:4056",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Voy a golpear la pared otra vez! ¡Aquí￥va!"
   },
   {
    "off": 4171,
    "budget": 15,
-   "en": "Aaaah!",
+   "en": "¡Aaaah!",
    "src": "B1F0:4099",
    "carry": "exact"
   },
   {
    "off": 4186,
    "budget": 43,
-   "en": "No good!￥We'll break up before we stop!",
+   "en": "¡No es bueno, nos separaremos antes de",
    "src": "B1F0:4114",
    "carry": "exact",
-   "long": "No good! We'll fall apart before we￥stop!"
+   "long": "¡Nos desmoronaremos antes de parar!"
   },
   {
    "off": 4229,
    "budget": 15,
-   "en": "Hit sand",
+   "en": "Golpear la",
    "src": "B1F0:4157",
    "carry": "exact",
-   "long": "Drive into sand"
+   "long": "Ir hacia la arena"
   },
   {
    "off": 4244,
    "budget": 53,
-   "en": "I'm heading into the sand! Hold on￥tight!",
+   "en": "¡Voy hacia la arena! ¡Agárrate fuerte!",
    "src": "B1F0:4172",
    "carry": "candidate_ok",
    "en_candidate": "I'm heading into the sand! Hold on￥tight!",
@@ -490,116 +502,120 @@
   {
    "off": 4297,
    "budget": 49,
-   "en": "I'll try the sand again! Here goes!",
+   "en": "Intentaré la arena otra vez.",
    "src": "B1F0:4225",
    "carry": "exact"
   },
   {
    "off": 4346,
    "budget": 17,
-   "en": "Damn! No good!",
+   "en": "¡Maldita sea, no",
    "src": "B1F0:4274",
    "carry": "candidate_ok",
    "en_candidate": "Damn! No good!",
    "sim": 0.88,
    "note": "differs only in punctuation/spacing",
-   "long": "Damn it! Still no good!"
+   "long": "¡Maldita sea! ¡Todavía no sirve!"
   },
   {
    "off": 4363,
    "budget": 11,
-   "en": "Press",
+   "en": "Presiones",
    "src": "B1F0:4293",
    "carry": "exact",
-   "long": "Press button"
+   "long": "Pulsar botón"
   },
   {
    "off": 4374,
    "budget": 47,
-   "en": "All or nothing. I'll try this￥button!",
+   "en": "¡Todo o nada, voy a probar este botón!",
    "src": "B1F0:4304",
    "carry": "exact"
   },
   {
    "off": 4421,
    "budget": 53,
-   "en": "The radio came on, Gillian! What are￥you doing!",
+   "en": "¡La radio se encendió, Gillian!",
    "src": "B1F0:4351",
    "carry": "exact",
-   "long": "You've turned on the radio, Gillian!￥What are you doing?"
+   "long": "Has encendido la radio, Gillian. ¿Qué￥estás haciendo?"
   },
   {
    "off": 4474,
    "budget": 25,
-   "en": "Right, this button next!",
+   "en": "¡Bien, este botón es el",
    "src": "B1F0:4404",
    "carry": "exact",
-   "long": "All right, this button next!"
+   "long": "¡Bien, este botón es el siguiente!"
   },
   {
    "off": 4499,
    "budget": 47,
-   "en": "Wait! That's the afterburner switch!",
+   "en": "¡Espera! ¡Ese es el interruptor de￥quemadura!",
    "src": "B1F0:4429",
    "carry": "exact"
   },
   {
    "off": 4546,
    "budget": 23,
-   "en": "Damn it! My mistake!",
+   "en": "¡Maldita sea, mi",
    "src": "B1F0:4476",
    "carry": "candidate_ok",
    "en_candidate": "Damn it! My mistake!",
    "sim": 0.95,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "¡Maldita sea, mi error!"
   },
   {
    "off": 4569,
    "budget": 59,
-   "en": "Thrust is up 23 percent! What now,￥Gillian?",
+   "en": "El empuje ha aumentado un 23 por ciento. ¿Qué pasa ahora,",
    "src": "B1F0:4499",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El empuje ha aumentado un 23 por ciento.￥¿Qué pasa ahora, Gillian?"
   },
   {
    "off": 4628,
    "budget": 25,
-   "en": "How about this button?",
+   "en": "¿Qué tal este botón?",
    "src": "B1F0:4558",
    "carry": "exact"
   },
   {
    "off": 4653,
    "budget": 75,
-   "en": "Climate control activated! Cabin￥temperature rising. 24, 25, 26￥degrees.",
+   "en": "La temperatura de la cabina está￥aumentando. 24, 25, 26 grados.",
    "src": "B1F0:4583",
    "carry": "exact"
   },
   {
    "off": 4728,
    "budget": 25,
-   "en": "A comfortable heat!",
+   "en": "¡Un calor cómodo!",
    "src": "B1F0:4658",
    "carry": "exact",
-   "long": "We've reached a comfortable￥temperature!"
+   "long": "¡Hemos alcanzado una temperatura cómoda!"
   },
   {
    "off": 4753,
    "budget": 29,
-   "en": "Who cares about that now?",
+   "en": "¿A quién le importa eso",
    "src": "B1F0:4683",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿A quién le importa eso ahora?"
   },
   {
    "off": 4782,
    "budget": 9,
-   "en": "Imagine",
+   "en": "Imagínat",
    "src": "B1F0:4712",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Imaginar"
   },
   {
    "off": 4791,
    "budget": 49,
-   "en": "How would Jamie feel if I died?",
+   "en": "¿Cómo se sentiría Jamie si muriera?",
    "src": "B1F0:4721",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -607,21 +623,23 @@
   {
    "off": 4840,
    "budget": 15,
-   "en": "Gillian...",
+   "en": "Gillian, ¿qué",
    "src": "B1F0:4768",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gillian..."
   },
   {
    "off": 4855,
    "budget": 55,
-   "en": "She'd cry. But maybe she'd forget me￥right away.",
+   "en": "Ella lloraría, pero tal vez me olvidaría de inmediato.",
    "src": "B1F0:4783",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ella lloraría, pero tal vez me olvidaría￥al instante."
   },
   {
    "off": 4910,
    "budget": 97,
-   "en": "Then she'd marry another man. He￥might even be a violent bastard.",
+   "en": "Entonces se casaría con otro hombre, y￥podría ser incluso un tipo violento.",
    "src": "B1F0:4838",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -629,9 +647,10 @@
   {
    "off": 5007,
    "budget": 65,
-   "en": "Poor Jamie would hide from her￥husband and cry over my picture.",
+   "en": "La pobre Jamie se escondía de su marido￥y lloraba por mi foto.",
    "src": "B1F0:4931",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pobre Jamie se escondería de su￥marido y lloraría por mi foto."
   },
   {
    "off": 5072,
@@ -643,40 +662,41 @@
   {
    "off": 5085,
    "budget": 29,
-   "en": "I'm not dying! No way!",
+   "en": "¡No estoy muriendo!",
    "src": "B1F0:5009",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Me niego a morir! ¡De eso nada!"
   },
   {
    "off": 5114,
    "budget": 61,
-   "en": "If we don't stop, I'm going to die.",
+   "en": "Si no paramos, voy a morir.",
    "src": "B1F0:5036",
    "carry": "exact"
   },
   {
    "off": 5175,
    "budget": 53,
-   "en": "Every bone would shatter...￥It would hurt...",
+   "en": "Todos los huesos se romperían,￥dolería...",
    "src": "B1F0:5097",
    "carry": "exact",
-   "long": "Every bone in my body will break.￥It's going to hurt."
+   "long": "Cada hueso de mi cuerpo se romperá, va a￥doler."
   },
   {
    "off": 5228,
    "budget": 35,
-   "en": "No! I don't want to die!",
+   "en": "¡No quiero morir!",
    "src": "B1F0:5150",
    "carry": "exact"
   },
   {
    "off": 5263,
    "budget": 9,
-   "en": "Feet",
+   "en": "Los pies",
    "src": "B1F0:5185",
    "carry": "exact",
-   "long": "Stick feet out"
+   "long": "Sacar los pies"
   },
   {
    "off": 5274,

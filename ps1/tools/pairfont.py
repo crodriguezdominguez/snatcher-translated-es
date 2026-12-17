@@ -64,6 +64,10 @@ def render_pair(pair):
     return bytes(out)
 
 class PairFont:
+    @staticmethod
+    def is_pair_char(ch):
+        return ord(ch) < 0x80
+
     def __init__(self):
         self.table = json.load(open(TABLE)) if os.path.exists(TABLE) else {}
         taken = {c for _, c in self.table.values()}
@@ -96,7 +100,7 @@ class PairFont:
                 out.extend(self.encode_pair_or_fallback(buf[k:k+2]))
             buf = ""
         for ch in s:
-            if ord(ch) < 0x80:
+            if self.is_pair_char(ch):
                 buf += ch
             else:
                 flush()

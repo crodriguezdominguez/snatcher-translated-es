@@ -15,111 +15,114 @@
   {
    "off": 10780,
    "budget": 33,
-   "en": "＠水Put the light on?＠白",
+   "en": "＠水¿Enciende la luz?＠白",
    "src": "B220:10664",
    "carry": "exact",
-   "long": "＠水Shall I turn on the light?＠白"
+   "long": "＠水¿Quiere que encienda la luz?＠白"
   },
   {
    "off": 10813,
    "budget": 43,
-   "en": "＠水Shall I use my light?＠白",
+   "en": "＠水¿Puedo usar mi luz?＠白",
    "src": "B220:10697",
    "carry": "exact"
   },
   {
    "off": 10856,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B220:10740",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 10861,
    "budget": 25,
-   "en": "＠水See anything?＠白",
+   "en": "＠水¿Ves algo?＠白",
    "src": "B220:10745",
    "carry": "exact",
-   "long": "＠水Can you see anything?＠白"
+   "long": "＠水¿Puedes ver algo?＠白"
   },
   {
    "off": 10886,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B220:10770",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 10893,
    "budget": 33,
-   "en": "＠水I'll try feeling around.＠白",
+   "en": "Intentaré sentirme por ahí.",
    "src": "B220:10777",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠水Intentaré sentirme por ahí.＠白"
   },
   {
    "off": 10926,
    "budget": 27,
-   "en": "＠水Any luck?＠白",
+   "en": "＠水¿Alguna suerte?＠白",
    "src": "B220:10810",
    "carry": "exact"
   },
   {
    "off": 10953,
    "budget": 47,
-   "en": "＠水No. I can't make anything out.＠白",
+   "en": "＠水No puedo distinguir nada.＠白",
    "src": "B220:10837",
    "carry": "exact"
   },
   {
    "off": 11000,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B220:10884",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 11015,
    "budget": 13,
-   "en": "Light on",
+   "en": "Luz encendid",
    "src": "B220:10899",
    "carry": "exact",
-   "long": "Turn on light"
+   "long": "Encender la luz"
   },
   {
    "off": 11028,
    "budget": 33,
-   "en": "＠水Metal, light on.＠白",
+   "en": "＠水El metal, luz en.＠白",
    "src": "B220:10912",
    "carry": "exact",
-   "long": "＠水Turn on the light, Metal.＠白"
+   "long": "＠水Encienda la luz, Metal.＠白"
   },
   {
    "off": 11061,
    "budget": 57,
-   "en": "＠水I've waited for this.￥...Then, light on.＠白",
+   "en": "＠水He esperado esto....Entonces, luz en.＠白",
    "src": "B220:10945",
    "carry": "exact",
-   "long": "＠水I was waiting for you to ask.￥Turning on the light.＠白"
+   "long": "＠水Esperaba que me lo preguntaras, encendía￥la luz.＠白"
   },
   {
    "off": 11118,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B220:11002",
    "carry": "exact"
   },
   {
    "off": 11129,
    "budget": 37,
-   "en": "I'll save your progress now.",
+   "en": "Guardo tu progreso ahora.",
    "src": "B220:11013",
    "carry": "exact"
   },
   {
    "off": 11166,
    "budget": 73,
-   "en": "＠水It's a bit dark, but I'll save your￥progress now.＠白",
+   "en": "＠水Es un poco oscuro, pero ahora voy a￥salvar tu progreso.＠白",
    "src": "B220:11050",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -127,52 +130,54 @@
   {
    "off": 11239,
    "budget": 63,
-   "en": "＠水...It's complete darkness. The￥camera eye is silent.＠白",
+   "en": "...es completa oscuridad. El ojo de la cámara está en",
    "src": "B220:11121",
    "carry": "exact",
-   "long": "＠水It's completely dark. My camera eyes￥can't see anything.＠白"
+   "long": "＠水Está completamente oscuro, mis ojos de￥cámara no pueden ver nada.＠白"
   },
   {
    "off": 11302,
    "budget": 31,
-   "en": "＠水It's too dark to see.＠白",
+   "en": "Es demasiado oscuro para ver.",
    "src": "B220:11184",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠水Es demasiado oscuro para ver.＠白"
   },
   {
    "off": 11333,
    "budget": 45,
-   "en": "＠水Damn, nothing. ...Pitch black.＠白",
+   "en": "＠水¡Maldita sea, nada!＠白",
    "src": "B220:11215",
    "carry": "rebroken",
-   "long": "＠水Damn it, I can't see a thing. It's￥pitch-black.＠白",
+   "long": "＠水No puedo ver nada, es muy negro.＠白",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11378,
    "budget": 45,
-   "en": "＠水It's too dark to tell.＠白",
+   "en": "＠水Es demasiado oscuro para decirlo.＠白",
    "src": "B220:11258",
    "carry": "exact"
   },
   {
    "off": 11423,
    "budget": 7,
-   "en": "Ah!",
+   "en": "¡Ah!",
    "src": "B220:11303",
    "carry": "exact"
   },
   {
    "off": 11430,
    "budget": 15,
-   "en": "A Snatcher!",
+   "en": "¡Un secuestrad",
    "src": "B220:11310",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Un Snatcher!"
   },
   {
    "off": 11445,
    "budget": 21,
-   "en": "Just the head.",
+   "en": "Sólo la cabeza.",
    "src": "B220:11325",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -180,123 +185,124 @@
   {
    "off": 11466,
    "budget": 15,
-   "en": "Startled me.",
+   "en": "Me asustó.",
    "src": "B220:11348",
    "carry": "exact",
-   "long": "Gave me a scare."
+   "long": "Me asustó."
   },
   {
    "off": 11481,
    "budget": 41,
-   "en": "The explosion must have blown it￥here.",
+   "en": "La explosión debe haber explotado aquí.",
    "src": "B220:11363",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La explosión debió de lanzarlo hasta￥aquí."
   },
   {
    "off": 11522,
    "budget": 29,
-   "en": "It's completely shut down.",
+   "en": "Está completamente cerrado.",
    "src": "B220:11404",
    "carry": "exact"
   },
   {
    "off": 11551,
    "budget": 55,
-   "en": "Serves you right...￥A fine firework, Randam...",
+   "en": "Te sirve bien... un buen fuego de fuego,￥Randam...",
    "src": "B220:11433",
    "carry": "exact",
-   "long": "Serves it right. That was quite a￥fireworks show, Randam."
+   "long": "Fue un espectáculo de fuegos￥artificiales, Randam."
   },
   {
    "off": 11606,
    "budget": 39,
-   "en": "How's your wounded arm, Gillian?",
+   "en": "¿Cómo está tu brazo herido, Gillian?",
    "src": "B220:11488",
    "carry": "exact"
   },
   {
    "off": 11645,
    "budget": 35,
-   "en": "It's...￥my right arm looks done.",
+   "en": "Es... mi brazo derecho parece",
    "src": "B220:11527",
    "carry": "rebroken",
-   "long": "I don't think I can use my right￥arm.",
+   "long": "No creo que pueda usar mi brazo derecho.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
    "off": 11680,
    "budget": 53,
-   "en": "That wound will take the￥nanomachines a while.",
+   "en": "Esa herida llevará un tiempo a las￥nanomachinas.",
    "src": "B220:11564",
    "carry": "rebroken",
-   "long": "Even nanomachines will take time to￥treat that wound.",
+   "long": "Incluso las nanomáquinas tardarán en￥tratar esa herida.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11733,
    "budget": 57,
-   "en": "I'll inject some nanomachines. Hold￥out your arm.",
+   "en": "Voy a inyectar algunas nanomáquinas.",
    "src": "B220:11615",
    "carry": "exact"
   },
   {
    "off": 11790,
    "budget": 43,
-   "en": "Nanomachines? Right, Harry's￥invention.",
+   "en": "¿Es verdad, el invento de Harry?",
    "src": "B220:11672",
    "carry": "exact"
   },
   {
    "off": 11833,
    "budget": 53,
-   "en": "Ultra-small medical robots Harry￥invented.",
+   "en": "Los robots médicos ultra pequeños inventados por",
    "src": "B220:11715",
    "carry": "rebroken",
-   "long": "They're the tiny nanoscale medical￥robots Harry invented.",
+   "long": "Son los pequeños robots médicos a￥nanoescala inventados por Harry.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11886,
    "budget": 49,
-   "en": "Every second counts.￥Quick, your arm.",
+   "en": "Cada segundo cuenta, rápido, tu brazo.",
    "src": "B220:11766",
    "carry": "exact",
-   "long": "Every second counts. Hold out your￥arm, quickly."
+   "long": "Cada segundo cuenta. Estende el brazo,￥rápido."
   },
   {
    "off": 11935,
    "budget": 9,
-   "en": "This?",
+   "en": "¿Esto?",
    "src": "B220:11815",
    "carry": "exact",
-   "long": "Like this?"
+   "long": "¿Así como esto?"
   },
   {
    "off": 11944,
    "budget": 17,
-   "en": "Ugh!",
+   "en": "¡Ugh!",
    "src": "B220:11824",
    "carry": "exact"
   },
   {
    "off": 11961,
    "budget": 15,
-   "en": "Whew.",
+   "en": "¿Qué pasa?",
    "src": "B220:11841",
    "carry": "exact"
   },
   {
    "off": 11976,
    "budget": 65,
-   "en": "Nanomachine injection done.￥They'll heal the damage within.",
+   "en": "Se ha hecho la inyección de￥nano-máquina.",
    "src": "B220:11856",
    "carry": "exact",
-   "long": "Nanomachine injection complete.￥They'll treat the damage from inside￥your body."
+   "long": "La inyección de nanomáquinas está￥completa. Tratarán el daño desde dentro￥de tu cuerpo."
   },
   {
    "off": 12041,
    "budget": 55,
-   "en": "But a wound like that will take time￥to heal...",
+   "en": "Pero una herida como esa tardará en￥sanar...",
    "src": "B220:11921",
    "carry": "candidate_edit",
    "en_candidate": "A wound like that will take time to￥heal.",
@@ -306,24 +312,24 @@
   {
    "off": 12096,
    "budget": 93,
-   "en": "No time to wait for healing!￥I can shoot left-handed!￥I was in special forces!",
+   "en": "No tengo tiempo de esperar a que me cure, puedo disparar con la mano izquierda, estaba en",
    "src": "B220:11966",
    "carry": "exact",
-   "long": "We can't wait for it to heal! I can￥shoot left-handed! My special forces￥training wasn't for nothing!"
+   "long": "¡No podemos esperar a que se cure! Puedo￥disparar con la izquierda. Mi￥entrenamiento en fuerzas especiales no￥fue en vano."
   },
   {
    "off": 12189,
    "budget": 89,
-   "en": "Gillian, do your best.￥We must stop the Snatchers' summit￥attack, whatever comes!",
+   "en": "Gillian, haz lo que puedas, debemos detener el ataque de los Snatchers, sea lo que sea.",
    "src": "B220:12059",
    "carry": "rebroken",
-   "long": "Hang in there, Gillian. We have to￥stop the Snatchers' attack on the￥summit, no matter what!",
+   "long": "¡Aguanta, Gillian! ¡Hay que impedir como￥sea el ataque de los Snatchers a la￥cumbre!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12278,
    "budget": 67,
-   "en": "I'll make that Snatcher regret￥talking so much!",
+   "en": "Voy a hacer que ese Snatcher se￥arrepienta de hablar tanto.",
    "src": "B220:12146",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -331,30 +337,31 @@
   {
    "off": 12345,
    "budget": 39,
-   "en": "Gillian? Could it be Snow Cedar?",
+   "en": "Gillian, ¿podría ser el Cedar de",
    "src": "B220:12211",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gillian, ¿podría ser el cedro de las￥nieves?"
   },
   {
    "off": 12384,
    "budget": 35,
-   "en": "Hardly an ordinary vent.",
+   "en": "No es una ventilación ordinaria.",
    "src": "B220:12250",
    "carry": "exact",
-   "long": "This doesn't seem to be an ordinary￥air duct."
+   "long": "Esto no parece ser un conducto de aire￥normal."
   },
   {
    "off": 12419,
    "budget": 41,
-   "en": "The Snatchers' commute route.",
+   "en": "La ruta de los Snatchers.",
    "src": "B220:12285",
    "carry": "exact",
-   "long": "Looks like it was the Snatchers'￥route to work."
+   "long": "Parece que fue la ruta de los Snatchers￥al trabajo."
   },
   {
    "off": 12460,
    "budget": 55,
-   "en": "The scratches and the Snow Cedar￥confirm it.",
+   "en": "Los rasguños y el cedro de las nieves lo￥confirman.",
    "src": "B220:12326",
    "carry": "candidate_ok",
    "en_candidate": "The scratches and the Snow Cedar￥confirm it.",
@@ -364,22 +371,22 @@
   {
    "off": 12515,
    "budget": 93,
-   "en": "Good that we checked.￥Run into them unready and I'd￥never have drawn the Blaster.",
+   "en": "Que bueno que lo comprobamos, que no se￥te ocurran y nunca habría dibujado el￥Blaster.",
    "src": "B220:12379",
    "carry": "exact",
-   "long": "Good thing we checked. If they'd￥caught us by surprise, I wouldn't￥even have had time to draw my￥Blaster."
+   "long": "Bien que comprobamos. Si nos hubieran￥sorprendido, ni siquiera habría tenido￥tiempo de sacar el bláster."
   },
   {
    "off": 12608,
    "budget": 21,
-   "en": "Thanks, Metal.",
+   "en": "Gracias, Metal.",
    "src": "B220:12472",
    "carry": "exact"
   },
   {
    "off": 12629,
    "budget": 35,
-   "en": "You're embarrassing me.",
+   "en": "Me estás avergonzando.",
    "src": "B220:12493",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -387,78 +394,82 @@
   {
    "off": 12664,
    "budget": 51,
-   "en": "I'd rather not meet them in so tight￥a place...",
+   "en": "Prefiero no conocerlos en un lugar tan estrecho...",
    "src": "B220:12530",
    "carry": "rebroken",
-   "long": "I wouldn't want to meet them in a￥tight space like this.",
+   "long": "No me gustaría encontrarme con ellos en￥un sitio tan estrecho como este.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12715,
    "budget": 51,
-   "en": "A commute route means an exit￥somewhere.",
+   "en": "Una ruta de viaje significa una salida en algún",
    "src": "B220:12579",
    "carry": "rebroken",
-   "long": "If they use it to get to work, there￥must be an exit somewhere.",
+   "long": "Si lo usan para ir al trabajo, debe￥haber una salida por aquí.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12766,
    "budget": 9,
-   "en": "Forward",
+   "en": "En adela",
    "src": "B220:12628",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Avanzar"
   },
   {
    "off": 12775,
    "budget": 21,
-   "en": "Moving forward.",
+   "en": "Vamos hacia",
    "src": "B220:12637",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Avanzamos."
   },
   {
    "off": 12796,
    "budget": 5,
    "en": "Move",
    "src": "B220:12658",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 12801,
    "budget": 51,
-   "en": "We can't go back. Rubble is blocking￥the way.",
+   "en": "Los escombros bloquean el camino.",
    "src": "B220:12663",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No podemos volver. Los escombros￥bloquean el camino."
   },
   {
    "off": 12852,
    "budget": 55,
-   "en": "We can go on, but this vent￥bothers me.",
+   "en": "Podemos seguir adelante, pero este ventilador me",
    "src": "B220:12714",
    "carry": "exact",
-   "long": "We can go forward, but something￥about this duct bothers me."
+   "long": "Podemos seguir, pero hay algo en este￥conducto que no me da buena espina."
   },
   {
    "off": 12907,
    "budget": 51,
-   "en": "Let's find out what this￥vent is first.",
+   "en": "Primero averiguemos qué es esta￥ventilación.",
    "src": "B220:12769",
    "carry": "rebroken",
-   "long": "Let's find out what this duct is￥before we move on.",
+   "long": "Descubramos qué es este conducto antes￥de seguir.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12958,
    "budget": 23,
-   "en": "Let's get on!",
+   "en": "¡Vamos hacia arriba!",
    "src": "B220:12818",
    "carry": "exact",
-   "long": "Let's get moving already!"
+   "long": "¡Vamos, ya!"
   },
   {
    "off": 12981,
    "budget": 61,
-   "en": "No! I know you're in a hurry, but we￥must be careful.",
+   "en": "Sé que tienes prisa, pero debemos tener￥cuidado.",
    "src": "B220:12841",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -466,7 +477,7 @@
   {
    "off": 13042,
    "budget": 53,
-   "en": "My mission now is to get you out￥safely.",
+   "en": "Mi misión ahora es sacarte a salvo.",
    "src": "B220:12900",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -474,23 +485,24 @@
   {
    "off": 13095,
    "budget": 41,
-   "en": "This isn't an ordinary air duct.",
+   "en": "Este no es un conducto de aire",
    "src": "B220:12951",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Este no es un conducto de aire normal."
   },
   {
    "off": 13136,
    "budget": 51,
-   "en": "I can't let you go on until we know.",
+   "en": "No puedo dejar que sigas hasta que lo￥sepamos.",
    "src": "B220:12992",
    "carry": "rebroken",
-   "long": "I can't let you go on until we know￥what it is.",
+   "long": "No puedo dejarte seguir hasta que￥sepamos qué es.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13187,
    "budget": 45,
-   "en": "All right, all right. Don't go on at￥me.",
+   "en": "De acuerdo, de acuerdo, no sigas￥conmigo.",
    "src": "B220:13041",
    "carry": "exact"
   },
@@ -500,20 +512,20 @@
    "en": "Wl",
    "src": "B220:13086",
    "carry": "exact",
-   "long": "Wall"
+   "long": "Pared"
   },
   {
    "off": 13235,
    "budget": 29,
-   "en": "There are scratches here.",
+   "en": "Hay arañazos aquí.",
    "src": "B220:13089",
    "carry": "exact",
-   "long": "There are scratches from something."
+   "long": "Hay rasguños de algo."
   },
   {
    "off": 13264,
    "budget": 35,
-   "en": "Scratches? Let's take a look.",
+   "en": "¿Rasguños? Echemos un vistazo.",
    "src": "B220:13118",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -521,84 +533,86 @@
   {
    "off": 13299,
    "budget": 29,
-   "en": "Scratches on both walls.",
+   "en": "Rasguños en ambas paredes.",
    "src": "B220:13151",
    "carry": "exact",
-   "long": "Both walls are covered in scratches."
+   "long": "Ambas paredes están cubiertas de￥rasguños."
   },
   {
    "off": 13328,
    "budget": 37,
-   "en": "Marks where Snatchers crawled.",
+   "en": "Marcas donde los Snatchers se",
    "src": "B220:13180",
    "carry": "exact",
-   "long": "From Snatchers crawling through￥here."
+   "long": "De los Snatchers arrastrándose por aquí."
   },
   {
    "off": 13365,
    "budget": 5,
-   "en": "Fwd.",
+   "en": "¿Por",
    "src": "B220:13217",
    "carry": "exact",
-   "long": "Forward"
+   "long": "Avanzar"
   },
   {
    "off": 13370,
    "budget": 57,
-   "en": "My light isn't strong enough. It￥seems to go farther.",
+   "en": "Mi luz no es lo suficientemente fuerte. Parece ir más",
    "src": "B220:13222",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mi luz no es lo suficientemente fuerte.￥Parece que sigue más allá."
   },
   {
    "off": 13427,
    "budget": 27,
-   "en": "It goes on a while yet.",
+   "en": "Todavía continúa por un",
    "src": "B220:13279",
    "carry": "exact",
-   "long": "It looks like it continues for quite￥a while."
+   "long": "Parece que se extiende bastante."
   },
   {
    "off": 13454,
    "budget": 5,
-   "en": "Roof",
+   "en": "Tech",
    "src": "B220:13306",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Techo"
   },
   {
    "off": 13459,
    "budget": 63,
-   "en": "Level 4 hardness steel bars run through.￥It should be firm.",
+   "en": "Las barras de acero de dureza de nivel 4￥deben pasar.",
    "src": "B220:13311",
    "carry": "rebroken",
-   "long": "It's reinforced with level 4￥hardness steel bars. It should be￥sturdy.",
+   "long": "Está reforzado con barras de acero de￥dureza nivel 4. Debería aguantar.",
    "note": "Saturn jp has 1 more break; row 1 re-wrapped at 20"
   },
   {
    "off": 13522,
    "budget": 67,
-   "en": "Steel bars in a vent, odd...￥Well, they saved us...",
+   "en": "Barras de acero en un ventilador, extrañas... bueno, nos",
    "src": "B220:13372",
    "carry": "exact",
-   "long": "Steel reinforcement in an air duct?￥Strange. Though it did save us."
+   "long": "¿Un refuerzo de acero en un conducto de￥aire? Curioso. Aunque nos ha salvado."
   },
   {
    "off": 13589,
    "budget": 59,
-   "en": "It's been reinforced. They've made￥it very strong.",
+   "en": "Se ha reforzado, lo han hecho muy￥fuerte.",
    "src": "B220:13439",
    "carry": "exact"
   },
   {
    "off": 13648,
    "budget": 29,
-   "en": "Reinforced? What for?",
+   "en": "¿Refuerzado? ¿Para qué?",
    "src": "B220:13498",
    "carry": "exact"
   },
   {
    "off": 13677,
    "budget": 49,
-   "en": "It would have to be, if they use it.",
+   "en": "Tendría que serlo, si lo usan.",
    "src": "B220:13527",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -609,12 +623,12 @@
    "en": "Fl",
    "src": "B220:21774",
    "carry": "exact",
-   "long": "Floor"
+   "long": "Suelo"
   },
   {
    "off": 13729,
    "budget": 65,
-   "en": "Huh? There's sand here. Where did it￥come from?",
+   "en": "¿Hay arena aquí? ¿De dónde ha salido?",
    "src": "B220:13579",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -622,15 +636,15 @@
   {
    "off": 13794,
    "budget": 73,
-   "en": "The floor is hard reinforced￥concrete.￥Not a vent material.",
+   "en": "El suelo es hormigón reforzado, no￥material de ventilación.",
    "src": "B220:13642",
    "carry": "exact",
-   "long": "The floor is strong reinforced￥concrete. That's unusual for an air￥duct."
+   "long": "El suelo es de hormigón reforzado, algo￥inusual para un conducto de aire."
   },
   {
    "off": 13867,
    "budget": 51,
-   "en": "There isn't much dust for an air￥duct.",
+   "en": "No hay mucho polvo para un conducto de￥aire.",
    "src": "B220:13715",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -638,7 +652,7 @@
   {
    "off": 13918,
    "budget": 59,
-   "en": "So someone uses this duct regularly?",
+   "en": "¿Alguien usa este conducto con￥regularidad?",
    "src": "B220:13764",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -646,7 +660,7 @@
   {
    "off": 13977,
    "budget": 51,
-   "en": "There's no reason to clean a duct￥like this.",
+   "en": "No hay razón para limpiar un conducto￥como este.",
    "src": "B220:13821",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -654,48 +668,48 @@
   {
    "off": 14028,
    "budget": 29,
-   "en": "Reinforced concrete floor.",
+   "en": "Suelos de hormigón",
    "src": "B220:13870",
    "carry": "exact",
-   "long": "The floor is reinforced concrete."
+   "long": "El suelo es de hormigón armado."
   },
   {
    "off": 14057,
    "budget": 9,
-   "en": "Motion",
+   "en": "Proposic",
    "src": "B220:13899",
    "carry": "exact",
-   "long": "Motion detector"
+   "long": "Sensor de movimiento"
   },
   {
    "off": 14066,
    "budget": 21,
-   "en": "Metal, any readings?",
+   "en": "¿Metal, alguna",
    "src": "B220:13908",
    "carry": "exact",
-   "long": "Any motion readings, Metal?"
+   "long": "¿Alguna lectura de movimiento, Metal?"
   },
   {
    "off": 14087,
    "budget": 55,
-   "en": "The shock just now, maybe.￥It's not working right.",
+   "en": "El shock ahora, tal vez, no funciona￥bien.",
    "src": "B220:13929",
    "carry": "rebroken",
-   "long": "It's not working properly. Maybe the￥blast affected it.",
+   "long": "No está funcionando bien, tal vez la￥explosión lo ha afectado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14142,
    "budget": 13,
-   "en": "Broken?",
+   "en": "¿Se rompió?",
    "src": "B220:13982",
    "carry": "exact",
-   "long": "Is it broken?"
+   "long": "¿Está estropeado?"
   },
   {
    "off": 14155,
    "budget": 49,
-   "en": "No, but its accuracy is off.",
+   "en": "No, pero su precisión está desviada.",
    "src": "B220:13995",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -703,16 +717,18 @@
   {
    "off": 14204,
    "budget": 29,
-   "en": "No readings at the moment.",
+   "en": "No hay lecturas en este",
    "src": "B220:14042",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No hay lecturas en este momento."
   },
   {
    "off": 14233,
    "budget": 31,
-   "en": "Nothing on my sensors.",
+   "en": "No hay nada en mis sensores.",
    "src": "B220:14071",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No detecto nada en mis sensores."
   },
   {
    "off": 14264,
@@ -720,22 +736,22 @@
    "en": "Sc",
    "src": "B220:14102",
    "carry": "exact",
-   "long": "Scratches"
+   "long": "Arañazos"
   },
   {
    "off": 14267,
    "budget": 41,
-   "en": "Scratched by something hard and￥sharp.",
+   "en": "Rascado por algo duro y afilado.",
    "src": "B220:14105",
    "carry": "candidate_ok",
    "en_candidate": "Scratched by something hard and￥sharp.",
    "sim": 0.93,
-   "long": "These scratches were made by￥something hard and sharp."
+   "long": "Estos rasguños fueron hechos por algo￥duro y afilado."
   },
   {
    "off": 14308,
    "budget": 79,
-   "en": "Snatchers? Maybe they used this as a￥passage.",
+   "en": "¿Snatchers? Quizá lo usaron como pasaje.",
    "src": "B220:14148",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -743,26 +759,26 @@
   {
    "off": 14387,
    "budget": 73,
-   "en": "Marks of bodies being dragged.￥No flesh-and-blood man did this.",
+   "en": "Marcas de cuerpos siendo arrastrados, ningún hombre de carne y sangre",
    "src": "B220:14225",
    "carry": "exact",
-   "long": "They seem to be marks from dragging￥their bodies. Human flesh couldn't￥do this."
+   "long": "Parecen marcas de arrastre de sus￥cuerpos. La carne humana no pudo hacer￥esto."
   },
   {
    "off": 14460,
    "budget": 41,
-   "en": "The bare Snatcher from the theatre?",
+   "en": "¿El desnudo Snatcher del teatro?",
    "src": "B220:14298",
    "carry": "exact",
-   "long": "Like the bare Snatcher that attacked￥us in the operating room?"
+   "long": "¿Como el desnudo Snatcher que nos atacó￥en la sala de operaciones?"
   },
   {
    "off": 14501,
    "budget": 63,
-   "en": "Yes. An endoskeleton before the skin￥goes on.",
+   "en": "Sí, un esqueleto endosquelético antes de que la piel continúe.",
    "src": "B220:14339",
    "carry": "rebroken",
-   "long": "Yes. An endoskeleton before the￥artificial skin is applied.",
+   "long": "Sí, un esqueleto antes de aplicar la￥piel artificial.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -771,35 +787,35 @@
    "en": "Sa",
    "src": "B220:14400",
    "carry": "exact",
-   "long": "Sand"
+   "long": "Arena"
   },
   {
    "off": 14567,
    "budget": 33,
-   "en": "I'll analyze this sand.",
+   "en": "Analizaré esta arena.",
    "src": "B220:14403",
    "carry": "exact"
   },
   {
    "off": 14600,
    "budget": 71,
-   "en": "High in iron and phosphorus.￥Peculiar to M District here.",
+   "en": "Rico en hierro y fósforo, es propio del￥distrito M.",
    "src": "B220:14436",
    "carry": "exact",
-   "long": "It contains a lot of iron and￥phosphorus. In Neo Kobe, that's￥characteristic of District M."
+   "long": "Contiene mucho hierro y fósforo. En Neo￥Kobe, eso es característico del Distrito￥M."
   },
   {
    "off": 14671,
    "budget": 57,
-   "en": "M District... the factory ruins?￥But how...",
+   "en": "¿El distrito M... las ruinas de la￥fábrica?",
    "src": "B220:14507",
    "carry": "exact",
-   "long": "District M? Around the Factory￥ruins? How did it get here?"
+   "long": "¿Distrito M? Alrededor de las ruinas de￥la fábrica. ¿Cómo ha llegado hasta aquí?"
   },
   {
    "off": 14728,
    "budget": 79,
-   "en": "It's strange to find this sand here.￥Someone must have passed through.",
+   "en": "Es extraño encontrar esta arena aquí.￥Alguien debe haber pasado por aquí.",
    "src": "B220:14564",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -807,15 +823,15 @@
   {
    "off": 14807,
    "budget": 5,
-   "en": "Poln",
+   "en": "Pole",
    "src": "B220:14641",
    "carry": "exact",
-   "long": "Pollen"
+   "long": "Polen"
   },
   {
    "off": 14812,
    "budget": 53,
-   "en": "I'll collect and analyze an air￥sample.",
+   "en": "Recogeré y analizaré una muestra de￥aire.",
    "src": "B220:14646",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -823,59 +839,64 @@
   {
    "off": 14865,
    "budget": 79,
-   "en": "Just as we suspected, Gillian.￥There's a low concentration of Snow￥Cedar.",
+   "en": "Es como lo sospechamos, Gillian, hay una baja concentración de Cedar de Nieve.",
    "src": "B220:14697",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Como sospechábamos, Gillian. Hay una￥baja concentración de cedro de las￥nieves."
   },
   {
    "off": 14944,
    "budget": 37,
-   "en": "Snow Cedar? Is it safe to breathe?",
+   "en": "¿Es seguro respirar?",
    "src": "B220:14776",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Cedro de las nieves? ¿Es seguro￥respirar?"
   },
   {
    "off": 14981,
    "budget": 35,
-   "en": "This concentration won't harm you.",
+   "en": "Esta concentración no te hará",
    "src": "B220:14813",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Esta concentración no te hará daño."
   },
   {
    "off": 15016,
    "budget": 51,
-   "en": "But it may interfere with my save￥function.",
+   "en": "Pero puede interferir con mi función de",
    "src": "B220:14848",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Pero puede interferir con mi función de￥salvamento."
   },
   {
    "off": 15067,
    "budget": 71,
-   "en": "I'll activate shielding as a￥precaution, so save now.",
+   "en": "Voy a activar el escudo como precaución,￥así que ahorra ahora.",
    "src": "B220:14897",
    "carry": "exact"
   },
   {
    "off": 15138,
    "budget": 69,
-   "en": "The reading rises further in.￥It's drifting from deeper in.",
+   "en": "La lectura se eleva más hacia adentro.",
    "src": "B220:14968",
    "carry": "rebroken",
-   "long": "The concentration increases farther￥in. It seems to be drifting in from￥there.",
+   "long": "La concentración aumenta más allá.￥Parece que viene de allí.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15207,
    "budget": 13,
-   "en": "Videophone",
+   "en": "Videoteléfon",
    "src": "B220:15035",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Videoteléfono"
   },
   {
    "off": 15220,
    "budget": 59,
-   "en": "Wait! Let's call Mika and tell her￥about the Chief!",
+   "en": "¡Llamemos a Mika y le contemos sobre el￥Jefe!",
    "src": "B220:15048",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -883,21 +904,23 @@
   {
    "off": 15279,
    "budget": 55,
-   "en": "No good. We're shielded in. I can't￥transmit.",
+   "en": "No está bien, estamos protegidos, no puedo transmitir.",
    "src": "B220:15105",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No vale. Estamos blindados, no puedo￥transmitir."
   },
   {
    "off": 15334,
    "budget": 11,
-   "en": "Damn it!",
+   "en": "¡Maldita",
    "src": "B220:15160",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Maldita sea!"
   },
   {
    "off": 15345,
    "budget": 33,
-   "en": "Gillian! The passage splits!",
+   "en": "¡Gillian, el pasillo se bifurca!",
    "src": "B220:15171",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -905,7 +928,7 @@
   {
    "off": 15378,
    "budget": 35,
-   "en": "What? Which way do we go?",
+   "en": "¿Qué dirección tomamos?",
    "src": "B220:15202",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -913,226 +936,237 @@
   {
    "off": 15413,
    "budget": 35,
-   "en": "Gillian, no time to hesitate.",
+   "en": "Gillian, no hay tiempo para dudar.",
    "src": "B220:15235",
    "carry": "exact",
-   "long": "There's no time to hesitate,￥Gillian."
+   "long": "No hay tiempo para dudar, Gillian."
   },
   {
    "off": 15448,
    "budget": 23,
-   "en": "Which direction?",
+   "en": "¿En qué dirección?",
    "src": "B220:15270",
    "carry": "exact"
   },
   {
    "off": 15471,
    "budget": 9,
-   "en": "Straight",
+   "en": "Directa",
    "src": "B220:15293",
    "carry": "exact",
-   "long": "Go straight"
+   "long": "Seguir recto"
   },
   {
    "off": 15480,
    "budget": 15,
-   "en": "Straight on.",
+   "en": "En línea",
    "src": "B220:15302",
    "carry": "exact",
-   "long": "All right, straight ahead."
+   "long": "Muy bien, todo recto."
   },
   {
    "off": 15495,
    "budget": 23,
-   "en": "Let's go straight.",
+   "en": "Vamos directamente.",
    "src": "B220:15317",
    "carry": "exact",
-   "long": "Let's keep going straight."
+   "long": "Sigamos recto."
   },
   {
    "off": 15518,
    "budget": 21,
-   "en": "Then straight on.",
+   "en": "Entonces adelante.",
    "src": "B220:15340",
    "carry": "exact",
-   "long": "Going straight ahead."
+   "long": "Seguimos recto."
   },
   {
    "off": 15539,
    "budget": 11,
-   "en": "Turn right",
+   "en": "Girar a la",
    "src": "B220:15361",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Girar a la derecha"
   },
   {
    "off": 15550,
    "budget": 21,
-   "en": "Let's turn right!",
+   "en": "¡Vamos a la derecha!",
    "src": "B220:15372",
    "carry": "exact",
-   "long": "Let's try turning right!"
+   "long": "¡Intentemos girar a la derecha!"
   },
   {
    "off": 15571,
    "budget": 7,
-   "en": "Right.",
+   "en": "Cierto",
    "src": "B220:15393",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vale."
   },
   {
    "off": 15578,
    "budget": 25,
-   "en": "Turning right.",
+   "en": "Girando a la derecha.",
    "src": "B220:15400",
    "carry": "exact"
   },
   {
    "off": 15603,
    "budget": 9,
-   "en": "Back",
+   "en": "Atrás",
    "src": "B220:15425",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Volver atrás"
   },
   {
    "off": 15612,
    "budget": 15,
-   "en": "Let's go back.",
+   "en": "¡Vamos a",
    "src": "B220:15434",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Volvamos."
   },
   {
    "off": 15627,
    "budget": 67,
-   "en": "There's nothing back there but a￥Snatcher's head and rubble.",
+   "en": "No hay nada ahí atrás sino la cabeza y los escombros de un",
    "src": "B220:15449",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Allí atrás solo hay la cabeza y los￥escombros de un Snatcher."
   },
   {
    "off": 15694,
    "budget": 33,
-   "en": "Pull yourself together, Gillian.",
+   "en": "Ánimo, Gillian.",
    "src": "B220:15514",
    "carry": "exact"
   },
   {
    "off": 15727,
    "budget": 11,
-   "en": "Turn left",
+   "en": "Gire a la",
    "src": "B220:15547",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Girar a la izquierda"
   },
   {
    "off": 15738,
    "budget": 25,
-   "en": "Turning left.",
+   "en": "Girando a la izquierda.",
    "src": "B220:15558",
    "carry": "exact"
   },
   {
    "off": 15763,
    "budget": 21,
-   "en": "Eh, going back?",
+   "en": "¿Volviendo?",
    "src": "B220:15583",
    "carry": "exact",
-   "long": "What? We're going back?"
+   "long": "¿Volvemos?"
   },
   {
    "off": 15784,
    "budget": 5,
-   "en": "Back",
+   "en": "Atrá",
    "src": "B220:15604",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Atrás"
   },
   {
    "off": 15789,
    "budget": 15,
-   "en": "Understood.",
+   "en": "Ya lo entiendo",
    "src": "B220:15609",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entendido."
   },
   {
    "off": 15804,
    "budget": 29,
-   "en": "Ah, the wall's closed again.",
+   "en": "Ah, la pared está cerrada",
    "src": "B220:15624",
    "carry": "exact",
-   "long": "Oh! The wall has closed again."
+   "long": "¡El muro se ha cerrado de nuevo!"
   },
   {
    "off": 15833,
    "budget": 37,
-   "en": "That button closes it too!",
+   "en": "¡Ese botón también lo cierra!",
    "src": "B220:15653",
    "carry": "exact"
   },
   {
    "off": 15870,
    "budget": 49,
-   "en": "Let's find the exit and get out,￥Gillian!",
+   "en": "¡Encontremos la salida y salgamos,￥Gillian!",
    "src": "B220:15690",
    "carry": "exact"
   },
   {
    "off": 15919,
    "budget": 15,
-   "en": "Oh, not again.",
+   "en": "Oh, no otra",
    "src": "B220:15739",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Oh, no otra vez."
   },
   {
    "off": 15934,
    "budget": 7,
-   "en": "Huh?",
+   "en": "¿Eh?",
    "src": "B220:15754",
    "carry": "exact"
   },
   {
    "off": 15941,
    "budget": 65,
-   "en": "Don't just say \"Huh?\" Let's find the￥exit and get out!",
+   "en": "¡No solo digas \"Huh?\" ¡Vamos a encontrar￥la salida y salir!",
    "src": "B220:15761",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡No te quedes con la boca abierta!￥¡Vamos a encontrar la salida y salir!"
   },
   {
    "off": 16006,
    "budget": 45,
-   "en": "There's no switch that way, Gillian!",
+   "en": "¡No hay interruptor de esa manera,￥Gillian!",
    "src": "B220:15826",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡No hay ningún interruptor por ahí,￥Gillian!"
   },
   {
    "off": 16051,
    "budget": 33,
-   "en": "Going back the way we came.",
+   "en": "Volviendo por donde venimos.",
    "src": "B220:15871",
    "carry": "exact"
   },
   {
    "off": 16084,
    "budget": 43,
-   "en": "Do you know where we're heading,￥Metal?",
+   "en": "¿Sabes a dónde vamos, Metal?",
    "src": "B220:15904",
    "carry": "exact"
   },
   {
    "off": 16127,
    "budget": 51,
-   "en": "This should take us to the first￥junction.",
+   "en": "Esto debería llevarnos al primer cruce.",
    "src": "B220:15947",
    "carry": "exact"
   },
   {
    "off": 16178,
    "budget": 55,
-   "en": "Strange. I thought we'd tried every￥passage.",
+   "en": "Creí que habíamos probado todos los￥pasajes.",
    "src": "B220:15998",
    "carry": "exact"
   },
   {
    "off": 16233,
    "budget": 39,
-   "en": "This leads to the first junction.",
+   "en": "Esto conduce a la primera unión.",
    "src": "B220:16053",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -1140,61 +1174,63 @@
   {
    "off": 16272,
    "budget": 25,
-   "en": "Let's find the exit.",
+   "en": "Vamos a encontrar la",
    "src": "B220:16094",
    "carry": "exact",
-   "long": "Let's hurry and find the exit."
+   "long": "Vamos a apresurarse y encontrar la￥salida."
   },
   {
    "off": 16297,
    "budget": 35,
-   "en": "Go on and it's a crossroad.",
+   "en": "Sigue y es una encrucijada.",
    "src": "B220:16119",
    "carry": "exact",
-   "long": "This should lead to the crossroads."
+   "long": "Esto debería llevar a la encrucijada."
   },
   {
    "off": 16332,
    "budget": 23,
-   "en": "Metal, the bearing?",
+   "en": "¿Metal, el rodamiento?",
    "src": "B220:16154",
    "carry": "exact",
-   "long": "Can you tell which direction we're￥facing, Metal?"
+   "long": "¿Puedes decir en qué dirección nos￥dirigimos, Metal?"
   },
   {
    "off": 16355,
    "budget": 47,
-   "en": "No. My compass isn't working￥properly.",
+   "en": "No, mi brújula no está funcionando",
    "src": "B220:16177",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No, mi brújula no está funcionando￥correctamente."
   },
   {
    "off": 16402,
    "budget": 55,
-   "en": "...I see. With a bearing I could map￥it.",
+   "en": "Con un rodamiento podría mapearlo.",
    "src": "B220:16224",
    "carry": "rebroken",
-   "long": "I see. We could've made a map if we￥knew the directions.",
+   "long": "Ya veo, podríamos haber hecho un mapa si￥supiéramos las direcciones.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 16457,
    "budget": 19,
-   "en": "I'm sorry.",
+   "en": "Lo siento.",
    "src": "B220:16277",
    "carry": "exact"
   },
   {
    "off": 16476,
    "budget": 51,
-   "en": "It's not your fault. I'll keep track￥in my head.",
+   "en": "No es tu culpa, voy a tener un registro en mi",
    "src": "B220:16296",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No es tu culpa, voy a tener un registro￥en mi cabeza."
   },
   {
    "off": 16527,
    "budget": 55,
-   "en": "Damn. We don't have time to get￥stuck here.",
+   "en": "No tenemos tiempo para quedarnos aquí.",
    "src": "B220:16347",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1202,37 +1238,37 @@
   {
    "off": 16582,
    "budget": 21,
-   "en": "Don't panic.",
+   "en": "No te preocupes.",
    "src": "B220:16400",
    "carry": "exact"
   },
   {
    "off": 16603,
    "budget": 45,
-   "en": "I have feelings.￥I'm not a machine.",
+   "en": "Tengo sentimientos, no soy una máquina.",
    "src": "B220:16421",
    "carry": "exact",
-   "long": "I've got feelings. I can't stay calm￥like a machine."
+   "long": "Tengo sentimientos, no puedo mantenerme￥tranquila como una máquina."
   },
   {
    "off": 16648,
    "budget": 23,
-   "en": "How far does this go?",
+   "en": "¿Hasta dónde va esto?",
    "src": "B220:16466",
    "carry": "exact"
   },
   {
    "off": 16671,
    "budget": 53,
-   "en": "It's a Snatcher passage. It should￥lead to an exit.",
+   "en": "Es un pasaje de Snatcher, debería conducir a una",
    "src": "B220:16489",
    "carry": "exact",
-   "long": "The Snatchers use this passage. It￥must lead outside."
+   "long": "Los Snatchers usan este pasaje. Debe de￥salir al exterior."
   },
   {
    "off": 16724,
    "budget": 65,
-   "en": "The Snatcher's head! We're back￥where we started.",
+   "en": "La cabeza del Snatcher, estamos de￥vuelta donde empezamos.",
    "src": "B220:16542",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1240,22 +1276,23 @@
   {
    "off": 16789,
    "budget": 11,
-   "en": "Damn it!",
+   "en": "¡Maldita",
    "src": "B220:16605",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Maldita sea!"
   },
   {
    "off": 16800,
    "budget": 25,
-   "en": "Back the way we came.",
+   "en": "De vuelta por donde",
    "src": "B220:16616",
    "carry": "exact",
-   "long": "Let's go back the way we came."
+   "long": "Volvamos por donde venimos."
   },
   {
    "off": 16825,
    "budget": 57,
-   "en": "The Snatcher's head! We've come back￥again.",
+   "en": "La cabeza del Snatcher, hemos vuelto.",
    "src": "B220:16641",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1263,34 +1300,35 @@
   {
    "off": 16882,
    "budget": 11,
-   "en": "Ah...",
+   "en": "¿Qué es",
    "src": "B220:16696",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué es eso?"
   },
   {
    "off": 16893,
    "budget": 33,
-   "en": "Dammit! We're back here again!",
+   "en": "¡Maldita sea, estamos de nuevo",
    "src": "B220:16707",
    "carry": "rebroken",
-   "long": "Damn it! We're back here again!",
+   "long": "¡Maldita sea, estamos de vuelta!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 16926,
    "budget": 35,
-   "en": "We have to hurry to JUNKER HQ...",
+   "en": "Tenemos que apresurarse a la sede",
    "src": "B220:16738",
    "carry": "exact",
-   "long": "We have to hurry to JUNKER￥headquarters."
+   "long": "Tenemos que apresurarnos a la sede de￥JUNKER."
   },
   {
    "off": 16961,
    "budget": 23,
-   "en": "I know! Back we go!",
+   "en": "¡Vamos hacia atrás!",
    "src": "B220:16773",
    "carry": "rebroken",
-   "long": "I know! Let's turn back!",
+   "long": "¡Lo sé, volvamos atrás!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1303,113 +1341,117 @@
   {
    "off": 16997,
    "budget": 29,
-   "en": "It's the Snatcher's head.",
+   "en": "Es la cabeza del Snatcher.",
    "src": "B220:16807",
    "carry": "exact"
   },
   {
    "off": 17026,
    "budget": 23,
-   "en": "Really an exit?",
+   "en": "¿Realmente una salida?",
    "src": "B220:16836",
    "carry": "exact",
-   "long": "Is there really an exit?"
+   "long": "¿De verdad hay una salida?"
   },
   {
    "off": 17049,
    "budget": 69,
-   "en": "The Snatchers use this passage. It￥has to lead somewhere.",
+   "en": "Los Snatchers usan este pasaje. Tiene￥que llevar a algún sitio.",
    "src": "B220:16859",
    "carry": "exact"
   },
   {
    "off": 17118,
    "budget": 15,
-   "en": "Let's go back.",
+   "en": "¡Vamos a",
    "src": "B220:16928",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Vamos a volver!"
   },
   {
    "off": 17133,
    "budget": 33,
-   "en": "Back to the starting point.",
+   "en": "De vuelta al punto de partida.",
    "src": "B220:16943",
    "carry": "exact"
   },
   {
    "off": 17166,
    "budget": 41,
-   "en": "We'd better remember the route as we￥go.",
+   "en": "Será mejor que recordemos la ruta",
    "src": "B220:16976",
    "carry": "candidate_ok",
    "en_candidate": "We'd better remember the route as we￥go.",
-   "sim": 0.93
+   "sim": 0.93,
+   "long": "Será mejor que recordemos la ruta￥mientras vamos."
   },
   {
    "off": 17207,
    "budget": 31,
-   "en": "Damn! Every second counts!",
+   "en": "¡Cada segundo cuenta!",
    "src": "B220:17019",
    "carry": "rebroken",
-   "long": "Damn it! Every second counts!",
+   "long": "¡Maldita sea, cada segundo cuenta!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17238,
    "budget": 19,
-   "en": "Gillian, be calm.",
+   "en": "Gillian, ten",
    "src": "B220:17048",
    "carry": "exact",
-   "long": "Stay calm, Gillian."
+   "long": "Quédate tranquila, Gillian."
   },
   {
    "off": 17257,
    "budget": 29,
-   "en": "That was a huge spider.",
+   "en": "Fue una araña enorme.",
    "src": "B220:17067",
    "carry": "exact"
   },
   {
    "off": 17286,
    "budget": 53,
-   "en": "But real spiders don't shoot needle￥guns.",
+   "en": "Pero las arañas reales no disparan con armas de",
    "src": "B220:17096",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pero las arañas reales no disparan con￥armas de aguja."
   },
   {
    "off": 17339,
    "budget": 27,
-   "en": "True. They're cute.",
+   "en": "Es verdad, son lindos.",
    "src": "B220:17149",
    "carry": "exact",
-   "long": "Right. They're harmless by￥comparison."
+   "long": "Es cierto, son inofensivos en￥comparación."
   },
   {
    "off": 17366,
    "budget": 25,
-   "en": "Poison-thread spiders...",
+   "en": "Las arañas de hilo",
    "src": "B220:17176",
    "carry": "exact",
-   "long": "A spider that spins poisonous webs?"
+   "long": "¿Una araña que teje redes venenosas?"
   },
   {
    "off": 17391,
    "budget": 35,
-   "en": "There's no such spider in nature.",
+   "en": "No hay una araña así en la",
    "src": "B220:17201",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No existe una araña así en la￥naturaleza."
   },
   {
    "off": 17426,
    "budget": 17,
-   "en": "It bothers me...",
+   "en": "Me molesta...",
    "src": "B220:17236",
    "carry": "exact"
   },
   {
    "off": 17443,
    "budget": 35,
-   "en": "Ugh. What a web!",
+   "en": "¡Qué red!",
    "src": "B220:17253",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1417,128 +1459,130 @@
   {
    "off": 17478,
    "budget": 65,
-   "en": "But look closely; that may￥be our way out.",
+   "en": "Pero mira bien; eso puede ser nuestra￥salida.",
    "src": "B220:17286",
    "carry": "candidate_ok",
    "en_candidate": "But look closely; that may￥be our way out.",
    "sim": 0.98,
-   "long": "But we should look carefully. There￥might be a way out through there."
+   "long": "Pero deberíamos mirar con cuidado.￥Podría haber una salida por ahí."
   },
   {
    "off": 17543,
    "budget": 51,
-   "en": "Push through the webs? Not a￥pleasant thought.",
+   "en": "¿Atravesar las redes? No es una idea￥agradable.",
    "src": "B220:17353",
    "carry": "exact"
   },
   {
    "off": 17594,
    "budget": 47,
-   "en": "They've built a monster.",
+   "en": "Han construido un monstruo.",
    "src": "B220:17404",
    "carry": "rebroken",
-   "long": "Those bastards created one hell of a￥creature.",
+   "long": "Esos bastardos crearon una criatura￥increíble.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17641,
    "budget": 59,
-   "en": "Had it a breeding function we'd be￥in trouble.",
+   "en": "Si fuera una función reproductive estaríamos en problemas.",
    "src": "B220:17449",
    "carry": "exact",
-   "long": "It could have been disastrous if￥they'd perfected its reproductive￥system too."
+   "long": "Podría haber sido desastroso si también￥hubieran perfeccionado su sistema￥reproductivo."
   },
   {
    "off": 17700,
    "budget": 29,
-   "en": "Building such horrors.",
+   "en": "Construir tales horrores.",
    "src": "B220:17508",
    "carry": "exact",
-   "long": "They've created a horrible creature."
+   "long": "Han creado una criatura horrible."
   },
   {
    "off": 17729,
    "budget": 57,
-   "en": "Artificial life, so not many, I'd￥think...",
+   "en": "La vida artificial, así que no muchas,￥creo...",
    "src": "B220:17537",
    "carry": "exact",
-   "long": "It's an artificial organism, so￥there probably aren't many."
+   "long": "Es un organismo artificial, así que￥probablemente no haya muchos."
   },
   {
    "off": 17786,
    "budget": 57,
-   "en": "If they breed and multiply,￥we're in trouble.",
+   "en": "Si se reproducen y se multiplican, estamos en problemas.",
    "src": "B220:17594",
    "carry": "rebroken",
-   "long": "But if it can reproduce and￥multiply, we're in trouble.",
+   "long": "Pero si puede reproducirse y￥multiplicarse, estamos en problemas.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17843,
    "budget": 25,
-   "en": "Damn! Hard to walk.",
+   "en": "Es difícil de caminar.",
    "src": "B220:17649",
    "carry": "rebroken",
-   "long": "Damn! It's hard to move in here.",
+   "long": "¡Maldición! Es difícil moverse aquí.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17868,
    "budget": 35,
-   "en": "Rather narrow for you, Gillian.",
+   "en": "Es bastante estrecho para ti,",
    "src": "B220:17672",
    "carry": "exact",
-   "long": "It's a bit too narrow for you,￥Gillian."
+   "long": "Es un poco estrecho para ti, Gillian."
   },
   {
    "off": 17903,
    "budget": 35,
-   "en": "The town is in Christmas mood...",
+   "en": "La ciudad está en estado de ánimo",
    "src": "B220:17707",
    "carry": "exact",
-   "long": "And the city's out celebrating￥Christmas."
+   "long": "Y la ciudad está fuera celebrando￥Navidad."
   },
   {
    "off": 17938,
    "budget": 71,
-   "en": "Gillian, unless you press on,￥there'll be no Christmas.",
+   "en": "Gillian, a menos que sigas, no habrá￥Navidad.",
    "src": "B220:17742",
    "carry": "exact",
-   "long": "If you don't keep going, Christmas￥will be the least of our worries,￥Gillian."
+   "long": "Si no sigues adelante, la Navidad será￥lo de menos, Gillian."
   },
   {
    "off": 18009,
    "budget": 15,
-   "en": "That's right.",
+   "en": "- Es cierto. -",
    "src": "B220:17813",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es cierto."
   },
   {
    "off": 18024,
    "budget": 33,
-   "en": "How's your right arm, Gillian?",
+   "en": "¿Cómo está tu brazo derecho,",
    "src": "B220:17828",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Cómo está tu brazo derecho, Gillian?"
   },
   {
    "off": 18057,
    "budget": 19,
-   "en": "Still no good...",
+   "en": "Aún no va bien...",
    "src": "B220:17861",
    "carry": "exact"
   },
   {
    "off": 18076,
    "budget": 23,
-   "en": "Is Mika safe?",
+   "en": "¿Está Mika a salvo?",
    "src": "B220:17880",
    "carry": "exact",
-   "long": "I wonder if Mika and the others are￥safe."
+   "long": "Me pregunto si Mika y los demás están a￥salvo."
   },
   {
    "off": 18099,
    "budget": 47,
-   "en": "Harry must know what the Chief is.",
+   "en": "Harry debe saber qué es el Jefe.",
    "src": "B220:17903",
    "carry": "candidate_ok",
    "en_candidate": "Harry must know what the Chief is.",
@@ -1548,7 +1592,7 @@
   {
    "off": 18146,
    "budget": 41,
-   "en": "I don't think he'll go down easily.",
+   "en": "No creo que se rinda fácilmente.",
    "src": "B220:17946",
    "carry": "candidate_ok",
    "en_candidate": "I don't think he'll go down easily.",
@@ -1557,129 +1601,133 @@
   {
    "off": 18187,
    "budget": 17,
-   "en": "I hope so...",
+   "en": "Espero que así",
    "src": "B220:17989",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Espero que así sea..."
   },
   {
    "off": 18204,
    "budget": 33,
-   "en": "Cold. My toes are aching.",
+   "en": "Tengo frío, me duelen los dedos",
    "src": "B220:18006",
    "carry": "exact",
-   "long": "It's cold. My toes are starting to￥hurt."
+   "long": "Hace frío, me empiezan a doler los￥dedos."
   },
   {
    "off": 18237,
    "budget": 15,
-   "en": "You alright?",
+   "en": "¿Está usted",
    "src": "B220:18039",
    "carry": "exact",
-   "long": "Are you all right?"
+   "long": "- ¿Estás bien? - Sí."
   },
   {
    "off": 18252,
    "budget": 19,
-   "en": "Aye, somehow.",
+   "en": "Sí, de alguna",
    "src": "B220:18054",
    "carry": "exact",
-   "long": "Yeah, more or less."
+   "long": "Sí, más o menos."
   },
   {
    "off": 18271,
    "budget": 19,
-   "en": "Snow Cedar?",
+   "en": "¿cedro de las",
    "src": "B220:18073",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Cedro de las nieves?"
   },
   {
    "off": 18290,
    "budget": 41,
-   "en": "Don't know.￥Cold like this. A chill?",
+   "en": "No lo sé. ¿Un frío como este?",
    "src": "B220:18092",
    "carry": "candidate_ok",
    "en_candidate": "Don't know.￥Cold like this. A chill?",
    "sim": 0.95,
    "note": "differs only in punctuation/spacing",
-   "long": "I don't know. It's freezing. Maybe￥I've caught a cold."
+   "long": "No lo sé, está helado, tal vez me haya￥resfriado."
   },
   {
    "off": 18331,
    "budget": 35,
-   "en": "How's your right arm, Gillian?",
+   "en": "¿Cómo está tu brazo derecho,",
    "src": "B220:18133",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Cómo está tu brazo derecho, Gillian?"
   },
   {
    "off": 18366,
    "budget": 53,
-   "en": "Better than before, but no￥Blaster...",
+   "en": "Mejor que antes, pero sin Blaster...",
    "src": "B220:18168",
    "carry": "rebroken",
-   "long": "Better than before, but I still￥can't fire my Blaster.",
+   "long": "Mejor que antes, pero aún no puedo￥disparar con mi bláster.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18419,
    "budget": 27,
-   "en": "Narrow. I want out.",
+   "en": "Quiero salir.",
    "src": "B220:18219",
    "carry": "exact",
-   "long": "It's cramped. I want to get above￥ground."
+   "long": "Es estrecho, quiero salir de aquí."
   },
   {
    "off": 18446,
    "budget": 29,
-   "en": "It really does look cramped.",
+   "en": "Realmente se ve estrecho.",
    "src": "B220:18246",
    "carry": "exact",
-   "long": "You certainly look uncomfortable."
+   "long": "Ciertamente se ve incómodo."
   },
   {
    "off": 18475,
    "budget": 21,
-   "en": "My back aches.",
+   "en": "Me duele la espalda.",
    "src": "B220:18275",
    "carry": "exact",
-   "long": "My back's starting to hurt."
+   "long": "Mi espalda está empezando a doler."
   },
   {
    "off": 18496,
    "budget": 35,
-   "en": "Somehow.￥But this posture hurts.",
+   "en": "De alguna manera, pero esta",
    "src": "B220:18296",
    "carry": "exact",
-   "long": "I'm managing. But this position￥hurts."
+   "long": "Estoy manejando, pero esta posición me￥duele."
   },
   {
    "off": 18531,
    "budget": 15,
-   "en": "Out soon...",
+   "en": "Salgo pronto..",
    "src": "B220:18331",
    "carry": "exact",
-   "long": "I want to get out of here."
+   "long": "Quiero salir de aquí."
   },
   {
    "off": 18546,
    "budget": 67,
-   "en": "Even this much Snow Cedar harms you￥over long hours.",
+   "en": "Incluso tanto Cedar de Nieve te hace￥daño durante largas horas.",
    "src": "B220:18346",
    "carry": "rebroken",
-   "long": "Even this much Snow Cedar is￥unhealthy if you breathe it for too￥long.",
+   "long": "Incluso esta cantidad de Cedro de las￥nieves no es saludable si lo respiras￥demasiado tiempo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18613,
    "budget": 21,
-   "en": "Argh! I want out!",
+   "en": "¡Quiero salir!",
    "src": "B220:18411",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Quiero salir de aquí!"
   },
   {
    "off": 18634,
    "budget": 31,
-   "en": "Calm down, Gillian!",
+   "en": "¡Cálmate, Gillian!",
    "src": "B220:18430",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1687,66 +1735,69 @@
   {
    "off": 18665,
    "budget": 29,
-   "en": "Which way was the switch?",
+   "en": "¿A dónde fue el cambio?",
    "src": "B220:18459",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Dónde estaba el interruptor?"
   },
   {
    "off": 18694,
    "budget": 23,
-   "en": "I'm not sure either.",
+   "en": "Yo tampoco estoy",
    "src": "B220:18488",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Yo tampoco estoy seguro."
   },
   {
    "off": 18717,
    "budget": 47,
-   "en": "Go back and the wall blocks us!",
+   "en": "¡Vuelve y el muro nos bloquea!",
    "src": "B220:18511",
    "carry": "exact",
-   "long": "Even if we go back, the wall is￥closed. We can't get through."
+   "long": "Incluso si volvemos, la pared está￥cerrada."
   },
   {
    "off": 18764,
    "budget": 23,
-   "en": "Get a grip!",
+   "en": "¡Tómate un agarre!",
    "src": "B220:18558",
    "carry": "exact",
-   "long": "Pull yourself together!"
+   "long": "¡Reacciona!"
   },
   {
    "off": 18787,
    "budget": 29,
-   "en": "Let's turn left, then.",
+   "en": "Entonces giremos a la",
    "src": "B220:18581",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entonces giremos a la izquierda."
   },
   {
    "off": 18816,
    "budget": 31,
-   "en": "Let's go straight ahead.",
+   "en": "Sigamos recto.",
    "src": "B220:18610",
    "carry": "exact"
   },
   {
    "off": 18847,
    "budget": 37,
-   "en": "Go back and you'll fall in again.",
+   "en": "Vuelve y caerás de nuevo.",
    "src": "B220:18641",
    "carry": "exact",
-   "long": "If you go back, you'll just fall in￥the hole again."
+   "long": "Si regresas, caerás en el agujero de￥nuevo."
   },
   {
    "off": 18884,
    "budget": 31,
-   "en": "What was that button for?",
+   "en": "¿Para qué era ese botón?",
    "src": "B220:18678",
    "carry": "exact"
   },
   {
    "off": 18915,
    "budget": 53,
-   "en": "I hope it doesn't hurt anyone.",
+   "en": "Espero que no lastime a nadie.",
    "src": "B220:18709",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1754,31 +1805,31 @@
   {
    "off": 18968,
    "budget": 27,
-   "en": "What does that button do?",
+   "en": "¿Qué hace ese botón?",
    "src": "B220:18760",
    "carry": "exact"
   },
   {
    "off": 18995,
    "budget": 49,
-   "en": "Being the Snatchers', it worries me.",
+   "en": "Ser los Snatchers me preocupa.",
    "src": "B220:18787",
    "carry": "rebroken",
-   "long": "It belongs to the Snatchers. That's￥worrying.",
+   "long": "Pertenece a los Snatchers, eso es￥preocupante.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 19044,
    "budget": 29,
-   "en": "A switch of some kind.",
+   "en": "Un interruptor de algún",
    "src": "B220:18834",
    "carry": "exact",
-   "long": "It's probably a switch for￥something."
+   "long": "Probablemente sea un interruptor para￥algo."
   },
   {
    "off": 19073,
    "budget": 55,
-   "en": "I think we should check that button￥soon.",
+   "en": "Creo que deberíamos comprobar ese botón￥pronto.",
    "src": "B220:18863",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1786,22 +1837,22 @@
   {
    "off": 19128,
    "budget": 13,
-   "en": "Owww!",
+   "en": "¡Owww!",
    "src": "B220:18916",
    "carry": "exact"
   },
   {
    "off": 19141,
    "budget": 17,
-   "en": "Not all right!",
+   "en": "¡No está bien!",
    "src": "B220:18929",
    "carry": "exact",
-   "long": "No, I'm not all right!"
+   "long": "¡No, no estoy bien!"
   },
   {
    "off": 19158,
    "budget": 31,
-   "en": "It seems to be a dead end.",
+   "en": "Parece un callejón sin salida.",
    "src": "B220:18946",
    "carry": "exact"
   },
@@ -1815,359 +1866,372 @@
   {
    "off": 19196,
    "budget": 29,
-   "en": "Let's hurry, Gillian!",
+   "en": "¡Damos prisa, Gillian!",
    "src": "B220:18984",
    "carry": "exact"
   },
   {
    "off": 19225,
    "budget": 35,
-   "en": "Damn it! I'm covered in cuts!",
+   "en": "¡Maldita sea, estoy cubierto de",
    "src": "B220:19013",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Maldita sea, estoy cubierto de cortes!"
   },
   {
    "off": 19260,
    "budget": 15,
-   "en": "Damn it!",
+   "en": "¡Maldita sea!",
    "src": "B220:19048",
    "carry": "exact"
   },
   {
    "off": 19275,
    "budget": 23,
-   "en": "Gillian, back we go.",
+   "en": "Gillian, volvemos.",
    "src": "B220:19063",
    "carry": "exact",
-   "long": "Let's go back, Gillian."
+   "long": "Volvamos, Gillian."
   },
   {
    "off": 19298,
    "budget": 39,
-   "en": "My spine went crunch. Crunch!",
+   "en": "Mi columna se ha roto con un crujido.",
    "src": "B220:19086",
    "carry": "exact"
   },
   {
    "off": 19337,
    "budget": 27,
-   "en": "I didn't hear anything.",
+   "en": "- No escuché nada.",
    "src": "B220:19125",
    "carry": "exact"
   },
   {
    "off": 19364,
    "budget": 49,
-   "en": "Damn Snatchers! What a nasty trap!",
+   "en": "¡Malditos Snatchers, qué trampa￥desagradable!",
    "src": "B220:19152",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Malditos Snatchers! ¿Qué trampa más￥desagradable!"
   },
   {
    "off": 19413,
    "budget": 41,
-   "en": "Only a hole.￥Let's go back, Gillian.",
+   "en": "Volvamos, Gillian.",
    "src": "B220:19201",
    "carry": "exact",
-   "long": "It's just a hole. Let's go back,￥Gillian."
+   "long": "Es solo un agujero. Vamos a volver,￥Gillian."
   },
   {
    "off": 19454,
    "budget": 31,
-   "en": "How many times will you fall?",
+   "en": "¿Cuántas veces caerás?",
    "src": "B220:19242",
    "carry": "exact",
-   "long": "How many times are you going to fall￥in?"
+   "long": "¿Cuántas veces vas a caer en él?"
   },
   {
    "off": 19485,
    "budget": 17,
-   "en": "M-My spine...",
+   "en": "Mi columna verte",
    "src": "B220:19273",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mi columna..."
   },
   {
    "off": 19502,
    "budget": 13,
-   "en": "We go back.",
+   "en": "Vamos a",
    "src": "B220:19290",
    "carry": "exact",
-   "long": "We're going back."
+   "long": "Vamos a regresar."
   },
   {
    "off": 19515,
    "budget": 13,
-   "en": "Ugh.",
+   "en": "¿Qué pasa?",
    "src": "B220:19303",
    "carry": "exact"
   },
   {
    "off": 19528,
    "budget": 15,
-   "en": "That's odd.",
+   "en": "Eso es extraño",
    "src": "B220:19316",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso es raro."
   },
   {
    "off": 19543,
    "budget": 31,
-   "en": "Hey, not the first fork!",
+   "en": "¡No es el primer tenedor!",
    "src": "B220:19331",
    "carry": "exact",
-   "long": "Hey, this isn't the first junction!"
+   "long": "Oye, ¡esto no es el primer cruce!"
   },
   {
    "off": 19574,
    "budget": 51,
-   "en": "It has to be. This is the first￥junction.",
+   "en": "Debe serlo. Esta es la primera unión.",
    "src": "B220:19362",
    "carry": "exact"
   },
   {
    "off": 19625,
    "budget": 29,
-   "en": "But it wasn't a crossroads!",
+   "en": "¡Pero no fue una",
    "src": "B220:19413",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Pero no fue una encrucijada!"
   },
   {
    "off": 19654,
    "budget": 25,
-   "en": "Wait, could it be?",
+   "en": "Espera, ¿podría ser?",
    "src": "B220:19442",
    "carry": "exact"
   },
   {
    "off": 19679,
    "budget": 31,
-   "en": "That button we pressed?",
+   "en": "¿El botón que presionamos?",
    "src": "B220:19467",
    "carry": "exact"
   },
   {
    "off": 19710,
    "budget": 33,
-   "en": "Yes! That must be it!",
+   "en": "¡Debe ser eso!",
    "src": "B220:19498",
    "carry": "exact"
   },
   {
    "off": 19743,
    "budget": 67,
-   "en": "So it was the exit switch.￥Right to press it! Haha!",
+   "en": "Así que fue el interruptor de salida.￥¡Pues presiona!",
    "src": "B220:19531",
    "carry": "rebroken",
-   "long": "It was the exit switch after all!￥Good thing we pressed it! Ha ha!",
+   "long": "Fue el interruptor de salida después de￥todo. ¡Qué bueno que lo presionamos!￥¡Ja, ja!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 19810,
    "budget": 65,
-   "en": "Don't celebrate yet, Gillian. We￥don't know that for sure.",
+   "en": "No celebres todavía, Gillian. No lo￥sabemos con certeza.",
    "src": "B220:19596",
    "carry": "exact"
   },
   {
    "off": 19875,
    "budget": 21,
-   "en": "Right. You're right.",
+   "en": "Tienes razón.",
    "src": "B220:19661",
    "carry": "exact"
   },
   {
    "off": 19896,
    "budget": 31,
-   "en": "Which passage just opened?",
+   "en": "¿Qué pasaje acaba de abrirse?",
    "src": "B220:19682",
    "carry": "exact"
   },
   {
    "off": 19927,
    "budget": 37,
-   "en": "Which way leads to the exit?",
+   "en": "¿A qué dirección conduce a la",
    "src": "B220:19713",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Hacia dónde conduce la salida?"
   },
   {
    "off": 19964,
    "budget": 13,
-   "en": "Understood",
+   "en": "Lo entiendo.",
    "src": "B220:19750",
    "carry": "exact"
   },
   {
    "off": 19977,
    "budget": 19,
-   "en": "The path forks.",
+   "en": "El camino se abre.",
    "src": "B220:19763",
    "carry": "exact",
-   "long": "The passage splits."
+   "long": "El pasaje se divide."
   },
   {
    "off": 19996,
    "budget": 37,
-   "en": "At least it's not a dead end.",
+   "en": "Al menos no es un callejón sin",
    "src": "B220:19782",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Al menos no es un callejón sin salida."
   },
   {
    "off": 20033,
    "budget": 41,
-   "en": "One of these should lead to the￥exit.",
+   "en": "Uno de estos debería conducir a la",
    "src": "B220:19819",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Uno de estos caminos debería llevar a la￥salida."
   },
   {
    "off": 20074,
    "budget": 37,
-   "en": "Another maze? What a drag.",
+   "en": "¿Otro laberinto?",
    "src": "B220:19860",
    "carry": "exact",
-   "long": "I'll be sick if there's another maze￥ahead."
+   "long": "Estoy a punto de vomitar si hay otro￥laberinto por delante."
   },
   {
    "off": 20111,
    "budget": 27,
-   "en": "Which direction?",
+   "en": "¿En qué dirección?",
    "src": "B220:19897",
    "carry": "exact"
   },
   {
    "off": 20138,
    "budget": 65,
-   "en": "Let's go straight ahead. Watch out￥for Insectors!",
+   "en": "¡Vamos recto, cuidado con los Insector!",
    "src": "B220:19924",
    "carry": "exact"
   },
   {
    "off": 20203,
    "budget": 59,
-   "en": "Turning right. Watch out for￥Insectors!",
+   "en": "Girar a la derecha. ¡Cuidado con los￥Insector!",
    "src": "B220:19989",
    "carry": "exact"
   },
   {
    "off": 20262,
    "budget": 21,
-   "en": "The earlier fork.",
+   "en": "El tenedor anterior.",
    "src": "B220:20048",
    "carry": "exact",
-   "long": "It's the junction from before."
+   "long": "Es el cruce de antes."
   },
   {
    "off": 20283,
    "budget": 29,
-   "en": "Please let it lead out!",
+   "en": "¡Por favor, deja que salga!",
    "src": "B220:20069",
    "carry": "exact",
-   "long": "Please let this lead to the exit!"
+   "long": "¡Por favor, que esto lleve a la salida!"
   },
   {
    "off": 20312,
    "budget": 23,
-   "en": "Left, of course?",
+   "en": "¿A la izquierda, por",
    "src": "B220:20098",
    "carry": "exact",
-   "long": "We're turning left, of course?"
+   "long": "¿Vamos a la izquierda, claro?"
   },
   {
    "off": 20335,
    "budget": 13,
-   "en": "Of course!",
+   "en": "¡Por supuest",
    "src": "B220:20121",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Por supuesto!"
   },
   {
    "off": 20348,
    "budget": 33,
-   "en": "Watch out for Insectors!",
+   "en": "¡Cuidado con los Insector!",
    "src": "B220:20134",
    "carry": "exact"
   },
   {
    "off": 20381,
    "budget": 15,
-   "en": "I don't know.",
+   "en": "- No lo sé. -",
    "src": "B220:20167",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No lo sé."
   },
   {
    "off": 20396,
    "budget": 37,
-   "en": "I just hope we reach the exit.",
+   "en": "Sólo espero que lleguemos a la",
    "src": "B220:20182",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Solo espero que lleguemos a la salida."
   },
   {
    "off": 20433,
    "budget": 33,
-   "en": "I hope this leads outside.",
+   "en": "Espero que esto lleve afuera.",
    "src": "B220:20219",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Espero que esto nos lleve afuera."
   },
   {
    "off": 20466,
    "budget": 63,
-   "en": "Insectors are probably guarding the￥exit too, Gillian.",
+   "en": "Probablemente los insectos también vigilen la salida, Gillian.",
    "src": "B220:20252",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Probablemente los insectores también￥vigilen la salida, Gillian."
   },
   {
    "off": 20529,
    "budget": 27,
-   "en": "Stay alert.",
+   "en": "Manténgase alerta.",
    "src": "B220:20313",
    "carry": "exact"
   },
   {
    "off": 20556,
    "budget": 21,
-   "en": "The passage splits.",
+   "en": "El pasaje se divide.",
    "src": "B220:20340",
    "carry": "exact"
   },
   {
    "off": 20577,
    "budget": 23,
-   "en": "I fear for Mika.",
+   "en": "Tengo miedo por Mika.",
    "src": "B220:20361",
    "carry": "exact",
-   "long": "I'm worried about Mika and Harry."
+   "long": "Estoy preocupado por Mika y Harry."
   },
   {
    "off": 20600,
    "budget": 15,
-   "en": "Let's hurry!",
+   "en": "¡Damos prisa!",
    "src": "B220:20384",
    "carry": "exact"
   },
   {
    "off": 20615,
    "budget": 21,
-   "en": "We've lost time.",
+   "en": "Hemos perdido el",
    "src": "B220:20399",
    "carry": "exact",
-   "long": "This is taking too long."
+   "long": "Esto está tomando demasiado tiempo."
   },
   {
    "off": 20636,
    "budget": 23,
-   "en": "To HQ, and quickly!",
+   "en": "¡Al cuartel general, y",
    "src": "B220:20420",
    "carry": "exact",
-   "long": "We have to get to headquarters!"
+   "long": "¡Tenemos que llegar a la sede!"
   },
   {
    "off": 20659,
    "budget": 13,
-   "en": "I know!",
+   "en": "¡Lo sé!",
    "src": "B220:20443",
    "carry": "exact"
   },
   {
    "off": 20672,
    "budget": 23,
-   "en": "Huh? What's that?",
+   "en": "¿Qué es eso?",
    "src": "B220:20456",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2175,36 +2239,36 @@
   {
    "off": 20695,
    "budget": 25,
-   "en": "It looks like a button.",
+   "en": "Parece un botón.",
    "src": "B220:20477",
    "carry": "exact"
   },
   {
    "off": 20720,
    "budget": 65,
-   "en": "Some kind of switch. Were the￥Insectors guarding it?",
+   "en": "¿Un tipo de interruptor? ¿Los insectores￥lo protegían?",
    "src": "B220:20502",
    "carry": "exact"
   },
   {
    "off": 20785,
    "budget": 17,
-   "en": "Press it?",
+   "en": "¿La presiona?",
    "src": "B220:20567",
    "carry": "exact",
-   "long": "Should we press it?"
+   "long": "¿Deberíamos pulsarlo?"
   },
   {
    "off": 20802,
    "budget": 57,
-   "en": "It could be a trap. We need to check￥the area.",
+   "en": "Puede ser una trampa. Debemos revisar el￥entorno.",
    "src": "B220:20584",
    "carry": "exact"
   },
   {
    "off": 20859,
    "budget": 67,
-   "en": "I know you're in a hurry, Gillian,￥but let's be careful.",
+   "en": "Sé que tienes prisa, Gillian, pero￥cuidado.",
    "src": "B220:20641",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2212,106 +2276,108 @@
   {
    "off": 20926,
    "budget": 57,
-   "en": "The wall switch.￥We've come back to here.",
+   "en": "El interruptor de la pared, hemos vuelto￥aquí.",
    "src": "B220:20706",
    "carry": "exact",
-   "long": "It's the switch that opens the wall.￥We've come all the way back here."
+   "long": "Es el interruptor que abre la pared.￥Hemos vuelto hasta aquí."
   },
   {
    "off": 20983,
    "budget": 55,
-   "en": "It's the button from before. What￥does it control?",
+   "en": "Es el botón de antes. ¿Qué controla?",
    "src": "B220:20763",
    "carry": "exact"
   },
   {
    "off": 21038,
    "budget": 19,
-   "en": "The wall switch.",
+   "en": "El interruptor de",
    "src": "B220:20818",
    "carry": "exact",
-   "long": "It's the wall switch."
+   "long": "Es el interruptor de la pared."
   },
   {
    "off": 21057,
    "budget": 49,
-   "en": "That button.￥It's suspicious, all right.",
+   "en": "Ese botón es sospechoso.",
    "src": "B220:20837",
    "carry": "exact",
-   "long": "It's that button again. It's￥definitely suspicious."
+   "long": "Es el mismo botón. Definitivamente es￥sospechoso."
   },
   {
    "off": 21106,
    "budget": 15,
-   "en": "Shall we look?",
+   "en": "¿Vamos a ver?",
    "src": "B220:20886",
    "carry": "exact",
-   "long": "Let's check it."
+   "long": "Vamos a comprobarlo."
   },
   {
    "off": 21121,
    "budget": 17,
-   "en": "Yes, let's.",
+   "en": "Sí, vamos a",
    "src": "B220:20901",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sí, hagámoslo."
   },
   {
    "off": 21138,
    "budget": 11,
-   "en": "Press",
+   "en": "Presiones",
    "src": "B220:20918",
    "carry": "exact",
-   "long": "Press button"
+   "long": "Pulsar botón"
   },
   {
    "off": 21149,
    "budget": 23,
-   "en": "Let's press it again.",
+   "en": "Vamos a presionar de",
    "src": "B220:20929",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a presionarlo de nuevo."
   },
   {
    "off": 21172,
    "budget": 25,
-   "en": "What? Again?",
+   "en": "¿Otra vez?",
    "src": "B220:20952",
    "carry": "exact"
   },
   {
    "off": 21197,
    "budget": 23,
-   "en": "That should open it.",
+   "en": "Eso debería abrirlo.",
    "src": "B220:20977",
    "carry": "exact",
-   "long": "I think that will open it."
+   "long": "Creo que eso lo abrirá."
   },
   {
    "off": 21220,
    "budget": 23,
-   "en": "No trap, it seems.",
+   "en": "Parece que no hay",
    "src": "B220:21000",
    "carry": "exact",
-   "long": "It doesn't look like a trap."
+   "long": "No parece una trampa."
   },
   {
    "off": 21243,
    "budget": 19,
-   "en": "Stay sharp.",
+   "en": "Manténgase atento.",
    "src": "B220:21023",
    "carry": "exact",
-   "long": "Don't let your guard down."
+   "long": "No bajes la guardia."
   },
   {
    "off": 21262,
    "budget": 67,
-   "en": "They press it all the time. Maybe it￥opens the exit.",
+   "en": "Lo presionan todo el tiempo, tal vez￥abra la salida.",
    "src": "B220:21042",
    "carry": "exact"
   },
   {
    "off": 21329,
    "budget": 35,
-   "en": "All right. Let's try it.",
+   "en": "Está bien, probémoslo.",
    "src": "B220:21109",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2319,28 +2385,29 @@
   {
    "off": 21364,
    "budget": 11,
-   "en": "Here goes!",
+   "en": "¡Aquí vien",
    "src": "B220:21142",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Aquí va!"
   },
   {
    "off": 21375,
    "budget": 31,
-   "en": "Nothing's happening.",
+   "en": "No pasa nada.",
    "src": "B220:21153",
    "carry": "exact"
   },
   {
    "off": 21406,
    "budget": 47,
-   "en": "What? Then what's this switch for?",
+   "en": "¿Entonces para qué sirve este￥interruptor?",
    "src": "B220:21184",
    "carry": "exact"
   },
   {
    "off": 21453,
    "budget": 53,
-   "en": "Something might be happening￥somewhere else.",
+   "en": "Algo podría estar sucediendo en otro￥lugar.",
    "src": "B220:21231",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2348,90 +2415,91 @@
   {
    "off": 21506,
    "budget": 19,
-   "en": "Elsewhere...",
+   "en": "En otro lugar...",
    "src": "B220:21282",
    "carry": "exact"
   },
   {
    "off": 21525,
    "budget": 61,
-   "en": "Could it activate something above￥ground?",
+   "en": "¿Podría activar algo por encima del￥suelo?",
    "src": "B220:21301",
    "carry": "exact"
   },
   {
    "off": 21586,
    "budget": 19,
-   "en": "It's possible.",
+   "en": "Es posible.",
    "src": "B220:21362",
    "carry": "exact"
   },
   {
    "off": 21605,
    "budget": 51,
-   "en": "That's bad. I hope we haven't hurt￥anyone.",
+   "en": "Eso es malo, espero que no hayamos herido a nadie.",
    "src": "B220:21381",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso es malo. Espero que no hayamos￥herido a nadie."
   },
   {
    "off": 21656,
    "budget": 31,
-   "en": "Don't say things like that.",
+   "en": "No digas esas cosas.",
    "src": "B220:21432",
    "carry": "exact"
   },
   {
    "off": 21687,
    "budget": 65,
-   "en": "Only scratches and the button.￥Nothing like a trap.",
+   "en": "Sólo rasguños y el botón, nada como una￥trampa.",
    "src": "B220:21463",
    "carry": "exact",
-   "long": "There's only the button and the￥scratches. I don't see any traps."
+   "long": "Sólo hay el botón y los arañazos, no veo￥trampas."
   },
   {
    "off": 21752,
    "budget": 59,
-   "en": "But the scratches here are￥beyond anything so far.",
+   "en": "Pero los arañazos aquí están más allá de nada hasta ahora.",
    "src": "B220:21528",
    "carry": "exact",
-   "long": "But there are far more scratches￥here than anywhere else we've seen."
+   "long": "Pero hay muchos más arañazos aquí que en￥ningún otro lugar que hayamos visto."
   },
   {
    "off": 21811,
    "budget": 31,
-   "en": "They must come here often.",
+   "en": "Deben venir aquí a menudo.",
    "src": "B220:21587",
    "carry": "exact"
   },
   {
    "off": 21842,
    "budget": 41,
-   "en": "Nothing odd but the many scratches.",
+   "en": "No hay nada extraño excepto los muchos",
    "src": "B220:21618",
    "carry": "exact",
-   "long": "Nothing suspicious apart from all￥the scratches."
+   "long": "Nada sospechoso aparte de los arañazos."
   },
   {
    "off": 21883,
    "budget": 45,
-   "en": "A firm ceiling. No tricks.",
+   "en": "Un techo firme, sin trucos.",
    "src": "B220:21659",
    "carry": "rebroken",
-   "long": "The ceiling looks sturdy. There￥doesn't seem to be a hidden￥mechanism.",
+   "long": "El techo parece sólido, no parece haber￥un mecanismo oculto.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 21928,
    "budget": 27,
-   "en": "Nothing odd at all.",
+   "en": "Nada extraño en absoluto.",
    "src": "B220:21702",
    "carry": "exact",
-   "long": "There's nothing suspicious."
+   "long": "No hay nada sospechoso."
   },
   {
    "off": 21955,
    "budget": 47,
-   "en": "There's no mechanism to lower the￥ceiling.",
+   "en": "No hay ningún mecanismo para bajar el￥techo.",
    "src": "B220:21729",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2439,22 +2507,22 @@
   {
    "off": 22002,
    "budget": 63,
-   "en": "I've scanned it. There are no traps,￥such as hidden pits.",
+   "en": "No hay trampas, como fosas ocultas.",
    "src": "B220:21777",
    "carry": "exact"
   },
   {
    "off": 22065,
    "budget": 37,
-   "en": "Unlike elsewhere, the marks curve.",
+   "en": "A diferencia de otras partes, las",
    "src": "B220:21840",
    "carry": "exact",
-   "long": "Unlike elsewhere, these scratches￥curve."
+   "long": "A diferencia de otras partes, estos￥rasguños se curvan."
   },
   {
    "off": 22102,
    "budget": 51,
-   "en": "They come here, turn around, and go￥back.",
+   "en": "Vienen aquí, dan la vuelta, y vuelven.",
    "src": "B220:21877",
    "carry": "candidate_ok",
    "en_candidate": "They come here, turn around, and go￥back.",
@@ -2463,287 +2531,295 @@
   {
    "off": 22153,
    "budget": 7,
-   "en": "Button",
+   "en": "Botón",
    "src": "B220:21924",
    "carry": "exact"
   },
   {
    "off": 22160,
    "budget": 33,
-   "en": "It's covered in small scratches.",
+   "en": "Está cubierto de pequeños",
    "src": "B220:21931",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Está cubierto de pequeños arañazos."
   },
   {
    "off": 22193,
    "budget": 37,
-   "en": "So they keep pressing it.",
+   "en": "Así que siguen presionándolo.",
    "src": "B220:21964",
    "carry": "exact"
   },
   {
    "off": 22230,
    "budget": 37,
-   "en": "Lots of marks from hard pressing.",
+   "en": "Muchas marcas de presión dura.",
    "src": "B220:22001",
    "carry": "exact",
-   "long": "There are lots of marks from￥something hard pressing it."
+   "long": "Hay muchas marcas de algo duro￥presionándolo."
   },
   {
    "off": 22267,
    "budget": 25,
-   "en": "Countless scratches.",
+   "en": "Un sinfín de arañazos.",
    "src": "B220:22038",
    "carry": "exact",
-   "long": "There are countless scratches."
+   "long": "Hay innumerables arañazos."
   },
   {
    "off": 22292,
    "budget": 43,
-   "en": "Oh?￥Marks I've not seen before.",
+   "en": "Marcas que no he visto antes.",
    "src": "B220:22063",
    "carry": "exact",
-   "long": "What's this? These scratches are￥different."
+   "long": "¿Qué es esto? Estos rasguños son￥diferentes."
   },
   {
    "off": 22335,
    "budget": 11,
-   "en": "Of what?",
+   "en": "- ¿De qué?",
    "src": "B220:22106",
    "carry": "exact",
-   "long": "What made them?"
+   "long": "¿Qué los hizo?"
   },
   {
    "off": 22346,
    "budget": 71,
-   "en": "They look like Insector tracks.￥There are plenty on the button too.",
+   "en": "Parecen huellas del Insector, hay muchas￥también en el botón.",
    "src": "B220:22117",
    "carry": "exact"
   },
   {
    "off": 22417,
    "budget": 41,
-   "en": "So Insectors pressed the button?",
+   "en": "¿Entonces los insectos presionaron el",
    "src": "B220:22188",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Entonces los Insector presionaron el￥botón?"
   },
   {
    "off": 22458,
    "budget": 67,
-   "en": "Dragged Snatcher bodies and Insector￥prints everywhere.",
+   "en": "Trajeron cuerpos de Snatcher y huellas de Insector por todas",
    "src": "B220:22229",
    "carry": "rebroken",
-   "long": "It's covered in Insector tracks and￥marks from Snatchers dragging￥themselves along.",
+   "long": "Está cubierto de huellas de Insector y￥marcas de los Snatchers arrastrándose.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 22525,
    "budget": 21,
-   "en": "Fairly new marks.",
+   "en": "Muy nuevas marcas.",
    "src": "B220:22294",
    "carry": "exact",
-   "long": "These scratches are fairly recent."
+   "long": "Estos rasguños son bastante recientes."
   },
   {
    "off": 22546,
    "budget": 29,
-   "en": "We're the only ones moving.",
+   "en": "Somos los únicos en",
    "src": "B220:22315",
    "carry": "exact",
-   "long": "We're the only things moving."
+   "long": "Somos las únicas cosas que se mueven."
   },
   {
    "off": 22575,
    "budget": 19,
-   "en": "Let's hurry!",
+   "en": "¡Damos prisa!",
    "src": "B220:22344",
    "carry": "exact"
   },
   {
    "off": 22594,
    "budget": 55,
-   "en": "This button's very suspicious.￥Let's come back later.",
+   "en": "Este botón es muy sospechoso.",
    "src": "B220:22363",
    "carry": "exact",
-   "long": "This button is very suspicious.￥Let's come back later."
+   "long": "Este botón es muy sospechoso. Volveremos￥más tarde."
   },
   {
    "off": 22649,
    "budget": 15,
-   "en": "What now?",
+   "en": "¿Y ahora qué?",
    "src": "B220:22418",
    "carry": "exact",
-   "long": "What will you do?"
+   "long": "¿Qué vas a hacer?"
   },
   {
    "off": 22664,
    "budget": 23,
-   "en": "Ugh! What is this!",
+   "en": "¡Qué es esto!",
    "src": "B220:22433",
    "carry": "rebroken",
-   "long": "Whoa! What's all this?",
+   "long": "¿Qué es todo esto?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 22687,
    "budget": 21,
-   "en": "A mass of cobwebs.",
+   "en": "Una masa de telas de",
    "src": "B220:22454",
    "carry": "exact",
-   "long": "A mass of spiderwebs."
+   "long": "Una masa de telas de araña."
   },
   {
    "off": 22708,
    "budget": 13,
-   "en": "Here again?",
+   "en": "¿Está aquí",
    "src": "B220:22475",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Otra vez aquí?"
   },
   {
    "off": 22721,
    "budget": 35,
-   "en": "Oh, no. We're back here again!",
+   "en": "¡No, estamos otra vez aquí!",
    "src": "B220:22488",
    "carry": "exact"
   },
   {
    "off": 22756,
    "budget": 33,
-   "en": "It's creepy. What will you do?",
+   "en": "Es espeluznante. ¿Qué vas a",
    "src": "B220:22523",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es espeluznante. ¿Qué vas a hacer?"
   },
   {
    "off": 22789,
    "budget": 63,
-   "en": "The webs are so thick I can't see￥the walls clearly.",
+   "en": "Las redes son tan gruesas que no puedo ver las paredes",
    "src": "B220:22556",
    "carry": "candidate_ok",
    "en_candidate": "The webs are so thick I can't see￥the walls clearly.",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Las redes son tan densas que no distingo￥bien las paredes."
   },
   {
    "off": 22852,
    "budget": 21,
-   "en": "Silk everywhere.",
+   "en": "Hay seda por todas",
    "src": "B220:22619",
    "carry": "exact",
-   "long": "It's covered in webs."
+   "long": "Está cubierto de telas."
   },
   {
    "off": 22873,
    "budget": 59,
-   "en": "It seems to go farther, but the webs￥block the view.",
+   "en": "Parece ir más lejos, pero las redes￥bloquean la vista.",
    "src": "B220:22640",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Parece que sigue más allá, pero las￥redes bloquean la vista."
   },
   {
    "off": 22932,
    "budget": 55,
-   "en": "It doesn't look as if Snatchers pass￥often.",
+   "en": "No parece que los Snatchers pasen a￥menudo.",
    "src": "B220:22697",
    "carry": "exact",
-   "long": "Doesn't look like the Snatchers use￥this passage often."
+   "long": "No parece que los Snatchers usen este￥pasaje con frecuencia."
   },
   {
    "off": 22987,
    "budget": 27,
-   "en": "Webs hide the view.",
+   "en": "Las redes ocultan la",
    "src": "B220:22752",
    "carry": "exact",
-   "long": "I can't see through the webs."
+   "long": "No puedo ver a través de las redes."
   },
   {
    "off": 23014,
    "budget": 5,
-   "en": "Spid",
+   "en": "Espi",
    "src": "B220:22779",
    "carry": "exact",
-   "long": "Spider"
+   "long": "Araña"
   },
   {
    "off": 23019,
    "budget": 49,
-   "en": "It's huge. It could easily eat a￥rat.",
+   "en": "Es enorme, podría comer fácilmente a una￥rata.",
    "src": "B220:22784",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es enorme, podría tragarse fácilmente a￥una rata."
   },
   {
    "off": 23068,
    "budget": 55,
-   "en": "A giant spider...￥never from the capsule machine...",
+   "en": "Una araña gigante... nunca de la máquina￥cápsula...",
    "src": "B220:22833",
    "carry": "exact",
-   "long": "A giant spider? And I couldn't get￥one from the capsule machine."
+   "long": "¿Una araña gigante? Y no pude pillar una￥de la máquina de cápsulas."
   },
   {
    "off": 23123,
    "budget": 29,
-   "en": "Larger the more I look.",
+   "en": "Más grande cuanto más",
    "src": "B220:22888",
    "carry": "exact",
-   "long": "The more I look, the bigger it￥seems."
+   "long": "Cuanto más la miro, más grande parece."
   },
   {
    "off": 23152,
    "budget": 57,
-   "en": "It does seem artificial. It has no￥reproductive system.",
+   "en": "Parece artificial, no tiene sistema￥reproductivo.",
    "src": "B220:22917",
    "carry": "exact"
   },
   {
    "off": 23209,
    "budget": 23,
-   "en": "One generation...",
+   "en": "Una generación...",
    "src": "B220:22974",
    "carry": "exact"
   },
   {
    "off": 23232,
    "budget": 51,
-   "en": "No metal reading.￥Hard to believe, but living.",
+   "en": "Es difícil de creer, pero vivo.",
    "src": "B220:22997",
    "carry": "exact",
-   "long": "No metal detected. Hard to believe,￥but it's alive."
+   "long": "No se detecta metal. Difícil de creer,￥pero está vivo."
   },
   {
    "off": 23283,
    "budget": 51,
-   "en": "No wonder Metal mistook it for an￥Insector.",
+   "en": "No es de extrañar que Metal lo confundiera con un",
    "src": "B220:23048",
    "carry": "rebroken",
-   "long": "No wonder you mistook it for an￥Insector, Metal.",
+   "long": "No es de extrañar que lo confundieras￥con un Insector, Metal.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 23334,
    "budget": 69,
-   "en": "Perhaps the Insectors were actually￥modeled on this spider.",
+   "en": "Tal vez los Insectores fueron en realidad modelados a partir de esta",
    "src": "B220:23097",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Quizá los Insectores fueron en realidad￥modelados a partir de esta araña."
   },
   {
    "off": 23403,
    "budget": 27,
-   "en": "One-use artificial spider.",
+   "en": "Una araña artificial de un",
    "src": "B220:23164",
    "carry": "exact",
-   "long": "It's an artificial spider that can't￥reproduce."
+   "long": "Es una araña artificial que no puede￥reproducirse."
   },
   {
    "off": 23430,
    "budget": 39,
-   "en": "＠赤An Insector!＠Ｃ",
+   "en": "＠赤¡Un insecto!＠Ｃ",
    "src": "B220:23191",
    "carry": "exact"
   },
   {
    "off": 23469,
    "budget": 59,
-   "en": "You're kidding! In this cramped￥space?＠Ｃ",
+   "en": "¿Estás bromeando, en este espacio tan￥reducido?＠Ｃ",
    "src": "B220:23230",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2751,22 +2827,23 @@
   {
    "off": 23528,
    "budget": 33,
-   "en": "Not again!＠Ｃ",
+   "en": "¡No de nuevo!＠Ｃ",
    "src": "B220:23287",
    "carry": "exact"
   },
   {
    "off": 23561,
    "budget": 29,
-   "en": "Damn! It came from above!",
+   "en": "¡Maldita sea, vino de",
    "src": "B220:23320",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Maldita sea, vino de arriba!"
   },
   {
    "off": 23590,
    "budget": 59,
-   "en": "Wait, Gillian! It's not an Insector!",
+   "en": "Espera, Gillian, no es un Insector.",
    "src": "B220:23347",
    "carry": "candidate_ok",
    "en_candidate": "Wait, Gillian! It's not an Insector!",
@@ -2776,23 +2853,23 @@
   {
    "off": 23649,
    "budget": 13,
-   "en": "What?!",
+   "en": "¿Qué es eso?",
    "src": "B220:23404",
    "carry": "exact"
   },
   {
    "off": 23662,
    "budget": 29,
-   "en": "A spider. A real spider.",
+   "en": "Una araña de verdad.",
    "src": "B220:23417",
    "carry": "rebroken",
-   "long": "It's a spider. A real spider.",
+   "long": "Es una araña, una araña de verdad.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 23691,
    "budget": 23,
-   "en": "What? That thing?",
+   "en": "¿Qué, esa cosa?",
    "src": "B220:23444",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2800,15 +2877,15 @@
   {
    "off": 23714,
    "budget": 35,
-   "en": "Too big, near 30 centimetres!",
+   "en": "¡Demasiado grande, cerca de 30",
    "src": "B220:23465",
    "carry": "exact",
-   "long": "It's too big! Nearly thirty￥centimeters!"
+   "long": "¡Es demasiado grande, casi treinta￥centímetros!"
   },
   {
    "off": 23749,
    "budget": 53,
-   "en": "I have no record of one this large.",
+   "en": "No tengo registro de uno tan grande.",
    "src": "B220:23500",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2816,47 +2893,48 @@
   {
    "off": 23802,
    "budget": 15,
-   "en": "A mutation?",
+   "en": "¿Una mutación?",
    "src": "B220:23551",
    "carry": "exact"
   },
   {
    "off": 23817,
    "budget": 59,
-   "en": "Hard to think nature bore a spider￥this size.",
+   "en": "Es difícil pensar que la naturaleza lleve una araña de",
    "src": "B220:23566",
    "carry": "rebroken",
-   "long": "It's hard to imagine a spider this￥large occurring naturally.",
+   "long": "Es difícil imaginar una araña tan grande￥que se produzca de forma natural.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 23876,
    "budget": 69,
-   "en": "The president of a biotech company￥was snatched before.",
+   "en": "El presidente de una compañía biotecnológica fue secuestrado antes.",
    "src": "B220:23623",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "El presidente de una compañía￥biotecnológica fue secuestrado antes."
   },
   {
    "off": 23945,
    "budget": 31,
-   "en": "They created this creature?",
+   "en": "¿Crearon a esta criatura?",
    "src": "B220:23690",
    "carry": "exact"
   },
   {
    "off": 23976,
    "budget": 47,
-   "en": "The poison thread came from this￥spider.",
+   "en": "El hilo venenoso vino de esta araña.",
    "src": "B220:23721",
    "carry": "rebroken",
-   "long": "This spider seems to have produced￥the poisonous silk.",
+   "long": "Esta araña parece haber producido la￥seda venenosa.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 24023,
    "budget": 55,
-   "en": "Looks like they created it as a￥biological weapon.",
+   "en": "Parece que lo crearon como un arma￥biológica.",
    "src": "B220:23766",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2864,30 +2942,30 @@
   {
    "off": 24078,
    "budget": 27,
-   "en": "It certainly is big.",
+   "en": "Ciertamente es grande.",
    "src": "B220:23819",
    "carry": "exact"
   },
   {
    "off": 24105,
    "budget": 59,
-   "en": "Rats drawn by the morgue's smell,￥and these eat them...",
+   "en": "Las ratas atraídas por el olor de la morgue, y estas las",
    "src": "B220:23846",
    "carry": "exact",
-   "long": "These things eat the rats drawn by￥the smell of bodies in the morgue."
+   "long": "Estas cosas comen a las ratas atraídas￥por el olor de los cuerpos en la morgue."
   },
   {
    "off": 24164,
    "budget": 37,
-   "en": "A food chain built by the Snatchers.",
+   "en": "Una cadena alimentaria construida",
    "src": "B220:23905",
    "carry": "exact",
-   "long": "A food chain created by the￥Snatchers."
+   "long": "Una cadena alimentaria creada por los￥Snatchers."
   },
   {
    "off": 24201,
    "budget": 29,
-   "en": "Ugh! That's sickening.",
+   "en": "Eso es asqueroso.",
    "src": "B220:23942",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2895,33 +2973,34 @@
   {
    "off": 24230,
    "budget": 27,
-   "en": "The ceiling is silk too.",
+   "en": "El techo también es de",
    "src": "B220:23969",
    "carry": "exact",
-   "long": "The ceiling is covered in webs too."
+   "long": "El techo también está cubierto de telas."
   },
   {
    "off": 24257,
    "budget": 67,
-   "en": "The webs make it hard to tell, but I￥don't see any scratches.",
+   "en": "Las telas hacen que sea difícil de decir, pero no veo ningún",
    "src": "B220:23996",
    "carry": "candidate_ok",
    "en_candidate": "The webs make it hard to tell, but I￥don't see any scratches.",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Las telas dificultan verlo, pero no veo￥ningún rasguño."
   },
   {
    "off": 24324,
    "budget": 31,
-   "en": "No Snatchers here?",
+   "en": "¿No hay secuestradores aquí?",
    "src": "B220:24065",
    "carry": "exact",
-   "long": "The Snatchers haven't been here?"
+   "long": "¿Los Snatchers no han estado aquí?"
   },
   {
    "off": 24355,
    "budget": 63,
-   "en": "Judging by the webs, not recently.",
+   "en": "A juzgar por las redes, no￥recientemente.",
    "src": "B220:24096",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2929,70 +3008,71 @@
   {
    "off": 24418,
    "budget": 27,
-   "en": "No scratches, it seems.",
+   "en": "Parece que no hay",
    "src": "B220:24157",
    "carry": "exact",
-   "long": "There don't seem to be any￥scratches."
+   "long": "No parece haber rasguños."
   },
   {
    "off": 24445,
    "budget": 33,
-   "en": "Many rat bones lie about.",
+   "en": "Muchos huesos de ratas están por",
    "src": "B220:24184",
    "carry": "exact",
-   "long": "There are rat bones scattered￥around."
+   "long": "Hay huesos de ratas dispersos por el￥suelo."
   },
   {
    "off": 24478,
    "budget": 9,
-   "en": "Rats?",
+   "en": "¿Ratas?",
    "src": "B220:24217",
    "carry": "exact"
   },
   {
    "off": 24487,
    "budget": 47,
-   "en": "Come to eat the hospital dead,￥likely.",
+   "en": "Venimos a comer muertos en el hospital,",
    "src": "B220:24226",
    "carry": "candidate_ok",
    "en_candidate": "Come to eat the hospital dead,￥likely.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "They probably came to feed on the￥bodies in the hospital."
+   "long": "Probablemente vinieron a alimentarse de￥los cuerpos del hospital."
   },
   {
    "off": 24534,
    "budget": 31,
-   "en": "Why did they die here?",
+   "en": "¿Por qué murieron aquí?",
    "src": "B220:24269",
    "carry": "exact"
   },
   {
    "off": 24565,
    "budget": 33,
-   "en": "Rat bones are everywhere.",
+   "en": "Los huesos de ratas están por",
    "src": "B220:24300",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Los huesos de ratas están por todas￥partes."
   },
   {
    "off": 24598,
    "budget": 9,
-   "en": "Silk",
+   "en": "La seda",
    "src": "B220:24333",
    "carry": "exact",
-   "long": "Spider silk"
+   "long": "Seda de araña"
   },
   {
    "off": 24607,
    "budget": 29,
-   "en": "I'll analyze the silk.",
+   "en": "Yo analizaré la seda.",
    "src": "B220:24342",
    "carry": "exact"
   },
   {
    "off": 24636,
    "budget": 47,
-   "en": "Don't touch the webs, Gillian!",
+   "en": "¡No toques las redes, Gillian!",
    "src": "B220:24371",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3000,53 +3080,55 @@
   {
    "off": 24683,
    "budget": 11,
-   "en": "What's up?",
+   "en": "¿Qué pasa?",
    "src": "B220:24416",
    "carry": "exact",
-   "long": "What's wrong?"
+   "long": "¿Qué pasa?"
   },
   {
    "off": 24694,
    "budget": 41,
-   "en": "The silk contains cyanide poison!",
+   "en": "¡La seda contiene veneno de cianuro!",
    "src": "B220:24427",
    "carry": "exact"
   },
   {
    "off": 24735,
    "budget": 11,
-   "en": "Poison?",
+   "en": "¿Veneno?",
    "src": "B220:24468",
    "carry": "exact"
   },
   {
    "off": 24746,
    "budget": 51,
-   "en": "Skin contact could cause fatal￥shock.",
+   "en": "El contacto con la piel podría causar un choque",
    "src": "B220:24479",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "El contacto con la piel podría provocar￥un choque fatal."
   },
   {
    "off": 24797,
    "budget": 55,
-   "en": "So this spider was created as a￥biological weapon.",
+   "en": "Así que esta araña fue creada como un arma biológica.",
    "src": "B220:24528",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Así que esta araña fue creada como un￥arma biológica."
   },
   {
    "off": 24852,
    "budget": 77,
-   "en": "Good that it can't breed.￥Swarms of these would be unbearable.",
+   "en": "Me alegro de que no pueda reproducirlos, los cigüeñales serían",
    "src": "B220:24583",
    "carry": "rebroken",
-   "long": "Good thing it can't reproduce. I￥couldn't stand these things￥everywhere.",
+   "long": "Qué bueno que no se pueda reproducir, no￥aguantaría tener estas cosas por todas￥partes.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 24929,
    "budget": 51,
-   "en": "I could go farther, but you can't,￥Gillian.",
+   "en": "Podría ir más lejos, pero tú no puedes,￥Gillian.",
    "src": "B220:24658",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3054,7 +3136,7 @@
   {
    "off": 24980,
    "budget": 55,
-   "en": "If I had a flamethrower, I'd burn it￥all.",
+   "en": "Si tuviera un lanzallamas, lo quemaría￥todo.",
    "src": "B220:24707",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3062,65 +3144,66 @@
   {
    "off": 25035,
    "budget": 57,
-   "en": "It's extremely poisonous. Don't￥touch it.",
+   "en": "Es extremadamente venenoso. No lo￥toques.",
    "src": "B220:24760",
    "carry": "exact"
   },
   {
    "off": 25092,
    "budget": 9,
-   "en": "Move",
+   "en": "Moverse",
    "src": "B220:24817",
    "carry": "exact"
   },
   {
    "off": 25101,
    "budget": 23,
-   "en": "Let's go back.",
+   "en": "¡Vamos a volver!",
    "src": "B220:24826",
    "carry": "exact"
   },
   {
    "off": 25124,
    "budget": 39,
-   "en": "What? The wall's closed!",
+   "en": "¿El muro está cerrado?",
    "src": "B220:24849",
    "carry": "exact"
   },
   {
    "off": 25163,
    "budget": 51,
-   "en": "It shuts by itself when￥something passes.",
+   "en": "Se cierra por sí misma cuando pasa algo.",
    "src": "B220:24888",
    "carry": "rebroken",
-   "long": "It seems to close automatically when￥someone passes through.",
+   "long": "Parece cerrarse automáticamente cuando￥alguien lo atraviesa.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 25214,
    "budget": 45,
-   "en": "What? Are we trapped?",
+   "en": "¿Estamos atrapados?",
    "src": "B220:24937",
    "carry": "exact"
   },
   {
    "off": 25259,
    "budget": 15,
-   "en": "Fire Blaster",
+   "en": "El Blaster de",
    "src": "B220:24982",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Disparar bláster"
   },
   {
    "off": 25274,
    "budget": 45,
-   "en": "Damn it! I'll blast a hole through￥it!",
+   "en": "¡Maldita sea, voy a hacer un agujero!",
    "src": "B220:24997",
    "carry": "exact"
   },
   {
    "off": 25319,
    "budget": 61,
-   "en": "No, Gillian! That wall has a special￥coating!",
+   "en": "No, Gillian, esa pared tiene un￥revestimiento especial.",
    "src": "B220:25042",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3128,37 +3211,39 @@
   {
    "off": 25380,
    "budget": 55,
-   "en": "It reflects the beam!￥Do you want to die?",
+   "en": "Refleja el rayo. ¿Quieres morir?",
    "src": "B220:25101",
    "carry": "exact",
-   "long": "It will reflect your Blaster's beam!￥Do you want to die?"
+   "long": "Reflejará el rayo de tu bláster.￥¿Quieres morir?"
   },
   {
    "off": 25435,
    "budget": 31,
-   "en": "Then what am I supposed to do?",
+   "en": "Entonces, ¿qué se supone que",
    "src": "B220:25156",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entonces, ¿qué se supone que debo hacer?"
   },
   {
    "off": 25466,
    "budget": 9,
-   "en": "Hit wall",
+   "en": "Pared de",
    "src": "B220:25187",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Golpear la pared"
   },
   {
    "off": 25475,
    "budget": 25,
-   "en": "Then this! Raaah!",
+   "en": "¡Entonces esto!",
    "src": "B220:25196",
    "carry": "exact",
-   "long": "Then there's only one thing left.￥Aaah!"
+   "long": "Entonces solo queda una cosa. Aaah..."
   },
   {
    "off": 25500,
    "budget": 55,
-   "en": "Stop, Gillian! You'll break your￥bones!",
+   "en": "¡Deja, Gillian, te romperás los huesos!",
    "src": "B220:25221",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3166,31 +3251,32 @@
   {
    "off": 25555,
    "budget": 13,
-   "en": "Ram wall",
+   "en": "Pared de ram",
    "src": "B220:25274",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Embestir pared"
   },
   {
    "off": 25568,
    "budget": 27,
-   "en": "I'll ram through it!",
+   "en": "¡Lo atravesaré!",
    "src": "B220:25287",
    "carry": "exact",
-   "long": "I'll smash through it with my body!"
+   "long": "¡Lo romperé con mi cuerpo!"
   },
   {
    "off": 25595,
    "budget": 23,
-   "en": "Gillian! No use!",
+   "en": "¡Gillian, no tiene",
    "src": "B220:25314",
    "carry": "rebroken",
-   "long": "It's no use, Gillian!",
+   "long": "¡No sirve de nada, Gillian!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 25618,
    "budget": 51,
-   "en": "A human body can't break through￥that wall!",
+   "en": "¡Un cuerpo humano no puede romper esa￥pared!",
    "src": "B220:25335",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3198,21 +3284,22 @@
   {
    "off": 25669,
    "budget": 57,
-   "en": "It's like everywhere else. Marks￥left by Snatchers.",
+   "en": "Es como en cualquier otro lugar, marcas dejadas por los",
    "src": "B220:25384",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es como en cualquier otro lugar, marcas￥dejadas por los Snatchers."
   },
   {
    "off": 25726,
    "budget": 67,
-   "en": "The scratches aren't old. Snatchers￥passed through recently.",
+   "en": "Los rasguños no son viejos. Los￥Snatchers pasaron hace poco.",
    "src": "B220:25441",
    "carry": "exact"
   },
   {
    "off": 25793,
    "budget": 57,
-   "en": "Wait. Why would they go through￥their own trap?",
+   "en": "Espera. ¿Por qué iban a pasar por su￥propia trampa?",
    "src": "B220:25508",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3220,42 +3307,46 @@
   {
    "off": 25850,
    "budget": 31,
-   "en": "You're right. That is strange.",
+   "en": "Tienes razón, eso es extraño.",
    "src": "B220:25563",
    "carry": "exact"
   },
   {
    "off": 25881,
    "budget": 73,
-   "en": "Do they use this passage too? Was I￥too quick to call it a trap?",
+   "en": "¿Usan este pasaje también? ¿Fui demasiado rápido para llamarlo una",
    "src": "B220:25594",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Usan este pasaje también? ¿Fui￥demasiado rápido al llamarlo una trampa?"
   },
   {
    "off": 25954,
    "budget": 33,
-   "en": "Then why has the wall closed?",
+   "en": "¿Entonces por qué se ha cerrado",
    "src": "B220:25667",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Entonces por qué se ha cerrado el muro?"
   },
   {
    "off": 25987,
    "budget": 47,
-   "en": "Maybe it's some kind of security￥system.",
+   "en": "Tal vez sea una especie de sistema de",
    "src": "B220:25700",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tal vez sea una especie de sistema de￥seguridad."
   },
   {
    "off": 26034,
    "budget": 49,
-   "en": "A security system? What would it￥keep out?",
+   "en": "Un sistema de seguridad? ¿Qué mantendría￥fuera?",
    "src": "B220:25747",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Un sistema de seguridad? ¿Qué￥mantendría fuera?"
   },
   {
    "off": 26083,
    "budget": 53,
-   "en": "Intruders from outside, of course.￥Wait!",
+   "en": "Intrusos desde afuera, por supuesto.￥¡Espera!",
    "src": "B220:25796",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3263,7 +3354,7 @@
   {
    "off": 26136,
    "budget": 55,
-   "en": "If it keeps intruders out, then up￥ahead",
+   "en": "Si mantiene a los intrusos fuera,￥entonces adelante",
    "src": "B220:25847",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3271,46 +3362,46 @@
   {
    "off": 26191,
    "budget": 13,
-   "en": "The exit!",
+   "en": "¡La salida!",
    "src": "B220:25900",
    "carry": "exact",
-   "long": "there's an exit!"
+   "long": "¡hay una salida!"
   },
   {
    "off": 26204,
    "budget": 15,
-   "en": "Let's go!",
+   "en": "¡Vamos!",
    "src": "B220:25913",
    "carry": "exact"
   },
   {
    "off": 26219,
    "budget": 7,
-   "en": "Front",
+   "en": "Frente",
    "src": "B220:25928",
    "carry": "exact",
-   "long": "Front wall"
+   "long": "Pared delantera"
   },
   {
    "off": 26226,
    "budget": 55,
-   "en": "It's extremely strong. We can't￥break through.",
+   "en": "Es extremadamente fuerte, no podemos￥romperla.",
    "src": "B220:25935",
    "carry": "exact"
   },
   {
    "off": 26281,
    "budget": 51,
-   "en": "Not to break, not even to move.",
+   "en": "No romper, ni siquiera moverse.",
    "src": "B220:25990",
    "carry": "rebroken",
-   "long": "I don't think we can even move it,￥much less break it.",
+   "long": "No creo que podamos moverla, y mucho￥menos romperla.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 26332,
    "budget": 45,
-   "en": "It won't move easily.",
+   "en": "No se moverá fácilmente.",
    "src": "B220:26039",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3321,21 +3412,21 @@
    "en": "S.Wall",
    "src": "B220:26082",
    "carry": "exact",
-   "long": "Side wall"
+   "long": "Pared lateral"
   },
   {
    "off": 26384,
    "budget": 65,
-   "en": "Infrared shines from small holes. So￥it sensed us.",
+   "en": "El infrarrojo brilla desde pequeños￥agujeros.",
    "src": "B220:26089",
    "carry": "rebroken",
-   "long": "Infrared rays are coming from a￥small hole. That's how it detected￥us.",
+   "long": "Los rayos infrarrojos vienen de un￥pequeño agujero. Por eso nos detectó.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 26449,
    "budget": 65,
-   "en": "Damn their tricks! Isn't there a￥switch to open the wall?",
+   "en": "¡Malditas trampas! ¿No hay un￥interruptor para abrir la pared?",
    "src": "B220:26152",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3343,95 +3434,98 @@
   {
    "off": 26514,
    "budget": 35,
-   "en": "There's nothing like a switch.",
+   "en": "No hay nada como un interruptor.",
    "src": "B220:26215",
    "carry": "exact"
   },
   {
    "off": 26549,
    "budget": 45,
-   "en": "Really nothing? Look carefully￥again!",
+   "en": "¡Mira con cuidado otra vez!",
    "src": "B220:26250",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿De verdad nada? ¡Mira con cuidado otra￥vez!"
   },
   {
    "off": 26594,
    "budget": 61,
-   "en": "Just the infrared beam and some￥scratches.",
+   "en": "Sólo el rayo infrarrojo y algunos￥arañazos.",
    "src": "B220:26295",
    "carry": "exact"
   },
   {
    "off": 26655,
    "budget": 57,
-   "en": "As elsewhere.￥No way out through the ceiling.",
+   "en": "No hay salida por el techo.",
    "src": "B220:26356",
    "carry": "exact",
-   "long": "It's like everywhere else. We can't￥get out through the ceiling."
+   "long": "Igual que en todas partes. No podemos￥salir por el techo."
   },
   {
    "off": 26712,
    "budget": 19,
-   "en": "Bad! Very bad!",
+   "en": "¡Mucho mal!",
    "src": "B220:26413",
    "carry": "exact",
-   "long": "This is bad. Really bad!"
+   "long": "¡Esto es malo, muy malo!"
   },
   {
    "off": 26731,
    "budget": 51,
-   "en": "It's like everywhere else. Very￥sturdy.",
+   "en": "Igual que en todas partes, muy￥resistente.",
    "src": "B220:26432",
    "carry": "exact"
   },
   {
    "off": 26782,
    "budget": 27,
-   "en": "We can't destroy it.",
+   "en": "No podemos destruirlo.",
    "src": "B220:26483",
    "carry": "exact"
   },
   {
    "off": 26809,
    "budget": 59,
-   "en": "In short, this wall won't open from￥our side.",
+   "en": "En resumen, este muro no se abrirá desde￥nuestro lado.",
    "src": "B220:26510",
    "carry": "exact",
-   "long": "At any rate, we can't seem to open￥the wall from this side."
+   "long": "De todos modos, no podemos abrirla desde￥este lado."
   },
   {
    "off": 26868,
    "budget": 43,
-   "en": "Then we are trapped?",
+   "en": "¿Entonces estamos atrapados?",
    "src": "B220:26569",
    "carry": "exact"
   },
   {
    "off": 26911,
    "budget": 63,
-   "en": "No, I can't think Snatchers would￥set a capture trap.",
+   "en": "No, no creo que los Snatchers pusieran￥una trampa de captura.",
    "src": "B220:26612",
    "carry": "exact",
-   "long": "No. I doubt the Snatchers would set￥a trap just to capture someone."
+   "long": "No, dudo que los Snatchers pusieran una￥trampa solo para capturar a alguien."
   },
   {
    "off": 26974,
    "budget": 19,
-   "en": "What do you mean?",
+   "en": "- ¿Qué quieres",
    "src": "B220:26675",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué quieres decir con eso?"
   },
   {
    "off": 26993,
    "budget": 71,
-   "en": "If the Snatchers set a trap, it￥would simply kill the intruder.",
+   "en": "Si los Snatchers pusieran una trampa, simplemente matarían al intruso.",
    "src": "B220:26694",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Si los Snatchers pusieran una trampa,￥simplemente matarían al intruso."
   },
   {
    "off": 27064,
    "budget": 53,
-   "en": "A security barrier makes more sense.",
+   "en": "Una barrera de seguridad tiene más￥sentido.",
    "src": "B220:26765",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3439,37 +3533,38 @@
   {
    "off": 27117,
    "budget": 63,
-   "en": "A guard against intruders won't￥open from the outside.",
+   "en": "Un guardia contra intrusos no se abre￥desde afuera.",
    "src": "B220:26816",
    "carry": "exact",
-   "long": "If it's meant to keep intruders out,￥it won't open from the side that￥leads outside."
+   "long": "Si está destinado a mantener a los￥intrusos fuera, no se abrirá desde el￥lado que conduce al exterior."
   },
   {
    "off": 27180,
    "budget": 47,
-   "en": "So the exit's on this side of the￥wall?",
+   "en": "¿Entonces la salida está de este lado de la",
    "src": "B220:26879",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Entonces la salida está de este lado de￥la pared?"
   },
   {
    "off": 27227,
    "budget": 15,
-   "en": "Exactly.",
+   "en": "Exactamente.",
    "src": "B220:26924",
    "carry": "exact"
   },
   {
    "off": 27242,
    "budget": 73,
-   "en": "But that's just a theory. What if we￥are trapped?",
+   "en": "Pero eso es solo una teoría. ¿Y si￥estamos atrapados?",
    "src": "B220:26939",
    "carry": "exact"
   },
   {
    "off": 27315,
    "budget": 75,
-   "en": "Worrying won't help. The passage￥continues. Let's go!",
+   "en": "Preocuparse no ayudará. El pasillo￥continúa. ¡Vamos!",
    "src": "B220:27012",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3477,7 +3572,7 @@
   {
    "off": 27390,
    "budget": 23,
-   "en": "...￥All right! Let's go!",
+   "en": "¡Vamos a irnos!",
    "src": "B220:27085",
    "carry": "candidate_edit",
    "en_candidate": "All right! Let's go!",
@@ -3487,15 +3582,15 @@
   {
    "off": 27413,
    "budget": 27,
-   "en": "Let it be the exit!",
+   "en": "¡Que sea la salida!",
    "src": "B220:27108",
    "carry": "exact",
-   "long": "Please let this be the exit!"
+   "long": "¡Por favor, que esta sea la salida!"
   },
   {
    "off": 27440,
    "budget": 59,
-   "en": "Oh, Gillian! That wall wasn't a trap￥after all!",
+   "en": "Gillian, esa pared no fue una trampa￥después de todo.",
    "src": "B220:27135",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3503,69 +3598,69 @@
   {
    "off": 27499,
    "budget": 21,
-   "en": "What, suddenly!?",
+   "en": "¿Qué, de repente!?",
    "src": "B220:27192",
    "carry": "rebroken",
-   "long": "What? Where did that come from?",
+   "long": "¿De dónde viene eso?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 27520,
    "budget": 47,
-   "en": "There were scratches on the wall,￥yes?",
+   "en": "Había arañazos en la pared, ¿verdad?",
    "src": "B220:27211",
    "carry": "rebroken",
-   "long": "Remember the scratches we found on￥the wall?",
+   "long": "¿Recuerdas los arañazos que encontramos￥en la pared?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 27567,
    "budget": 7,
-   "en": "Yeah.",
+   "en": "Sí.",
    "src": "B220:27256",
    "carry": "exact"
   },
   {
    "off": 27574,
    "budget": 57,
-   "en": "That means a Snatcher came through￥here.",
+   "en": "Eso significa que un Snatcher pasó por￥aquí.",
    "src": "B220:27263",
    "carry": "exact"
   },
   {
    "off": 27631,
    "budget": 31,
-   "en": "Sure. What's your point?",
+   "en": "Claro. ¿Cuál es tu punto?",
    "src": "B220:27320",
    "carry": "exact"
   },
   {
    "off": 27662,
    "budget": 61,
-   "en": "Why would they walk into their own￥trap?",
+   "en": "¿Por qué entrarían en su propia trampa?",
    "src": "B220:27351",
    "carry": "exact"
   },
   {
    "off": 27723,
    "budget": 27,
-   "en": "I see. Odd, all right.",
+   "en": "Lo veo, extraño, de",
    "src": "B220:27412",
    "carry": "exact",
-   "long": "You're right. That would be strange."
+   "long": "Tienes razón, eso sería extraño."
   },
   {
    "off": 27750,
    "budget": 33,
-   "en": "Gillian, there is an exit.",
+   "en": "Gillian, hay una salida.",
    "src": "B220:27439",
    "carry": "exact",
-   "long": "There must be a way out, Gillian."
+   "long": "Debe haber una salida, Gillian."
   },
   {
    "off": 27783,
    "budget": 27,
-   "en": "Hmm. All right! Let's hurry!",
+   "en": "¡Muy bien, vámonos!",
    "src": "B220:27472",
    "carry": "candidate_ok",
    "en_candidate": "Hmm. All right! Let's hurry!",
@@ -3575,9 +3670,10 @@
   {
    "off": 27810,
    "budget": 37,
-   "en": "We're losing a lot of time, Gillian.",
+   "en": "Estamos perdiendo mucho tiempo,",
    "src": "B220:27501",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estamos perdiendo mucho tiempo, Gillian."
   },
   {
    "off": 27847,
@@ -3589,7 +3685,7 @@
   {
    "off": 27872,
    "budget": 71,
-   "en": "Oh! Rubble is blocking the way. It￥must be from that explosion.",
+   "en": "¡Los escombros bloquean el paso! Debe￥ser de esa explosión.",
    "src": "B220:27563",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3597,76 +3693,76 @@
   {
    "off": 27943,
    "budget": 21,
-   "en": "Damn it.",
+   "en": "¡Maldita sea!",
    "src": "B220:27632",
    "carry": "exact"
   },
   {
    "off": 27964,
    "budget": 33,
-   "en": "Quite a blast it was.",
+   "en": "Fue una gran explosión.",
    "src": "B220:27653",
    "carry": "exact",
-   "long": "It must have been a huge explosion."
+   "long": "Debe haber sido una gran explosión."
   },
   {
    "off": 27997,
    "budget": 35,
-   "en": "We can't get through here.",
+   "en": "No podemos pasar por aquí.",
    "src": "B220:27686",
    "carry": "exact"
   },
   {
    "off": 28032,
    "budget": 65,
-   "en": "The exit was probably past here.￥This wall has marks too.",
+   "en": "La salida fue probablemente por aquí, esta pared también tiene",
    "src": "B220:27721",
    "carry": "exact",
-   "long": "This probably led to an exit. There￥are scratches on this wall, too."
+   "long": "Esto probablemente llevó a una salida,￥también hay rasguños en esta pared."
   },
   {
    "off": 28097,
    "budget": 49,
-   "en": "...Turn back.￥Only the other path is left.",
+   "en": "Sólo queda el otro camino.",
    "src": "B220:27786",
    "carry": "exact",
-   "long": "Let's go back. We'll have to take￥the other passage."
+   "long": "Volvamos, tendremos que tomar el otro￥pasaje."
   },
   {
    "off": 28146,
    "budget": 31,
-   "en": "If that fails, we're done...",
+   "en": "Si eso falla, estamos",
    "src": "B220:27835",
    "carry": "exact",
-   "long": "If that doesn't work, we're￥finished."
+   "long": "Si eso no funciona, estamos acabados."
   },
   {
    "off": 28177,
    "budget": 27,
-   "en": "Cold...￥Fingers numb.",
+   "en": "Frío... los dedos",
    "src": "B220:27866",
    "carry": "rebroken",
-   "long": "It's freezing. My fingers are going￥numb.",
+   "long": "Hace frío, mis dedos se están￥adormeciendo.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
    "off": 28204,
    "budget": 81,
-   "en": "＠赤Insectors! Use your Blaster!＠Ｃ",
+   "en": "＠赤¡Insectos, usa tu bláster!＠Ｃ",
    "src": "B220:27895",
    "carry": "exact"
   },
   {
    "off": 28285,
    "budget": 39,
-   "en": "These are metal this time, right?＠Ｃ",
+   "en": "Esta vez son de metal, ¿verdad?＠Ｃ",
    "src": "B220:27976",
    "carry": "exact"
   },
   {
    "off": 28324,
    "budget": 43,
-   "en": "Yes! Definitely!＠Ｃ",
+   "en": "¡Sí, sin duda!＠Ｃ",
    "src": "B220:28015",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3674,170 +3770,174 @@
   {
    "off": 28367,
    "budget": 53,
-   "en": "Damn! I really have to shoot￥left-handed?＠Ｃ",
+   "en": "¿De verdad tengo que disparar con la mano izquierda?",
    "src": "B220:28056",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿De verdad tengo que disparar con la￥mano izquierda?＠Ｃ"
   },
   {
    "off": 28420,
    "budget": 23,
-   "en": "Not again!＠Ｃ",
+   "en": "¡No de nuevo!＠Ｃ",
    "src": "B220:28107",
    "carry": "exact"
   },
   {
    "off": 28443,
    "budget": 35,
-   "en": "Come on! More of them?＠Ｃ",
+   "en": "Vamos, ¿hay más?＠Ｃ",
    "src": "B220:28130",
    "carry": "exact"
   },
   {
    "off": 28478,
    "budget": 43,
-   "en": "Can you handle them this time?＠Ｃ",
+   "en": "¿Puedes manejarlos esta vez?＠Ｃ",
    "src": "B220:28165",
    "carry": "exact"
   },
   {
    "off": 28521,
    "budget": 23,
-   "en": "Leave it to me!＠Ｃ",
+   "en": "¡Deje esto a mí!＠Ｃ",
    "src": "B220:28208",
    "carry": "exact"
   },
   {
    "off": 28544,
    "budget": 51,
-   "en": "Are you sure you can handle them￥this time?＠Ｃ",
+   "en": "¿Estás seguro de poder manejarlos esta￥vez?＠Ｃ",
    "src": "B220:28231",
    "carry": "exact"
   },
   {
    "off": 28595,
    "budget": 23,
-   "en": "Shut up!＠Ｃ",
+   "en": "¡Cállate!＠Ｃ",
    "src": "B220:28282",
    "carry": "exact"
   },
   {
    "off": 28618,
    "budget": 29,
-   "en": "No more movement detected.",
+   "en": "No se detectó más",
    "src": "B220:28305",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No se detectó más movimiento."
   },
   {
    "off": 28647,
    "budget": 35,
-   "en": "That was very close, Gillian.",
+   "en": "Eso fue muy cercano, Gillian.",
    "src": "B220:28334",
    "carry": "exact"
   },
   {
    "off": 28682,
    "budget": 45,
-   "en": "Five taken...￥Hard on the nanomachines.",
+   "en": "Cinco tomados... duro en las￥nanomachinas.",
    "src": "B220:28369",
    "carry": "exact",
-   "long": "Five hits. My nanomachines have￥their work cut out for them."
+   "long": "Mis nanomáquinas tienen mucho trabajo."
   },
   {
    "off": 28727,
    "budget": 29,
-   "en": "That was close, Gillian.",
+   "en": "Eso estuvo cerca, Gillian.",
    "src": "B220:28414",
    "carry": "exact"
   },
   {
    "off": 28756,
    "budget": 51,
-   "en": "Four hits. I nearly died back there.",
+   "en": "Cuatro golpes. Casi me muero ahí atrás.",
    "src": "B220:28443",
    "carry": "exact"
   },
   {
    "off": 28807,
    "budget": 25,
-   "en": "Aye... three rounds.",
+   "en": "Sí... tres disparos.",
    "src": "B220:28494",
    "carry": "exact",
-   "long": "Yeah. They got me three times."
+   "long": "Sí, me atraparon tres veces."
   },
   {
    "off": 28832,
    "budget": 25,
-   "en": "Gillian, you alright?",
+   "en": "Gillian, ¿estás bien?",
    "src": "B220:28519",
    "carry": "exact",
-   "long": "Are you all right, Gillian?"
+   "long": "¿Estás bien, Gillian?"
   },
   {
    "off": 28857,
    "budget": 29,
-   "en": "Somehow. Only two hits.",
+   "en": "De alguna manera, solo dos",
    "src": "B220:28544",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "De alguna manera, solo dos impactos."
   },
   {
    "off": 28886,
    "budget": 45,
-   "en": "Just one hit. A little spit will fix￥that.",
+   "en": "Sólo un golpe, un poco de escupida lo",
    "src": "B220:28573",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Solo un golpe, un poco de escupida lo￥arreglará."
   },
   {
    "off": 28931,
    "budget": 47,
-   "en": "That Insector was the guard here.",
+   "en": "Ese Insector era el guardia aquí.",
    "src": "B220:28618",
    "carry": "rebroken",
-   "long": "Those Insectors were probably￥guarding this place.",
+   "long": "Esos insectores probablemente vigilaban￥este lugar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 28978,
    "budget": 33,
-   "en": "So something lies beyond.",
+   "en": "Entonces hay algo más allá.",
    "src": "B220:28663",
    "carry": "exact",
-   "long": "Then there must be something up￥ahead."
+   "long": "Entonces debe haber algo por delante."
   },
   {
    "off": 29011,
    "budget": 27,
-   "en": "Can't relax for a second.",
+   "en": "No puedo relajarme por un",
    "src": "B220:28696",
    "carry": "exact",
-   "long": "We can't let our guard down for a￥second."
+   "long": "No podemos bajar la guardia ni un￥segundo."
   },
   {
    "off": 29038,
    "budget": 63,
-   "en": "How many are there? I thought we got￥them all!",
+   "en": "¿Cuántos hay? ¡Pensé que ya los habíamos￥eliminado todos!",
    "src": "B220:28723",
    "carry": "exact"
   },
   {
    "off": 29101,
    "budget": 51,
-   "en": "A hole in the wall.￥Their nest, surely.",
+   "en": "Un agujero en la pared, su nido.",
    "src": "B220:28786",
    "carry": "exact",
-   "long": "There are holes in the wall. They￥must nest in them."
+   "long": "Hay agujeros en la pared, deben anidar￥ahí."
   },
   {
    "off": 29152,
    "budget": 59,
-   "en": "How many of those things are there?￥I've had enough!",
+   "en": "¿Cuántas de esas cosas hay? ¡Ya he￥tenido suficiente!",
    "src": "B220:28837",
    "carry": "exact"
   },
   {
    "off": 29211,
    "budget": 49,
-   "en": "It appears to be quite a large nest.",
+   "en": "Parece un nido bastante grande.",
    "src": "B220:28896",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3845,68 +3945,70 @@
   {
    "off": 29260,
    "budget": 31,
-   "en": "I wish they'd give us a break.",
+   "en": "Me gustaría que nos dieran un",
    "src": "B220:28943",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "A ver si nos dejan en paz de una vez."
   },
   {
    "off": 29291,
    "budget": 47,
-   "en": "No more readings. Let's move on.",
+   "en": "No hay más lecturas. Sigamos adelante.",
    "src": "B220:28974",
    "carry": "exact"
   },
   {
    "off": 29338,
    "budget": 23,
-   "en": "No more spiders.",
+   "en": "No más arañas.",
    "src": "B220:29021",
    "carry": "exact",
-   "long": "I've had enough spiders."
+   "long": "Ya he tenido suficientes arañas."
   },
   {
    "off": 29361,
    "budget": 31,
-   "en": "Gillian, marks on the wall.",
+   "en": "Gillian, marcas en la pared.",
    "src": "B220:29044",
    "carry": "exact",
-   "long": "Gillian, there are scratches on the￥wall."
+   "long": "Gillian, hay arañazos en la pared."
   },
   {
    "off": 29392,
    "budget": 37,
-   "en": "So this passage leads to an exit?",
+   "en": "¿Así que este pasaje conduce a una",
    "src": "B220:29075",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Así que este pasaje conduce a una￥salida?"
   },
   {
    "off": 29429,
    "budget": 85,
-   "en": "Very likely.￥Gillian, how is that arm?￥Insectors will be watching.",
+   "en": "Gillian, ¿cómo está ese brazo? Los￥insectos estarán observando.",
    "src": "B220:29112",
    "carry": "exact",
-   "long": "Very likely. How is your arm,￥Gillian? There are bound to be￥Insectors guarding it."
+   "long": "Muy probable. ¿Cómo te va el brazo,￥Gillian? Seguro que hay insectores￥vigilando."
   },
   {
    "off": 29514,
    "budget": 55,
-   "en": "Right's not healed, but left will do for￥spiders!",
+   "en": "¡La derecha no está curada, pero la izquierda servirá",
    "src": "B220:29197",
    "carry": "rebroken",
-   "long": "My right hand's not quite back to￥normal, but my left's good enough￥for spiders!",
+   "long": "Mi mano derecha aún no está del todo￥bien, pero la izquierda me sirve￥perfectamente para las arañas.",
    "note": "Saturn jp has 1 more break; row 1 re-wrapped at 20"
   },
   {
    "off": 29569,
    "budget": 75,
-   "en": "＠赤Insectors! Use your Blaster!＠Ｃ",
+   "en": "＠赤¡Insectos, usa tu bláster!＠Ｃ",
    "src": "B220:29250",
    "carry": "exact"
   },
   {
    "off": 29644,
    "budget": 49,
-   "en": "This has to be the way out!＠Ｃ",
+   "en": "Esta tiene que ser la salida.＠Ｃ",
    "src": "B220:29325",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3914,109 +4016,111 @@
   {
    "off": 29693,
    "budget": 39,
-   "en": "Can you handle them this time?＠Ｃ",
+   "en": "¿Puedes manejarlos esta vez?＠Ｃ",
    "src": "B220:29372",
    "carry": "exact"
   },
   {
    "off": 29732,
    "budget": 41,
-   "en": "Phew.... that did it.￥What a swarm.",
+   "en": "Eso fue, qué enjambre.",
    "src": "B220:29411",
    "carry": "exact",
-   "long": "Whew. That was rough. There were so￥many!"
+   "long": "Eso fue duro, había tantos."
   },
   {
    "off": 29773,
    "budget": 41,
-   "en": "Five taken...￥one more and done for.",
+   "en": "Cinco tomados... uno más y terminado.",
    "src": "B220:29452",
    "carry": "exact",
-   "long": "Five hits. One more would've￥finished me."
+   "long": "Cinco impactos, uno más me habría￥acabado."
   },
   {
    "off": 29814,
    "budget": 41,
-   "en": "Four hits. That was pretty close.",
+   "en": "Cuatro impactos, fue bastante cercano.",
    "src": "B220:29493",
    "carry": "exact"
   },
   {
    "off": 29855,
    "budget": 25,
-   "en": "Damn it! Three hits!",
+   "en": "¡Maldita sea, tres",
    "src": "B220:29534",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Maldita sea, tres impactos!"
   },
   {
    "off": 29880,
    "budget": 21,
-   "en": "Just one hit.",
+   "en": "Sólo un impacto.",
    "src": "B220:29559",
    "carry": "exact"
   },
   {
    "off": 29901,
    "budget": 39,
-   "en": "Gillian,￥about that shut wall...",
+   "en": "Gillian, sobre esa pared cerrada...",
    "src": "B220:29580",
    "carry": "exact",
-   "long": "Gillian, about that wall that closed￥on us..."
+   "long": "Gillian, sobre ese muro que se cerró￥sobre nosotros..."
   },
   {
    "off": 29940,
    "budget": 7,
-   "en": "What?",
+   "en": "¿Qué?",
    "src": "B220:29619",
    "carry": "exact",
-   "long": "What about it?"
+   "long": "¿Y qué con eso?"
   },
   {
    "off": 29947,
    "budget": 57,
-   "en": "I think the Insectors may have￥served as keys.",
+   "en": "Creo que los Insectores pueden haber servido como",
    "src": "B220:29626",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Creo que los Insectores pudieron haber￥servido de llaves."
   },
   {
    "off": 30004,
    "budget": 17,
-   "en": "Meaning what?",
+   "en": "¿Qué quiere",
    "src": "B220:29681",
    "carry": "exact",
-   "long": "What do you mean?"
+   "long": "¿Qué quieres decir con eso?"
   },
   {
    "off": 30021,
    "budget": 59,
-   "en": "When something passes here,￥an Insector registers it.",
+   "en": "Cuando algo pasa aquí, un insecto lo￥registra.",
    "src": "B220:29698",
    "carry": "rebroken",
-   "long": "When something comes through here,￥the Insectors identify it.",
+   "long": "Cuando algo pasa por aquí, los￥Insectores lo identifican.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 30080,
    "budget": 91,
-   "en": "A Snatcher goes through the nest,￥presses the switch inside, opens the￥wall. A man...",
+   "en": "Un Snatcher pasa por el nido, presiona￥el interruptor dentro, abre la pared.",
    "src": "B220:29755",
    "carry": "rebroken",
-   "long": "If it's a Snatcher, they go through￥their nest and press the switch￥inside the wall to open it. If it's￥human...",
+   "long": "Si es un Snatcher, atraviesan su nido y￥activan el interruptor dentro de la￥pared para abrirla. Si es humano...",
    "note": "Saturn jp has 2 more breaks; row 1 re-wrapped at 20"
   },
   {
    "off": 30171,
    "budget": 29,
-   "en": "gets a needle gun.",
+   "en": "tiene una pistola de aguja.",
    "src": "B220:29842",
    "carry": "exact",
-   "long": "They let them have it with their￥needle guns."
+   "long": "Los dejaron tener con sus pistolas de￥aguja."
   },
   {
    "off": 30200,
    "budget": 59,
-   "en": "That explains the Insector￥footprints on the button, too.",
+   "en": "Eso explica también las huellas de￥Insector en el botón.",
    "src": "B220:29871",
    "carry": "candidate_ok",
    "en_candidate": "That explains the Insector￥footprints on the button, too.",
@@ -4026,7 +4130,7 @@
   {
    "off": 30259,
    "budget": 25,
-   "en": "Look! The exit!",
+   "en": "¡Mira, la salida!",
    "src": "B220:29932",
    "carry": "candidate_ok",
    "en_candidate": "Look! The exit!",
@@ -4036,42 +4140,43 @@
   {
    "off": 30284,
    "budget": 31,
-   "en": "We're saved, Gillian.",
+   "en": "Estamos salvos, Gillian.",
    "src": "B220:29957",
    "carry": "exact"
   },
   {
    "off": 30315,
    "budget": 21,
-   "en": "Stay alert, Metal.",
+   "en": "Manténgase alerta,",
    "src": "B220:29988",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Manténgase alerta, Metal."
   },
   {
    "off": 30336,
    "budget": 29,
-   "en": "How far does this go?",
+   "en": "¿Hasta dónde llega esto?",
    "src": "B220:30009",
    "carry": "exact"
   },
   {
    "off": 30365,
    "budget": 27,
-   "en": "Are we lost?",
+   "en": "¿Estamos perdidos?",
    "src": "B220:30038",
    "carry": "exact"
   },
   {
    "off": 30392,
    "budget": 23,
-   "en": "Where are we now?",
+   "en": "¿Dónde estamos ahora?",
    "src": "B220:30065",
    "carry": "exact"
   },
   {
    "off": 30415,
    "budget": 45,
-   "en": "Metal, can you see what's ahead?",
+   "en": "Metal, ¿puedes ver lo que hay delante?",
    "src": "B220:30088",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4079,48 +4184,48 @@
   {
    "off": 30460,
    "budget": 49,
-   "en": "The tunnel goes on beyond here too.",
+   "en": "El túnel va más allá de aquí también.",
    "src": "B220:30131",
    "carry": "rebroken",
-   "long": "The tunnel appears to go on for￥quite a while.",
+   "long": "El túnel parece prolongarse bastante.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 30509,
    "budget": 31,
-   "en": "The tunnel goes on yet.",
+   "en": "El túnel sigue.",
    "src": "B220:30178",
    "carry": "exact",
-   "long": "The tunnel seems to keep going."
+   "long": "El túnel sigue adelante."
   },
   {
    "off": 30540,
    "budget": 23,
-   "en": "Nothing else seen.",
+   "en": "No se ha visto nada",
    "src": "B220:30209",
    "carry": "exact",
-   "long": "I can't see anything else."
+   "long": "No veo nada más."
   },
   {
    "off": 30563,
    "budget": 5,
-   "en": "Rear",
+   "en": "En",
    "src": "B220:30232",
    "carry": "exact",
-   "long": "Behind"
+   "long": "Detrás"
   },
   {
    "off": 30568,
    "budget": 49,
-   "en": "Where we just walked.￥Nothing has changed.",
+   "en": "Donde caminamos, nada ha cambiado.",
    "src": "B220:30237",
    "carry": "exact",
-   "long": "That's where we just walked. Nothing￥has changed."
+   "long": "Ahí es donde acabamos de pasar. Nada ha￥cambiado."
   },
   {
    "off": 30617,
    "budget": 69,
-   "en": "We only just came through there.￥Nothing seems to have changed.",
+   "en": "Sólo hemos venido por ahí. Nada ha￥cambiado.",
    "src": "B220:30286",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4128,16 +4233,16 @@
   {
    "off": 30686,
    "budget": 47,
-   "en": "Such a worrier. Nothing￥will jump out.",
+   "en": "Qué preocupación, nada salta.",
    "src": "B220:30353",
    "carry": "rebroken",
-   "long": "You worry too much, Gillian.￥Nothing's going to jump out at us.",
+   "long": "Te preocupas demasiado, Gillian. No va a￥salir nada de repente.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 30733,
    "budget": 53,
-   "en": "Gillian! A ghost behind you! Just￥kidding.",
+   "en": "¡Gillian, tienes un fantasma detrás! Es￥broma.",
    "src": "B220:30398",
    "carry": "candidate_ok",
    "en_candidate": "Gillian! A ghost behind you! Just￥kidding.",
@@ -4147,36 +4252,38 @@
   {
    "off": 30786,
    "budget": 17,
-   "en": "Knock it off!",
+   "en": "¡Deje de",
    "src": "B220:30459",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Déjalo ya!"
   },
   {
    "off": 30803,
    "budget": 5,
-   "en": "Hear",
+   "en": "Escu",
    "src": "B220:30476",
    "carry": "exact",
-   "long": "Listen"
+   "long": "Escuchar"
   },
   {
    "off": 30808,
    "budget": 33,
-   "en": "All I can hear is our footsteps.",
+   "en": "Todo lo que puedo oír son",
    "src": "B220:30481",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Todo lo que oigo son nuestros pasos."
   },
   {
    "off": 30841,
    "budget": 41,
-   "en": "Metal, do you hear a train coming?",
+   "en": "Metal, ¿oyes un tren acercándose?",
    "src": "B220:30514",
    "carry": "exact"
   },
   {
    "off": 30882,
    "budget": 105,
-   "en": "What are you talking about? The Tube￥Liner closed down ages ago. That's￥impossible.",
+   "en": "¿De qué hablas? La Línea del Metro se￥cerró hace siglos. Eso es imposible.",
    "src": "B220:30555",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -4184,35 +4291,37 @@
   {
    "off": 30987,
    "budget": 31,
-   "en": "I hear nothing but footsteps.",
+   "en": "No oigo nada más que pasos.",
    "src": "B220:30656",
    "carry": "exact"
   },
   {
    "off": 31018,
    "budget": 31,
-   "en": "I don't hear anything unusual.",
+   "en": "No escucho nada inusual.",
    "src": "B220:30687",
    "carry": "exact"
   },
   {
    "off": 31049,
    "budget": 5,
-   "en": "Talk",
+   "en": "Habl",
    "src": "B220:30718",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hablar"
   },
   {
    "off": 31054,
    "budget": 41,
-   "en": "Metal, how far to the nearest￥station?",
+   "en": "Metal, ¿a qué distancia está la estación",
    "src": "B220:30723",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Metal, ¿a qué distancia está la estación￥más cercana?"
   },
   {
    "off": 31095,
    "budget": 67,
-   "en": "I can't say for sure without knowing￥our exact location.",
+   "en": "No puedo decirlo con certeza sin saber￥nuestra ubicación exacta.",
    "src": "B220:30764",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4220,41 +4329,42 @@
   {
    "off": 31162,
    "budget": 71,
-   "en": "Stations are few here, so we must￥walk a while yet...",
+   "en": "Las estaciones son pocas aquí, así que tenemos que caminar un tiempo",
    "src": "B220:30829",
    "carry": "exact",
-   "long": "There aren't many stations around￥here, so we still have some walking￥to do."
+   "long": "No hay muchas estaciones por aquí, así￥que todavía tenemos que caminar."
   },
   {
    "off": 31233,
    "budget": 47,
-   "en": "Under the MR District town, likely.",
+   "en": "Probablemente debajo de la ciudad del Distrito",
    "src": "B220:30900",
    "carry": "rebroken",
-   "long": "I believe we're beneath the built-up￥part of the MR District.",
+   "long": "Creo que estamos debajo de la parte￥construida del Distrito MR.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 31280,
    "budget": 15,
-   "en": "Hey, Metal.",
+   "en": "Hola, Metal.",
    "src": "B220:30945",
    "carry": "exact"
   },
   {
    "off": 31295,
    "budget": 21,
-   "en": "What is it, Gillian?",
+   "en": "¿Qué pasa, Gillian?",
    "src": "B220:30960",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué ocurre, Gillian?"
   },
   {
    "off": 31316,
    "budget": 25,
-   "en": "Nothing, just calling.",
+   "en": "Nada, solo llamo.",
    "src": "B220:30981",
    "carry": "exact",
-   "long": "Nothing. Just saying your name."
+   "long": "Nada, solo digo tu nombre."
   },
   {
    "off": 31341,
@@ -4266,81 +4376,81 @@
   {
    "off": 31350,
    "budget": 29,
-   "en": "Is something wrong, Gillian?",
+   "en": "¿Hay algo malo, Gillian?",
    "src": "B220:31015",
    "carry": "exact"
   },
   {
    "off": 31379,
    "budget": 35,
-   "en": "Releasing the save shield.",
+   "en": "Liberando el escudo de rescate.",
    "src": "B220:31044",
    "carry": "exact",
-   "long": "I'll remove the shielding from the￥save function."
+   "long": "Retiraré el escudo de la función de￥salvamento."
   },
   {
    "off": 31414,
    "budget": 11,
-   "en": "Living rm",
+   "en": "Rm vivient",
    "src": "B220:31079",
    "carry": "exact",
-   "long": "Living room"
+   "long": "Salón"
   },
   {
    "off": 31425,
    "budget": 13,
-   "en": "Go below",
+   "en": "Ve abajo",
    "src": "B220:31090",
    "carry": "exact",
-   "long": "Go underground"
+   "long": "Ir bajo tierra"
   },
   {
    "off": 31438,
    "budget": 5,
-   "en": "Room",
+   "en": "Sala",
    "src": "B220:31103",
    "carry": "exact",
-   "long": "Inside"
+   "long": "Interior"
   },
   {
    "off": 31443,
    "budget": 57,
-   "en": "Freddy's wreck has been handled by￥the JUNK squad.",
+   "en": "El naufragio de Freddy ha sido manejado por el equipo de",
    "src": "B220:31108",
    "carry": "exact",
-   "long": "The JUNK team appears to have￥removed Freddy's remains."
+   "long": "El equipo de JUNK parece haber eliminado￥los restos de Freddy."
   },
   {
    "off": 31500,
    "budget": 71,
-   "en": "The bathroom is cleared, with the￥scene tape still up.",
+   "en": "El baño está limpio, con la cinta de la￥escena todavía en alto.",
    "src": "B220:31165",
    "carry": "exact",
-   "long": "The bathroom has been cleaned up,￥but the crime scene tape is still in￥place."
+   "long": "El baño ha sido limpiado, pero la cinta￥de la escena del crimen todavía está en￥su lugar."
   },
   {
    "off": 31571,
    "budget": 5,
-   "en": "Tub",
+   "en": "Baño",
    "src": "B220:31236",
    "carry": "exact",
-   "long": "Bathtub"
+   "long": "Bañera"
   },
   {
    "off": 31576,
    "budget": 25,
-   "en": "A ladder to below.",
+   "en": "Una escalera hacia",
    "src": "B220:31241",
    "carry": "exact",
-   "long": "There's a ladder leading￥underground."
+   "long": "Hay una escalera que conduce bajo￥tierra."
   },
   {
    "off": 31601,
    "budget": 29,
-   "en": "The ladder we climbed.",
+   "en": "La escalera que subimos.",
    "src": "B220:31266",
    "carry": "exact",
-   "long": "That's the ladder we came up."
+   "long": "Esa es la escalera por la que subimos."
   },
   {
    "off": 31630,
@@ -4348,20 +4458,20 @@
    "en": "Mr",
    "src": "B220:31295",
    "carry": "exact",
-   "long": "Mirror"
+   "long": "Espejo"
   },
   {
    "off": 31633,
    "budget": 31,
-   "en": "Gillian shows in the mirror.",
+   "en": "Gillian se muestra en el",
    "src": "B220:31298",
    "carry": "exact",
-   "long": "I can see your reflection in the￥mirror, Gillian."
+   "long": "Puedo ver tu reflejo en el espejo,￥Gillian."
   },
   {
    "off": 31664,
    "budget": 103,
-   "en": "Nothing has changed. The Kobe Police￥and JUNKER have sealed this place￥off.",
+   "en": "La policía de Kobe y JUNKER han sellado￥este lugar.",
    "src": "B220:31329",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4369,16 +4479,16 @@
   {
    "off": 31767,
    "budget": 45,
-   "en": "Sealed after forensics searched it.",
+   "en": "Está sellado después de que la forense lo",
    "src": "B220:31430",
    "carry": "rebroken",
-   "long": "It was sealed off after the forensic￥investigation.",
+   "long": "Fue sellado después de la investigación￥forense.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 31812,
    "budget": 59,
-   "en": "The faucet appears to double as a￥hidden switch.",
+   "en": "El grifo parece funcionar como un￥interruptor oculto.",
    "src": "B220:31473",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4386,90 +4496,91 @@
   {
    "off": 31871,
    "budget": 63,
-   "en": "A simple bath fitting. Careless of￥me to miss it.",
+   "en": "Un simple equipo de baño, descuidado de￥mí.",
    "src": "B220:31530",
    "carry": "rebroken",
-   "long": "The bathtub's mechanism is simple.￥We should have spotted it.",
+   "long": "El mecanismo de la bañera es simple,￥deberíamos haberlo detectado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 31934,
    "budget": 41,
-   "en": "It's all right.￥Nobody else shows.",
+   "en": "Está bien, nadie más aparece.",
    "src": "B220:31591",
    "carry": "exact",
-   "long": "Don't worry. There's no one else in￥the mirror."
+   "long": "No te preocupes, no hay nadie más en el￥espejo."
   },
   {
    "off": 31975,
    "budget": 35,
-   "en": "No more being throttled, thanks.",
+   "en": "No más estrangulación, gracias.",
    "src": "B220:31632",
    "carry": "exact",
-   "long": "I've had enough of being strangled."
+   "long": "Ya he tenido suficiente de ser￥estrangulado."
   },
   {
    "off": 32010,
    "budget": 55,
-   "en": "No movement detected. We appear to￥be alone.",
+   "en": "No se detectó movimiento, parecemos￥estar solos.",
    "src": "B220:31667",
    "carry": "exact"
   },
   {
    "off": 32065,
    "budget": 33,
-   "en": "Only we are in this room.",
+   "en": "Sólo estamos en esta habitación.",
    "src": "B220:31722",
    "carry": "exact",
-   "long": "We're the only ones in this room."
+   "long": "Somos los únicos en esta habitación."
   },
   {
    "off": 32098,
    "budget": 39,
-   "en": "Tape... this is a laser beam?",
+   "en": "Canta... ¿Este es un rayo láser?",
    "src": "B220:31755",
    "carry": "candidate_ok",
    "en_candidate": "Tape... this is a laser beam?",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Tape? Those are laser beams, aren't￥they?"
+   "long": "Esas son rayos láser, ¿verdad?"
   },
   {
    "off": 32137,
    "budget": 91,
-   "en": "Don't touch that laser.￥HQ men will come running.￥It's a sensor.",
+   "en": "No toques ese láser, los hombres del￥cuartel general vendrán corriendo.",
    "src": "B220:31792",
    "carry": "exact",
-   "long": "Don't touch those lasers. They're￥sensors. They'll bring people￥running from headquarters."
+   "long": "No toques esos láseres, son sensores,￥van a traer a la gente corriendo desde￥la sede."
   },
   {
    "off": 32228,
    "budget": 41,
-   "en": "I see. A perfectly preserved crime￥scene.",
+   "en": "Una escena del crimen perfectamente",
    "src": "B220:31883",
    "carry": "candidate_ok",
    "en_candidate": "I see. A perfectly preserved crime￥scene.",
-   "sim": 0.93
+   "sim": 0.93,
+   "long": "Una escena del crimen perfectamente￥conservada."
   },
   {
    "off": 32269,
    "budget": 21,
-   "en": "Freddy's front room.",
+   "en": "La habitación delant",
    "src": "B220:31926",
    "carry": "exact",
-   "long": "This is Freddy's living room."
+   "long": "Este es el salón de Freddy."
   },
   {
    "off": 32290,
    "budget": 9,
-   "en": "Go out",
+   "en": "Salir",
    "src": "B220:31947",
    "carry": "exact"
   },
   {
    "off": 32299,
    "budget": 49,
-   "en": "Be careful not to touch the tape.",
+   "en": "Tenga cuidado de no tocar la cinta.",
    "src": "B220:31956",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4477,25 +4588,25 @@
   {
    "off": 32348,
    "budget": 35,
-   "en": "Got it. I feel like a burglar.",
+   "en": "Me siento como un ladrón.",
    "src": "B220:32003",
    "carry": "exact"
   },
   {
    "off": 32383,
    "budget": 47,
-   "en": "...First, doesn't that map￥bother you?",
+   "en": "Primero, ¿no te molesta ese mapa?",
    "src": "B220:32038",
    "carry": "candidate_ok",
    "en_candidate": "...First, doesn't that map￥bother you?",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "Before we go, aren't you curious￥about that map?"
+   "long": "Antes de irnos, ¿no te interesa ese￥mapa?"
   },
   {
    "off": 32430,
    "budget": 59,
-   "en": "I have a feeling that map means￥something.",
+   "en": "Tengo la sensación de que el mapa￥significa algo.",
    "src": "B220:32081",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4503,100 +4614,103 @@
   {
    "off": 32489,
    "budget": 49,
-   "en": "Let's see that map again before we￥go.",
+   "en": "Veamos ese mapa otra vez antes de irnos.",
    "src": "B220:32138",
    "carry": "rebroken",
-   "long": "Let's examine that map again before￥we go outside.",
+   "long": "Examinemos el mapa de nuevo antes de￥salir.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 32538,
    "budget": 11,
-   "en": "To bath",
+   "en": "Para bañar",
    "src": "B220:32185",
    "carry": "exact",
-   "long": "Go to bathroom"
+   "long": "Ir al baño"
   },
   {
    "off": 32549,
    "budget": 33,
-   "en": "Lisa's remains have been removed,￥too.",
+   "en": "Los restos de Lisa también han",
    "src": "B220:32196",
    "carry": "candidate_edit",
    "en_candidate": "Lisa's wreck is cleared away too.",
    "sim": 0.94,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "Los restos de Lisa también han sido￥retirados."
   },
   {
    "off": 32582,
    "budget": 41,
-   "en": "There's crime scene tape here, too.",
+   "en": "Hay una cinta de la escena del crimen",
    "src": "B220:32233",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Aquí también hay cinta de la escena del￥crimen."
   },
   {
    "off": 32623,
    "budget": 5,
-   "en": "Map",
+   "en": "Mapa",
    "src": "B220:32274",
    "carry": "exact"
   },
   {
    "off": 32628,
    "budget": 25,
-   "en": "A large map of Moscow.",
+   "en": "Un gran mapa de Moscú.",
    "src": "B220:32279",
    "carry": "exact",
-   "long": "It's an enlarged map of Moscow."
+   "long": "Es un mapa ampliado de Moscú."
   },
   {
    "off": 32653,
    "budget": 63,
-   "en": "A holographic marker shows where￥Lisa's remains were.",
+   "en": "Un marcador holográfico muestra dónde estaban los restos de",
    "src": "B220:32304",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Un marcador holográfico muestra dónde￥estaban los restos de Lisa."
   },
   {
    "off": 32716,
    "budget": 71,
-   "en": "The scene is kept as it was. No sign￥of anyone entering.",
+   "en": "La escena se mantiene como estaba, sin￥señales de entrada.",
    "src": "B220:32365",
    "carry": "candidate_ok",
    "en_candidate": "The scene is kept as it was. No sign￥of anyone entering.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "The scene has been preserved exactly￥as it was. There's no sign of anyone￥breaking in."
+   "long": "La escena ha sido preservada exactamente￥como era. No hay señales de que nadie￥haya entrado."
   },
   {
    "off": 32787,
    "budget": 23,
-   "en": "A map of the 20th c.",
+   "en": "Un mapa de la 20a c.",
    "src": "B220:32438",
    "carry": "exact",
-   "long": "It's a map from the late twentieth￥century."
+   "long": "Es un mapa de finales del siglo XX."
   },
   {
    "off": 32810,
    "budget": 107,
-   "en": "Moscow...￥Chin Shu Ho's 'Saint Basil's' at￥Queen Hospital, the Chief's hidden￥'Red Square' photo.",
+   "en": "Moscú... el \"Santo Basilio\" de Chin Shu Ho en el Hospital Queen, la foto oculta del Jefe de la Plaza Roja.",
    "src": "B220:32461",
    "carry": "rebroken",
-   "long": "Moscow. Chin Shu Ho had a picture of￥St. Basil's Cathedral at Queen￥Hospital. The chief had a hidden￥photo of Red Square.",
+   "long": "Moscú. Chin Shu Ho tenía una foto de la￥Catedral de San Basil en el Hospital￥Queen. El jefe tenía una foto oculta de￥la Plaza Roja.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 32917,
    "budget": 53,
-   "en": "It all comes back to Moscow.￥What can it mean?",
+   "en": "Todo se remite a Moscú. ¿Qué puede￥significar?",
    "src": "B220:32566",
    "carry": "exact",
-   "long": "It all leads back to Moscow. What￥the hell does it mean?"
+   "long": "Todo nos lleva a Moscú. ¿Qué demonios￥significa?"
   },
   {
    "off": 32970,
    "budget": 57,
-   "en": "'Moscow' seems to be some kind of￥keyword.",
+   "en": "'Moscú' parece ser una palabra clave.",
    "src": "B220:32619",
    "carry": "candidate_edit",
    "en_candidate": "Moscow seems to hold a clue.",
@@ -4606,44 +4720,44 @@
   {
    "off": 33027,
    "budget": 39,
-   "en": "Moscow?... That man said so too?",
+   "en": "¿Moscú? ¿Ese hombre también lo dijo?",
    "src": "B220:32662",
    "carry": "rebroken",
-   "long": "Moscow? Didn't that man mention it,￥too?",
+   "long": "¿No lo mencionó ese hombre también?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 33066,
    "budget": 59,
-   "en": "Chin Shu Ho spoke of 'a restoration￥50 years on'?",
+   "en": "¿Chin Shu Ho habló de una restauración￥50 años después?",
    "src": "B220:32699",
    "carry": "rebroken",
-   "long": "Before the explosion, Chin Shu Ho￥said something about restoring their￥power after fifty years.",
+   "long": "Antes de la explosión, Chin Shu Ho dijo￥algo sobre restaurar su poder después de￥cincuenta años.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 33125,
    "budget": 57,
-   "en": "Now you say it, this map is about 50￥years old...",
+   "en": "Ahora lo dices, este mapa tiene unos 50￥años...",
    "src": "B220:32756",
    "carry": "candidate_ok",
    "en_candidate": "Now you say it, this map is about 50￥years old...",
    "sim": 0.96,
-   "long": "Come to think of it, this map's￥about fifty years old, too."
+   "long": "Si lo pienso, este mapa también tiene￥unos cincuenta años."
   },
   {
    "off": 33182,
    "budget": 75,
-   "en": "Moscow 50 years ago... the truth of￥the Snatchers lies there.",
+   "en": "Moscú hace 50 años... la verdad de los￥Snatchers está ahí.",
    "src": "B220:32809",
    "carry": "rebroken",
-   "long": "Moscow, fifty years ago. That may be￥where we'll find the truth about the￥Snatchers.",
+   "long": "Moscú, hace cincuenta años. Ahí es donde￥encontraremos la verdad sobre los￥Snatchers.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 33257,
    "budget": 81,
-   "en": "It must mean something. I doubt they'd￥look at a fifty-year-old map for no￥reason.",
+   "en": "Dudo que miren un mapa de cincuenta años￥sin motivo.",
    "src": "B220:32882",
    "carry": "candidate_edit",
    "en_candidate": "It must mean something.￥They'd hardly admire a 50-year-old￥map.",
@@ -4653,158 +4767,163 @@
   {
    "off": 33338,
    "budget": 57,
-   "en": "There's no time!￥Harry and Mika are in danger!",
+   "en": "¡Harry y Mika están en peligro!",
    "src": "B220:32951",
    "carry": "exact",
-   "long": "There's no time for that! Harry and￥Mika are in danger!"
+   "long": "¡No hay tiempo para eso, Harry y Mika￥están en peligro!"
   },
   {
    "off": 33395,
    "budget": 107,
-   "en": "If we don't stop the Snatcher posing￥as the chief before tomorrow's Kyoto￥Summit, it'll be too late.",
+   "en": "Si no detendremos al Snatcher haciéndose pasar por el jefe antes de la cumbre de Kioto de mañana, será",
    "src": "B220:33008",
    "carry": "candidate_edit",
    "en_candidate": "If we don't stop the Snatcher posing￥as the chief before tomorrow's Kyoto￥Summit, it'll be too late. Hurry￥back to headquarters!",
    "sim": 0.89,
-   "note": "part of the PS1 line; the PS1 line's first part; 'Back to HQ!' is the next record; re-adapted 2026-09-30: fragment 1/2 of B220:33008 ('Back to HQ!' next)"
+   "note": "part of the PS1 line; the PS1 line's first part; 'Back to HQ!' is the next record; re-adapted 2026-09-30: fragment 1/2 of B220:33008 ('Back to HQ!' next)",
+   "long": "Si no detenemos al Snatcher que se hace￥pasar por el jefe antes de la cumbre de￥Kioto de mañana, será demasiado tarde."
   },
   {
    "off": 33502,
    "budget": 25,
-   "en": "Quick, back to HQ!",
-   "carry": "new"
+   "en": "¡Rápido, de vuelta a la",
+   "carry": "new",
+   "long": "¡Rápido, de vuelta a la sede!"
   },
   {
    "off": 33527,
    "budget": 19,
-   "en": "Onward it is.",
+   "en": "En adelante es",
    "src": "B220:33141",
    "carry": "exact",
-   "long": "We can only go forward."
+   "long": "Sólo podemos seguir adelante."
   },
   {
    "off": 33546,
    "budget": 29,
-   "en": "Out at the Nielsen flat.",
+   "en": "En el apartamento de",
    "src": "B220:33160",
    "carry": "exact",
-   "long": "We're outside the Nielsens'￥building."
+   "long": "Estamos afuera del edificio de los￥Nielsens."
   },
   {
    "off": 33575,
    "budget": 39,
-   "en": "...Saved.￥Now, back to HQ.",
+   "en": "Ahora, de vuelta a la sede.",
    "src": "B220:33189",
    "carry": "exact",
-   "long": "We made it. Let's get back to￥headquarters."
+   "long": "Hemos llegado. Vamos a volver a la sede."
   },
   {
    "off": 33614,
    "budget": 9,
-   "en": "Get in",
+   "en": "Subir",
    "src": "B220:33228",
    "carry": "exact",
-   "long": "Board Tricycle"
+   "long": "Subir al triciclo"
   },
   {
    "off": 33623,
    "budget": 73,
-   "en": "How will we get back? We don't have￥the Tricycle. Are we walking?",
+   "en": "¿Cómo regresaremos? No tenemos el￥triciclo. ¿Vamos a caminar?",
    "src": "B220:33237",
    "carry": "exact"
   },
   {
    "off": 33696,
    "budget": 47,
-   "en": "We can't walk back. Let's find￥another way!",
+   "en": "No podemos regresar, ¡traigamos otro￥camino!",
    "src": "B220:33310",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No podemos volver a pie. ¡Busquemos otro￥camino!"
   },
   {
    "off": 33743,
    "budget": 29,
-   "en": "A taxi or something?",
+   "en": "¿Un taxi o algo así?",
    "src": "B220:33357",
    "carry": "exact",
-   "long": "Isn't there a taxi or something?"
+   "long": "¿No hay un taxi o algo así?"
   },
   {
    "off": 33772,
    "budget": 27,
-   "en": "Let's look around.",
+   "en": "Vamos a echar un vistazo.",
    "src": "B220:33386",
    "carry": "exact"
   },
   {
    "off": 33799,
    "budget": 15,
-   "en": "Take a taxi",
+   "en": "Tomar un taxi",
    "src": "B220:33413",
    "carry": "exact"
   },
   {
    "off": 33814,
    "budget": 35,
-   "en": "Let's take the taxi, then.",
+   "en": "Entonces tomemos el taxi.",
    "src": "B220:33428",
    "carry": "exact"
   },
   {
    "off": 33849,
    "budget": 9,
-   "en": "Go back",
+   "en": "Vuelve",
    "src": "B220:33463",
    "carry": "exact",
-   "long": "Go back inside"
+   "long": "Volver dentro"
   },
   {
    "off": 33858,
    "budget": 5,
-   "en": "Bldg",
+   "en": "Edif",
    "src": "B220:33472",
    "carry": "exact",
-   "long": "Building"
+   "long": "Edificio"
   },
   {
    "off": 33863,
    "budget": 101,
-   "en": "The flat where Nielsen lived. After￥that affair the other residents seem￥to have moved away.",
+   "en": "El apartamento donde Nielsen vivía, después de ese asunto los otros residentes parecen haberse",
    "src": "B220:33477",
    "carry": "rebroken",
-   "long": "This is the Nielsens' apartment￥building. The other residents seem￥to have moved away after the￥incident.",
+   "long": "Este es el edificio de apartamentos de￥los Nielsens. Los demás vecinos parecen￥haberse mudado después del incidente.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 33964,
    "budget": 41,
-   "en": "This building is now under￥government control.",
+   "en": "Este edificio está ahora bajo control",
    "src": "B220:33574",
    "carry": "candidate_edit",
    "en_candidate": "The building is under state control￥now.",
    "sim": 0.95,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "Este edificio está ahora bajo control￥del gobierno."
   },
   {
    "off": 34005,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B220:33619",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 34012,
    "budget": 37,
-   "en": "I don't see anyone else around.",
+   "en": "No veo a nadie más por aquí.",
    "src": "B220:33626",
    "carry": "exact"
   },
   {
    "off": 34049,
    "budget": 43,
-   "en": "Ah!￥A taxi stands in a good spot.",
+   "en": "Un taxi está en un buen lugar.",
    "src": "B220:33663",
    "carry": "exact",
-   "long": "Oh! There's a taxi parked just where￥we need one."
+   "long": "¡Ah! Hay un taxi estacionado justo donde￥lo necesitamos."
   },
   {
    "off": 34092,
@@ -4816,42 +4935,43 @@
   {
    "off": 34101,
    "budget": 47,
-   "en": "It's a taxi with a human driver.￥He's inside.",
+   "en": "Es un taxi con un conductor humano.",
    "src": "B220:33715",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es un taxi con conductor humano. Está￥dentro."
   },
   {
    "off": 34148,
    "budget": 47,
-   "en": "Illegally parked out front.￥Awaiting a fare.",
+   "en": "Estacionado ilegalmente en el frente,",
    "src": "B220:33762",
    "carry": "exact",
-   "long": "It's parked illegally in front of￥the building. He's probably waiting￥for a fare."
+   "long": "Está estacionado ilegalmente delante del￥edificio. Probablemente está esperando￥un pasajero."
   },
   {
    "off": 34195,
    "budget": 77,
-   "en": "Sealed off against Snatcher￥infection. Nobody lives here now.",
+   "en": "Está aislado de la infección de￥Snatcher.",
    "src": "B220:33809",
    "carry": "rebroken",
-   "long": "The building is quarantined to￥prevent Snatcher infiltration. No￥one lives here now.",
+   "long": "El edificio está en cuarentena para￥evitar la infiltración de Snatcher.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 34272,
    "budget": 81,
-   "en": "Sealed with scene tape. No sign of￥anyone but us calling here.",
+   "en": "Está sellado con cinta de escena, no hay señales de nadie más que nosotros",
    "src": "B220:33882",
    "carry": "candidate_ok",
    "en_candidate": "Sealed with scene tape. No sign of￥anyone but us calling here.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "It's sealed with crime scene tape.￥There's no sign of anyone else￥coming here."
+   "long": "Está sellado con cinta de escena del￥crimen. No hay señales de que nadie más￥venga aquí."
   },
   {
    "off": 34353,
    "budget": 61,
-   "en": "We're a long way from Queen￥Hospital. It's very quiet.",
+   "en": "Estamos muy lejos del Hospital Queen. Es￥muy tranquilo.",
    "src": "B220:33961",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4859,43 +4979,43 @@
   {
    "off": 34414,
    "budget": 41,
-   "en": "Fewer people about than usual today.",
+   "en": "Hoy hay menos gente que de costumbre.",
    "src": "B220:34020",
    "carry": "candidate_ok",
    "en_candidate": "Fewer people about than usual today.",
    "sim": 0.88,
-   "long": "There seem to be fewer people around￥than usual today."
+   "long": "Parece que hoy hay menos gente de lo￥habitual."
   },
   {
    "off": 34455,
    "budget": 31,
-   "en": "Empty, it seems.￥Get in?",
+   "en": "Parece vacío. ¿Entra?",
    "src": "B220:34063",
    "carry": "exact",
-   "long": "It looks available. Shall we get in?"
+   "long": "Parece disponible. ¿Entramos?"
   },
   {
    "off": 34486,
    "budget": 55,
-   "en": "A black taxi, but never mind.￥Let's get in.",
+   "en": "Un taxi negro, pero no importa.",
    "src": "B220:34094",
    "carry": "candidate_ok",
    "en_candidate": "A black taxi, but never mind.￥Let's get in.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "It's an unlicensed taxi, but we have￥no choice. Let's get in."
+   "long": "Es un taxi sin licencia, pero no tenemos￥otra opción."
   },
   {
    "off": 34541,
    "budget": 29,
-   "en": "We're in the taxi.",
+   "en": "Estamos en el taxi.",
    "src": "B220:34151",
    "carry": "exact"
   },
   {
    "off": 34570,
    "budget": 71,
-   "en": "Where to? With a human driver, you￥can go anywhere.",
+   "en": "¿Adónde? Con un conductor humano, puedes￥ir a cualquier sitio.",
    "src": "B220:34180",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4903,53 +5023,53 @@
   {
    "off": 34641,
    "budget": 11,
-   "en": "Say where",
+   "en": "Dígame",
    "src": "B220:34249",
    "carry": "exact",
-   "long": "Give destination"
+   "long": "Indicar el destino"
   },
   {
    "off": 34652,
    "budget": 53,
-   "en": "It's urgent. Get me to JUNKER HQ,￥and hurry.",
+   "en": "Es urgente, llevame a la sede de JUNKER y déjame ir.",
    "src": "B220:34260",
    "carry": "rebroken",
-   "long": "It's an emergency. Get us to JUNKER￥headquarters, fast.",
+   "long": "Es una emergencia. Llévanos a la sede de￥JUNKER, rápido.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 34705,
    "budget": 73,
-   "en": "What? JUNKER headquarters? You're￥going there? Did something happen?",
+   "en": "¿Vas a la sede de JUNKER? ¿Acaso pasó￥algo?",
    "src": "B220:34311",
    "carry": "exact"
   },
   {
    "off": 34778,
    "budget": 17,
-   "en": "I'm in a hurry!",
+   "en": "¡Tengo prisa!",
    "src": "B220:34384",
    "carry": "exact",
-   "long": "We're in a hurry!"
+   "long": "¡Tenemos prisa!"
   },
   {
    "off": 34795,
    "budget": 99,
-   "en": "Don't joke around. This is a taxi￥with a human driver. You can't￥really be going there.",
+   "en": "Esto es un taxi con un conductor humano.",
    "src": "B220:34401",
    "carry": "exact"
   },
   {
    "off": 34894,
    "budget": 47,
-   "en": "Metal, we picked a strange taxi.",
+   "en": "Metal, elegimos un taxi extraño.",
    "src": "B220:34500",
    "carry": "exact"
   },
   {
    "off": 34941,
    "budget": 53,
-   "en": "I'm a JUNKER. Get us to JUNKER￥headquarters, now!",
+   "en": "¡Soy un JUNKER! Llévame a la sede de￥JUNKER, ahora.",
    "src": "B220:34547",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4957,39 +5077,39 @@
   {
    "off": 34994,
    "budget": 51,
-   "en": "Where you're going is fixed. It￥is...",
+   "en": "Dónde vas está arreglado.",
    "src": "B220:34598",
    "carry": "rebroken",
-   "long": "Your destination's already decided.￥You're going to...",
+   "long": "Tu destino ya ha sido decidido.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 35045,
    "budget": 9,
-   "en": "It is?",
+   "en": "¿Es cier",
    "src": "B220:34647",
    "carry": "exact",
-   "long": "To where?"
+   "long": "¿A dónde?"
   },
   {
    "off": 35054,
    "budget": 15,
-   "en": "Hell!＠Ｃ",
+   "en": "¡Diablos!＠Ｃ",
    "src": "B220:34656",
    "carry": "exact"
   },
   {
    "off": 35069,
    "budget": 15,
-   "en": "Chin Shu!!＠Ｃ",
+   "en": "¡Chin Shu!!",
    "src": "B220:34671",
    "carry": "exact",
-   "long": "Chin Shu Ho!＠Ｃ"
+   "long": "¡Chin Shu Ho!＠Ｃ"
   },
   {
    "off": 35084,
    "budget": 5,
-   "en": "Cab",
+   "en": "El",
    "src": "B220:34686",
    "carry": "exact",
    "long": "Interior"
@@ -4997,126 +5117,128 @@
   {
    "off": 35089,
    "budget": 41,
-   "en": "The car is altered to manual only.",
+   "en": "El coche está modificado a manual.",
    "src": "B220:34691",
    "carry": "candidate_ok",
    "en_candidate": "The car is altered to manual only.",
    "sim": 0.98,
-   "long": "The car has been modified for manual￥operation only."
+   "long": "El coche ha sido modificado para un￥funcionamiento manual."
   },
   {
    "off": 35130,
    "budget": 33,
-   "en": "An altered black-taxi car.",
+   "en": "Un taxi negro alterado.",
    "src": "B220:34734",
    "carry": "exact",
-   "long": "It appears to have been modified for￥use as an unlicensed taxi."
+   "long": "Parece haber sido modificado para su uso￥como un taxi sin licencia."
   },
   {
    "off": 35163,
    "budget": 7,
-   "en": "Driver",
+   "en": "Conduc",
    "src": "B220:34767",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Conductor"
   },
   {
    "off": 35170,
    "budget": 83,
-   "en": "He won't turn this way.￥A black taxi; bad if his face￥is seen.",
+   "en": "No va a girar por aquí, un taxi negro,￥malo si su cara es vista.",
    "src": "B220:34774",
    "carry": "rebroken",
-   "long": "He doesn't want to turn around. As￥an unlicensed driver, he probably￥doesn't want us to see his face.",
+   "long": "No quiere darse la vuelta. Como￥conductor sin licencia, probablemente no￥quiere que veamos su cara.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 35253,
    "budget": 33,
-   "en": "Only the back of his head.",
+   "en": "Sólo la parte posterior de su",
    "src": "B220:34855",
    "carry": "exact",
-   "long": "All I can see from here is the back￥of his head."
+   "long": "Todo lo que puedo ver desde aquí es la￥parte posterior de su cabeza."
   },
   {
    "off": 35286,
    "budget": 37,
-   "en": "No driver's licence displayed.",
+   "en": "No hay licencia de conducir.",
    "src": "B220:34888",
    "carry": "exact",
-   "long": "There's no driver identification on￥display."
+   "long": "No hay identificación del conductor en￥exhibición."
   },
   {
    "off": 35323,
    "budget": 75,
-   "en": "No guide unit for Alphaville's￥automatic traffic system either.",
+   "en": "Tampoco hay unidad de guía para el sistema automático de tráfico de",
    "src": "B220:34925",
    "carry": "rebroken",
-   "long": "It doesn't have a guidance unit for￥Alphaville's automated traffic￥system, either.",
+   "long": "Tampoco tiene una unidad de orientación￥para el sistema de tráfico automatizado￥de Alphaville.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 35398,
    "budget": 19,
-   "en": "Average build.",
+   "en": "La construcción",
    "src": "B220:34998",
    "carry": "exact",
-   "long": "He's a man of average height and￥build."
+   "long": "Es un hombre de altura promedio y de￥constitución media."
   },
   {
    "off": 35417,
    "budget": 47,
-   "en": "He's seated, so I can't reckon his￥height.",
+   "en": "Está sentado, así que no puedo calcular su",
    "src": "B220:35017",
    "carry": "rebroken",
-   "long": "I can't calculate his exact height￥while he's seated.",
+   "long": "No puedo calcular su altura exacta￥mientras está sentado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 35464,
    "budget": 61,
-   "en": "This is an unlicensed taxi. Don't￥ask too many questions.",
+   "en": "Es un taxi sin licencia, no hagas￥demasiadas preguntas.",
    "src": "B220:35062",
    "carry": "exact"
   },
   {
    "off": 35525,
    "budget": 79,
-   "en": "The rule is simple: passengers and￥drivers mind their own business.",
+   "en": "La regla es simple: pasajeros y conductores se preocupan por sus propios",
    "src": "B220:35123",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La regla es simple: pasajeros y￥conductores se preocupan por sus propios￥asuntos."
   },
   {
    "off": 35604,
    "budget": 67,
-   "en": "Please, sir. Stop that. Now, where￥to?",
+   "en": "Por favor, señor. Deje de decir eso.￥¿Adónde vamos?",
    "src": "B220:35200",
    "carry": "exact"
   },
   {
    "off": 35671,
    "budget": 13,
-   "en": "Continue",
+   "en": "Continuar",
    "src": "B220:35267",
    "carry": "exact"
   },
   {
    "off": 35684,
    "budget": 31,
-   "en": "Resuming the investigation.",
+   "en": "Reanudar la investigación",
    "src": "B220:35280",
    "carry": "exact"
   },
   {
    "off": 35715,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "src": "B220:35311",
    "carry": "exact"
   },
   {
    "off": 35728,
    "budget": 33,
-   "en": "Ending the investigation.",
+   "en": "Terminando la investigación",
    "src": "B220:35324",
    "carry": "exact"
   },

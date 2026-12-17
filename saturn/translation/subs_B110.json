@@ -21,12 +21,12 @@
    "b1": 6988,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Is he dead?",
+   "en": "¿Está muerto?",
    "rows": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "rows_plain": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "enabled": true,
    "face": [
@@ -47,15 +47,15 @@
    "b1": 58761,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He's only unconscious. An excellent shot, right in the hand.",
+   "en": "Sólo está inconsciente. Un disparo perfecto, justo en la mano.",
    "rows": [
-    "He's only unconscious. An",
-    "excellent shot, right in the",
-    "hand."
+    "Sólo está inconsciente. Un",
+    "disparo perfecto, justo en",
+    "la mano."
    ],
    "rows_plain": [
-    "He's only unconscious. An excellent",
-    "shot, right in the hand."
+    "Sólo está inconsciente. Un disparo",
+    "perfecto, justo en la mano."
    ],
    "enabled": true,
    "face": [
@@ -76,13 +76,13 @@
    "b1": 23365,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's not where I was aiming.",
+   "en": "No es ahí donde estaba apuntando.",
    "rows": [
-    "That's not where I was",
-    "aiming."
+    "No es ahí donde estaba",
+    "apuntando."
    ],
    "rows_plain": [
-    "That's not where I was aiming."
+    "No es ahí donde estaba apuntando."
    ],
    "enabled": true,
    "face": [
@@ -103,14 +103,14 @@
    "b1": 27451,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hey! How long are you going to sleep?",
+   "en": "¡Ey! ¿Cuánto tiempo vas a seguir durmiendo?",
    "rows": [
-    "Hey! How long are you going",
-    "to sleep?"
+    "¡Ey! ¿Cuánto tiempo vas a",
+    "seguir durmiendo?"
    ],
    "rows_plain": [
-    "Hey! How long are you going to",
-    "sleep?"
+    "¡Ey! ¿Cuánto tiempo vas a seguir",
+    "durmiendo?"
    ],
    "enabled": true
   },
@@ -125,12 +125,12 @@
    "b1": 19565,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "Help! Somebody help me!",
+   "en": "¡Ayuda! ¡Alguien ayúdame!",
    "rows": [
-    "Help! Somebody help me!"
+    "¡Ayuda! ¡Alguien ayúdame!"
    ],
    "rows_plain": [
-    "Help! Somebody help me!"
+    "¡Ayuda! ¡Alguien ayúdame!"
    ],
    "enabled": true
   },
@@ -145,13 +145,12 @@
    "b1": 20295,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, you mustn't kill him.",
+   "en": "Gillian, no debes matarlo.",
    "rows": [
-    "Gillian, you mustn't kill",
-    "him."
+    "Gillian, no debes matarlo."
    ],
    "rows_plain": [
-    "Gillian, you mustn't kill him."
+    "Gillian, no debes matarlo."
    ],
    "enabled": true,
    "face": [
@@ -172,14 +171,15 @@
    "b1": 55571,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That violates the second of JUNKER's five rules.",
+   "en": "Eso viola la segunda de las cinco reglas de JUNKER.",
    "rows": [
-    "That violates the second of",
-    "JUNKER's five rules."
+    "Eso viola la segunda de",
+    "las cinco reglas de",
+    "JUNKER."
    ],
    "rows_plain": [
-    "That violates the second of JUNKER's",
-    "five rules."
+    "Eso viola la segunda de las cinco",
+    "reglas de JUNKER."
    ],
    "enabled": true,
    "face": [
@@ -200,14 +200,14 @@
    "b1": 86049,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We need evidence that Ivan is a Snatcher.",
+   "en": "Necesitamos pruebas de que Ivan es un Snatcher.",
    "rows": [
-    "We need evidence that Ivan",
-    "is a Snatcher."
+    "Necesitamos pruebas de que",
+    "Ivan es un Snatcher."
    ],
    "rows_plain": [
-    "We need evidence that Ivan is a",
-    "Snatcher."
+    "Necesitamos pruebas de que Ivan es",
+    "un Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -228,14 +228,15 @@
    "b1": 123982,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The shooting just now counts as self-defense, but...",
+   "en": "El tiroteo ahora cuenta como defensa propia, pero...",
    "rows": [
-    "The shooting just now counts",
-    "as self-defense, but..."
+    "El tiroteo ahora cuenta",
+    "como defensa propia,",
+    "pero..."
    ],
    "rows_plain": [
-    "The shooting just now counts as",
-    "self-defense, but..."
+    "El tiroteo ahora cuenta como",
+    "defensa propia, pero..."
    ],
    "enabled": true,
    "face": [
@@ -256,12 +257,12 @@
    "b1": 10276,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Damn it!",
+   "en": "¡Maldita sea!",
    "rows": [
-    "Damn it!"
+    "¡Maldita sea!"
    ],
    "rows_plain": [
-    "Damn it!"
+    "¡Maldita sea!"
    ],
    "enabled": true,
    "face": [
@@ -282,14 +283,15 @@
    "b1": 52734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's check the bathroom. We might find that sunscreen.",
+   "en": "Vamos a revisar el baño, tal vez encontremos el protector solar.",
    "rows": [
-    "Let's check the bathroom. We",
-    "might find that sunscreen."
+    "Vamos a revisar el baño,",
+    "tal vez encontremos el",
+    "protector solar."
    ],
    "rows_plain": [
-    "Let's check the bathroom. We might",
-    "find that sunscreen."
+    "Vamos a revisar el baño, tal vez",
+    "encontremos el protector solar."
    ],
    "enabled": true,
    "face": [
@@ -310,12 +312,12 @@
    "b1": 9013,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Good idea.",
+   "en": "Es una buena idea.",
    "rows": [
-    "Good idea."
+    "Es una buena idea."
    ],
    "rows_plain": [
-    "Good idea."
+    "Es una buena idea."
    ],
    "enabled": true,
    "face": [
@@ -336,13 +338,12 @@
    "b1": 18542,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's go to the bathroom, then.",
+   "en": "Vamos al baño, entonces.",
    "rows": [
-    "Let's go to the bathroom,",
-    "then."
+    "Vamos al baño, entonces."
    ],
    "rows_plain": [
-    "Let's go to the bathroom, then."
+    "Vamos al baño, entonces."
    ],
    "enabled": true,
    "face": [
@@ -363,12 +364,12 @@
    "b1": 13766,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's what it looks like.",
+   "en": "Eso es lo que parece.",
    "rows": [
-    "That's what it looks like."
+    "Eso es lo que parece."
    ],
    "rows_plain": [
-    "That's what it looks like."
+    "Eso es lo que parece."
    ],
    "enabled": true,
    "face": [
@@ -389,15 +390,15 @@
    "b1": 65990,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "So Ivan's just a drug dealer. That's what he was hiding.",
+   "en": "Así que Ivan es un traficante de drogas. Eso es lo que ocultaba.",
    "rows": [
-    "So Ivan's just a drug",
-    "dealer. That's what he was",
-    "hiding."
+    "Así que Ivan es un",
+    "traficante de drogas. Eso es",
+    "lo que ocultaba."
    ],
    "rows_plain": [
-    "So Ivan's just a drug dealer. That's",
-    "what he was hiding."
+    "Así que Ivan es un traficante de",
+    "drogas. Eso es lo que ocultaba."
    ],
    "enabled": true,
    "face": [
@@ -408,26 +409,52 @@
    "face_src": "own"
   },
   {
-   "id": "B110_f3_0",
+   "id": "B110_f3_0_es1",
    "line": 153,
    "act": 1,
    "sector": 2925,
    "offset": 146,
    "size": 62830,
    "b0": 0,
+   "b1": 56385,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Ivan estaba usando aceite bronceador, no protector solar, cuando practicaba",
+   "rows": [
+    "Ivan estaba usando aceite",
+    "bronceador, no protector",
+    "solar, cuando practicaba"
+   ],
+   "rows_plain": [
+    "Ivan estaba usando aceite",
+    "bronceador, no protector solar,",
+    "cuando practicaba"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B110_f3_0_es2",
+   "line": 153,
+   "act": 1,
+   "sector": 2925,
+   "offset": 146,
+   "size": 62830,
+   "b0": 56385,
    "b1": 62830,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ivan was using tanning oil, not sunscreen, when he went aero-surfing.",
+   "en": "surf aéreo.",
    "rows": [
-    "Ivan was using tanning oil,",
-    "not sunscreen, when he went",
-    "aero-surfing."
+    "surf aéreo."
    ],
    "rows_plain": [
-    "Ivan was using tanning oil, not",
-    "sunscreen, when he went",
-    "aero-surfing."
+    "surf aéreo."
    ],
    "enabled": true,
    "face": [
@@ -448,16 +475,16 @@
    "b1": 49898,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He got that deep tan from ultraviolet rays, the very thing Snatchers fear most.",
+   "en": "Se ha bronceado con los rayos ultravioleta, lo que más temen los Snatchers.",
    "rows": [
-    "He got that deep tan from",
-    "ultraviolet rays, the very",
-    "thing Snatchers fear most."
+    "Se ha bronceado con los",
+    "rayos ultravioleta, lo que",
+    "más temen los Snatchers."
    ],
    "rows_plain": [
-    "He got that deep tan from",
-    "ultraviolet rays, the very thing",
-    "Snatchers fear most."
+    "Se ha bronceado con los rayos",
+    "ultravioleta, lo que más temen los",
+    "Snatchers."
    ],
    "enabled": true,
    "face": [
@@ -478,15 +505,15 @@
    "b1": 55462,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Yet there was nothing wrong with his skin. I can't believe it's artificial.",
+   "en": "Sin embargo, no había nada malo en su piel. No puedo creer que sea artificial.",
    "rows": [
-    "Yet there was nothing wrong",
-    "with his skin. I can't",
-    "believe it's artificial."
+    "Sin embargo, no había nada",
+    "malo en su piel. No puedo",
+    "creer que sea artificial."
    ],
    "rows_plain": [
-    "Yet there was nothing wrong with his",
-    "skin. I can't believe it's",
+    "Sin embargo, no había nada malo en",
+    "su piel. No puedo creer que sea",
     "artificial."
    ],
    "enabled": true,
@@ -508,13 +535,13 @@
    "b1": 25285,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It seems Ivan isn't a Snatcher.",
+   "en": "Parece que Ivan no es un Snatcher.",
    "rows": [
-    "It seems Ivan isn't a",
+    "Parece que Ivan no es un",
     "Snatcher."
    ],
    "rows_plain": [
-    "It seems Ivan isn't a Snatcher."
+    "Parece que Ivan no es un Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -535,12 +562,12 @@
    "b1": 10738,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hey! Wake up!",
+   "en": "¡Despierta!",
    "rows": [
-    "Hey! Wake up!"
+    "¡Despierta!"
    ],
    "rows_plain": [
-    "Hey! Wake up!"
+    "¡Despierta!"
    ],
    "enabled": true
   },
@@ -555,15 +582,14 @@
    "b1": 64983,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "I'm just a dealer. I only handle Liquid Sky. Give me a break.",
+   "en": "Sólo soy un traficante, solo manejo Liquid Sky.",
    "rows": [
-    "I'm just a dealer. I only",
-    "handle Liquid Sky. Give me a",
-    "break."
+    "Sólo soy un traficante,",
+    "solo manejo Liquid Sky."
    ],
    "rows_plain": [
-    "I'm just a dealer. I only handle",
-    "Liquid Sky. Give me a break."
+    "Sólo soy un traficante, solo",
+    "manejo Liquid Sky."
    ],
    "enabled": true
   },
@@ -578,12 +604,13 @@
    "b1": 87769,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "Hurry and call an ambulance!",
+   "en": "¡Apúrate y llama a una ambulancia!",
    "rows": [
-    "Hurry and call an ambulance!"
+    "¡Apúrate y llama a una",
+    "ambulancia!"
    ],
    "rows_plain": [
-    "Hurry and call an ambulance!"
+    "¡Apúrate y llama a una ambulancia!"
    ],
    "enabled": true
   },
@@ -598,15 +625,15 @@
    "b1": 59181,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm not a cop. I'm a JUNKER! I don't care if you're a dealer!",
+   "en": "No soy policía, soy un JUNKER. No me importa si eres un traficante.",
    "rows": [
-    "I'm not a cop. I'm a JUNKER!",
-    "I don't care if you're a",
-    "dealer!"
+    "No soy policía, soy un",
+    "JUNKER. No me importa si",
+    "eres un traficante."
    ],
    "rows_plain": [
-    "I'm not a cop. I'm a JUNKER! I don't",
-    "care if you're a dealer!"
+    "No soy policía, soy un JUNKER. No me",
+    "importa si eres un traficante."
    ],
    "enabled": true
   },
@@ -621,38 +648,63 @@
    "b1": 85868,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I want to know if you're human or a Snatcher!",
+   "en": "¡Quiero saber si eres humano o un Snatcher!",
    "rows": [
-    "I want to know if you're",
-    "human or a Snatcher!"
+    "¡Quiero saber si eres",
+    "humano o un Snatcher!"
    ],
    "rows_plain": [
-    "I want to know if you're human or a",
+    "¡Quiero saber si eres humano o un",
     "Snatcher!"
    ],
    "enabled": true
   },
   {
-   "id": "B110_f10_0",
+   "id": "B110_f10_0_es1",
    "line": 160,
    "act": 1,
    "sector": 3087,
    "offset": 1508,
    "size": 79932,
    "b0": 0,
+   "b1": 67790,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Gillian, la piel de Ivan es normal. Con ese bronceado y sin melanoma,",
+   "rows": [
+    "Gillian, la piel de Ivan es",
+    "normal. Con ese bronceado y",
+    "sin melanoma,"
+   ],
+   "rows_plain": [
+    "Gillian, la piel de Ivan es normal.",
+    "Con ese bronceado y sin melanoma,"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B110_f10_0_es2",
+   "line": 160,
+   "act": 1,
+   "sector": 3087,
+   "offset": 1508,
+   "size": 79932,
+   "b0": 67790,
    "b1": 79932,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, Ivan's skin is normal. With that tan and no melanoma, he's in the clear.",
+   "en": "está limpio.",
    "rows": [
-    "Gillian, Ivan's skin is",
-    "normal. With that tan and no",
-    "melanoma, he's in the clear."
+    "está limpio."
    ],
    "rows_plain": [
-    "Gillian, Ivan's skin is normal. With",
-    "that tan and no melanoma, he's in",
-    "the clear."
+    "está limpio."
    ],
    "enabled": true,
    "face": [
@@ -673,13 +725,15 @@
    "b1": 42154,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "HQ just sent us a scanning warrant.",
+   "en": "El cuartel general acaba de enviarnos una orden de escaneo.",
    "rows": [
-    "HQ just sent us a scanning",
-    "warrant."
+    "El cuartel general acaba de",
+    "enviarnos una orden de",
+    "escaneo."
    ],
    "rows_plain": [
-    "HQ just sent us a scanning warrant."
+    "El cuartel general acaba de",
+    "enviarnos una orden de escaneo."
    ],
    "enabled": true
   },
@@ -694,60 +748,107 @@
    "b1": 68510,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Under Article 18 of the Civil Code,",
+   "en": "En virtud del artículo 18 del Código Civil,",
    "rows": [
-    "Under Article 18 of the",
-    "Civil Code,"
+    "En virtud del artículo 18",
+    "del Código Civil,"
    ],
    "rows_plain": [
-    "Under Article 18 of the Civil Code,"
+    "En virtud del artículo 18 del",
+    "Código Civil,"
    ],
    "enabled": true
   },
   {
-   "id": "B110_f11_0c",
+   "id": "B110_f11_0c_es1",
    "line": 161,
    "act": 1,
    "sector": 3122,
    "offset": 100,
    "size": 122845,
    "b0": 68510,
-   "b1": 122845,
+   "b1": 113076,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "the Human Rights Protection Ordinance on Snatchers, I will now scan Ivan.",
+   "en": "la Ordenanza de Protección de Derechos Humanos ante los Snatchers, ahora voy a",
    "rows": [
-    "the Human Rights Protection",
-    "Ordinance on Snatchers, I",
-    "will now scan Ivan."
+    "la Ordenanza de Protección",
+    "de Derechos Humanos ante los",
+    "Snatchers, ahora voy a"
    ],
    "rows_plain": [
-    "the Human Rights Protection",
-    "Ordinance on Snatchers, I will now",
-    "scan Ivan."
+    "la Ordenanza de Protección de",
+    "Derechos Humanos ante los Snatchers,",
+    "ahora voy a"
    ],
    "enabled": true
   },
   {
-   "id": "B110_f12_0",
+   "id": "B110_f11_0c_es2",
+   "line": 161,
+   "act": 1,
+   "sector": 3122,
+   "offset": 100,
+   "size": 122845,
+   "b0": 113076,
+   "b1": 122845,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "escanear a Ivan.",
+   "rows": [
+    "escanear a Ivan."
+   ],
+   "rows_plain": [
+    "escanear a Ivan."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B110_f12_0_es1",
    "line": 162,
    "act": 1,
    "sector": 3174,
    "offset": 2097,
    "size": 65015,
    "b0": 0,
+   "b1": 57366,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "El escaneo está completo. Ivan Rodríguez es completamente Homo",
+   "rows": [
+    "El escaneo está completo.",
+    "Ivan Rodríguez es",
+    "completamente Homo"
+   ],
+   "rows_plain": [
+    "El escaneo está completo. Ivan",
+    "Rodríguez es completamente Homo"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B110_f12_0_es2",
+   "line": 162,
+   "act": 1,
+   "sector": 3174,
+   "offset": 2097,
+   "size": 65015,
+   "b0": 57366,
    "b1": 65015,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The scan is complete. Ivan Rodriguez is entirely Homo sapiens.",
+   "en": "sapiens.",
    "rows": [
-    "The scan is complete. Ivan",
-    "Rodriguez is entirely Homo",
     "sapiens."
    ],
    "rows_plain": [
-    "The scan is complete. Ivan Rodriguez",
-    "is entirely Homo sapiens."
+    "sapiens."
    ],
    "enabled": true,
    "face": [
@@ -768,15 +869,15 @@
    "b1": 43401,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "That's what I've been telling you! I'm no Snatcher!",
+   "en": "¡Eso es lo que te he estado diciendo! No soy un Snatcher.",
    "rows": [
-    "That's what I've been",
-    "telling you! I'm no",
-    "Snatcher!"
+    "¡Eso es lo que te he estado",
+    "diciendo! No soy un",
+    "Snatcher."
    ],
    "rows_plain": [
-    "That's what I've been telling you!",
-    "I'm no Snatcher!"
+    "¡Eso es lo que te he estado",
+    "diciendo! No soy un Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -797,12 +898,13 @@
    "b1": 63664,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "Get me a doctor, quick!",
+   "en": "¡Tráeme a un médico, rápido!",
    "rows": [
-    "Get me a doctor, quick!"
+    "¡Tráeme a un médico,",
+    "rápido!"
    ],
    "rows_plain": [
-    "Get me a doctor, quick!"
+    "¡Tráeme a un médico, rápido!"
    ],
    "enabled": true,
    "face": [
@@ -823,14 +925,14 @@
    "b1": 18250,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Try packing the wound with your drugs.",
+   "en": "Trata de empacar la herida con tus drogas.",
    "rows": [
-    "Try packing the wound with",
-    "your drugs."
+    "Trata de empacar la herida",
+    "con tus drogas."
    ],
    "rows_plain": [
-    "Try packing the wound with your",
-    "drugs."
+    "Trata de empacar la herida con tus",
+    "drogas."
    ],
    "enabled": true,
    "face": [
@@ -851,12 +953,12 @@
    "b1": 21320,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "What did I ever do to you?",
+   "en": "¿Qué te he hecho?",
    "rows": [
-    "What did I ever do to you?"
+    "¿Qué te he hecho?"
    ],
    "rows_plain": [
-    "What did I ever do to you?"
+    "¿Qué te he hecho?"
    ],
    "enabled": true,
    "face": [
@@ -877,16 +979,15 @@
    "b1": 38540,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The nice men from Narcotics are coming. They will be here soon. Go cry to them.",
+   "en": "Los buenos hombres de Narcóticos están llegando. Pronto estarán aquí.",
    "rows": [
-    "The nice men from Narcotics",
-    "are coming. They will be",
-    "here soon. Go cry to them."
+    "Los buenos hombres de",
+    "Narcóticos están llegando.",
+    "Pronto estarán aquí."
    ],
    "rows_plain": [
-    "The nice men from Narcotics are",
-    "coming. They will be here soon. Go",
-    "cry to them."
+    "Los buenos hombres de Narcóticos",
+    "están llegando. Pronto estarán aquí."
    ],
    "enabled": true,
    "face": [
@@ -907,14 +1008,14 @@
    "b1": 58159,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "Hey! Help me! What did I do? I just love aero-surfing!",
+   "en": "¡Ayuda! ¿Qué he hecho? ¡Me encanta el surf aéreo!",
    "rows": [
-    "Hey! Help me! What did I do?",
-    "I just love aero-surfing!"
+    "¡Ayuda! ¿Qué he hecho? ¡Me",
+    "encanta el surf aéreo!"
    ],
    "rows_plain": [
-    "Hey! Help me! What did I do? I just",
-    "love aero-surfing!"
+    "¡Ayuda! ¿Qué he hecho? ¡Me encanta",
+    "el surf aéreo!"
    ],
    "enabled": true,
    "face": [
@@ -935,15 +1036,15 @@
    "b1": 106960,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "I only wanted to win the championship! I needed money!",
+   "en": "Sólo quería ganar el campeonato, necesitaba dinero.",
    "rows": [
-    "I only wanted to win the",
-    "championship! I needed",
-    "money!"
+    "Sólo quería ganar el",
+    "campeonato, necesitaba",
+    "dinero."
    ],
    "rows_plain": [
-    "I only wanted to win the",
-    "championship! I needed money!"
+    "Sólo quería ganar el campeonato,",
+    "necesitaba dinero."
    ],
    "enabled": true,
    "face": [
@@ -964,14 +1065,14 @@
    "b1": 47535,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "They're only drugs! Even kids have them!",
+   "en": "|Sólo son drogas. ¡Incluso los niños las tienen!",
    "rows": [
-    "They're only drugs! Even",
-    "kids have them!"
+    "|Sólo son drogas. ¡Incluso",
+    "los niños las tienen!"
    ],
    "rows_plain": [
-    "They're only drugs! Even kids have",
-    "them!"
+    "|Sólo son drogas. ¡Incluso los niños",
+    "las tienen!"
    ],
    "enabled": true
   },
@@ -986,14 +1087,14 @@
    "b1": 29324,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "So Ivan Rodriguez wasn't a Snatcher at all.",
+   "en": "|Así que Ivan Rodríguez no era un Snatcher en absoluto.",
    "rows": [
-    "So Ivan Rodriguez wasn't a",
-    "Snatcher at all."
+    "|Así que Ivan Rodríguez no",
+    "era un Snatcher en absoluto."
    ],
    "rows_plain": [
-    "So Ivan Rodriguez wasn't a Snatcher",
-    "at all."
+    "|Así que Ivan Rodríguez no era un",
+    "Snatcher en absoluto."
    ],
    "enabled": true,
    "face": [
@@ -1014,15 +1115,15 @@
    "b1": 74754,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Unlucky for him. His face just happened to match. That leaves Freddy Nielsen.",
+   "en": "|Mala suerte para él. Su cara simplemente coincidió. Eso deja a Freddy Nielsen.",
    "rows": [
-    "Unlucky for him. His face",
-    "just happened to match. That",
-    "leaves Freddy Nielsen."
+    "|Mala suerte para él. Su",
+    "cara simplemente coincidió.",
+    "Eso deja a Freddy Nielsen."
    ],
    "rows_plain": [
-    "Unlucky for him. His face just",
-    "happened to match. That leaves",
+    "|Mala suerte para él. Su cara",
+    "simplemente coincidió. Eso deja a",
     "Freddy Nielsen."
    ],
    "enabled": true,
@@ -1044,12 +1145,12 @@
    "b1": 10635,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ow!",
+   "en": "|¡Ay!",
    "rows": [
-    "Ow!"
+    "|¡Ay!"
    ],
    "rows_plain": [
-    "Ow!"
+    "|¡Ay!"
    ],
    "enabled": true,
    "note": "line 254 (Gillian's cry after Ivan's attack) plays here too: found uncarded by the regression (satsubcheck UNCARDED); B120_c4f22 is the same line"

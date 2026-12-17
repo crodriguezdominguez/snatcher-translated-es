@@ -21,12 +21,12 @@
    "size": 19666,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What?!",
+   "en": "¿Qué es eso?",
    "rows": [
-    "What?!"
+    "¿Qué es eso?"
    ],
    "rows_plain": [
-    "What?!"
+    "¿Qué es eso?"
    ],
    "enabled": true,
    "face_char": 5
@@ -42,12 +42,12 @@
    "size": 14790,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What was that?",
+   "en": "¿Qué fue eso?",
    "rows": [
-    "What was that?"
+    "¿Qué fue eso?"
    ],
    "rows_plain": [
-    "What was that?"
+    "¿Qué fue eso?"
    ],
    "enabled": true,
    "face_char": 1
@@ -63,14 +63,14 @@
    "size": 147074,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A man screamed. Has something happened to Jean?",
+   "en": "Un hombre gritó. ¿Le ha pasado algo a Jean?",
    "rows": [
-    "A man screamed. Has",
-    "something happened to Jean?"
+    "Un hombre gritó. ¿Le ha",
+    "pasado algo a Jean?"
    ],
    "rows_plain": [
-    "A man screamed. Has something",
-    "happened to Jean?"
+    "Un hombre gritó. ¿Le ha pasado",
+    "algo a Jean?"
    ],
    "enabled": true,
    "face_char": 5
@@ -86,15 +86,15 @@
    "size": 339168,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Careful, Gillian. I'm detecting several moving objects.",
+   "en": "Cuidado, Gillian, estoy detectando varios objetos en movimiento.",
    "rows": [
-    "Careful, Gillian. I'm",
-    "detecting several moving",
-    "objects."
+    "Cuidado, Gillian, estoy",
+    "detectando varios objetos",
+    "en movimiento."
    ],
    "rows_plain": [
-    "Careful, Gillian. I'm detecting",
-    "several moving objects."
+    "Cuidado, Gillian, estoy detectando",
+    "varios objetos en movimiento."
    ],
    "enabled": true,
    "face_char": 5
@@ -110,14 +110,15 @@
    "size": 339168,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Snatchers or Insectors may be hiding nearby.",
+   "en": "Los Snatcher o los insectores pueden estar escondidos cerca.",
    "rows": [
-    "Snatchers or Insectors may",
-    "be hiding nearby."
+    "Los Snatcher o los",
+    "insectores pueden estar",
+    "escondidos cerca."
    ],
    "rows_plain": [
-    "Snatchers or Insectors may be hiding",
-    "nearby."
+    "Los Snatcher o los insectores pueden",
+    "estar escondidos cerca."
    ],
    "enabled": true,
    "face_char": 5
@@ -133,12 +134,12 @@
    "size": 66198,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's an Insector?",
+   "en": "¿Qué es un Insector?",
    "rows": [
-    "What's an Insector?"
+    "¿Qué es un Insector?"
    ],
    "rows_plain": [
-    "What's an Insector?"
+    "¿Qué es un Insector?"
    ],
    "enabled": true,
    "face_char": 1
@@ -154,15 +155,16 @@
    "size": 400276,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A spider-shaped robot the Snatchers use as a warning sensor.",
+   "en": "Un robot con forma de araña que usan los Snatcher como sensor de advertencia.",
    "rows": [
-    "A spider-shaped robot the",
-    "Snatchers use as a warning",
-    "sensor."
+    "Un robot con forma de araña",
+    "que usan los Snatcher como",
+    "sensor de advertencia."
    ],
    "rows_plain": [
-    "A spider-shaped robot the Snatchers",
-    "use as a warning sensor."
+    "Un robot con forma de araña que usan",
+    "los Snatcher como sensor de",
+    "advertencia."
    ],
    "enabled": true,
    "face_char": 5
@@ -178,15 +180,15 @@
    "size": 400276,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They're small, but they attack with needle guns. Be careful.",
+   "en": "Son pequeños, pero atacan con pistolas de aguja. Cuidado.",
    "rows": [
-    "They're small, but they",
-    "attack with needle guns. Be",
-    "careful."
+    "Son pequeños, pero atacan",
+    "con pistolas de aguja.",
+    "Cuidado."
    ],
    "rows_plain": [
-    "They're small, but they attack with",
-    "needle guns. Be careful."
+    "Son pequeños, pero atacan con",
+    "pistolas de aguja. Cuidado."
    ],
    "enabled": true,
    "face_char": 5
@@ -202,12 +204,12 @@
    "size": 144990,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Little John!",
+   "en": "¡Little John!",
    "rows": [
-    "Little John!"
+    "¡Little John!"
    ],
    "rows_plain": [
-    "Little John!"
+    "¡Little John!"
    ],
    "enabled": true,
    "face_char": 5
@@ -223,12 +225,12 @@
    "size": 123866,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Little John?",
+   "en": "¿Little John?",
    "rows": [
-    "Little John?"
+    "¿Little John?"
    ],
    "rows_plain": [
-    "Little John?"
+    "¿Little John?"
    ],
    "enabled": true,
    "face_char": 1
@@ -244,14 +246,14 @@
    "size": 297782,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He's Jean Jack Gibson's personal Navigator.",
+   "en": "Es el navegador personal de Jean Jack Gibson.",
    "rows": [
-    "He's Jean Jack Gibson's",
-    "personal Navigator."
+    "Es el navegador personal de",
+    "Jean Jack Gibson."
    ],
    "rows_plain": [
-    "He's Jean Jack Gibson's personal",
-    "Navigator."
+    "Es el navegador personal de Jean",
+    "Jack Gibson."
    ],
    "enabled": true,
    "face_char": 5
@@ -267,14 +269,15 @@
    "size": 311090,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "How's Little John's memory? If it's intact, take it out.",
+   "en": "¿Está intacto el chip de memoria de Little John? Si lo está, sácalo.",
    "rows": [
-    "How's Little John's memory?",
-    "If it's intact, take it out."
+    "¿Está intacto el chip de",
+    "memoria de Little John? Si",
+    "lo está, sácalo."
    ],
    "rows_plain": [
-    "How's Little John's memory? If it's",
-    "intact, take it out."
+    "¿Está intacto el chip de memoria de",
+    "Little John? Si lo está, sácalo."
    ],
    "enabled": true,
    "face_char": 1
@@ -290,14 +293,14 @@
    "size": 318910,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's recover his memory, just in case.",
+   "en": "Recuperemos su memoria, por si acaso.",
    "rows": [
-    "Let's recover his memory,",
-    "just in case."
+    "Recuperemos su memoria,",
+    "por si acaso."
    ],
    "rows_plain": [
-    "Let's recover his memory, just in",
-    "case."
+    "Recuperemos su memoria, por si",
+    "acaso."
    ],
    "enabled": true,
    "face_char": 5
@@ -313,13 +316,13 @@
    "size": 238290,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I've recovered the memory chip.",
+   "en": "He recuperado el chip de memoria.",
    "rows": [
-    "I've recovered the memory",
-    "chip."
+    "He recuperado el chip de",
+    "memoria."
    ],
    "rows_plain": [
-    "I've recovered the memory chip."
+    "He recuperado el chip de memoria."
    ],
    "enabled": true,
    "face_char": 5
@@ -335,13 +338,14 @@
    "size": 180102,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The bastards. Look what they did.",
+   "en": "Los hijos de puta, mira lo que hicieron.",
    "rows": [
-    "The bastards. Look what they",
-    "did."
+    "Los hijos de puta, mira lo",
+    "que hicieron."
    ],
    "rows_plain": [
-    "The bastards. Look what they did."
+    "Los hijos de puta, mira lo que",
+    "hicieron."
    ],
    "enabled": true,
    "face_char": 1
@@ -357,14 +361,16 @@
    "size": 687226,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A scan of Jean's stomach shows damage extending",
+   "en": "Una exploración del estómago de Jean muestra que el daño se extiende",
    "rows": [
-    "A scan of Jean's stomach",
-    "shows damage extending"
+    "Una exploración del",
+    "estómago de Jean muestra",
+    "que el daño se extiende"
    ],
    "rows_plain": [
-    "A scan of Jean's stomach shows",
-    "damage extending"
+    "Una exploración del estómago de",
+    "Jean muestra que el daño se",
+    "extiende"
    ],
    "enabled": true,
    "face_char": 5
@@ -380,14 +386,14 @@
    "size": 687226,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "from the submucosa into the muscle layer.",
+   "en": "desde la submucosa hasta la capa muscular.",
    "rows": [
-    "from the submucosa into the",
-    "muscle layer."
+    "desde la submucosa hasta",
+    "la capa muscular."
    ],
    "rows_plain": [
-    "from the submucosa into the muscle",
-    "layer."
+    "desde la submucosa hasta la capa",
+    "muscular."
    ],
    "enabled": true,
    "face_char": 5
@@ -403,12 +409,14 @@
    "size": 183150,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gibson had a stomach ulcer?",
+   "en": "¿Gibson tenía una úlcera estomacal?",
    "rows": [
-    "Gibson had a stomach ulcer?"
+    "¿Gibson tenía una úlcera",
+    "estomacal?"
    ],
    "rows_plain": [
-    "Gibson had a stomach ulcer?"
+    "¿Gibson tenía una úlcera",
+    "estomacal?"
    ],
    "enabled": true,
    "face_char": 1
@@ -424,14 +432,14 @@
    "size": 366374,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. There are remains in his stomach, too.",
+   "en": "Sí, también hay restos en su estómago.",
    "rows": [
-    "Yes. There are remains in",
-    "his stomach, too."
+    "Sí, también hay restos en",
+    "su estómago."
    ],
    "rows_plain": [
-    "Yes. There are remains in his",
-    "stomach, too."
+    "Sí, también hay restos en su",
+    "estómago."
    ],
    "enabled": true,
    "face_char": 5
@@ -447,37 +455,57 @@
    "size": 602918,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Something left?",
+   "en": "¿Le queda algo?",
    "rows": [
-    "Something left?"
+    "¿Le queda algo?"
    ],
    "rows_plain": [
-    "Something left?"
+    "¿Le queda algo?"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B020_015b",
+   "id": "B020_015b_es1",
    "reel": 21,
    "sdaif": "SDAIF_21.AIF",
    "rate": 24000,
    "frames": 150716,
    "b0": 66186,
+   "b1": 442412,
+   "size": 602918,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Si lo identificamos y hasta dónde se ha digerido, podremos rastrear",
+   "rows": [
+    "Si lo identificamos y hasta",
+    "dónde se ha digerido,",
+    "podremos rastrear"
+   ],
+   "rows_plain": [
+    "Si lo identificamos y hasta dónde se",
+    "ha digerido, podremos rastrear"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B020_015b_es2",
+   "reel": 21,
+   "sdaif": "SDAIF_21.AIF",
+   "rate": 24000,
+   "frames": 150716,
+   "b0": 442412,
    "b1": 595254,
    "size": 602918,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "If we identify it and how far it's digested, we can retrace Gibson's movements.",
+   "en": "los movimientos de Gibson.",
    "rows": [
-    "If we identify it and how",
-    "far it's digested, we can",
-    "retrace Gibson's movements."
+    "los movimientos de Gibson."
    ],
    "rows_plain": [
-    "If we identify it and how far it's",
-    "digested, we can retrace Gibson's",
-    "movements."
+    "los movimientos de Gibson."
    ],
    "enabled": true,
    "face_char": 1
@@ -493,13 +521,14 @@
    "size": 341018,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll analyze the hair sample now.",
+   "en": "Voy a analizar la muestra de cabello ahora.",
    "rows": [
-    "I'll analyze the hair sample",
-    "now."
+    "Voy a analizar la muestra",
+    "de cabello ahora."
    ],
    "rows_plain": [
-    "I'll analyze the hair sample now."
+    "Voy a analizar la muestra de",
+    "cabello ahora."
    ],
    "enabled": true,
    "face_char": 5
@@ -515,87 +544,151 @@
    "size": 399854,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Analysis complete. Displaying results.",
+   "en": "El análisis está completo, mostrando los resultados.",
    "rows": [
-    "Analysis complete.",
-    "Displaying results."
+    "El análisis está completo,",
+    "mostrando los resultados."
    ],
    "rows_plain": [
-    "Analysis complete. Displaying",
-    "results."
+    "El análisis está completo, mostrando",
+    "los resultados."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B020_018",
+   "id": "B020_018_es1",
    "reel": 24,
    "sdaif": "SDAIF_24.AIF",
    "rate": 24000,
    "frames": 1023231,
    "b0": 54,
-   "b1": 829234,
+   "b1": 767813,
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "1. Nuclear sex chromatin staining of the root sheath shows 46XY, a male.",
+   "en": "1. La mancha de cromatina sexual nuclear de la vaina de raíz muestra 46XY, un",
    "rows": [
-    "1. Nuclear sex chromatin",
-    "staining of the root sheath",
-    "shows 46XY, a male."
+    "1. La mancha de cromatina",
+    "sexual nuclear de la vaina",
+    "de raíz muestra 46XY, un"
    ],
    "rows_plain": [
-    "1. Nuclear sex chromatin staining of",
-    "the root sheath shows 46XY, a male."
+    "1. La mancha de cromatina sexual",
+    "nuclear de la vaina de raíz",
+    "muestra 46XY, un"
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B020_018b",
+   "id": "B020_018_es2",
+   "reel": 24,
+   "sdaif": "SDAIF_24.AIF",
+   "rate": 24000,
+   "frames": 1023231,
+   "b0": 767813,
+   "b1": 829234,
+   "size": 4092978,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "varón.",
+   "rows": [
+    "varón."
+   ],
+   "rows_plain": [
+    "varón."
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B020_018b_es1",
    "reel": 24,
    "sdaif": "SDAIF_24.AIF",
    "rate": 24000,
    "frames": 1023231,
    "b0": 829234,
-   "b1": 1600830,
+   "b1": 1417874,
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "2. The hair is brown, with a hair index of 65. It's wavy hair of European ancestry.",
+   "en": "2. El cabello es marrón, con un índice de cabello de 65. Es pelo ondulado",
    "rows": [
-    "2. The hair is brown, with a",
-    "hair index of 65. It's wavy",
-    "hair of European ancestry."
+    "2. El cabello es marrón, con",
+    "un índice de cabello de 65.",
+    "Es pelo ondulado"
    ],
    "rows_plain": [
-    "2. The hair is brown, with a hair",
-    "index of 65. It's wavy hair of",
-    "European ancestry."
+    "2. El cabello es marrón, con un",
+    "índice de cabello de 65. Es pelo",
+    "ondulado"
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B020_018c",
+   "id": "B020_018b_es2",
+   "reel": 24,
+   "sdaif": "SDAIF_24.AIF",
+   "rate": 24000,
+   "frames": 1023231,
+   "b0": 1417874,
+   "b1": 1600830,
+   "size": 4092978,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "de ascendencia europea.",
+   "rows": [
+    "de ascendencia europea."
+   ],
+   "rows_plain": [
+    "de ascendencia europea."
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B020_018c_es1",
    "reel": 24,
    "sdaif": "SDAIF_24.AIF",
    "rate": 24000,
    "frames": 1023231,
    "b0": 1600830,
+   "b1": 2090977,
+   "size": 4092978,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "3. El tejido adjunto y las raíces gruesas indican que el cabello fue",
+   "rows": [
+    "3. El tejido adjunto y las",
+    "raíces gruesas indican que",
+    "el cabello fue"
+   ],
+   "rows_plain": [
+    "3. El tejido adjunto y las raíces",
+    "gruesas indican que el cabello fue"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B020_018c_es2",
+   "reel": 24,
+   "sdaif": "SDAIF_24.AIF",
+   "rate": 24000,
+   "frames": 1023231,
+   "b0": 2090977,
    "b1": 2156818,
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "3. Attached tissue and thick roots show that the hair was pulled out.",
+   "en": "arrancado.",
    "rows": [
-    "3. Attached tissue and thick",
-    "roots show that the hair was",
-    "pulled out."
+    "arrancado."
    ],
    "rows_plain": [
-    "3. Attached tissue and thick roots",
-    "show that the hair was pulled out."
+    "arrancado."
    ],
    "enabled": true,
    "face_char": 5
@@ -611,38 +704,60 @@
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "4. An enzyme antibody test gives type A, Rh negative.",
+   "en": "4. Una prueba de anticuerpo de enzimas da tipo A, Rh negativo.",
    "rows": [
-    "4. An enzyme antibody test",
-    "gives type A, Rh negative."
+    "4. Una prueba de",
+    "anticuerpo de enzimas da",
+    "tipo A, Rh negativo."
    ],
    "rows_plain": [
-    "4. An enzyme antibody test gives",
-    "type A, Rh negative."
+    "4. Una prueba de anticuerpo de",
+    "enzimas da tipo A, Rh negativo."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B020_018e",
+   "id": "B020_018e_es1",
    "reel": 24,
    "sdaif": "SDAIF_24.AIF",
    "rate": 24000,
    "frames": 1023231,
    "b0": 2684650,
+   "b1": 3077247,
+   "size": 4092978,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "5. La composición y disposición celular indican una proteína",
+   "rows": [
+    "5. La composición y",
+    "disposición celular",
+    "indican una proteína"
+   ],
+   "rows_plain": [
+    "5. La composición y disposición",
+    "celular indican una proteína"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B020_018e_es2",
+   "reel": 24,
+   "sdaif": "SDAIF_24.AIF",
+   "rate": 24000,
+   "frames": 1023231,
+   "b0": 3077247,
    "b1": 3151706,
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "5. Cell composition and arrangement indicate artificial protein.",
+   "en": "artificial.",
    "rows": [
-    "5. Cell composition and",
-    "arrangement indicate",
-    "artificial protein."
+    "artificial."
    ],
    "rows_plain": [
-    "5. Cell composition and arrangement",
-    "indicate artificial protein."
+    "artificial."
    ],
    "enabled": true,
    "face_char": 5
@@ -658,14 +773,14 @@
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The results suggest Jean pulled this hair",
+   "en": "Los resultados sugieren que Jean arrancó este pelo",
    "rows": [
-    "The results suggest Jean",
-    "pulled this hair"
+    "Los resultados sugieren que",
+    "Jean arrancó este pelo"
    ],
    "rows_plain": [
-    "The results suggest Jean pulled this",
-    "hair"
+    "Los resultados sugieren que Jean",
+    "arrancó este pelo"
    ],
    "enabled": true,
    "face_char": 5
@@ -681,14 +796,14 @@
    "size": 4092978,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "from the killer's head while they were fighting.",
+   "en": "de la cabeza del asesino mientras peleaban.",
    "rows": [
-    "from the killer's head while",
-    "they were fighting."
+    "de la cabeza del asesino",
+    "mientras peleaban."
    ],
    "rows_plain": [
-    "from the killer's head while they",
-    "were fighting."
+    "de la cabeza del asesino mientras",
+    "peleaban."
    ],
    "enabled": true,
    "face_char": 5
@@ -704,14 +819,14 @@
    "size": 965818,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The hair probably belongs to the killer:",
+   "en": "El pelo probablemente pertenece al asesino:",
    "rows": [
-    "The hair probably belongs to",
-    "the killer:"
+    "El pelo probablemente",
+    "pertenece al asesino:"
    ],
    "rows_plain": [
-    "The hair probably belongs to the",
-    "killer:"
+    "El pelo probablemente pertenece al",
+    "asesino:"
    ],
    "enabled": true,
    "face_char": 5
@@ -727,15 +842,15 @@
    "size": 965818,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "a Snatcher posing as a European male with type A negative blood.",
+   "en": "un Snatcher disfrazado de hombre europeo con sangre tipo A negativo.",
    "rows": [
-    "a Snatcher posing as a",
-    "European male with type A",
-    "negative blood."
+    "un Snatcher disfrazado de",
+    "hombre europeo con sangre",
+    "tipo A negativo."
    ],
    "rows_plain": [
-    "a Snatcher posing as a European male",
-    "with type A negative blood."
+    "un Snatcher disfrazado de hombre",
+    "europeo con sangre tipo A negativo."
    ],
    "enabled": true,
    "face_char": 5
@@ -751,13 +866,13 @@
    "size": 331918,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll analyze the skin sample now.",
+   "en": "Analizaré la muestra de piel ahora.",
    "rows": [
-    "I'll analyze the skin sample",
-    "now."
+    "Analizaré la muestra de piel",
+    "ahora."
    ],
    "rows_plain": [
-    "I'll analyze the skin sample now."
+    "Analizaré la muestra de piel ahora."
    ],
    "enabled": true,
    "face_char": 5
@@ -773,14 +888,15 @@
    "size": 2041462,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "1. An enzyme antibody test gives type O, Rh negative.",
+   "en": "1. Una prueba de anticuerpo de enzimas da tipo O, Rh negativo.",
    "rows": [
-    "1. An enzyme antibody test",
-    "gives type O, Rh negative."
+    "1. Una prueba de",
+    "anticuerpo de enzimas da",
+    "tipo O, Rh negativo."
    ],
    "rows_plain": [
-    "1. An enzyme antibody test gives",
-    "type O, Rh negative."
+    "1. Una prueba de anticuerpo de",
+    "enzimas da tipo O, Rh negativo."
    ],
    "enabled": true,
    "face_char": 5
@@ -796,14 +912,15 @@
    "size": 2041462,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "2. Sex chromatin staining shows 46XX, a female.",
+   "en": "2. La mancha de cromatina sexual muestra 46XX, una hembra.",
    "rows": [
-    "2. Sex chromatin staining",
-    "shows 46XX, a female."
+    "2. La mancha de cromatina",
+    "sexual muestra 46XX, una",
+    "hembra."
    ],
    "rows_plain": [
-    "2. Sex chromatin staining shows",
-    "46XX, a female."
+    "2. La mancha de cromatina sexual",
+    "muestra 46XX, una hembra."
    ],
    "enabled": true,
    "face_char": 5
@@ -819,15 +936,15 @@
    "size": 2041462,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "3. Cell composition and arrangement indicate artificial protein.",
+   "en": "3. Composición y arreglo celular indican proteína artificial.",
    "rows": [
-    "3. Cell composition and",
-    "arrangement indicate",
-    "artificial protein."
+    "3. Composición y arreglo",
+    "celular indican proteína",
+    "artificial."
    ],
    "rows_plain": [
-    "3. Cell composition and arrangement",
-    "indicate artificial protein."
+    "3. Composición y arreglo celular",
+    "indican proteína artificial."
    ],
    "enabled": true,
    "face_char": 5
@@ -843,14 +960,15 @@
    "size": 2041462,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "4. The melanocyte count shows white ancestry.",
+   "en": "4. El recuento de melanocitos muestra ascendencia blanca.",
    "rows": [
-    "4. The melanocyte count",
-    "shows white ancestry."
+    "4. El recuento de",
+    "melanocitos muestra",
+    "ascendencia blanca."
    ],
    "rows_plain": [
-    "4. The melanocyte count shows white",
-    "ancestry."
+    "4. El recuento de melanocitos",
+    "muestra ascendencia blanca."
    ],
    "enabled": true,
    "face_char": 5
@@ -866,15 +984,16 @@
    "size": 1907246,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The results suggest Jean scratched his attacker during their struggle,",
+   "en": "Los resultados sugieren que Jean rascó a su atacante durante la lucha,",
    "rows": [
-    "The results suggest Jean",
-    "scratched his attacker",
-    "during their struggle,"
+    "Los resultados sugieren que",
+    "Jean rascó a su atacante",
+    "durante la lucha,"
    ],
    "rows_plain": [
-    "The results suggest Jean scratched",
-    "his attacker during their struggle,"
+    "Los resultados sugieren que Jean",
+    "rascó a su atacante durante la",
+    "lucha,"
    ],
    "enabled": true,
    "face_char": 5
@@ -890,13 +1009,13 @@
    "size": 1907246,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "leaving skin under his fingernails.",
+   "en": "dejando piel bajo sus uñas.",
    "rows": [
-    "leaving skin under his",
-    "fingernails."
+    "dejando piel bajo sus",
+    "uñas."
    ],
    "rows_plain": [
-    "leaving skin under his fingernails."
+    "dejando piel bajo sus uñas."
    ],
    "enabled": true,
    "face_char": 5
@@ -912,14 +1031,14 @@
    "size": 1907246,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The skin probably belongs to the killer:",
+   "en": "La piel probablemente pertenece al asesino:",
    "rows": [
-    "The skin probably belongs to",
-    "the killer:"
+    "La piel probablemente",
+    "pertenece al asesino:"
    ],
    "rows_plain": [
-    "The skin probably belongs to the",
-    "killer:"
+    "La piel probablemente pertenece al",
+    "asesino:"
    ],
    "enabled": true,
    "face_char": 5
@@ -935,15 +1054,16 @@
    "size": 1907246,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "a Snatcher posing as a European female with type O negative blood.",
+   "en": "a Snatcher posando como una hembra europea con sangre negativa tipo O.",
    "rows": [
-    "a Snatcher posing as a",
-    "European female with type O",
-    "negative blood."
+    "a Snatcher posando como",
+    "una hembra europea con",
+    "sangre negativa tipo O."
    ],
    "rows_plain": [
-    "a Snatcher posing as a European",
-    "female with type O negative blood."
+    "a Snatcher posando como una hembra",
+    "europea con sangre negativa tipo",
+    "O."
    ],
    "enabled": true,
    "face_char": 5
@@ -959,39 +1079,59 @@
    "size": 492506,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll cut open Jean's stomach and analyze its contents.",
+   "en": "Abriré el estómago de Jean y analizaré su contenido.",
    "rows": [
-    "I'll cut open Jean's stomach",
-    "and analyze its contents."
+    "Abriré el estómago de Jean",
+    "y analizaré su contenido."
    ],
    "rows_plain": [
-    "I'll cut open Jean's stomach and",
-    "analyze its contents."
+    "Abriré el estómago de Jean y",
+    "analizaré su contenido."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B020_031",
+   "id": "B020_031_es1",
    "reel": 30,
    "sdaif": "SDAIF_30.AIF",
    "rate": 24000,
    "frames": 248006,
    "b0": 54,
+   "b1": 382439,
+   "size": 992078,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Basándose en estos resultados, la comida ha estado siendo digerida",
+   "rows": [
+    "Basándose en estos",
+    "resultados, la comida ha",
+    "estado siendo digerida"
+   ],
+   "rows_plain": [
+    "Basándose en estos resultados, la",
+    "comida ha estado siendo digerida"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B020_031_es2",
+   "reel": 30,
+   "sdaif": "SDAIF_30.AIF",
+   "rate": 24000,
+   "frames": 248006,
+   "b0": 382439,
    "b1": 525834,
    "size": 992078,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Based on these results, the food has been digesting for about three hours.",
+   "en": "durante unas tres horas.",
    "rows": [
-    "Based on these results, the",
-    "food has been digesting for",
-    "about three hours."
+    "durante unas tres horas."
    ],
    "rows_plain": [
-    "Based on these results, the food has",
-    "been digesting for about three",
-    "hours."
+    "durante unas tres horas."
    ],
    "enabled": true,
    "face_char": 5
@@ -1007,14 +1147,14 @@
    "size": 992078,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The remains are protein. The meat is cetacean.",
+   "en": "Los restos son proteínas y la carne es cetácea.",
    "rows": [
-    "The remains are protein. The",
-    "meat is cetacean."
+    "Los restos son proteínas y",
+    "la carne es cetácea."
    ],
    "rows_plain": [
-    "The remains are protein. The meat is",
-    "cetacean."
+    "Los restos son proteínas y la",
+    "carne es cetácea."
    ],
    "enabled": true,
    "face_char": 5
@@ -1030,12 +1170,12 @@
    "size": 142390,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Cetacean?",
+   "en": "¿El cetáceo?",
    "rows": [
-    "Cetacean?"
+    "¿El cetáceo?"
    ],
    "rows_plain": [
-    "Cetacean?"
+    "¿El cetáceo?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1051,16 +1191,16 @@
    "size": 656670,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Whale meat. Gibson must have eaten whale meat somewhere three hours ago.",
+   "en": "Carne de ballena. Gibson debió comer carne de ballena hace unas tres horas.",
    "rows": [
-    "Whale meat. Gibson must have",
-    "eaten whale meat somewhere",
-    "three hours ago."
+    "Carne de ballena. Gibson",
+    "debió comer carne de ballena",
+    "hace unas tres horas."
    ],
    "rows_plain": [
-    "Whale meat. Gibson must have eaten",
-    "whale meat somewhere three hours",
-    "ago."
+    "Carne de ballena. Gibson debió comer",
+    "carne de ballena hace unas tres",
+    "horas."
    ],
    "enabled": true,
    "face_char": 5
@@ -1076,12 +1216,12 @@
    "size": 186598,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Motion detected!",
+   "en": "¡Detecto movimiento!",
    "rows": [
-    "Motion detected!"
+    "¡Detecto movimiento!"
    ],
    "rows_plain": [
-    "Motion detected!"
+    "¡Detecto movimiento!"
    ],
    "enabled": true,
    "face_char": 5
@@ -1097,12 +1237,12 @@
    "size": 114438,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A Snatcher?",
+   "en": "¡Vamos a ver!",
    "rows": [
-    "A Snatcher?"
+    "¡Vamos a ver!"
    ],
    "rows_plain": [
-    "A Snatcher?"
+    "¡Vamos a ver!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1118,12 +1258,12 @@
    "size": 131054,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's go and see!",
+   "en": "¡Vamos a ver!",
    "rows": [
-    "Let's go and see!"
+    "¡Vamos a ver!"
    ],
    "rows_plain": [
-    "Let's go and see!"
+    "¡Vamos a ver!"
    ],
    "enabled": true,
    "face_char": 5
@@ -1139,12 +1279,12 @@
    "size": 199406,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wh-what's this?!",
+   "en": "¡¿Qu-qué es esto?!",
    "rows": [
-    "Wh-what's this?!"
+    "¡¿Qu-qué es esto?!"
    ],
    "rows_plain": [
-    "Wh-what's this?!"
+    "¡¿Qu-qué es esto?!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1160,12 +1300,12 @@
    "size": 218534,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A time bomb!",
+   "en": "¡Una bomba de tiempo!",
    "rows": [
-    "A time bomb!"
+    "¡Una bomba de tiempo!"
    ],
    "rows_plain": [
-    "A time bomb!"
+    "¡Una bomba de tiempo!"
    ],
    "enabled": true,
    "face_char": 1,
@@ -1182,13 +1322,13 @@
    "size": 224570,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We have to get out! There's no time!",
+   "en": "Tenemos que salir, no hay tiempo.",
    "rows": [
-    "We have to get out! There's",
-    "no time!"
+    "Tenemos que salir, no hay",
+    "tiempo."
    ],
    "rows_plain": [
-    "We have to get out! There's no time!"
+    "Tenemos que salir, no hay tiempo."
    ],
    "enabled": true,
    "face_char": 5
@@ -1204,12 +1344,12 @@
    "size": 87778,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's get outside!",
+   "en": "¡Vamos afuera!",
    "rows": [
-    "Let's get outside!"
+    "¡Vamos afuera!"
    ],
    "rows_plain": [
-    "Let's get outside!"
+    "¡Vamos afuera!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1225,12 +1365,12 @@
    "size": 107610,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I can't!",
+   "en": "¡No puedo!",
    "rows": [
-    "I can't!"
+    "¡No puedo!"
    ],
    "rows_plain": [
-    "I can't!"
+    "¡No puedo!"
    ],
    "enabled": true,
    "face_char": 5
@@ -1246,12 +1386,12 @@
    "size": 112810,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's wrong? Hurry!",
+   "en": "¿Qué pasa? ¡Apúrate!",
    "rows": [
-    "What's wrong? Hurry!"
+    "¿Qué pasa? ¡Apúrate!"
    ],
    "rows_plain": [
-    "What's wrong? Hurry!"
+    "¿Qué pasa? ¡Apúrate!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1267,12 +1407,12 @@
    "size": 159950,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "My legs have given out.",
+   "en": "Mis piernas ya no responden.",
    "rows": [
-    "My legs have given out."
+    "Mis piernas ya no responden."
    ],
    "rows_plain": [
-    "My legs have given out."
+    "Mis piernas ya no responden."
    ],
    "enabled": true,
    "face_char": 5
@@ -1288,14 +1428,14 @@
    "size": 241542,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Stop arguing! Run! It's going to blow!",
+   "en": "¡Deja de discutir! ¡Corre! Va a explotar.",
    "rows": [
-    "Stop arguing! Run! It's",
-    "going to blow!"
+    "¡Deja de discutir! ¡Corre!",
+    "Va a explotar."
    ],
    "rows_plain": [
-    "Stop arguing! Run! It's going to",
-    "blow!"
+    "¡Deja de discutir! ¡Corre! Va a",
+    "explotar."
    ],
    "enabled": true,
    "face_char": 1
@@ -1311,12 +1451,14 @@
    "size": 193386,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's no use. I can't move.",
+   "en": "No sirve de nada, no puedo moverme.",
    "rows": [
-    "It's no use. I can't move."
+    "No sirve de nada, no puedo",
+    "moverme."
    ],
    "rows_plain": [
-    "It's no use. I can't move."
+    "No sirve de nada, no puedo",
+    "moverme."
    ],
    "enabled": true,
    "face_char": 5
@@ -1332,12 +1474,12 @@
    "size": 230690,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You're a handful! Here!",
+   "en": "¡Eres un problema! ¡Toma!",
    "rows": [
-    "You're a handful! Here!"
+    "¡Eres un problema! ¡Toma!"
    ],
    "rows_plain": [
-    "You're a handful! Here!"
+    "¡Eres un problema! ¡Toma!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1353,12 +1495,14 @@
    "size": 211482,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's no use. I can't move.",
+   "en": "No sirve de nada, no puedo moverme.",
    "rows": [
-    "It's no use. I can't move."
+    "No sirve de nada, no puedo",
+    "moverme."
    ],
    "rows_plain": [
-    "It's no use. I can't move."
+    "No sirve de nada, no puedo",
+    "moverme."
    ],
    "enabled": true,
    "face_char": 5
@@ -1374,14 +1518,14 @@
    "size": 280162,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Whew, that was a shock! My ears are ringing.",
+   "en": "Uf, eso fue un susto. Me zumban los oídos.",
    "rows": [
-    "Whew, that was a shock! My",
-    "ears are ringing."
+    "Uf, eso fue un susto. Me",
+    "zumban los oídos."
    ],
    "rows_plain": [
-    "Whew, that was a shock! My ears are",
-    "ringing."
+    "Uf, eso fue un susto. Me zumban los",
+    "oídos."
    ],
    "enabled": true,
    "face_char": 1
@@ -1397,13 +1541,12 @@
    "size": 261378,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You left the volume turned up.",
+   "en": "Dejaste el volumen alto.",
    "rows": [
-    "You left the volume turned",
-    "up."
+    "Dejaste el volumen alto."
    ],
    "rows_plain": [
-    "You left the volume turned up."
+    "Dejaste el volumen alto."
    ],
    "enabled": true,
    "face_char": 5
@@ -1419,12 +1562,12 @@
    "size": 177410,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Damn those Snatchers!",
+   "en": "¡Malditos Snatchers!",
    "rows": [
-    "Damn those Snatchers!"
+    "¡Malditos Snatchers!"
    ],
    "rows_plain": [
-    "Damn those Snatchers!"
+    "¡Malditos Snatchers!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1440,15 +1583,14 @@
    "size": 557734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's all right. I've recorded all the evidence at the scene.",
+   "en": "Está bien, he grabado todas las pruebas en el lugar.",
    "rows": [
-    "It's all right. I've",
-    "recorded all the evidence at",
-    "the scene."
+    "Está bien, he grabado todas",
+    "las pruebas en el lugar."
    ],
    "rows_plain": [
-    "It's all right. I've recorded all",
-    "the evidence at the scene."
+    "Está bien, he grabado todas las",
+    "pruebas en el lugar."
    ],
    "enabled": true,
    "face_char": 5
@@ -1464,13 +1606,13 @@
    "size": 557734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's head back to headquarters.",
+   "en": "Volvamos al cuartel general.",
    "rows": [
-    "Let's head back to",
-    "headquarters."
+    "Volvamos al cuartel",
+    "general."
    ],
    "rows_plain": [
-    "Let's head back to headquarters."
+    "Volvamos al cuartel general."
    ],
    "enabled": true,
    "face_char": 5

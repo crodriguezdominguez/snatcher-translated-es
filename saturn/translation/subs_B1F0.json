@@ -21,12 +21,12 @@
    "b1": 14390,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where are you taking us?",
+   "en": "¿A dónde nos llevas?",
    "rows": [
-    "Where are you taking us?"
+    "¿A dónde nos llevas?"
    ],
    "rows_plain": [
-    "Where are you taking us?"
+    "¿A dónde nos llevas?"
    ],
    "enabled": true,
    "face": [
@@ -47,14 +47,14 @@
    "b1": 34600,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Something's wrong. The Tricycle is out of control.",
+   "en": "Algo está mal, el triciclo está fuera de control.",
    "rows": [
-    "Something's wrong. The",
-    "Tricycle is out of control."
+    "Algo está mal, el triciclo",
+    "está fuera de control."
    ],
    "rows_plain": [
-    "Something's wrong. The Tricycle is",
-    "out of control."
+    "Algo está mal, el triciclo está",
+    "fuera de control."
    ],
    "enabled": true
   },
@@ -69,13 +69,13 @@
    "b1": 17124,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Switch from autopilot to manual!",
+   "en": "¡Pasa de piloto automático a manual!",
    "rows": [
-    "Switch from autopilot to",
+    "¡Pasa de piloto automático a",
     "manual!"
    ],
    "rows_plain": [
-    "Switch from autopilot to manual!"
+    "¡Pasa de piloto automático a manual!"
    ],
    "enabled": true
   },
@@ -90,14 +90,14 @@
    "b1": 37000,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood. Switched to manual control.",
+   "en": "Entendido, cambiado a control manual.",
    "rows": [
-    "Understood. Switched to",
-    "manual control."
+    "Entendido, cambiado a",
+    "control manual."
    ],
    "rows_plain": [
-    "Understood. Switched to manual",
-    "control."
+    "Entendido, cambiado a control",
+    "manual."
    ],
    "enabled": true
   },
@@ -112,12 +112,12 @@
    "b1": 7802,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "How is it?",
+   "en": "¿Cómo va?",
    "rows": [
-    "How is it?"
+    "¿Cómo va?"
    ],
    "rows_plain": [
-    "How is it?"
+    "¿Cómo va?"
    ],
    "enabled": true
   },
@@ -132,12 +132,12 @@
    "b1": 25499,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They're gone! No brakes!",
+   "en": "¡Se han ido! ¡No hay frenos!",
    "rows": [
-    "They're gone! No brakes!"
+    "¡Se han ido! ¡No hay frenos!"
    ],
    "rows_plain": [
-    "They're gone! No brakes!"
+    "¡Se han ido! ¡No hay frenos!"
    ],
    "enabled": true
   },
@@ -152,13 +152,13 @@
    "b1": 30471,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal! Check the brakes! Hurry!",
+   "en": "¡Métal, revisa los frenos! ¡Rápido!",
    "rows": [
-    "Metal! Check the brakes!",
-    "Hurry!"
+    "¡Métal, revisa los frenos!",
+    "¡Rápido!"
    ],
    "rows_plain": [
-    "Metal! Check the brakes! Hurry!"
+    "¡Métal, revisa los frenos! ¡Rápido!"
    ],
    "enabled": true
   },
@@ -173,13 +173,14 @@
    "b1": 22526,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A Snatcher must have sabotaged them!",
+   "en": "¡Un Snatcher debe haberlos sabotado!",
    "rows": [
-    "A Snatcher must have",
-    "sabotaged them!"
+    "¡Un Snatcher debe haberlos",
+    "sabotado!"
    ],
    "rows_plain": [
-    "A Snatcher must have sabotaged them!"
+    "¡Un Snatcher debe haberlos",
+    "sabotado!"
    ],
    "enabled": true
   },
@@ -194,15 +195,15 @@
    "b1": 41021,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Sabotage? Of course! Only one person could sabotage the Tricycle!",
+   "en": "¿Sabotaje? ¡Por supuesto! ¡Solo una persona podía sabotear el triciclo!",
    "rows": [
-    "Sabotage? Of course! Only",
-    "one person could sabotage",
-    "the Tricycle!"
+    "¿Sabotaje? ¡Por supuesto!",
+    "¡Solo una persona podía",
+    "sabotear el triciclo!"
    ],
    "rows_plain": [
-    "Sabotage? Of course! Only one person",
-    "could sabotage the Tricycle!"
+    "¿Sabotaje? ¡Por supuesto! ¡Solo una",
+    "persona podía sabotear el triciclo!"
    ],
    "enabled": true
   },
@@ -217,13 +218,13 @@
    "b1": 39350,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Never mind that! Do something, Gillian!",
+   "en": "¡No te preocupes, haz algo, Gillian!",
    "rows": [
-    "Never mind that! Do",
-    "something, Gillian!"
+    "¡No te preocupes, haz",
+    "algo, Gillian!"
    ],
    "rows_plain": [
-    "Never mind that! Do something,",
+    "¡No te preocupes, haz algo,",
     "Gillian!"
    ],
    "enabled": true
@@ -239,14 +240,14 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "To hell with it! Metal, put your feet out on my signal!",
+   "en": "¡A la mierda! ¡Métal, pon los pies en mi señal!",
    "rows": [
-    "To hell with it! Metal, put",
-    "your feet out on my signal!"
+    "¡A la mierda! ¡Métal, pon",
+    "los pies en mi señal!"
    ],
    "rows_plain": [
-    "To hell with it! Metal, put your",
-    "feet out on my signal!"
+    "¡A la mierda! ¡Métal, pon los pies",
+    "en mi señal!"
    ],
    "enabled": true,
    "face_char": 1
@@ -262,12 +263,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Our feet?",
+   "en": "¿Nuestros pies?",
    "rows": [
-    "Our feet?"
+    "¿Nuestros pies?"
    ],
    "rows_plain": [
-    "Our feet?"
+    "¿Nuestros pies?"
    ],
    "enabled": true,
    "face_char": 5
@@ -283,41 +284,60 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ready? Here goes! One, two, three! Ow! Hot! Metal, it's no good! We can't stop!",
+   "en": "¿Listo? ¡Allá voy! ¡Uno, dos, tres! ¡Quema! Metal, ¡no podemos parar!",
    "rows": [
-    "Ready? Here goes! One, two,",
-    "three! Ow! Hot! Metal, it's",
-    "no good! We can't stop!"
+    "¿Listo? ¡Allá voy! ¡Uno,",
+    "dos, tres! ¡Quema! Metal,",
+    "¡no podemos parar!"
    ],
    "rows_plain": [
-    "Ready? Here goes! One, two, three!",
-    "Ow! Hot! Metal, it's no good! We",
-    "can't stop!"
+    "¿Listo? ¡Allá voy! ¡Uno, dos, tres!",
+    "¡Quema! Metal, ¡no podemos parar!"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B1F0_r_05",
+   "id": "B1F0_r_05_es1",
    "reel": 61,
    "sdaif": "SDAIF_61.AIF",
    "rate": 30000,
    "frames": 2269722,
    "b0": 918130,
+   "b1": 1188120,
+   "size": 4539498,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "¡Gillian! ¡Hay una curva cerrada en 500 metros! ¡No podemos tomarla a",
+   "rows": [
+    "¡Gillian! ¡Hay una curva",
+    "cerrada en 500 metros! ¡No",
+    "podemos tomarla a"
+   ],
+   "rows_plain": [
+    "¡Gillian! ¡Hay una curva cerrada en",
+    "500 metros! ¡No podemos tomarla a"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B1F0_r_05_es2",
+   "reel": 61,
+   "sdaif": "SDAIF_61.AIF",
+   "rate": 30000,
+   "frames": 2269722,
+   "b0": 1188120,
    "b1": 1246814,
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian! There's a sharp bend in 500 meters! We can't make the turn at this speed!",
+   "en": "esta velocidad!",
    "rows": [
-    "Gillian! There's a sharp",
-    "bend in 500 meters! We can't",
-    "make the turn at this speed!"
+    "esta velocidad!"
    ],
    "rows_plain": [
-    "Gillian! There's a sharp bend in 500",
-    "meters! We can't make the turn at",
-    "this speed!"
+    "esta velocidad!"
    ],
    "enabled": true,
    "face_char": 5
@@ -333,13 +353,13 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian! Gillian! Hey, Gillian!",
+   "en": "¡Gillian! ¡Gillian! ¡Oye, Gillian!",
    "rows": [
-    "Gillian! Gillian! Hey,",
+    "¡Gillian! ¡Gillian! ¡Oye,",
     "Gillian!"
    ],
    "rows_plain": [
-    "Gillian! Gillian! Hey, Gillian!"
+    "¡Gillian! ¡Gillian! ¡Oye, Gillian!"
    ],
    "enabled": true,
    "face_char": 7
@@ -355,12 +375,12 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh?",
+   "en": "¿Eh?",
    "rows": [
-    "Huh?"
+    "¿Eh?"
    ],
    "rows_plain": [
-    "Huh?"
+    "¿Eh?"
    ],
    "enabled": true,
    "face_char": 1
@@ -376,12 +396,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hey! Over here!",
+   "en": "¡Aquí!",
    "rows": [
-    "Hey! Over here!"
+    "¡Aquí!"
    ],
    "rows_plain": [
-    "Hey! Over here!"
+    "¡Aquí!"
    ],
    "enabled": true,
    "face_char": 7
@@ -397,12 +417,12 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What?",
+   "en": "¿Qué?",
    "rows": [
-    "What?"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?"
+    "¿Qué?"
    ],
    "enabled": true,
    "face_char": 1
@@ -418,12 +438,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Over here, Gillian!",
+   "en": "¡Aquí, Gillian!",
    "rows": [
-    "Over here, Gillian!"
+    "¡Aquí, Gillian!"
    ],
    "rows_plain": [
-    "Over here, Gillian!"
+    "¡Aquí, Gillian!"
    ],
    "enabled": true,
    "face_char": 7
@@ -439,12 +459,12 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam!",
+   "en": "¡Randam!",
    "rows": [
-    "Randam!"
+    "¡Randam!"
    ],
    "rows_plain": [
-    "Randam!"
+    "¡Randam!"
    ],
    "enabled": true,
    "face_char": 1
@@ -460,13 +480,13 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Jump over here, Gillian! Hurry!",
+   "en": "¡Salta hacia aquí, Gillian!",
    "rows": [
-    "Jump over here, Gillian!",
-    "Hurry!"
+    "¡Salta hacia aquí,",
+    "Gillian!"
    ],
    "rows_plain": [
-    "Jump over here, Gillian! Hurry!"
+    "¡Salta hacia aquí, Gillian!"
    ],
    "enabled": true,
    "face_char": 7
@@ -482,13 +502,13 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Three hundred meters to the bend!",
+   "en": "¡A trescientos metros de la curva!",
    "rows": [
-    "Three hundred meters to the",
-    "bend!"
+    "¡A trescientos metros de",
+    "la curva!"
    ],
    "rows_plain": [
-    "Three hundred meters to the bend!"
+    "¡A trescientos metros de la curva!"
    ],
    "enabled": true,
    "face_char": 5
@@ -504,12 +524,12 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You go first, Metal!",
+   "en": "¡Vas primero, Metal!",
    "rows": [
-    "You go first, Metal!"
+    "¡Vas primero, Metal!"
    ],
    "rows_plain": [
-    "You go first, Metal!"
+    "¡Vas primero, Metal!"
    ],
    "enabled": true,
    "face_char": 1
@@ -525,12 +545,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No! Not another jump!",
+   "en": "¡No! ¡Otro salto más!",
    "rows": [
-    "No! Not another jump!"
+    "¡No! ¡Otro salto más!"
    ],
    "rows_plain": [
-    "No! Not another jump!"
+    "¡No! ¡Otro salto más!"
    ],
    "enabled": true,
    "face_char": 5
@@ -546,12 +566,13 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hurry! The bend's coming!",
+   "en": "¡Rápido! ¡La curva se acerca!",
    "rows": [
-    "Hurry! The bend's coming!"
+    "¡Rápido! ¡La curva se",
+    "acerca!"
    ],
    "rows_plain": [
-    "Hurry! The bend's coming!"
+    "¡Rápido! ¡La curva se acerca!"
    ],
    "enabled": true,
    "face_char": 7
@@ -567,12 +588,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "All right! Here goes!",
+   "en": "¡Está bien, aquí va!",
    "rows": [
-    "All right! Here goes!"
+    "¡Está bien, aquí va!"
    ],
    "rows_plain": [
-    "All right! Here goes!"
+    "¡Está bien, aquí va!"
    ],
    "enabled": true,
    "face_char": 5
@@ -588,14 +609,14 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "All right, Gillian! Your turn! Hold your course!",
+   "en": "¡Está bien, Gillian, es tu turno. ¡Mantén el rumbo!",
    "rows": [
-    "All right, Gillian! Your",
-    "turn! Hold your course!"
+    "¡Está bien, Gillian, es tu",
+    "turno. ¡Mantén el rumbo!"
    ],
    "rows_plain": [
-    "All right, Gillian! Your turn! Hold",
-    "your course!"
+    "¡Está bien, Gillian, es tu turno.",
+    "¡Mantén el rumbo!"
    ],
    "enabled": true,
    "face_char": 7
@@ -611,12 +632,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "One hundred meters left!",
+   "en": "¡Quedan cien metros!",
    "rows": [
-    "One hundred meters left!"
+    "¡Quedan cien metros!"
    ],
    "rows_plain": [
-    "One hundred meters left!"
+    "¡Quedan cien metros!"
    ],
    "enabled": true,
    "face_char": 5
@@ -632,12 +653,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Jump, Gillian!",
+   "en": "¡Salta, Gillian!",
    "rows": [
-    "Jump, Gillian!"
+    "¡Salta, Gillian!"
    ],
    "rows_plain": [
-    "Jump, Gillian!"
+    "¡Salta, Gillian!"
    ],
    "enabled": true,
    "face_char": 7
@@ -653,12 +674,13 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I can't! I can't time it!",
+   "en": "¡No puedo, no puedo cronometrarlo!",
    "rows": [
-    "I can't! I can't time it!"
+    "¡No puedo, no puedo",
+    "cronometrarlo!"
    ],
    "rows_plain": [
-    "I can't! I can't time it!"
+    "¡No puedo, no puedo cronometrarlo!"
    ],
    "enabled": true,
    "face_char": 1
@@ -674,12 +696,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Fifty meters!",
+   "en": "¡50 metros!",
    "rows": [
-    "Fifty meters!"
+    "¡50 metros!"
    ],
    "rows_plain": [
-    "Fifty meters!"
+    "¡50 metros!"
    ],
    "enabled": true,
    "face_char": 5
@@ -695,12 +717,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hurry, Gillian!",
+   "en": "¡Ánimo, Gillian!",
    "rows": [
-    "Hurry, Gillian!"
+    "¡Ánimo, Gillian!"
    ],
    "rows_plain": [
-    "Hurry, Gillian!"
+    "¡Ánimo, Gillian!"
    ],
    "enabled": true,
    "face_char": 7
@@ -716,12 +738,12 @@
    "size": 4539498,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Thirty meters!",
+   "en": "¡30 metros!",
    "rows": [
-    "Thirty meters!"
+    "¡30 metros!"
    ],
    "rows_plain": [
-    "Thirty meters!"
+    "¡30 metros!"
    ],
    "enabled": true,
    "face_char": 5
@@ -737,12 +759,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hurry! Hurry!",
+   "en": "¡Rápido! ¡Rápido!",
    "rows": [
-    "Hurry! Hurry!"
+    "¡Rápido! ¡Rápido!"
    ],
    "rows_plain": [
-    "Hurry! Hurry!"
+    "¡Rápido! ¡Rápido!"
    ],
    "enabled": true,
    "face_char": 7
@@ -758,12 +780,12 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's no use!",
+   "en": "¡No sirve de nada!",
    "rows": [
-    "It's no use!"
+    "¡No sirve de nada!"
    ],
    "rows_plain": [
-    "It's no use!"
+    "¡No sirve de nada!"
    ],
    "enabled": true,
    "face_char": 1
@@ -779,12 +801,12 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Now!",
+   "en": "¡Ahora!",
    "rows": [
-    "Now!"
+    "¡Ahora!"
    ],
    "rows_plain": [
-    "Now!"
+    "¡Ahora!"
    ],
    "enabled": true,
    "face_char": 7
@@ -800,13 +822,13 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, it's me. Listen carefully.",
+   "en": "Gillian, soy yo. Escucha bien.",
    "rows": [
-    "Gillian, it's me. Listen",
-    "carefully."
+    "Gillian, soy yo. Escucha",
+    "bien."
    ],
    "rows_plain": [
-    "Gillian, it's me. Listen carefully."
+    "Gillian, soy yo. Escucha bien."
    ],
    "enabled": true,
    "face_char": 13
@@ -822,14 +844,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Queen Hospital underwent major construction",
+   "en": "El Hospital Queen sufrió grandes obras de construcción.",
    "rows": [
-    "Queen Hospital underwent",
-    "major construction"
+    "El Hospital Queen sufrió",
+    "grandes obras de",
+    "construcción."
    ],
    "rows_plain": [
-    "Queen Hospital underwent major",
-    "construction"
+    "El Hospital Queen sufrió grandes",
+    "obras de construcción."
    ],
    "enabled": true,
    "face_char": 13
@@ -845,15 +868,14 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "in 2030 to expand its underground facilities. That's right.",
+   "en": "En 2030 para ampliar sus instalaciones subterráneas.",
    "rows": [
-    "in 2030 to expand its",
-    "underground facilities.",
-    "That's right."
+    "En 2030 para ampliar sus",
+    "instalaciones subterráneas."
    ],
    "rows_plain": [
-    "in 2030 to expand its underground",
-    "facilities. That's right."
+    "En 2030 para ampliar sus",
+    "instalaciones subterráneas."
    ],
    "enabled": true,
    "face_char": 13
@@ -869,14 +891,14 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The hospital has an underground level.",
+   "en": "El hospital tiene un nivel bajo tierra.",
    "rows": [
-    "The hospital has an",
-    "underground level."
+    "El hospital tiene un nivel",
+    "bajo tierra."
    ],
    "rows_plain": [
-    "The hospital has an underground",
-    "level."
+    "El hospital tiene un nivel bajo",
+    "tierra."
    ],
    "enabled": true,
    "face_char": 13
@@ -892,16 +914,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Underground construction is unusual in Neo Kobe. That's why there was a record.",
+   "en": "La construcción subterránea es inusual en Neo Kobe.",
    "rows": [
-    "Underground construction is",
-    "unusual in Neo Kobe. That's",
-    "why there was a record."
+    "La construcción",
+    "subterránea es inusual en",
+    "Neo Kobe."
    ],
    "rows_plain": [
-    "Underground construction is unusual",
-    "in Neo Kobe. That's why there was a",
-    "record."
+    "La construcción subterránea es",
+    "inusual en Neo Kobe."
    ],
    "enabled": true,
    "face_char": 13
@@ -917,12 +938,12 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "There's more.",
+   "en": "Hay más que eso.",
    "rows": [
-    "There's more."
+    "Hay más que eso."
    ],
    "rows_plain": [
-    "There's more."
+    "Hay más que eso."
    ],
    "enabled": true,
    "face_char": 13
@@ -938,40 +959,60 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The director, Chin Shu Ho, once had his practice suspended",
+   "en": "El director, Chin Shu Ho, una vez tuvo su práctica suspendida",
    "rows": [
-    "The director, Chin Shu Ho,",
-    "once had his practice",
-    "suspended"
+    "El director, Chin Shu Ho,",
+    "una vez tuvo su práctica",
+    "suspendida"
    ],
    "rows_plain": [
-    "The director, Chin Shu Ho, once had",
-    "his practice suspended"
+    "El director, Chin Shu Ho, una vez",
+    "tuvo su práctica suspendida"
    ],
    "enabled": true,
    "face_char": 13
   },
   {
-   "id": "B1F0_j_00h",
+   "id": "B1F0_j_00h_es1",
    "reel": 102,
    "sdaif": "SDAIF_A2.AIF",
    "rate": 24000,
    "frames": 2936239,
    "b0": 1342846,
+   "b1": 1598626,
+   "size": 5872532,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "por realizar operaciones ilegales de madre subrogada en una",
+   "rows": [
+    "por realizar operaciones",
+    "ilegales de madre subrogada",
+    "en una"
+   ],
+   "rows_plain": [
+    "por realizar operaciones ilegales de",
+    "madre subrogada en una"
+   ],
+   "enabled": true,
+   "face_char": 13
+  },
+  {
+   "id": "B1F0_j_00h_es2",
+   "reel": 102,
+   "sdaif": "SDAIF_A2.AIF",
+   "rate": 24000,
+   "frames": 2936239,
+   "b0": 1598626,
    "b1": 1704466,
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "for performing illegal surrogate-mother operations in an underground facility.",
+   "en": "instalación subterránea.",
    "rows": [
-    "for performing illegal",
-    "surrogate-mother operations",
-    "in an underground facility."
+    "instalación subterránea."
    ],
    "rows_plain": [
-    "for performing illegal",
-    "surrogate-mother operations in an",
-    "underground facility."
+    "instalación subterránea."
    ],
    "enabled": true,
    "face_char": 13
@@ -987,14 +1028,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So there's a treatment facility underground.",
+   "en": "Así que hay una instalación de tratamiento bajo tierra.",
    "rows": [
-    "So there's a treatment",
-    "facility underground."
+    "Así que hay una",
+    "instalación de tratamiento",
+    "bajo tierra."
    ],
    "rows_plain": [
-    "So there's a treatment facility",
-    "underground."
+    "Así que hay una instalación de",
+    "tratamiento bajo tierra."
    ],
    "enabled": true,
    "face_char": 1
@@ -1010,16 +1052,16 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Exactly. Chin Shu Ho is servicing the Snatchers in the underground facility.",
+   "en": "Exacto. Chin Shu Ho está sirviendo a los Snatchers en la instalación subterránea.",
    "rows": [
-    "Exactly. Chin Shu Ho is",
-    "servicing the Snatchers in",
-    "the underground facility."
+    "Exacto. Chin Shu Ho está",
+    "sirviendo a los Snatchers en",
+    "la instalación subterránea."
    ],
    "rows_plain": [
-    "Exactly. Chin Shu Ho is servicing",
-    "the Snatchers in the underground",
-    "facility."
+    "Exacto. Chin Shu Ho está sirviendo a",
+    "los Snatchers en la instalación",
+    "subterránea."
    ],
    "enabled": true,
    "face_char": 5
@@ -1035,12 +1077,14 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then Chin is a Snatcher too.",
+   "en": "Entonces Chin también es un Snatcher.",
    "rows": [
-    "Then Chin is a Snatcher too."
+    "Entonces Chin también es",
+    "un Snatcher."
    ],
    "rows_plain": [
-    "Then Chin is a Snatcher too."
+    "Entonces Chin también es un",
+    "Snatcher."
    ],
    "enabled": true,
    "face_char": 1
@@ -1056,15 +1100,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They must have snatched him to get access to his facilities.",
+   "en": "Deben haberlo secuestrado para acceder a sus instalaciones.",
    "rows": [
-    "They must have snatched him",
-    "to get access to his",
-    "facilities."
+    "Deben haberlo secuestrado",
+    "para acceder a sus",
+    "instalaciones."
    ],
    "rows_plain": [
-    "They must have snatched him to get",
-    "access to his facilities."
+    "Deben haberlo secuestrado para",
+    "acceder a sus instalaciones."
    ],
    "enabled": true,
    "face_char": 1
@@ -1080,14 +1124,15 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The facilities above ground are a cover for it.",
+   "en": "Las instalaciones sobre el suelo son una cubierta para ello.",
    "rows": [
-    "The facilities above ground",
-    "are a cover for it."
+    "Las instalaciones sobre el",
+    "suelo son una cubierta",
+    "para ello."
    ],
    "rows_plain": [
-    "The facilities above ground are a",
-    "cover for it."
+    "Las instalaciones sobre el suelo",
+    "son una cubierta para ello."
    ],
    "enabled": true,
    "face_char": 5
@@ -1103,15 +1148,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "If we hit this hospital, we can stop their advance. This is it, Metal.",
+   "en": "Si alcanzamos este hospital, podemos detener su avance.",
    "rows": [
-    "If we hit this hospital, we",
-    "can stop their advance. This",
-    "is it, Metal."
+    "Si alcanzamos este",
+    "hospital, podemos detener",
+    "su avance."
    ],
    "rows_plain": [
-    "If we hit this hospital, we can stop",
-    "their advance. This is it, Metal."
+    "Si alcanzamos este hospital,",
+    "podemos detener su avance."
    ],
    "enabled": true,
    "face_char": 1
@@ -1127,14 +1172,13 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We're going into the Snatchers' base.",
+   "en": "Vamos a la base de los Snatchers.",
    "rows": [
-    "We're going into the",
-    "Snatchers' base."
+    "Vamos a la base de los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "We're going into the Snatchers'",
-    "base."
+    "Vamos a la base de los Snatchers."
    ],
    "enabled": true,
    "face_char": 1
@@ -1150,12 +1194,12 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian.",
+   "en": "- ¿Qué quieres decir?",
    "rows": [
-    "Gillian."
+    "- ¿Qué quieres decir?"
    ],
    "rows_plain": [
-    "Gillian."
+    "- ¿Qué quieres decir?"
    ],
    "enabled": true,
    "face_char": 13
@@ -1171,12 +1215,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hmm?",
+   "en": "- ¿Hmm?",
    "rows": [
-    "Hmm?"
+    "- ¿Hmm?"
    ],
    "rows_plain": [
-    "Hmm?"
+    "- ¿Hmm?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1192,15 +1236,13 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "It's dangerous work, isn't it? I want you to come back safely.",
+   "en": "Es un trabajo peligroso, ¿verdad?",
    "rows": [
-    "It's dangerous work, isn't",
-    "it? I want you to come back",
-    "safely."
+    "Es un trabajo peligroso,",
+    "¿verdad?"
    ],
    "rows_plain": [
-    "It's dangerous work, isn't it? I",
-    "want you to come back safely."
+    "Es un trabajo peligroso, ¿verdad?"
    ],
    "enabled": true,
    "face_char": 13
@@ -1216,12 +1258,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie.",
+   "en": "¿Por qué no?",
    "rows": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "rows_plain": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1237,16 +1279,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I left because I thought you were forcing yourself, or rather, I felt it.",
+   "en": "Me fui porque pensé que te estabas forzando, o mejor dicho, lo sentí.",
    "rows": [
-    "I left because I thought you",
-    "were forcing yourself, or",
-    "rather, I felt it."
+    "Me fui porque pensé que te",
+    "estabas forzando, o mejor",
+    "dicho, lo sentí."
    ],
    "rows_plain": [
-    "I left because I thought you were",
-    "forcing yourself, or rather, I felt",
-    "it."
+    "Me fui porque pensé que te estabas",
+    "forzando, o mejor dicho, lo sentí."
    ],
    "enabled": true,
    "face_char": 13
@@ -1262,14 +1303,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I wondered if the wedding rings we wore",
+   "en": "Me preguntaba si los anillos de bodas que usábamos",
    "rows": [
-    "I wondered if the wedding",
-    "rings we wore"
+    "Me preguntaba si los",
+    "anillos de bodas que",
+    "usábamos"
    ],
    "rows_plain": [
-    "I wondered if the wedding rings we",
-    "wore"
+    "Me preguntaba si los anillos de",
+    "bodas que usábamos"
    ],
    "enabled": true,
    "face_char": 13
@@ -1285,14 +1327,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "when we were found had become a burden to you.",
+   "en": "Cuando nos encontraron, se había convertido en una carga para ti.",
    "rows": [
-    "when we were found had",
-    "become a burden to you."
+    "Cuando nos encontraron, se",
+    "había convertido en una",
+    "carga para ti."
    ],
    "rows_plain": [
-    "when we were found had become a",
-    "burden to you."
+    "Cuando nos encontraron, se había",
+    "convertido en una carga para ti."
    ],
    "enabled": true,
    "face_char": 13
@@ -1308,15 +1351,16 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "If only those rings kept us together, it would be too sad.",
+   "en": "Si solo esos anillos nos mantuvieran unidos, sería demasiado triste.",
    "rows": [
-    "If only those rings kept us",
-    "together, it would be too",
-    "sad."
+    "Si solo esos anillos nos",
+    "mantuvieran unidos, sería",
+    "demasiado triste."
    ],
    "rows_plain": [
-    "If only those rings kept us",
-    "together, it would be too sad."
+    "Si solo esos anillos nos",
+    "mantuvieran unidos, sería",
+    "demasiado triste."
    ],
    "enabled": true,
    "face_char": 13
@@ -1332,12 +1376,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's not true.",
+   "en": "Eso no es cierto.",
    "rows": [
-    "That's not true."
+    "Eso no es cierto."
    ],
    "rows_plain": [
-    "That's not true."
+    "Eso no es cierto."
    ],
    "enabled": true,
    "face_char": 1
@@ -1353,37 +1397,58 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I'll be waiting, Gillian.",
+   "en": "Estaré esperando, Gillian.",
    "rows": [
-    "I'll be waiting, Gillian."
+    "Estaré esperando, Gillian."
    ],
    "rows_plain": [
-    "I'll be waiting, Gillian."
+    "Estaré esperando, Gillian."
    ],
    "enabled": true,
    "face_char": 13
   },
   {
-   "id": "B1F0_j_17b",
+   "id": "B1F0_j_17b_es1",
    "reel": 102,
    "sdaif": "SDAIF_A2.AIF",
    "rate": 24000,
    "frames": 2936239,
    "b0": 4802234,
+   "b1": 5049074,
+   "size": 5872532,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "Puede que no lo recordemos, pero eres la única persona que",
+   "rows": [
+    "Puede que no lo",
+    "recordemos, pero eres la",
+    "única persona que"
+   ],
+   "rows_plain": [
+    "Puede que no lo recordemos, pero",
+    "eres la única persona que"
+   ],
+   "enabled": true,
+   "face_char": 13
+  },
+  {
+   "id": "B1F0_j_17b_es2",
+   "reel": 102,
+   "sdaif": "SDAIF_A2.AIF",
+   "rate": 24000,
+   "frames": 2936239,
+   "b0": 5049074,
    "b1": 5172494,
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "We may not remember, but you're the only person who shared that time with me.",
+   "en": "compartió ese tiempo conmigo.",
    "rows": [
-    "We may not remember, but",
-    "you're the only person who",
-    "shared that time with me."
+    "compartió ese tiempo",
+    "conmigo."
    ],
    "rows_plain": [
-    "We may not remember, but you're the",
-    "only person who shared that time",
-    "with me."
+    "compartió ese tiempo conmigo."
    ],
    "enabled": true,
    "face_char": 13
@@ -1399,12 +1464,12 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Take care, Gillian.",
+   "en": "Cuídate, Gillian.",
    "rows": [
-    "Take care, Gillian."
+    "Cuídate, Gillian."
    ],
    "rows_plain": [
-    "Take care, Gillian."
+    "Cuídate, Gillian."
    ],
    "enabled": true,
    "face_char": 13
@@ -1420,12 +1485,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie.",
+   "en": "¿Por qué no?",
    "rows": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "rows_plain": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1441,13 +1506,12 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Are you going to leave it at that?",
+   "en": "¿No lo hizo?",
    "rows": [
-    "Are you going to leave it at",
-    "that?"
+    "¿No lo hizo?"
    ],
    "rows_plain": [
-    "Are you going to leave it at that?"
+    "¿No lo hizo?"
    ],
    "enabled": true,
    "face_char": 5
@@ -1463,15 +1527,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's go, Metal. To Queen Hospital. Her Majesty awaits.",
+   "en": "Vamos, Metal, al Hospital Queen, su Majestad está esperando.",
    "rows": [
-    "Let's go, Metal. To Queen",
-    "Hospital. Her Majesty",
-    "awaits."
+    "Vamos, Metal, al Hospital",
+    "Queen, su Majestad está",
+    "esperando."
    ],
    "rows_plain": [
-    "Let's go, Metal. To Queen Hospital.",
-    "Her Majesty awaits."
+    "Vamos, Metal, al Hospital Queen,",
+    "su Majestad está esperando."
    ],
    "enabled": true,
    "face_char": 1
@@ -1487,12 +1551,12 @@
    "size": 1781382,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian! He didn't make it?",
+   "en": "¿Gillian? ¿No lo logró?",
    "rows": [
-    "Gillian! He didn't make it?"
+    "¿Gillian? ¿No lo logró?"
    ],
    "rows_plain": [
-    "Gillian! He didn't make it?"
+    "¿Gillian? ¿No lo logró?"
    ],
    "enabled": true,
    "face_char": 7
@@ -1508,13 +1572,13 @@
    "size": 1781382,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Don't be stupid! I'm right here!",
+   "en": "¡No seas estúpido! ¡Estoy aquí!",
    "rows": [
-    "Don't be stupid! I'm right",
-    "here!"
+    "¡No seas estúpido! ¡Estoy",
+    "aquí!"
    ],
    "rows_plain": [
-    "Don't be stupid! I'm right here!"
+    "¡No seas estúpido! ¡Estoy aquí!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1530,14 +1594,14 @@
    "size": 1781382,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian, don't you know how to ride a bike?",
+   "en": "Gillian, ¿no sabes montar en bicicleta?",
    "rows": [
-    "Gillian, don't you know how",
-    "to ride a bike?"
+    "Gillian, ¿no sabes montar",
+    "en bicicleta?"
    ],
    "rows_plain": [
-    "Gillian, don't you know how to ride",
-    "a bike?"
+    "Gillian, ¿no sabes montar en",
+    "bicicleta?"
    ],
    "enabled": true,
    "face_char": 7
@@ -1553,13 +1617,13 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We're almost at Queen Hospital, Gillian.",
+   "en": "Estamos casi en el Hospital Queen, Gillian.",
    "rows": [
-    "We're almost at Queen",
-    "Hospital, Gillian."
+    "Estamos casi en el",
+    "Hospital Queen, Gillian."
    ],
    "rows_plain": [
-    "We're almost at Queen Hospital,",
+    "Estamos casi en el Hospital Queen,",
     "Gillian."
    ],
    "enabled": true,
@@ -1576,15 +1640,14 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You could use the exercise, so let's keep going like this.",
+   "en": "Podrías usar el ejercicio, así que sigamos así.",
    "rows": [
-    "You could use the exercise,",
-    "so let's keep going like",
-    "this."
+    "Podrías usar el ejercicio,",
+    "así que sigamos así."
    ],
    "rows_plain": [
-    "You could use the exercise, so let's",
-    "keep going like this."
+    "Podrías usar el ejercicio, así que",
+    "sigamos así."
    ],
    "enabled": true,
    "face_char": 5

@@ -21,15 +21,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian, it's me. Listen carefully. It's about Queen Hospital.",
+   "en": "Gillian, soy yo, escucha bien, es sobre el Hospital Queen.",
    "rows": [
-    "Gillian, it's me. Listen",
-    "carefully. It's about Queen",
-    "Hospital."
+    "Gillian, soy yo, escucha",
+    "bien, es sobre el Hospital",
+    "Queen."
    ],
    "rows_plain": [
-    "Gillian, it's me. Listen carefully.",
-    "It's about Queen Hospital."
+    "Gillian, soy yo, escucha bien, es",
+    "sobre el Hospital Queen."
    ],
    "enabled": true,
    "face_char": 13
@@ -45,40 +45,61 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "They built a large underground extension in 2030. That's right.",
+   "en": "Construyeron una extensión subterránea grande en 2030.",
    "rows": [
-    "They built a large",
-    "underground extension in",
-    "2030. That's right."
+    "Construyeron una extensión",
+    "subterránea grande en",
+    "2030."
    ],
    "rows_plain": [
-    "They built a large underground",
-    "extension in 2030. That's right."
+    "Construyeron una extensión",
+    "subterránea grande en 2030."
    ],
    "enabled": true,
    "face_char": 13
   },
   {
-   "id": "B180_j_00c",
+   "id": "B180_j_00c_es1",
    "reel": 102,
    "sdaif": "SDAIF_A2.AIF",
    "rate": 24000,
    "frames": 2936239,
    "b0": 765109,
+   "b1": 1035185,
+   "size": 5872532,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "El hospital tiene un sótano. La construcción subterránea es rara en Neo",
+   "rows": [
+    "El hospital tiene un",
+    "sótano. La construcción",
+    "subterránea es rara en Neo"
+   ],
+   "rows_plain": [
+    "El hospital tiene un sótano. La",
+    "construcción subterránea es rara",
+    "en Neo"
+   ],
+   "enabled": true,
+   "face_char": 13
+  },
+  {
+   "id": "B180_j_00c_es2",
+   "reel": 102,
+   "sdaif": "SDAIF_A2.AIF",
+   "rate": 24000,
+   "frames": 2936239,
+   "b0": 1035185,
    "b1": 1054756,
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The hospital has a basement. Underground construction is rare in Neo Kobe.",
+   "en": "Kobe.",
    "rows": [
-    "The hospital has a basement.",
-    "Underground construction is",
-    "rare in Neo Kobe."
+    "Kobe."
    ],
    "rows_plain": [
-    "The hospital has a basement.",
-    "Underground construction is rare in",
-    "Neo Kobe."
+    "Kobe."
    ],
    "enabled": true,
    "face_char": 13
@@ -94,14 +115,14 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "That's why there was a record of it. There's more.",
+   "en": "Es por eso que había un registro de ello. Hay más.",
    "rows": [
-    "That's why there was a",
-    "record of it. There's more."
+    "Es por eso que había un",
+    "registro de ello. Hay más."
    ],
    "rows_plain": [
-    "That's why there was a record of it.",
-    "There's more."
+    "Es por eso que había un registro de",
+    "ello. Hay más."
    ],
    "enabled": true,
    "face_char": 13
@@ -117,14 +138,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "The director, Chin Shu Ho, used an underground facility",
+   "en": "El director, Chin Shu Ho, usó una instalación subterránea",
    "rows": [
-    "The director, Chin Shu Ho,",
-    "used an underground facility"
+    "El director, Chin Shu Ho,",
+    "usó una instalación",
+    "subterránea"
    ],
    "rows_plain": [
-    "The director, Chin Shu Ho, used an",
-    "underground facility"
+    "El director, Chin Shu Ho, usó una",
+    "instalación subterránea"
    ],
    "enabled": true,
    "face_char": 13
@@ -140,14 +162,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "to perform illegal surrogate-mother operations.",
+   "en": "para realizar operaciones ilegales de madre subrogada.",
    "rows": [
-    "to perform illegal",
-    "surrogate-mother operations."
+    "para realizar operaciones",
+    "ilegales de madre",
+    "subrogada."
    ],
    "rows_plain": [
-    "to perform illegal surrogate-mother",
-    "operations."
+    "para realizar operaciones ilegales",
+    "de madre subrogada."
    ],
    "enabled": true,
    "face_char": 13
@@ -163,14 +186,14 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "His practice was suspended because of it.",
+   "en": "Su práctica fue suspendida por ello.",
    "rows": [
-    "His practice was suspended",
-    "because of it."
+    "Su práctica fue suspendida",
+    "por ello."
    ],
    "rows_plain": [
-    "His practice was suspended because",
-    "of it."
+    "Su práctica fue suspendida por",
+    "ello."
    ],
    "enabled": true,
    "face_char": 13
@@ -186,14 +209,14 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So there's a medical facility underground?",
+   "en": "¿Entonces hay un centro médico bajo tierra?",
    "rows": [
-    "So there's a medical",
-    "facility underground?"
+    "¿Entonces hay un centro",
+    "médico bajo tierra?"
    ],
    "rows_plain": [
-    "So there's a medical facility",
-    "underground?"
+    "¿Entonces hay un centro médico",
+    "bajo tierra?"
    ],
    "enabled": true,
    "face_char": 1
@@ -209,16 +232,16 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "There's no doubt about it. Chin Shu Ho is servicing Snatchers underground.",
+   "en": "Sin duda, Chin Shu Ho está sirviendo a los Snatchers bajo tierra.",
    "rows": [
-    "There's no doubt about it.",
-    "Chin Shu Ho is servicing",
-    "Snatchers underground."
+    "Sin duda, Chin Shu Ho está",
+    "sirviendo a los Snatchers",
+    "bajo tierra."
    ],
    "rows_plain": [
-    "There's no doubt about it. Chin Shu",
-    "Ho is servicing Snatchers",
-    "underground."
+    "Sin duda, Chin Shu Ho está",
+    "sirviendo a los Snatchers bajo",
+    "tierra."
    ],
    "enabled": true,
    "face_char": 5
@@ -234,12 +257,14 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then Chin is a Snatcher too.",
+   "en": "Entonces Chin también es un Snatcher.",
    "rows": [
-    "Then Chin is a Snatcher too."
+    "Entonces Chin también es",
+    "un Snatcher."
    ],
    "rows_plain": [
-    "Then Chin is a Snatcher too."
+    "Entonces Chin también es un",
+    "Snatcher."
    ],
    "enabled": true,
    "face_char": 1
@@ -255,15 +280,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No, they snatched him because he had the facilities they needed.",
+   "en": "No, lo secuestraron porque tenía las instalaciones que necesitaban.",
    "rows": [
-    "No, they snatched him",
-    "because he had the",
-    "facilities they needed."
+    "No, lo secuestraron porque",
+    "tenía las instalaciones",
+    "que necesitaban."
    ],
    "rows_plain": [
-    "No, they snatched him because he had",
-    "the facilities they needed."
+    "No, lo secuestraron porque tenía",
+    "las instalaciones que necesitaban."
    ],
    "enabled": true,
    "face_char": 1
@@ -279,14 +304,15 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The facilities above ground are a cover for it.",
+   "en": "Las instalaciones sobre el suelo son una cubierta para ello.",
    "rows": [
-    "The facilities above ground",
-    "are a cover for it."
+    "Las instalaciones sobre el",
+    "suelo son una cubierta",
+    "para ello."
    ],
    "rows_plain": [
-    "The facilities above ground are a",
-    "cover for it."
+    "Las instalaciones sobre el suelo",
+    "son una cubierta para ello."
    ],
    "enabled": true,
    "face_char": 5
@@ -302,16 +328,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Taking out this hospital will stop the Snatchers' advance. This is it, Metal.",
+   "en": "Eliminar este hospital detendrá el avance de los Snatchers.",
    "rows": [
-    "Taking out this hospital",
-    "will stop the Snatchers'",
-    "advance. This is it, Metal."
+    "Eliminar este hospital",
+    "detendrá el avance de los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "Taking out this hospital will stop",
-    "the Snatchers' advance. This is it,",
-    "Metal."
+    "Eliminar este hospital detendrá el",
+    "avance de los Snatchers."
    ],
    "enabled": true,
    "face_char": 1
@@ -327,12 +352,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We're going into their base!",
+   "en": "Vamos a su base.",
    "rows": [
-    "We're going into their base!"
+    "Vamos a su base."
    ],
    "rows_plain": [
-    "We're going into their base!"
+    "Vamos a su base."
    ],
    "enabled": true,
    "face_char": 1
@@ -348,12 +373,12 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Gillian.",
+   "en": "- ¿Qué quieres decir?",
    "rows": [
-    "Gillian."
+    "- ¿Qué quieres decir?"
    ],
    "rows_plain": [
-    "Gillian."
+    "- ¿Qué quieres decir?"
    ],
    "enabled": true,
    "face_char": 13
@@ -369,12 +394,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hm?",
+   "en": "¿Hm?",
    "rows": [
-    "Hm?"
+    "¿Hm?"
    ],
    "rows_plain": [
-    "Hm?"
+    "¿Hm?"
    ],
    "enabled": true,
    "face_char": 1
@@ -390,15 +415,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Your work is dangerous. I want you to come back safely.",
+   "en": "Tu trabajo es peligroso, quiero que regreses a salvo.",
    "rows": [
-    "Your work is dangerous. I",
-    "want you to come back",
-    "safely."
+    "Tu trabajo es peligroso,",
+    "quiero que regreses a",
+    "salvo."
    ],
    "rows_plain": [
-    "Your work is dangerous. I want you",
-    "to come back safely."
+    "Tu trabajo es peligroso, quiero",
+    "que regreses a salvo."
    ],
    "enabled": true,
    "face_char": 13
@@ -414,12 +439,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie.",
+   "en": "¿Por qué no?",
    "rows": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "rows_plain": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "enabled": true,
    "face_char": 1
@@ -435,16 +460,16 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I left you because I thought you were forcing yourself. No, because I felt you were.",
+   "en": "Te dejé porque pensé que te estabas forzando. No, porque sentí que tú lo estabas.",
    "rows": [
-    "I left you because I thought",
-    "you were forcing yourself.",
-    "No, because I felt you were."
+    "Te dejé porque pensé que te",
+    "estabas forzando. No, porque",
+    "sentí que tú lo estabas."
    ],
    "rows_plain": [
-    "I left you because I thought you",
-    "were forcing yourself. No, because I",
-    "felt you were."
+    "Te dejé porque pensé que te estabas",
+    "forzando. No, porque sentí que tú lo",
+    "estabas."
    ],
    "enabled": true,
    "face_char": 13
@@ -460,14 +485,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "We were wearing wedding rings when they found us.",
+   "en": "Estábamos usando anillos de bodas cuando nos encontraron.",
    "rows": [
-    "We were wearing wedding",
-    "rings when they found us."
+    "Estábamos usando anillos",
+    "de bodas cuando nos",
+    "encontraron."
    ],
    "rows_plain": [
-    "We were wearing wedding rings when",
-    "they found us."
+    "Estábamos usando anillos de bodas",
+    "cuando nos encontraron."
    ],
    "enabled": true,
    "face_char": 13
@@ -483,14 +509,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I wondered if that had become a burden to you.",
+   "en": "Me preguntaba si eso se había convertido en una carga para ti.",
    "rows": [
-    "I wondered if that had",
-    "become a burden to you."
+    "Me preguntaba si eso se",
+    "había convertido en una",
+    "carga para ti."
    ],
    "rows_plain": [
-    "I wondered if that had become a",
-    "burden to you."
+    "Me preguntaba si eso se había",
+    "convertido en una carga para ti."
    ],
    "enabled": true,
    "face_char": 13
@@ -506,15 +533,16 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "If that was all that kept us together, it would be too sad.",
+   "en": "Si eso fuera todo lo que nos mantuvo juntos, sería demasiado triste.",
    "rows": [
-    "If that was all that kept us",
-    "together, it would be too",
-    "sad."
+    "Si eso fuera todo lo que",
+    "nos mantuvo juntos, sería",
+    "demasiado triste."
    ],
    "rows_plain": [
-    "If that was all that kept us",
-    "together, it would be too sad."
+    "Si eso fuera todo lo que nos",
+    "mantuvo juntos, sería demasiado",
+    "triste."
    ],
    "enabled": true,
    "face_char": 13
@@ -530,12 +558,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's not true.",
+   "en": "Eso no es cierto.",
    "rows": [
-    "That's not true."
+    "Eso no es cierto."
    ],
    "rows_plain": [
-    "That's not true."
+    "Eso no es cierto."
    ],
    "enabled": true,
    "face_char": 1
@@ -551,37 +579,58 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "I'll be waiting, Gillian.",
+   "en": "Estaré esperando, Gillian.",
    "rows": [
-    "I'll be waiting, Gillian."
+    "Estaré esperando, Gillian."
    ],
    "rows_plain": [
-    "I'll be waiting, Gillian."
+    "Estaré esperando, Gillian."
    ],
    "enabled": true,
    "face_char": 13
   },
   {
-   "id": "B180_j_17b",
+   "id": "B180_j_17b_es1",
    "reel": 102,
    "sdaif": "SDAIF_A2.AIF",
    "rate": 24000,
    "frames": 2936239,
    "b0": 4802234,
+   "b1": 5112219,
+   "size": 5872532,
+   "speaker": "Jamie",
+   "colour": 6,
+   "en": "Puede que no tengamos recuerdos, pero somos los únicos que compartimos ese",
+   "rows": [
+    "Puede que no tengamos",
+    "recuerdos, pero somos los",
+    "únicos que compartimos ese"
+   ],
+   "rows_plain": [
+    "Puede que no tengamos recuerdos,",
+    "pero somos los únicos que",
+    "compartimos ese"
+   ],
+   "enabled": true,
+   "face_char": 13
+  },
+  {
+   "id": "B180_j_17b_es2",
+   "reel": 102,
+   "sdaif": "SDAIF_A2.AIF",
+   "rate": 24000,
+   "frames": 2936239,
+   "b0": 5112219,
    "b1": 5172494,
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "We may have no memories, but we're the only ones who shared that time together.",
+   "en": "tiempo juntos.",
    "rows": [
-    "We may have no memories, but",
-    "we're the only ones who",
-    "shared that time together."
+    "tiempo juntos."
    ],
    "rows_plain": [
-    "We may have no memories, but we're",
-    "the only ones who shared that time",
-    "together."
+    "tiempo juntos."
    ],
    "enabled": true,
    "face_char": 13
@@ -597,12 +646,12 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Be careful, Gillian.",
+   "en": "Tenga cuidado, Gillian.",
    "rows": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "rows_plain": [
-    "Be careful, Gillian."
+    "Tenga cuidado, Gillian."
    ],
    "enabled": true,
    "face_char": 13
@@ -618,12 +667,12 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie.",
+   "en": "¿Por qué no?",
    "rows": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "rows_plain": [
-    "Jamie."
+    "¿Por qué no?"
    ],
    "enabled": true,
    "face_char": 1
@@ -639,12 +688,12 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Can you leave it at that?",
+   "en": "¿Puedes dejarlo así?",
    "rows": [
-    "Can you leave it at that?"
+    "¿Puedes dejarlo así?"
    ],
    "rows_plain": [
-    "Can you leave it at that?"
+    "¿Puedes dejarlo así?"
    ],
    "enabled": true,
    "face_char": 5
@@ -660,15 +709,15 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's go, Metal. To Queen Hospital. Her Majesty awaits.",
+   "en": "Vamos, Metal, al Hospital Queen, su Majestad está esperando.",
    "rows": [
-    "Let's go, Metal. To Queen",
-    "Hospital. Her Majesty",
-    "awaits."
+    "Vamos, Metal, al Hospital",
+    "Queen, su Majestad está",
+    "esperando."
    ],
    "rows_plain": [
-    "Let's go, Metal. To Queen Hospital.",
-    "Her Majesty awaits."
+    "Vamos, Metal, al Hospital Queen,",
+    "su Majestad está esperando."
    ],
    "enabled": true,
    "face_char": 1

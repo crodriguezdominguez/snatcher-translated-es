@@ -22,7 +22,7 @@
    "jp": "受付嬢",
    "colour": "紫",
    "reset": true,
-   "en": "Receptionist",
+   "en": "Recepcionista",
    "src": "ps1"
   },
   {
@@ -46,7 +46,7 @@
    "jp": "局長",
    "colour": "黄",
    "reset": true,
-   "en": "Chief",
+   "en": "Jefe",
    "src": "ps1"
   },
   {
@@ -78,7 +78,7 @@
    "jp": "店員",
    "colour": "白",
    "reset": false,
-   "en": "Clerk",
+   "en": "Dependiente",
    "src": "ps1"
   },
   {
@@ -94,7 +94,7 @@
    "jp": "男",
    "colour": "白",
    "reset": false,
-   "en": "Man",
+   "en": "Hombre",
    "src": "ps1"
   },
   {
@@ -102,7 +102,7 @@
    "jp": "女",
    "colour": "白",
    "reset": false,
-   "en": "Woman",
+   "en": "Mujer",
    "src": "ps1"
   },
   {
@@ -110,7 +110,7 @@
    "jp": "通行人",
    "colour": "白",
    "reset": false,
-   "en": "Passerby",
+   "en": "Transeúnte",
    "src": "ps1"
   },
   {
@@ -118,7 +118,7 @@
    "jp": "アナウンス",
    "colour": "白",
    "reset": false,
-   "en": "Announcer",
+   "en": "Locutor",
    "src": "ps1"
   },
   {
@@ -126,7 +126,7 @@
    "jp": "呼び込み",
    "colour": "黄",
    "reset": true,
-   "en": "Barker",
+   "en": "Pregonero",
    "src": "ps1"
   },
   {
@@ -134,7 +134,7 @@
    "jp": "マスター",
    "colour": "白",
    "reset": false,
-   "en": "Master",
+   "en": "Dueño",
    "src": "ps1"
   },
   {
@@ -190,7 +190,7 @@
    "jp": "デザインマン",
    "colour": "白",
    "reset": false,
-   "en": "Design Man",
+   "en": "Diseñador",
    "src": "ps1"
   },
   {
@@ -238,7 +238,7 @@
    "jp": "ヒマゴギャル",
    "colour": "紫",
    "reset": true,
-   "en": "Young Gal",
+   "en": "Joven",
    "src": "ps1"
   },
   {
@@ -254,7 +254,7 @@
    "jp": "声",
    "colour": "白",
    "reset": true,
-   "en": "Voice",
+   "en": "Voz",
    "src": "ps1"
   },
   {
@@ -278,7 +278,7 @@
    "jp": "留守電",
    "colour": "白",
    "reset": false,
-   "en": "Ans. Machine",
+   "en": "Contestador",
    "src": "ps1"
   },
   {
@@ -334,7 +334,7 @@
    "jp": "物体",
    "colour": "白",
    "reset": false,
-   "en": "Object",
+   "en": "Objeto",
    "src": "ps1"
   },
   {
@@ -382,7 +382,7 @@
    "jp": "小松原弟",
    "colour": "白",
    "reset": false,
-   "en": "Kom. Brother",
+   "en": "Hno. Kom.",
    "src": "ps1"
   },
   {
@@ -590,7 +590,7 @@
    "jp": "オウム",
    "colour": "白",
    "reset": false,
-   "en": "Parrot",
+   "en": "Loro",
    "src": "ps1",
    "note": "JP オウム = parrot; the PS1's dialogue calls it Parrot (ISZ_B1B0) while its speaker table still reads the old decode slip Oume"
   },
@@ -599,7 +599,7 @@
    "jp": "客",
    "colour": "白",
    "reset": false,
-   "en": "Customer",
+   "en": "Cliente",
    "src": "ps1"
   },
   {
@@ -623,7 +623,7 @@
    "jp": "ドライバー",
    "colour": "赤",
    "reset": true,
-   "en": "Driver",
+   "en": "Conductor",
    "src": "ps1"
   }
  ]

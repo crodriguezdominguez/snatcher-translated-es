@@ -16,22 +16,22 @@
   {
    "off": 4609,
    "budget": 25,
-   "en": "Outside Outer Heaven.",
+   "en": "Fuera del Outer Heaven.",
    "src": "B0F0:4294",
    "carry": "exact",
-   "long": "We're outside Outer Heaven."
+   "long": "Estamos fuera del Outer Heaven."
   },
   {
    "off": 4634,
    "budget": 19,
-   "en": "You again?",
+   "en": "¿Tú otra vez?",
    "src": "B0F0:4319",
    "carry": "exact"
   },
   {
    "off": 4653,
    "budget": 103,
-   "en": "I'm sorry, but the owner has￥instructed me not to let you in.",
+   "en": "Lo siento, pero el dueño me ha ordenado￥no dejarte entrar.",
    "src": "B0F0:4338",
    "carry": "candidate_ok",
    "en_candidate": "I'm sorry, but the owner has￥instructed me not to let you in.",
@@ -41,47 +41,48 @@
   {
    "off": 4756,
    "budget": 41,
-   "en": "Still holding a grudge about that,￥huh?",
+   "en": "¿Todavía guardas rencor por eso?",
    "src": "B0F0:4439",
    "carry": "exact"
   },
   {
    "off": 4797,
    "budget": 47,
-   "en": "Gillian, it can't be helped.￥Come back later.",
+   "en": "Gillian, no hay nada que hacer.",
    "src": "B0F0:4480",
    "carry": "exact",
-   "long": "Nothing we can do, Gillian. Let's￥come back later."
+   "long": "No hay nada que podamos hacer, Gillian.￥Volvamos más tarde."
   },
   {
    "off": 4844,
    "budget": 15,
-   "en": "Leaving, sir?",
+   "en": "¿Se va, señor?",
    "src": "B0F0:4527",
    "carry": "exact",
-   "long": "Leaving already?"
+   "long": "¿Ya te vas?"
   },
   {
    "off": 4859,
    "budget": 51,
-   "en": "Oh, it's that detective. Back again?",
+   "en": "Es ese detective. ¿De nuevo?",
    "src": "B0F0:4542",
    "carry": "exact"
   },
   {
    "off": 4910,
    "budget": 37,
-   "en": "Hello, sir. Back for another visit?",
+   "en": "Hola, señor. ¿Volvieron para otra",
    "src": "B0F0:4593",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hola, señor. ¿Otra vez por aquí?"
   },
   {
    "off": 4947,
    "budget": 47,
-   "en": "No more scenes like last time,￥please...",
+   "en": "No más escenas como la última vez, por",
    "src": "B0F0:4630",
    "carry": "rebroken",
-   "long": "Please don't cause another scene￥like last time.",
+   "long": "Por favor, no vuelvas a causar una￥escena como la última vez.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -89,34 +90,35 @@
    "budget": 5,
    "en": "Move",
    "src": "B0F0:4675",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 4999,
    "budget": 9,
-   "en": "Get in",
+   "en": "Subir",
    "src": "B0F0:4680",
    "carry": "exact",
-   "long": "Board Tricycle"
+   "long": "Subir al triciclo"
   },
   {
    "off": 5008,
    "budget": 21,
-   "en": "Do come again...",
+   "en": "Vuelva pronto...",
    "src": "B0F0:4689",
    "carry": "exact"
   },
   {
    "off": 5029,
    "budget": 71,
-   "en": "Take off the mask, Gillian. People￥will laugh if you wear it outside.",
+   "en": "Quita la máscara, Gillian, la gente se￥reirá si la llevas afuera.",
    "src": "B0F0:4710",
    "carry": "exact"
   },
   {
    "off": 5100,
    "budget": 61,
-   "en": "Oh, right. There. It's off.",
+   "en": "Sí, ya está.",
    "src": "B0F0:4781",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -124,21 +126,22 @@
   {
    "off": 5161,
    "budget": 19,
-   "en": "Gillian, the mask?",
+   "en": "¿Gillian, la",
    "src": "B0F0:4840",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Gillian, la máscara?"
   },
   {
    "off": 5180,
    "budget": 33,
-   "en": "I know. There, it's off.",
+   "en": "Ya lo sé, está apagado.",
    "src": "B0F0:4859",
    "carry": "exact"
   },
   {
    "off": 5213,
    "budget": 47,
-   "en": "Remember what happened at Joy￥Division.",
+   "en": "Recuerda lo que pasó en Joy Division.",
    "src": "B0F0:4892",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -146,30 +149,30 @@
   {
    "off": 5260,
    "budget": 21,
-   "en": "Thoughtful of you.",
+   "en": "Qué considerado.",
    "src": "B0F0:4937",
    "carry": "exact"
   },
   {
    "off": 5281,
    "budget": 9,
-   "en": "Go in",
+   "en": "Entrar",
    "src": "B0F0:4958",
    "carry": "exact",
-   "long": "Go inside"
+   "long": "Entrar"
   },
   {
    "off": 5290,
    "budget": 19,
-   "en": "...You like it?",
+   "en": "¿Te gusta?",
    "src": "B0F0:4967",
    "carry": "exact",
-   "long": "You really like this, don't you?"
+   "long": "Te gusta mucho esto, ¿no?"
   },
   {
    "off": 5309,
    "budget": 53,
-   "en": "Don't reveal your identity again,￥Detective!",
+   "en": "¡No vuelva a revelar su identidad,￥detective!",
    "src": "B0F0:4986",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -177,23 +180,24 @@
   {
    "off": 5362,
    "budget": 39,
-   "en": "Detective,￥keep your position quiet!",
+   "en": "¡Detective, mantenga su posición en",
    "src": "B0F0:5037",
    "carry": "rebroken",
-   "long": "Keep your identity to yourself,￥Detective.",
+   "long": "No revele su identidad, detective.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
    "off": 5401,
    "budget": 21,
-   "en": "One guest coming in!",
+   "en": "¡Está entrando un",
    "src": "B0F0:5078",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Está entrando un invitado!"
   },
   {
    "off": 5422,
    "budget": 91,
-   "en": "Wait! It's costume time. You'll need￥a disguise to enter.",
+   "en": "Espera, ya es hora de disfrazarse.￥Necesitarás un disfraz para entrar.",
    "src": "B0F0:5099",
    "carry": "candidate_ok",
    "en_candidate": "Wait! It's costume time. You'll need￥a disguise to enter.",
@@ -203,7 +207,7 @@
   {
    "off": 5513,
    "budget": 53,
-   "en": "You'll have to put on that mask￥you're carrying.",
+   "en": "Tendrás que ponerte la máscara que￥llevas.",
    "src": "B0F0:5190",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -211,14 +215,14 @@
   {
    "off": 5566,
    "budget": 103,
-   "en": "We only admit guests wearing masks￥from ＠赤Joy Division＠白.",
+   "en": "Solo admitimos invitados con máscaras de￥＠赤Joy Division＠白.",
    "src": "B0F0:5241",
    "carry": "exact"
   },
   {
    "off": 5669,
    "budget": 97,
-   "en": "Please buy a mask at Joy Division.￥We'll be happy to welcome you back.",
+   "en": "Por favor, compre una máscara en Joy￥Division. Estaremos encantados de darle￥la bienvenida.",
    "src": "B0F0:5344",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -226,16 +230,16 @@
   {
    "off": 5766,
    "budget": 69,
-   "en": "Wait, detective!￥Trouble or not, wear a￥member's mask...",
+   "en": "Espera, detective, con o sin problemas, usar una máscara de",
    "src": "B0F0:5439",
    "carry": "rebroken",
-   "long": "Wait, Detective! Sorry, but you￥still need to wear a member's mask.",
+   "long": "Espere, detective. Lo siento, pero aún￥necesita usar la máscara de miembro.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5835,
    "budget": 53,
-   "en": "Please put on the mask you brought.",
+   "en": "Por favor, póngase la máscara que trajo.",
    "src": "B0F0:5506",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -243,7 +247,7 @@
   {
    "off": 5888,
    "budget": 75,
-   "en": "No! You'll have to buy a mask from￥Joy Division first.",
+   "en": "¡No! Primero tendrá que comprar una￥máscara en Joy Division.",
    "src": "B0F0:5557",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -251,7 +255,7 @@
   {
    "off": 5963,
    "budget": 73,
-   "en": "No! You'll have to wear a Joy￥Division mask.",
+   "en": "¡No! Tendrá que usar una máscara de Joy￥Division.",
    "src": "B0F0:5630",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -259,60 +263,63 @@
   {
    "off": 6036,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B0F0:5701",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 6041,
    "budget": 9,
-   "en": "Barker",
+   "en": "Pregoner",
    "src": "B0F0:5706",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pregonero"
   },
   {
    "off": 6050,
    "budget": 29,
-   "en": "He wears a werewolf mask.",
+   "en": "Tiene una máscara de hombre",
    "src": "B0F0:5715",
    "carry": "exact",
-   "long": "He's wearing a werewolf mask."
+   "long": "Está usando una máscara de hombre lobo."
   },
   {
    "off": 6079,
    "budget": 29,
-   "en": "It's like a film studio.",
+   "en": "Es como un estudio de cine.",
    "src": "B0F0:5744",
    "carry": "exact"
   },
   {
    "off": 6108,
    "budget": 47,
-   "en": "I can't see his face, but he's quite￥short.",
+   "en": "No puedo ver su cara, pero es bastante￥corto.",
    "src": "B0F0:5773",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No puedo verle la cara, pero es bastante￥bajo."
   },
   {
    "off": 6155,
    "budget": 85,
-   "en": "This sort of thing is fine.￥Faces hidden, you'd never know￥if a friend went in.",
+   "en": "Este tipo de cosas está bien, caras￥ocultas, nunca se sabe si un amigo￥entra.",
    "src": "B0F0:5818",
    "carry": "rebroken",
-   "long": "I like this. With everyone's faces￥hidden, I wouldn't even recognize￥someone I knew.",
+   "long": "Me gusta esto. Con todas las caras￥ocultas, ni siquiera reconocería a￥alguien que conozca.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6240,
    "budget": 9,
-   "en": "Poster",
+   "en": "Cartel",
    "src": "B0F0:5901",
    "carry": "exact"
   },
   {
    "off": 6249,
    "budget": 57,
-   "en": "\"Isabella Velvet Dance Show!\"",
+   "en": "¡El espectáculo de baile de Isabel￥Velvet!",
    "src": "B0F0:5910",
    "carry": "candidate_ok",
    "en_candidate": "\"Isabella Velvet Dance Show!\"",
@@ -322,15 +329,16 @@
   {
    "off": 6306,
    "budget": 67,
-   "en": "It's ＠赤Isabella Velvet＠白, the famous￥actress!",
+   "en": "Es ＠赤Isabel Velvet,＠白 ¡la famosa actriz!",
    "src": "B0F0:5965",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Es＠赤 Isabel Velvet,＠白 ¡la famosa actriz!"
   },
   {
    "off": 6373,
    "budget": 71,
-   "en": "A poster for the \"Isabella Velvet￥Dance Show.\"",
+   "en": "Un cartel para el \"Isabella Velvet Dance￥Show\".",
    "src": "B0F0:6030",
    "carry": "candidate_ok",
    "en_candidate": "A poster for the \"Isabella Velvet￥Dance Show.\"",
@@ -340,14 +348,14 @@
   {
    "off": 6444,
    "budget": 9,
-   "en": "Plate",
+   "en": "Placa",
    "src": "B0F0:6099",
    "carry": "exact"
   },
   {
    "off": 6453,
    "budget": 71,
-   "en": "\"Costume Time Now.\" Looks like￥costumes are required.",
+   "en": "\"Tiempo de disfrazarse ahora\". Parece￥que se requieren disfraces.",
    "src": "B0F0:6108",
    "carry": "candidate_ok",
    "en_candidate": "\"Costume Time Now.\" Looks like￥costumes are required.",
@@ -357,129 +365,135 @@
   {
    "off": 6524,
    "budget": 37,
-   "en": "The costume-time sign is up.",
+   "en": "La señal de tiempo de disfraces está",
    "src": "B0F0:6179",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La señal de tiempo de disfraces está￥puesta."
   },
   {
    "off": 6561,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B0F0:6216",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 6568,
    "budget": 41,
-   "en": "The liveliest quarter in Neo Kobe.",
+   "en": "El barrio más animado de Neo Kobe.",
    "src": "B0F0:6223",
    "carry": "exact",
-   "long": "This is Neo Kobe's busiest￥entertainment district."
+   "long": "Este es el distrito de entretenimiento￥más concurrido de Neo Kobe."
   },
   {
    "off": 6609,
    "budget": 69,
-   "en": "What a lively place. The doormen are￥fighting over customers.",
+   "en": "Los porteros se pelean por los clientes.",
    "src": "B0F0:6264",
    "carry": "exact"
   },
   {
    "off": 6678,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B0F0:6333",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 6685,
    "budget": 29,
-   "en": "Hey, what are you doing!",
+   "en": "¿Qué estás haciendo?",
    "src": "B0F0:6340",
    "carry": "exact",
-   "long": "What do you think you're doing?!"
+   "long": "¡¿Qué crees que estás haciendo?!"
   },
   {
    "off": 6714,
    "budget": 31,
-   "en": "That's too much, detective.",
+   "en": "Eso es demasiado, detective.",
    "src": "B0F0:6369",
    "carry": "exact",
-   "long": "Being a detective doesn't give you￥the right to do that."
+   "long": "Ser detective no te da derecho a hacer￥eso."
   },
   {
    "off": 6745,
    "budget": 29,
-   "en": "What have I done?",
+   "en": "¿Qué he hecho?",
    "src": "B0F0:6400",
    "carry": "exact"
   },
   {
    "off": 6774,
    "budget": 29,
-   "en": "Are you out of your mind?",
+   "en": "¿Te has vuelto loco?",
    "src": "B0F0:6429",
    "carry": "exact"
   },
   {
    "off": 6803,
    "budget": 29,
-   "en": "Hey! Stop that!",
+   "en": "¡Pára con eso!",
    "src": "B0F0:6458",
    "carry": "exact"
   },
   {
    "off": 6832,
    "budget": 53,
-   "en": "It's an elaborate mask. It won't￥come off easily.",
+   "en": "Es una máscara elaborada, no se quitará fácilmente.",
    "src": "B0F0:6487",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una máscara elaborada, no se quitará￥fácilmente."
   },
   {
    "off": 6885,
    "budget": 55,
-   "en": "A proper mask, with appliances￥and gimmicks.",
+   "en": "Una máscara adecuada, con aparatos y￥trucos.",
    "src": "B0F0:6540",
    "carry": "exact",
-   "long": "A professional mask with prosthetics￥and mechanical effects."
+   "long": "Una máscara profesional con prótesis y￥efectos mecánicos."
   },
   {
    "off": 6940,
    "budget": 33,
-   "en": "A cut above the one I bought.",
+   "en": "Un corte por encima del que",
    "src": "B0F0:6595",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Un corte por encima del que compré."
   },
   {
    "off": 6973,
    "budget": 31,
-   "en": "An original, for trade use.",
+   "en": "Un original, para uso",
    "src": "B0F0:6628",
    "carry": "exact",
-   "long": "It's a custom mask for professional￥use."
+   "long": "Es una máscara personalizada para uso￥profesional."
   },
   {
    "off": 7004,
    "budget": 79,
-   "en": "A 200-degree holographic poster of￥Isabella Velvet. I'd like one.",
+   "en": "Un cartel holográfico de 200 grados de￥Isabella Velvet.",
    "src": "B0F0:6659",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Un cartel holográfico de 200 grados de￥Isabella Velvet. Me encantaría tener￥uno."
   },
   {
    "off": 7083,
    "budget": 53,
-   "en": "Look from above and you can see her￥cleavage perfectly.",
+   "en": "Mira desde arriba y puedes ver su hendidura",
    "src": "B0F0:6736",
    "carry": "candidate_edit",
    "en_candidate": "Look, from above you see￥her cleavage.",
    "sim": 0.91,
-   "note": "re-adapted 2026-09-30: new PS1 long + ばっちり"
+   "note": "re-adapted 2026-09-30: new PS1 long + ばっちり",
+   "long": "Si lo miras desde arriba, se ve￥perfectamente su escote."
   },
   {
    "off": 7136,
    "budget": 47,
-   "en": "Oh, you're right! I can see it!￥They're huge.",
+   "en": "¡Tienes razón! Lo veo, son enormes.",
    "src": "B0F0:6779",
    "carry": "candidate_edit",
    "en_candidate": "Oh, you're right! I can see it!￥They're huge.",
@@ -489,57 +503,60 @@
   {
    "off": 7183,
    "budget": 93,
-   "en": "'At make time, guests must also￥wear make-up.￥Thank you for understanding.",
+   "en": "'A la hora de llegar, los invitados￥también deben usar maquillaje.",
    "src": "B0F0:6832",
    "carry": "rebroken",
-   "long": "\"During costume hours, all guests￥are required to wear a disguise.￥Thank you for your cooperation.\"",
+   "long": "\"Durante las horas de disfraces, todos￥los invitados deben usar un disfraz.￥Gracias por su colaboración.\"",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 7276,
    "budget": 49,
-   "en": "It goes on, \"Ask our staff for￥details.\"",
+   "en": "Continúa: \"Pregúntale a nuestro personal por",
    "src": "B0F0:6921",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Continúa: \"Pregunte a nuestro personal￥por detalles\"."
   },
   {
    "off": 7325,
    "budget": 41,
-   "en": "It lists the rules for costume￥hours.",
+   "en": "Es una lista de las reglas para el",
    "src": "B0F0:6970",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una lista de las reglas para el￥horario de disfraces."
   },
   {
    "off": 7366,
    "budget": 51,
-   "en": "Packed so close, no telling￥where a shop ends.",
+   "en": "Envasado tan cerca, que no se sabe dónde termina",
    "src": "B0F0:7011",
    "carry": "rebroken",
-   "long": "The shops are so close together,￥it's hard to tell where one ends and￥the next begins.",
+   "long": "Las tiendas están tan juntas que es￥difícil saber dónde termina una y￥comienza la siguiente.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7417,
    "budget": 39,
-   "en": "Adult clubs line both sides of the￥street.",
+   "en": "Los clubes de adultos se alinean a",
    "src": "B0F0:7060",
    "carry": "candidate_edit",
    "en_candidate": "Adult shops line both sides of the￥road.",
    "sim": 0.9,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "Los clubes de adultos se alinean a ambos￥lados de la calle."
   },
   {
    "off": 7456,
    "budget": 51,
-   "en": "The other shops are dull.￥And they fleece you...",
+   "en": "Las otras tiendas son aburridas y te￥pelen...",
    "src": "B0F0:7103",
    "carry": "exact",
-   "long": "The other places are boring,￥honestly. And they overcharge."
+   "long": "Los otros lugares son aburridos, la￥verdad. Y cobran de más."
   },
   {
    "off": 7507,
    "budget": 53,
-   "en": "We have something the others don't.",
+   "en": "Tenemos algo que los demás no tienen.",
    "src": "B0F0:7154",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -547,134 +564,137 @@
   {
    "off": 7560,
    "budget": 17,
-   "en": "Illegal trade?",
+   "en": "¿El comercio",
    "src": "B0F0:7205",
    "carry": "exact",
-   "long": "Illegal business?"
+   "long": "¿Un negocio ilegal?"
   },
   {
    "off": 7577,
    "budget": 37,
-   "en": "We just skip official￥channels.",
+   "en": "Sólo saltamos los canales oficiales.",
    "src": "B0F0:7222",
    "carry": "exact",
-   "long": "We just don't use the usual supply￥channels."
+   "long": "Simplemente no usamos los canales de￥suministro habituales."
   },
   {
    "off": 7614,
    "budget": 19,
-   "en": "That is illegal.",
+   "en": "Eso es ilegal.",
    "src": "B0F0:7259",
    "carry": "exact",
-   "long": "That's what makes it illegal."
+   "long": "Eso es lo que lo hace ilegal."
   },
   {
    "off": 7633,
    "budget": 5,
-   "en": "Ask",
+   "en": "Preg",
    "src": "B0F0:7278",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Preguntar"
   },
   {
    "off": 7638,
    "budget": 13,
-   "en": "About Gibson",
+   "en": "Sobre Gibson",
    "src": "B0F0:7283",
    "carry": "exact"
   },
   {
    "off": 7651,
    "budget": 17,
-   "en": "Who do you mean?",
+   "en": "¿A quién quieres",
    "src": "B0F0:7296",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿A quién te refieres?"
   },
   {
    "off": 7668,
    "budget": 41,
-   "en": "I'm not out here every day.",
+   "en": "No estoy aquí todos los días.",
    "src": "B0F0:7313",
    "carry": "exact"
   },
   {
    "off": 7709,
    "budget": 35,
-   "en": "Have you asked the staff inside?",
+   "en": "¿Has preguntado al personal",
    "src": "B0F0:7354",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Has preguntado al personal de dentro?"
   },
   {
    "off": 7744,
    "budget": 35,
-   "en": "The staff inside might know.",
+   "en": "El personal dentro podría saberlo.",
    "src": "B0F0:7389",
    "carry": "exact"
   },
   {
    "off": 7779,
    "budget": 33,
-   "en": "Ask all you like, I don't know.",
+   "en": "Pregúntale todo lo que quieras,",
    "src": "B0F0:7424",
    "carry": "exact",
-   "long": "You can keep asking, but I don't￥know."
+   "long": "Puedes seguir preguntando, pero no lo￥sé."
   },
   {
    "off": 7812,
    "budget": 11,
-   "en": "Whale food",
+   "en": "Comida de",
    "src": "B0F0:7457",
    "carry": "exact",
-   "long": "Whale restaurant"
+   "long": "Rest. de ballena"
   },
   {
    "off": 7823,
    "budget": 29,
-   "en": "Whale?￥What do you mean?",
+   "en": "¿Qué quieres decir?",
    "src": "B0F0:7468",
    "carry": "exact",
-   "long": "Whale meat? What are you talking￥about?"
+   "long": "¿De qué estás hablando?"
   },
   {
    "off": 7852,
    "budget": 29,
-   "en": "I don't know what you mean.",
+   "en": "No sé a qué te refieres.",
    "src": "B0F0:7497",
    "carry": "exact"
   },
   {
    "off": 7881,
    "budget": 47,
-   "en": "Whale dishes...￥A tale from long ago?",
+   "en": "¿Los platos de ballena... un cuento de hace",
    "src": "B0F0:7526",
    "carry": "exact",
-   "long": "Whale meat? That was a long time￥ago, wasn't it?"
+   "long": "Eso fue hace mucho tiempo, ¿no?"
   },
   {
    "off": 7928,
    "budget": 61,
-   "en": "(Playing dumb. I just ate it in￥there.)",
+   "en": "(Jugando tonto. Acabo de comerlo allí.)",
    "src": "B0F0:7573",
    "carry": "exact"
   },
   {
    "off": 7989,
    "budget": 55,
-   "en": "How was it? Our whale meat is￥exceptional, isn't it?",
+   "en": "Nuestra carne de ballena es excepcional,￥¿verdad?",
    "src": "B0F0:7634",
    "carry": "exact"
   },
   {
    "off": 8044,
    "budget": 55,
-   "en": "Freshest at the week's start.￥Do come again...",
+   "en": "Lo más fresco al comienzo de la semana.",
    "src": "B0F0:7689",
    "carry": "exact",
-   "long": "It's freshest at the start of the￥week. Do come again."
+   "long": "Es más fresca al comienzo de la semana.￥Vuelva pronto."
   },
   {
    "off": 8099,
    "budget": 39,
-   "en": "Did you have plenty to eat?",
+   "en": "¿Tenías bastante para comer?",
    "src": "B0F0:7744",
    "carry": "candidate_ok",
    "en_candidate": "Did you have plenty to eat?",
@@ -683,48 +703,49 @@
   {
    "off": 8138,
    "budget": 31,
-   "en": "Did you try it?",
+   "en": "¿Lo probaste?",
    "src": "B0F0:7779",
    "carry": "exact"
   },
   {
    "off": 8169,
    "budget": 25,
-   "en": "Do try it next time.",
+   "en": "Prueba la próxima vez.",
    "src": "B0F0:7810",
    "carry": "exact",
-   "long": "You must try it next time."
+   "long": "Deberías intentarlo la próxima vez."
   },
   {
    "off": 8194,
    "budget": 55,
-   "en": "I shouldn't say it loud, but￥our whale is the finest.",
+   "en": "No debería decirlo en voz alta, pero nuestra ballena",
    "src": "B0F0:7835",
    "carry": "exact",
-   "long": "Keep it quiet, but our whale meat is￥the best there is."
+   "long": "Mantén silencio, pero nuestra carne de￥ballena es la mejor que hay."
   },
   {
    "off": 8249,
    "budget": 51,
-   "en": "Real whale, poached from￥home seas and Antarctic.",
+   "en": "Una verdadera ballena, cazada de mares nacionales",
    "src": "B0F0:7890",
    "carry": "exact",
-   "long": "Real whales, poached from waters￥around Japan and as far away as the￥Antarctic Ocean."
+   "long": "Ballenas verdaderas, cazadas en aguas￥alrededor de Japón y hasta el Océano￥Antártico."
   },
   {
    "off": 8300,
    "budget": 35,
-   "en": "Natural, with no gene splicing.",
+   "en": "Es natural, sin unión genética.",
    "src": "B0F0:7941",
    "carry": "exact",
-   "long": "Wild-caught. No genetic engineering."
+   "long": "Cazadas en estado salvaje. Sin￥ingeniería genética."
   },
   {
    "off": 8335,
    "budget": 29,
-   "en": "Please come in and try some.",
+   "en": "Por favor entra y prueba un",
    "src": "B0F0:7976",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Por favor, entra y prueba un poco."
   },
   {
    "off": 8364,
@@ -736,31 +757,32 @@
   {
    "off": 8379,
    "budget": 37,
-   "en": "Well? Quite a place, isn't it?",
+   "en": "¿No es un lugar impresionante?",
    "src": "B0F0:8020",
    "carry": "exact"
   },
   {
    "off": 8416,
    "budget": 53,
-   "en": "Isabella dances until next week.￥Do come again.",
+   "en": "Isabella bailará hasta la próxima￥semana.",
    "src": "B0F0:8057",
    "carry": "exact",
-   "long": "Isabella will be dancing through￥next week. Come again."
+   "long": "Isabella bailará la semana que viene.￥Vuelve pronto."
   },
   {
    "off": 8469,
    "budget": 55,
-   "en": "Yes, this is Outer Heaven.",
+   "en": "Sí, este es el Outer Heaven.",
    "src": "B0F0:8110",
    "carry": "exact"
   },
   {
    "off": 8524,
    "budget": 75,
-   "en": "As you can see, our special-effects￥costumes are the main attraction.",
+   "en": "Como pueden ver, nuestros trajes de efectos especiales son la principal",
    "src": "B0F0:8165",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Como pueden ver, nuestros trajes de￥efectos especiales son la principal￥atracción."
   },
   {
    "off": 8599,
@@ -772,24 +794,24 @@
   {
    "off": 8616,
    "budget": 9,
-   "en": "The shop",
+   "en": "La tiend",
    "src": "B0F0:8257",
    "carry": "exact",
-   "long": "About the store"
+   "long": "Sobre la tienda"
   },
   {
    "off": 8625,
    "budget": 49,
-   "en": "A black market, they say,￥but reliable.",
+   "en": "Un mercado negro, dicen, pero confiable.",
    "src": "B0F0:8266",
    "carry": "rebroken",
-   "long": "People call it a black market, but￥they have a reliable supply network.",
+   "long": "La gente lo llama mercado negro, pero￥tienen una red de suministro confiable.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8674,
    "budget": 81,
-   "en": "Buying a mask at Joy Division is a￥kind of membership system.",
+   "en": "Comprar una máscara en Joy Division es￥una especie de sistema de membresía.",
    "src": "B0F0:8313",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -797,7 +819,7 @@
   {
    "off": 8755,
    "budget": 53,
-   "en": "We used to sell masks here until￥recently.",
+   "en": "Solíamos vender máscaras aquí hasta hace￥poco.",
    "src": "B0F0:8390",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -805,7 +827,7 @@
   {
    "off": 8808,
    "budget": 67,
-   "en": "Now they're only sold at Joy￥Division. It's nearby.",
+   "en": "Ahora solo se venden en Joy Division.￥Está cerca.",
    "src": "B0F0:8441",
    "carry": "candidate_ok",
    "en_candidate": "Now they're only sold at Joy￥Division. It's nearby.",
@@ -815,23 +837,23 @@
   {
    "off": 8875,
    "budget": 9,
-   "en": "Location",
+   "en": "Localiza",
    "src": "B0F0:8504",
    "carry": "exact",
-   "long": "Store location"
+   "long": "Ubicación del local"
   },
   {
    "off": 8884,
    "budget": 31,
-   "en": "I don't know any such place...",
+   "en": "No conozco ningún lugar así...",
    "src": "B0F0:8513",
    "carry": "exact",
-   "long": "I've never heard of that place."
+   "long": "Nunca he oído hablar de ese lugar."
   },
   {
    "off": 8915,
    "budget": 65,
-   "en": "You've seen Joy Division's￥commercials, haven't you?",
+   "en": "Has visto los anuncios de Joy Division,￥¿verdad?",
    "src": "B0F0:8544",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -839,7 +861,7 @@
   {
    "off": 8980,
    "budget": 65,
-   "en": "＠黄I'm sure they show the videophone￥number.",
+   "en": "＠黄Seguro que aparece el número del￥videoteléfono.",
    "src": "B0F0:8607",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -847,7 +869,7 @@
   {
    "off": 9045,
    "budget": 47,
-   "en": "Why not call the shop and ask?",
+   "en": "¿Por qué no llamas a la tienda y￥preguntas?",
    "src": "B0F0:8670",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -855,36 +877,36 @@
   {
    "off": 9092,
    "budget": 29,
-   "en": "I've been there.",
+   "en": "Ya he estado allí.",
    "src": "B0F0:8715",
    "carry": "exact"
   },
   {
    "off": 9121,
    "budget": 21,
-   "en": "Then that's simple.",
+   "en": "Entonces eso es",
    "src": "B0F0:8744",
    "carry": "exact",
-   "long": "That makes things easier."
+   "long": "Eso facilita las cosas."
   },
   {
    "off": 9142,
    "budget": 25,
-   "en": "Yes, I already know.",
+   "en": "Sí, ya lo sé.",
    "src": "B0F0:8765",
    "carry": "exact"
   },
   {
    "off": 9167,
    "budget": 59,
-   "en": "I called them, but I haven't asked￥where they are yet.",
+   "en": "Los llamé, pero aún no les he preguntado￥dónde están.",
    "src": "B0F0:8790",
    "carry": "exact"
   },
   {
    "off": 9226,
    "budget": 65,
-   "en": "You'll see their commercials in busy￥areas like Altamira.",
+   "en": "Verás sus anuncios en zonas concurridas￥como Altamira.",
    "src": "B0F0:8849",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -892,15 +914,15 @@
   {
    "off": 9291,
    "budget": 51,
-   "en": "(Playing dumb...￥ after talking about the shop.)",
+   "en": "(Jugando tonto... después de hablar de la tienda.)",
    "src": "B0F0:8912",
    "carry": "exact",
-   "long": "(Playing dumb. He was just talking￥about the shop.)"
+   "long": "Estaba hablando de la tienda."
   },
   {
    "off": 9342,
    "budget": 97,
-   "en": "We have an exclusive deal with Joy￥Division. You must buy one of their￥masks",
+   "en": "Tenemos un acuerdo exclusivo con Joy￥Division. Debe comprar una de sus￥máscaras.",
    "src": "B0F0:8963",
    "carry": "candidate_ok",
    "en_candidate": "We have an exclusive deal with Joy￥Division. You must buy one of their￥masks",
@@ -909,7 +931,7 @@
   {
    "off": 9439,
    "budget": 67,
-   "en": "to get in here. It maintains the￥club's standards.",
+   "en": "para entrar aquí, mantiene los￥estándares del club.",
    "src": "B0F0:9052",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -917,10 +939,10 @@
   {
    "off": 9506,
    "budget": 47,
-   "en": "But lately the fakes are a nuisance.",
+   "en": "Pero últimamente las falsificaciones son una",
    "src": "B0F0:9121",
    "carry": "rebroken",
-   "long": "But we've had trouble with￥counterfeits lately.",
+   "long": "Pero últimamente hemos tenido problemas￥con las falsificaciones.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -933,53 +955,58 @@
   {
    "off": 9562,
    "budget": 59,
-   "en": "Normally, only our staff wear the￥special makeup.",
+   "en": "Normalmente, solo nuestro personal usa el maquillaje",
    "src": "B0F0:9175",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Normalmente, solo nuestro personal usa￥el maquillaje especial."
   },
   {
    "off": 9621,
    "budget": 59,
-   "en": "During costume hours, guests dress￥up too.",
+   "en": "Durante las horas de disfraces, los invitados también se",
    "src": "B0F0:9234",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Durante las horas de disfraces, los￥invitados también se visten."
   },
   {
    "off": 9680,
    "budget": 77,
-   "en": "Our staff's makeup is done by the￥special-effects studio Hobibi Club.",
+   "en": "El maquillaje de nuestro personal es hecho por el estudio de efectos",
    "src": "B0F0:9293",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El maquillaje de nuestro personal lo￥hace el estudio de efectos especiales￥Hobibi Club."
   },
   {
    "off": 9757,
    "budget": 49,
-   "en": "To make dressing up easy for our￥guests,",
+   "en": "Para que se visten fácilmente para nuestros",
    "src": "B0F0:9370",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Para que se vistan fácilmente,"
   },
   {
    "off": 9806,
    "budget": 57,
-   "en": "we ask for the special mask￥that proves membership.",
+   "en": "pedimos la máscara especial que demuestre la membresía.",
    "src": "B0F0:9417",
    "carry": "rebroken",
-   "long": "we ask them to use special masks￥that also prove membership.",
+   "long": "les pedimos que usen máscaras especiales￥que también demuestren su pertenencia.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9863,
    "budget": 57,
-   "en": "We ask guests to use Joy Division￥masks.",
+   "en": "Pedimos a los huéspedes que usen￥máscaras Joy Division.",
    "src": "B0F0:9472",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Pedimos a los huéspedes que usen￥máscaras de Joy Division."
   },
   {
    "off": 9920,
    "budget": 55,
-   "en": "It's a kind of costume party.",
+   "en": "Es una especie de fiesta de disfraces.",
    "src": "B0F0:9527",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -987,7 +1014,7 @@
   {
    "off": 9975,
    "budget": 49,
-   "en": "It's Halloween here all year round.",
+   "en": "Es Halloween todo el año.",
    "src": "B0F0:9580",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -995,17 +1022,18 @@
   {
    "off": 10024,
    "budget": 31,
-   "en": "A parade of Konami folk.",
+   "en": "Un desfile de los Konami.",
    "src": "B0F0:9627",
    "carry": "exact",
-   "long": "A whole parade of Konami characters."
+   "long": "Todo un desfile de personajes Konami."
   },
   {
    "off": 10055,
    "budget": 57,
-   "en": "Today's costume event has a special￥Konami theme.",
+   "en": "El evento de disfraces de hoy tiene un tema especial de",
    "src": "B0F0:9658",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El evento de disfraces de hoy tiene un￥tema especial de Konami."
   },
   {
    "off": 10112,
@@ -1017,7 +1045,7 @@
   {
    "off": 10121,
    "budget": 89,
-   "en": "The real Isabella. Seeing a star￥like her in person is a￥once-in-a-lifetime chance.",
+   "en": "Ver a una estrella como ella en persona￥es una oportunidad única.",
    "src": "B0F0:9724",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1025,7 +1053,7 @@
   {
    "off": 10210,
    "budget": 99,
-   "en": "She performs a dance every hour. A￥sexy show, with no tricks.",
+   "en": "Ella hace un baile cada hora, un￥espectáculo sensual, sin trucos.",
    "src": "B0F0:9811",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1033,7 +1061,7 @@
   {
    "off": 10309,
    "budget": 55,
-   "en": "She gave me her videophone number.",
+   "en": "Me dio su número de videoteléfono.",
    "src": "B0F0:9908",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1041,183 +1069,193 @@
   {
    "off": 10364,
    "budget": 41,
-   "en": "Really? Well, wonders never cease.",
+   "en": "Bueno, las maravillas nunca cejan.",
    "src": "B0F0:9961",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿De veras? Pues las maravillas nunca￥cesan."
   },
   {
    "off": 10405,
    "budget": 5,
-   "en": "Item",
+   "en": "Obje",
    "src": "B0F0:10002",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Objeto"
   },
   {
    "off": 10410,
    "budget": 7,
-   "en": "Lookω",
+   "en": "Mirar",
    "src": "B0F0:5701",
    "carry": "candidate_edit",
    "en_candidate": "Look",
    "sim": 0.8,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label",
+   "long": "Mirarω"
   },
   {
    "off": 10417,
    "budget": 9,
-   "en": "Investigateω",
+   "en": "Investig",
    "src": "B0F0:6333",
    "carry": "candidate_edit",
    "en_candidate": "Check",
    "sim": 0.86,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it",
+   "long": "Investigarω"
   },
   {
    "off": 10426,
    "budget": 7,
-   "en": "Show",
+   "en": "Mostra",
    "src": "B0F0:10007",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mostrar"
   },
   {
    "off": 10433,
    "budget": 15,
-   "en": "JUNKER ID",
+   "en": "IDENTIFICACIÓN",
    "src": "B0F0:10014",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Carné de JUNKER"
   },
   {
    "off": 10448,
    "budget": 57,
-   "en": "That card here...￥will only get in your way.",
+   "en": "Esa tarjeta aquí... solo se interponerá￥en tu camino.",
    "src": "B0F0:10029",
    "carry": "exact",
-   "long": "Showing that card here will only￥hinder your investigation."
+   "long": "Mostrar esa tarjeta aquí solo￥dificultará su investigación."
   },
   {
    "off": 10505,
    "budget": 45,
-   "en": "Don't show it inside again...￥detective.",
+   "en": "No vuelva a mostrarlo dentro, detective.",
    "src": "B0F0:10086",
    "carry": "rebroken",
-   "long": "Please don't show it inside again,￥Detective.",
+   "long": "Por favor, no vuelva a mostrarla dentro,￥detective.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10550,
    "budget": 43,
-   "en": "Has something happened?",
+   "en": "¿Ha ocurrido algo?",
    "src": "B0F0:10129",
    "carry": "exact"
   },
   {
    "off": 10593,
    "budget": 37,
-   "en": "Oh! You're a detective?",
+   "en": "¿Usted es un detective?",
    "src": "B0F0:10172",
    "carry": "exact"
   },
   {
    "off": 10630,
    "budget": 7,
-   "en": "Funds",
+   "en": "Fondos",
    "src": "B0F0:10209",
    "carry": "exact"
   },
   {
    "off": 10637,
    "budget": 41,
-   "en": "We don't accept tips. It's the￥rules...",
+   "en": "No aceptamos propinas, son las reglas...",
    "src": "B0F0:10216",
    "carry": "exact",
-   "long": "We don't accept tips. It's against￥the rules."
+   "long": "No aceptamos propinas, es contra las￥reglas."
   },
   {
    "off": 10678,
    "budget": 31,
-   "en": "You can pay the bill later.",
+   "en": "Puedes pagar la factura más",
    "src": "B0F0:10257",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Puedes pagar la factura más tarde."
   },
   {
    "off": 10709,
    "budget": 5,
-   "en": "Drop",
+   "en": "Deja",
    "src": "B0F0:10288",
    "carry": "exact",
-   "long": "Candy"
+   "long": "Caramelos"
   },
   {
    "off": 10714,
    "budget": 37,
-   "en": "No thanks. I don't like sweets.",
+   "en": "No gracias, no me gustan los dulces.",
    "src": "B0F0:10293",
    "carry": "exact"
   },
   {
    "off": 10751,
    "budget": 7,
-   "en": "Proof",
+   "en": "Prueba",
    "src": "B0F0:10330",
    "carry": "exact",
-   "long": "Evidence"
+   "long": "Pruebas"
   },
   {
    "off": 10758,
    "budget": 7,
-   "en": "Paper",
+   "en": "Papel",
    "src": "B0F0:10337",
    "carry": "exact",
-   "long": "Scrap of paper"
+   "long": "Trozo de papel"
   },
   {
    "off": 10765,
    "budget": 5,
-   "en": "Key",
+   "en": "Llav",
    "src": "B0F0:10344",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Llave"
   },
   {
    "off": 10770,
    "budget": 3,
-   "en": "Pc",
+   "en": "PC",
    "src": "B0F0:10349",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 10773,
    "budget": 9,
-   "en": "Disk",
+   "en": "Disco",
    "src": "B0F0:10352",
    "carry": "exact"
   },
   {
    "off": 10782,
    "budget": 11,
-   "en": "Sunblock",
+   "en": "Protector",
    "src": "B0F0:10361",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Protector solar"
   },
   {
    "off": 10793,
    "budget": 7,
-   "en": "Mask",
+   "en": "Máscar",
    "src": "B0F0:10372",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Máscara"
   },
   {
    "off": 10800,
    "budget": 43,
-   "en": "Well? You didn't stand out￥in there?",
+   "en": "¿No te destacaste ahí dentro?",
    "src": "B0F0:10379",
    "carry": "exact",
-   "long": "See? You fitted right in inside,￥didn't you?"
+   "long": "Te encajaste bien por dentro, ¿verdad?"
   },
   {
    "off": 10843,
    "budget": 67,
-   "en": "A Joy Division mask. Very good. Come￥in.",
+   "en": "Una máscara de Joy Division, muy buena.￥Adelante.",
    "src": "B0F0:10422",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1225,24 +1263,25 @@
   {
    "off": 10910,
    "budget": 27,
-   "en": "Put it on before entering.",
+   "en": "Póntelo antes de entrar.",
    "src": "B0F0:10487",
    "carry": "exact"
   },
   {
    "off": 10937,
    "budget": 5,
-   "en": "Pic",
+   "en": "Foto",
    "src": "B0F0:10514",
    "carry": "exact",
-   "long": "Photo"
+   "long": "Foto"
   },
   {
    "off": 10942,
    "budget": 15,
-   "en": "Gibson's photo",
+   "en": "La foto de",
    "src": "B0F0:10519",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Foto de Gibson"
   },
   {
    "off": 10957,
@@ -1254,106 +1293,107 @@
   {
    "off": 10970,
    "budget": 27,
-   "en": "What about this man?",
+   "en": "¿Y este hombre?",
    "src": "B0F0:10547",
    "carry": "exact"
   },
   {
    "off": 10997,
    "budget": 17,
-   "en": "Don't know him.",
+   "en": "No lo conozco.",
    "src": "B0F0:10574",
    "carry": "exact",
-   "long": "I don't know him."
+   "long": "Yo no lo conozco."
   },
   {
    "off": 11014,
    "budget": 17,
-   "en": "Montage photo",
+   "en": "Retrato robot",
    "src": "B0F0:10591",
    "carry": "exact"
   },
   {
    "off": 11031,
    "budget": 15,
-   "en": "Hmm.",
+   "en": "Mmm.",
    "src": "B0F0:10608",
    "carry": "exact"
   },
   {
    "off": 11046,
    "budget": 23,
-   "en": "I've never seen him.",
+   "en": "Nunca lo he visto.",
    "src": "B0F0:10623",
    "carry": "exact"
   },
   {
    "off": 11069,
    "budget": 5,
-   "en": "Use",
+   "en": "Usar",
    "src": "B0F0:10646",
    "carry": "exact"
   },
   {
    "off": 11074,
    "budget": 25,
-   "en": "You're wearing it now.",
+   "en": "Lo estás usando ahora.",
    "src": "B0F0:10651",
    "carry": "exact",
-   "long": "You're already wearing it."
+   "long": "Ya lo llevas puesto."
   },
   {
    "off": 11099,
    "budget": 37,
-   "en": "Right, on with the moai mask.",
+   "en": "Bien, adelante con la máscara moai.",
    "src": "B0F0:10676",
    "carry": "candidate_ok",
    "en_candidate": "Right, on with the moai mask.",
    "sim": 0.94,
    "note": "differs only in punctuation/spacing",
-   "long": "All right, I'll put on the Moai￥mask."
+   "long": "De acuerdo, me pondré la máscara Moai."
   },
   {
    "off": 11136,
    "budget": 37,
-   "en": "Right, on with the mask of 'him'.",
+   "en": "Bien, adelante con la máscara de",
    "src": "B0F0:10709",
    "carry": "exact",
-   "long": "All right, I'll put on the Koitsu￥mask."
+   "long": "De acuerdo, me pondré la máscara de￥Koitsu."
   },
   {
    "off": 11173,
    "budget": 29,
-   "en": "It suits you, Detective.",
+   "en": "Te queda bien, detective.",
    "src": "B0F0:10746",
    "carry": "exact"
   },
   {
    "off": 11202,
    "budget": 29,
-   "en": "It suits you, sir.",
+   "en": "Le queda bien, señor.",
    "src": "B0F0:10775",
    "carry": "exact"
   },
   {
    "off": 11231,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B0F0:10804",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 11246,
    "budget": 37,
-   "en": "Steady on.￥...We met her just now?",
+   "en": "¿Acabamos de conocerla?",
    "src": "B0F0:10819",
    "carry": "exact",
-   "long": "Calm down. We just met her,￥remember?"
+   "long": "Cálmese, acabamos de conocerla, ¿lo￥recuerdas?"
   },
   {
    "off": 11283,
    "budget": 99,
-   "en": "＠赤Isabella Velvet＠白? The twenty-first￥century's Marilyn Monroe? That￥Isabella? Wow!",
+   "en": "＠赤Isabel Velvet＠白¿La Marilyn Monroe del￥siglo XXI, esa Isabel? ¡Vaya!",
    "src": "B0F0:10856",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1361,7 +1401,7 @@
   {
    "off": 11382,
    "budget": 73,
-   "en": "I can't believe we'll meet her. She￥rarely appears in public.",
+   "en": "No puedo creer que la conozcamos, rara￥vez sale en público.",
    "src": "B0F0:10953",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1369,60 +1409,60 @@
   {
    "off": 11455,
    "budget": 41,
-   "en": "I don't know what you mean.",
+   "en": "No sé a qué se refiere.",
    "src": "B0F0:11024",
    "carry": "exact"
   },
   {
    "off": 11496,
    "budget": 25,
-   "en": "Part of your inquiry?",
+   "en": "¿Fue parte de su",
    "src": "B0F0:11065",
    "carry": "exact",
-   "long": "Is that part of your investigation?"
+   "long": "¿Formó parte de su investigación?"
   },
   {
    "off": 11521,
    "budget": 19,
-   "en": "Inquiry, is it?",
+   "en": "Investigación,",
    "src": "B0F0:11090",
    "carry": "exact",
-   "long": "Is that part of the investigation￥too?"
+   "long": "¿Y eso también fue parte de la￥investigación?"
   },
   {
    "off": 11540,
    "budget": 33,
-   "en": "What about it?",
+   "en": "¿Y qué?",
    "src": "B0F0:11109",
    "carry": "exact"
   },
   {
    "off": 11573,
    "budget": 17,
-   "en": "What's this?",
+   "en": "- ¿Qué es esto?",
    "src": "B0F0:11142",
    "carry": "exact"
   },
   {
    "off": 11590,
    "budget": 31,
-   "en": "We've been thrown out.",
+   "en": "Nos han echado.",
    "src": "B0F0:11159",
    "carry": "exact"
   },
   {
    "off": 11621,
    "budget": 65,
-   "en": "Sorry, friend.￥Ours is a shop where guests relax in￥peace.",
+   "en": "Lo siento, amigo, el nuestro es una tienda donde los huéspedes",
    "src": "B0F0:11190",
    "carry": "rebroken",
-   "long": "Sorry. Our customers come here to￥relax and enjoy themselves.",
+   "long": "Nuestros clientes vienen aquí a￥relajarse y a disfrutar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 11686,
    "budget": 71,
-   "en": "Nothing we can do. Let's wait until￥things settle down.",
+   "en": "No podemos hacer nada, esperemos a que￥se calmen las cosas.",
    "src": "B0F0:11253",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1430,62 +1470,62 @@
   {
    "off": 11757,
    "budget": 45,
-   "en": "Ah, I went too far.￥Best come back later.",
+   "en": "Fui demasiado lejos, mejor regrese más",
    "src": "B0F0:11322",
    "carry": "exact",
-   "long": "Yes, I got carried away. We'll come￥back later."
+   "long": "Sí, me he dejado llevar. Volveremos￥después."
   },
   {
    "off": 11802,
    "budget": 55,
-   "en": "Yeah... that was careless. I'll take￥the mask off.",
+   "en": "Eso fue descuidado. Me quito la máscara.",
    "src": "B0F0:11367",
    "carry": "exact",
-   "long": "You're right. That was careless.￥I'll take off the mask."
+   "long": "Tienes razón, fue descuidado. Me quito￥la máscara."
   },
   {
    "off": 11857,
    "budget": 51,
-   "en": "True... that was rash.￥Let's come back later.",
+   "en": "Es verdad... eso fue una erupción.",
    "src": "B0F0:11422",
    "carry": "exact",
-   "long": "You're right. That was careless.￥Let's come back later."
+   "long": "Tienes razón, eso fue descuidado.￥Volvamos más tarde."
   },
   {
    "off": 11908,
    "budget": 19,
-   "en": "Come back never!",
+   "en": "¡No vuelvas nunca!",
    "src": "B0F0:11473",
    "carry": "exact",
-   "long": "Come back when hell freezes over!"
+   "long": "¡Ven cuando el infierno se congele!"
   },
   {
    "off": 11927,
    "budget": 31,
-   "en": "Enough! Get lost!",
+   "en": "¡Ya es suficiente!",
    "src": "B0F0:11492",
    "carry": "exact"
   },
   {
    "off": 11958,
    "budget": 33,
-   "en": "What are you doing? Enough!",
+   "en": "¿Qué estás haciendo?",
    "src": "B0F0:11523",
    "carry": "exact",
-   "long": "What are you doing? Knock it off!"
+   "long": "¿Qué estás haciendo? ¡Basta ya!"
   },
   {
    "off": 11991,
    "budget": 15,
-   "en": "You can't!!",
+   "en": "¡No puedes!",
    "src": "B0F0:11556",
    "carry": "exact",
-   "long": "Absolutely not!"
+   "long": "¡De ninguna manera!"
   },
   {
    "off": 12006,
    "budget": 75,
-   "en": "The owner told me not to let you in.",
+   "en": "El dueño me dijo que no te dejara￥entrar.",
    "src": "B0F0:11571",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1493,29 +1533,29 @@
   {
    "off": 12081,
    "budget": 31,
-   "en": "This is awkward,￥detective.",
+   "en": "Esto es incómodo, detective.",
    "src": "B0F0:11644",
    "carry": "exact",
-   "long": "You're putting me in a difficult￥position, Detective."
+   "long": "Me está poniendo en una posición￥difícil, detective."
   },
   {
    "off": 12112,
    "budget": 41,
-   "en": "I can't let you in.",
+   "en": "No puedo dejarte entrar.",
    "src": "B0F0:11675",
    "carry": "exact"
   },
   {
    "off": 12153,
    "budget": 23,
-   "en": "I'm a JUNKER!",
+   "en": "¡Soy un JUNKER!",
    "src": "B0F0:11716",
    "carry": "exact"
   },
   {
    "off": 12176,
    "budget": 25,
-   "en": "Do you have a warrant?",
+   "en": "¿Tiene una orden?",
    "src": "B0F0:11739",
    "carry": "candidate_ok",
    "en_candidate": "Do you have a warrant?",
@@ -1524,52 +1564,52 @@
   {
    "off": 12201,
    "budget": 17,
-   "en": "Th-that is...",
+   "en": "Eso es...",
    "src": "B0F0:11764",
    "carry": "exact"
   },
   {
    "off": 12218,
    "budget": 53,
-   "en": "Do understand.￥Come again when this has died down.",
+   "en": "Si entiendes, vuelve cuando esto haya￥terminado.",
    "src": "B0F0:11781",
    "carry": "exact",
-   "long": "Please understand. Come back when￥things have settled down."
+   "long": "Por favor, entienda. Vuelva cuando las￥cosas se hayan calmado."
   },
   {
    "off": 12271,
    "budget": 69,
-   "en": "You're a JUNKER, Detective. You know￥how it is.",
+   "en": "Usted es un JUNKER, detective. Sabe cómo￥es.",
    "src": "B0F0:11834",
    "carry": "exact"
   },
   {
    "off": 12340,
    "budget": 81,
-   "en": "A Snatcher rumor can destroy a￥business in this city.",
+   "en": "Un rumor de Snatcher puede destruir un￥negocio en esta ciudad.",
    "src": "B0F0:11903",
    "carry": "exact"
   },
   {
    "off": 12421,
    "budget": 57,
-   "en": "So please leave it for today. Come￥back another time.",
+   "en": "Así que, por favor, déjelo para hoy.￥Vuelva otro día.",
    "src": "B0F0:11984",
    "carry": "exact"
   },
   {
    "off": 12478,
    "budget": 53,
-   "en": "Detective, I'd help you,￥but it isn't my call.",
+   "en": "Detective, te ayudaría, pero no es mi￥decisión.",
    "src": "B0F0:12041",
    "carry": "rebroken",
-   "long": "I'd like to help your investigation,￥but it's not my decision.",
+   "long": "Me gustaría ayudar a su investigación,￥pero no es mi decisión.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12531,
    "budget": 51,
-   "en": "I'm sorry, but I can't let you in.",
+   "en": "Lo siento, pero no puedo dejarte entrar.",
    "src": "B0F0:12092",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1577,7 +1617,7 @@
   {
    "off": 12582,
    "budget": 91,
-   "en": "If you take your mask off again,￥it'll upset the other guests. Please￥understand.",
+   "en": "Si te quitas la máscara otra vez,￥molestarás a los demás invitados.",
    "src": "B0F0:12141",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1585,53 +1625,54 @@
   {
    "off": 12673,
    "budget": 5,
-   "en": "Beg",
+   "en": "Pidi",
    "src": "B0F0:12230",
    "carry": "exact",
-   "long": "Apologise"
+   "long": "Disculparse"
   },
   {
    "off": 12678,
    "budget": 65,
-   "en": "I'm sorry. I admit I was careless.￥Will you let me in?",
+   "en": "Lo siento, admito que fui descuidado.￥¿Me dejarás entrar?",
    "src": "B0F0:12235",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Lo siento, debo reconocer que fui￥descuidado. ¿Me dejarás entrar?"
   },
   {
    "off": 12743,
    "budget": 41,
-   "en": "I really need to get inside. Please?",
+   "en": "Realmente necesito entrar. ¿Por favor?",
    "src": "B0F0:12298",
    "carry": "exact"
   },
   {
    "off": 12784,
    "budget": 19,
-   "en": "Come on, okay?",
+   "en": "Vamos, ¿de",
    "src": "B0F0:12339",
    "carry": "exact",
-   "long": "Come on. Let me in."
+   "long": "Vamos, déjame entrar."
   },
   {
    "off": 12803,
    "budget": 41,
-   "en": "Even so, I can't right now.",
+   "en": "Aún así, no puedo ahora.",
    "src": "B0F0:12358",
    "carry": "exact"
   },
   {
    "off": 12844,
    "budget": 35,
-   "en": "That guest from before is here...",
+   "en": "Ese invitado de antes está aquí...",
    "src": "B0F0:12399",
    "carry": "exact",
-   "long": "The guests from earlier are still￥here."
+   "long": "Los invitados de antes todavía están￥aquí."
   },
   {
    "off": 12879,
    "budget": 53,
-   "en": "Not until they've calmed down.",
+   "en": "No hasta que se hayan calmado.",
    "src": "B0F0:12434",
    "carry": "candidate_ok",
    "en_candidate": "Not until they've calmed down.",
@@ -1640,68 +1681,70 @@
   {
    "off": 12932,
    "budget": 29,
-   "en": "Sir, you are persistent...",
+   "en": "Señor, usted es",
    "src": "B0F0:12485",
    "carry": "exact",
-   "long": "You're repeating yourself, sir."
+   "long": "Se está repitiendo, señor."
   },
   {
    "off": 12961,
    "budget": 63,
-   "en": "Enough! You just won't give up, will￥you? Stop it!",
+   "en": "¡Basta! No vas a rendirte, ¿verdad?￥¡Páralo!",
    "src": "B0F0:12514",
    "carry": "exact"
   },
   {
    "off": 13024,
    "budget": 45,
-   "en": "Ask as often as you like. No means￥no!",
+   "en": "Pregúntale tantas veces como quieras.",
    "src": "B0F0:12577",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Pregunte tan a menudo como quiera. ¡No￥significa que no!"
   },
   {
    "off": 13069,
    "budget": 27,
-   "en": "Nothing to say to you!",
+   "en": "¡No tengo nada que",
    "src": "B0F0:12620",
    "carry": "exact",
-   "long": "I've got nothing to say to you!"
+   "long": "¡No tengo nada que decirte!"
   },
   {
    "off": 13096,
    "budget": 45,
-   "en": "Go home now!￥You trouble the other guests.",
+   "en": "Vuelve a casa ahora mismo, molestas a los",
    "src": "B0F0:12647",
    "carry": "exact",
-   "long": "Go home! You're bothering the other￥guests."
+   "long": "¡Estás molestando a los demás invitados!"
   },
   {
    "off": 13141,
    "budget": 21,
-   "en": "...Come another day!",
+   "en": "¡Ven un día más!",
    "src": "B0F0:12692",
    "carry": "exact",
-   "long": "Come back another time!"
+   "long": "¡Venga otro día!"
   },
   {
    "off": 13162,
    "budget": 49,
-   "en": "Could you leave it for today, sir?",
+   "en": "¿Podría dejarlo para hoy, señor?",
    "src": "B0F0:12713",
    "carry": "exact"
   },
   {
    "off": 13211,
    "budget": 41,
-   "en": "I'm sorry, but would you please￥leave?",
+   "en": "Lo siento, pero ¿podrías irte, por",
    "src": "B0F0:12762",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Lo siento, pero ¿podrías irte, por￥favor?"
   },
   {
    "off": 13252,
    "budget": 73,
-   "en": "This ID confirms all your authority￥as a JUNKER. Keep it safe.",
+   "en": "Esta identificación confirma toda su￥autoridad como JUNKER.",
    "src": "B0F0:12803",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -1709,32 +1752,32 @@
   {
    "off": 13325,
    "budget": 35,
-   "en": "The money issued to you by JUNKER.",
+   "en": "El dinero que te entregó JUNKER.",
    "src": "B0F0:12872",
    "carry": "exact"
   },
   {
    "off": 13360,
    "budget": 35,
-   "en": "The candy from Jean's pocket.",
+   "en": "Los dulces del bolsillo de Jean.",
    "src": "B0F0:12907",
    "carry": "exact"
   },
   {
    "off": 13395,
    "budget": 85,
-   "en": "Gibson's memo on where the￥computer data on the Snatcher￥weakness is kept.",
+   "en": "El memorándum de Gibson sobre dónde se guardan los datos de la computadora sobre la",
    "src": "B0F0:12942",
    "carry": "candidate_ok",
    "en_candidate": "Gibson's memo on where the￥computer data on the Snatcher￥weakness is kept.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "Gibson's note tells us where to find￥his computer data on the Snatchers'￥weakness."
+   "long": "La nota de Gibson nos dice dónde￥encontrar sus datos de computadora sobre￥la debilidad de los Snatchers."
   },
   {
    "off": 13480,
    "budget": 49,
-   "en": "What does \"Search the house!\" mean?",
+   "en": "¿Qué significa \"Registra la casa\"?",
    "src": "B0F0:13021",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1742,52 +1785,55 @@
   {
    "off": 13529,
    "budget": 33,
-   "en": "The key to Gibson's desk drawer.",
+   "en": "La llave del cajón de escritorio",
    "src": "B0F0:13068",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La llave del cajón de escritorio de￥Gibson."
   },
   {
    "off": 13562,
    "budget": 33,
-   "en": "Quite an antique.",
+   "en": "Es muy antiguo.",
    "src": "B0F0:13101",
    "carry": "exact"
   },
   {
    "off": 13595,
    "budget": 37,
-   "en": "The chess piece Gibson was carrying.",
+   "en": "La pieza de ajedrez que llevaba",
    "src": "B0F0:13134",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pieza de ajedrez que llevaba Gibson."
   },
   {
    "off": 13632,
    "budget": 47,
-   "en": "The chess piece we found in Gibson's￥coat.",
+   "en": "La pieza de ajedrez que encontramos en el",
    "src": "B0F0:13171",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La pieza de ajedrez que encontramos en￥el abrigo de Gibson."
   },
   {
    "off": 13679,
    "budget": 47,
-   "en": "The disk with the Snatchers'￥weakness.",
+   "en": "El disco con la debilidad de los￥Snatchers.",
    "src": "B0F0:13216",
    "carry": "rebroken",
-   "long": "The disk containing the Snatchers'￥weakness.",
+   "long": "El disco que contiene la debilidad de￥los Snatchers.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13726,
    "budget": 37,
-   "en": "A computer floppy disk.",
+   "en": "Un disquete de ordenador.",
    "src": "B0F0:13261",
    "carry": "exact"
   },
   {
    "off": 13763,
    "budget": 83,
-   "en": "Sunscreen used by the Snatchers, if￥Gibson was right.",
+   "en": "Protector solar usado por los Snatchers,￥si Gibson tenía razón.",
    "src": "B0F0:13298",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1795,31 +1841,32 @@
   {
    "off": 13846,
    "budget": 41,
-   "en": "And we confirmed it at Joy Division.",
+   "en": "Y lo confirmamos en Joy Division.",
    "src": "B0F0:13379",
    "carry": "exact"
   },
   {
    "off": 13887,
    "budget": 73,
-   "en": "Plain sunblock.￥The seal carries the logo of the￥shop it came from.",
+   "en": "El sello lleva el logotipo de la tienda￥de donde vino.",
    "src": "B0F0:13420",
    "carry": "rebroken",
-   "long": "Ordinary sunscreen. The sticker has￥the logo of the shop that sold it.",
+   "long": "Protector solar normal. La pegatina￥tiene el logotipo de la tienda que lo￥vendió.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13960,
    "budget": 49,
-   "en": "A costume mask bought at Joy￥Division.",
+   "en": "Una máscara de disfraz comprada en Joy Division.",
    "src": "B0F0:13491",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Una máscara de disfraz comprada en Joy￥Division."
   },
   {
    "off": 14009,
    "budget": 25,
-   "en": "A Moai mask.",
+   "en": "Una máscara Moai.",
    "src": "B0F0:13538",
    "carry": "candidate_ok",
    "en_candidate": "A Moai mask.",
@@ -1829,79 +1876,79 @@
   {
    "off": 14034,
    "budget": 25,
-   "en": "A Koitsu mask.",
+   "en": "Una máscara Koitsu.",
    "src": "B0F0:13559",
    "carry": "exact"
   },
   {
    "off": 14059,
    "budget": 41,
-   "en": "A photo of Jean Jack Gibson.",
+   "en": "Una foto de Jean Jack Gibson.",
    "src": "B0F0:13584",
    "carry": "exact"
   },
   {
    "off": 14100,
    "budget": 49,
-   "en": "A montage built from a￥witness account.",
+   "en": "Un montaje construido a partir de un testimonio.",
    "src": "B0F0:13625",
    "carry": "rebroken",
-   "long": "A composite portrait based on a￥witness's description.",
+   "long": "Un retrato robot basado en la￥descripción de un testigo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14149,
    "budget": 67,
-   "en": "Its built-in chip stores all your￥data, Gillian.",
+   "en": "Su chip incorporado almacena todos sus￥datos, Gillian.",
    "src": "B0F0:13672",
    "carry": "exact"
   },
   {
    "off": 14216,
    "budget": 51,
-   "en": "Case expenses are covered￥as work requires.",
+   "en": "Los gastos del caso se cubren según lo requiera el",
    "src": "B0F0:13739",
    "carry": "rebroken",
-   "long": "In principle, there's no limit on￥expenses necessary for the￥investigation.",
+   "long": "En principio, no hay límite en los￥gastos necesarios para la investigación.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14267,
    "budget": 47,
-   "en": "The candy Jean handed out￥to the orphans.",
+   "en": "Los dulces que Jean distribuyó a los",
    "src": "B0F0:13788",
    "carry": "rebroken",
-   "long": "The candy Jean gave to the children￥at the orphanage.",
+   "long": "Los dulces que Jean dio a los niños del￥orfanato.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14314,
    "budget": 25,
-   "en": "The note Jean left.",
+   "en": "La nota que dejó Jean.",
    "src": "B0F0:13833",
    "carry": "exact"
   },
   {
    "off": 14339,
    "budget": 57,
-   "en": "Plain paper. It's certainly Jean's￥handwriting.",
+   "en": "Papel puro, es la letra de Jean.",
    "src": "B0F0:13858",
    "carry": "rebroken",
-   "long": "It's on ordinary paper. Definitely￥Jean's handwriting.",
+   "long": "Está en papel ordinario, definitivamente￥la letra de Jean.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14396,
    "budget": 35,
-   "en": "Key to Gibson's squad desk.",
+   "en": "La llave del escritorio de Gibson.",
    "src": "B0F0:13913",
    "carry": "exact",
-   "long": "The key to Gibson's desk in the￥Squad room."
+   "long": "La llave del escritorio de Gibson en la￥sala del Escuadrón."
   },
   {
    "off": 14431,
    "budget": 81,
-   "en": "What's this key for? Does anyone￥still use keys like this?",
+   "en": "¿Para qué sirve esta llave? ¿Alguien￥todavía usa llaves así?",
    "src": "B020:16121",
    "carry": "rebroken",
    "note": "from B020; Saturn jp has 1 more break"
@@ -1909,45 +1956,46 @@
   {
    "off": 14512,
    "budget": 57,
-   "en": "A wooden chess piece. The queen.",
+   "en": "Una pieza de ajedrez de madera. La￥reina.",
    "src": "B0F0:14031",
    "carry": "exact"
   },
   {
    "off": 14569,
    "budget": 39,
-   "en": "A carved wooden chess piece.",
+   "en": "Una pieza de ajedrez de madera",
    "src": "B0F0:14088",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Una pieza de ajedrez de madera tallada."
   },
   {
    "off": 14608,
    "budget": 47,
-   "en": "The disk holding Gibson's￥case data.",
+   "en": "El disco que contiene los datos de￥Gibson.",
    "src": "B0F0:14125",
    "carry": "rebroken",
-   "long": "The disk containing Gibson's￥investigation data.",
+   "long": "El disco que contiene los datos de la￥investigación de Gibson.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14655,
    "budget": 37,
-   "en": "A five-inch floppy disk.",
+   "en": "Un disco de cinco pulgadas.",
    "src": "B0F0:14170",
    "carry": "exact"
   },
   {
    "off": 14692,
    "budget": 67,
-   "en": "The bottle says, \"JOY DIVISION. The￥store that has everything.\"",
+   "en": "La botella dice: \"Joy Division. La￥tienda que tiene todo\".",
    "src": "B0F0:14207",
    "carry": "exact"
   },
   {
    "off": 14759,
    "budget": 51,
-   "en": "It certainly looks like Joy Division￥sold it.",
+   "en": "Parece que Joy Division lo vendió.",
    "src": "B0F0:14274",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1955,33 +2003,33 @@
   {
    "off": 14810,
    "budget": 55,
-   "en": "Tracing where it was bought￥may give us a lead.",
+   "en": "Encontrar dónde se compró puede darnos￥una pista.",
    "src": "B0F0:14323",
    "carry": "rebroken",
-   "long": "Finding out where it was bought￥might give us a lead.",
+   "long": "Averiguar dónde se compró podría darnos￥una pista.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14865,
    "budget": 65,
-   "en": "A fine special-effects mask by￥Rick Bakery, all the rage now.",
+   "en": "Una buena máscara de efectos especiales de Rick Bakery, toda la",
    "src": "B0F0:14376",
    "carry": "rebroken",
-   "long": "A detailed special-effects mask by￥Rick Bakery. They're very popular￥now.",
+   "long": "Una máscara detallada de efectos￥especiales de Rick Bakery, muy popular￥ahora.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14930,
    "budget": 41,
-   "en": "A 2D composite photo by Gaudi.",
+   "en": "Una foto compuesta en 2D de Gaudi.",
    "src": "B0F0:14439",
    "carry": "exact",
-   "long": "A computer-generated 2D portrait￥made by Gaudi."
+   "long": "Un retrato 2D generado por computadora￥hecho por Gaudi."
   },
   {
    "off": 14971,
    "budget": 75,
-   "en": "Gibson took it from his chessboard￥at home. What could it mean?",
+   "en": "Gibson lo tomó de su tablero de ajedrez￥en casa. ¿Qué podría significar?",
    "src": "B0F0:14480",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1989,46 +2037,47 @@
   {
    "off": 15046,
    "budget": 37,
-   "en": "Jean liked riddles.",
+   "en": "A Jean le gustaban los acertijos.",
    "src": "B0F0:14553",
    "carry": "exact"
   },
   {
    "off": 15083,
    "budget": 31,
-   "en": "Is it hinting at something?",
+   "en": "¿Está insinuando algo?",
    "src": "B0F0:14590",
    "carry": "exact",
-   "long": "Could it be a clue to something?"
+   "long": "¿Podría ser una pista de algo?"
   },
   {
    "off": 15114,
    "budget": 35,
-   "en": "He really does look like Ivan.",
+   "en": "Realmente se parece a Ivan.",
    "src": "B0F0:14621",
    "carry": "exact"
   },
   {
    "off": 15149,
    "budget": 55,
-   "en": "We can hardly blame Alphaville's￥matching system.",
+   "en": "No podemos culpar al sistema de coincidencia de",
    "src": "B0F0:14656",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No podemos culpar al sistema de￥coincidencia de Alphaville."
   },
   {
    "off": 15204,
    "budget": 49,
-   "en": "House? Come to think...￥I've no home either.",
+   "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0F0:14709",
    "carry": "rebroken",
-   "long": "Home. Come to think of it, I don't￥have a home to return to.",
+   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15253,
    "budget": 65,
-   "en": "Cheer up. You'll live with Jamie￥again someday.",
+   "en": "Aléntate, vivirás con Jamie de nuevo￥algún día.",
    "src": "B0F0:14756",
    "carry": "candidate_ok",
    "en_candidate": "Cheer up. You'll live with Jamie￥again someday.",
@@ -2037,39 +2086,40 @@
   {
    "off": 15318,
    "budget": 55,
-   "en": "A family life might not suit a￥JUNKER anyway.",
+   "en": "Una vida familiar puede que no se adapte a un JUNKER",
    "src": "B0F0:14823",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Una vida familiar puede que no se adapte￥a un JUNKER de todos modos."
   },
   {
    "off": 15373,
    "budget": 29,
-   "en": "Still some left, surely?",
+   "en": "¿Todavía queda algo, seguro?",
    "src": "B0F0:14876",
    "carry": "exact",
-   "long": "We've still got some money, right?"
+   "long": "Aún nos queda algo de dinero, ¿no?"
   },
   {
    "off": 15402,
    "budget": 63,
-   "en": "It dropped a good deal with your￥eating and drinking.",
+   "en": "Te cayó mucho el comer y beber.",
    "src": "B0F0:14905",
    "carry": "rebroken",
-   "long": "You've spent quite a lot eating and￥drinking here, Gillian.",
+   "long": "Has pasado bastante tiempo comiendo y￥bebiendo aquí, Gillian.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15465,
    "budget": 39,
-   "en": "Did I eat that much? Wasn't it you?",
+   "en": "- ¿Me comí tanto?",
    "src": "B0F0:14966",
    "carry": "exact"
   },
   {
    "off": 15504,
    "budget": 33,
-   "en": "Hmph! I can't eat anything.",
+   "en": "No puedo comer nada.",
    "src": "B0F0:15005",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2077,44 +2127,46 @@
   {
    "off": 15537,
    "budget": 41,
-   "en": "Learn to take the blame￥sometimes.",
+   "en": "Aprende a asumir la culpa a veces.",
    "src": "B0F0:15036",
    "carry": "exact",
-   "long": "Learn to take the blame for your￥partner once in a while."
+   "long": "Aprende a echarle la culpa a tu￥compañero de vez en cuando."
   },
   {
    "off": 15578,
    "budget": 47,
-   "en": "My job is to report my partner's￥mistakes.",
+   "en": "Mi trabajo es reportar los errores de mi",
    "src": "B0F0:15077",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Mi trabajo es reportar los errores de mi￥compañero."
   },
   {
    "off": 15625,
    "budget": 65,
-   "en": "Are you sending this conversation to￥the Chief too?",
+   "en": "¿Estás enviando esta conversación￥también al Jefe?",
    "src": "B0F0:15122",
    "carry": "rebroken"
   },
   {
    "off": 15690,
    "budget": 21,
-   "en": "Who knows?",
+   "en": "¿Quién sabe?",
    "src": "B0F0:15187",
    "carry": "exact"
   },
   {
    "off": 15711,
    "budget": 23,
-   "en": "＠赤(Why, you...!)",
+   "en": "(Por qué, usted...!)",
    "src": "B0F0:15208",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠赤(Por qué, usted...!)"
   },
   {
    "off": 15734,
    "budget": 101,
-   "en": "You should have kept your identity￥secret. Too late now that you've￥shown it.",
+   "en": "Debiste haber mantenido tu identidad en￥secreto. Ya es tarde, la has mostrado.",
    "src": "B0F0:15231",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -2122,14 +2174,14 @@
   {
    "off": 15835,
    "budget": 37,
-   "en": "I just wanted to scare him a little.",
+   "en": "Sólo quería asustarlo un poco.",
    "src": "B0F0:15328",
    "carry": "exact"
   },
   {
    "off": 15872,
    "budget": 53,
-   "en": "Too late now that you've shown it.",
+   "en": "Ya es tarde, la has mostrado.",
    "src": "B0F0:15365",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2137,51 +2189,54 @@
   {
    "off": 15925,
    "budget": 51,
-   "en": "Whatever you do, don't show that￥here, Gillian.",
+   "en": "Lo que sea que hagas, no muestres eso aquí,",
    "src": "B0F0:15416",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Lo que sea que hagas, no lo muestres￥aquí, Gillian."
   },
   {
    "off": 15976,
    "budget": 35,
-   "en": "I know. We're undercover.",
+   "en": "Lo sé, estamos encubiertos.",
    "src": "B0F0:15465",
    "carry": "exact"
   },
   {
    "off": 16011,
    "budget": 55,
-   "en": "No matter what happens. Don't do￥anything rash.",
+   "en": "No importa lo que pase, no hagas nada￥precipitado.",
    "src": "B0F0:15500",
    "carry": "exact"
   },
   {
    "off": 16066,
    "budget": 13,
-   "en": "Videophone",
+   "en": "Videoteléfon",
    "src": "B0F0:15555",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Videoteléfono"
   },
   {
    "off": 16079,
    "budget": 33,
-   "en": "I'm making a video call, Metal.",
+   "en": "Estoy haciendo una llamada por",
    "src": "B0F0:15568",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estoy haciendo una llamada por video,￥Metal."
   },
   {
    "off": 16112,
    "budget": 37,
-   "en": "Gillian, you still have the mask on.",
+   "en": "Gillian, todavía tienes la máscara",
    "src": "B0F0:15601",
    "carry": "exact",
-   "long": "You're still wearing the mask,￥Gillian."
+   "long": "Todavía llevas la máscara, Gillian."
   },
   {
    "off": 16149,
    "budget": 47,
-   "en": "Oh, right. There. That's better.",
+   "en": "Ah, sí. Ahí está, así está mejor.",
    "src": "B0F0:15638",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -2189,14 +2244,14 @@
   {
    "off": 16196,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B0F0:15687",
    "carry": "exact"
   },
   {
    "off": 16207,
    "budget": 37,
-   "en": "I'll save your progress now.",
+   "en": "Guardo tu progreso ahora.",
    "src": "B0F0:15698",
    "carry": "exact"
   },

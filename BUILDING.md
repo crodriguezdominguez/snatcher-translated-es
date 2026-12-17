@@ -7,6 +7,8 @@ script, `build.py`, builds any of them from your own disc dumps, and with
 `--release` makes the same xdelta patches, cues, READMEs and zips that are
 published on the releases page.
 
+This fork builds Sega Saturn in Spanish. See the [Saturn release notes](saturn/RELEASE_NOTES.md) for the patch names and source edition. Saturn also needs Arial Narrow Bold (`ARIALNB.TTF` on Windows).
+
 No game data is in the repository. You need your own dumps, in the
 redump.org BIN/CUE layout.
 
@@ -106,7 +108,7 @@ tracks joined into one image (`work/pce/snatcher_pce.bin`). Outputs:
   `--variant both` the translation-only one is `[censored]`),
   `patched/saturn/`, `patched/pce/`
 - `release/` with `--release`: `Snatcher-PS1-English-v<ver>.zip`,
-  `Snatcher-Saturn-English-v<ver>.zip`, `Snatcher-PCE-English-v<ver>.zip`,
+  `Snatcher-Saturn-Espanol-v<ver>.zip`, `Snatcher-PCE-English-v<ver>.zip`,
   each with its patches, cues, README and `apply.bat` / `apply.sh`
 
 A release build refuses to finish when the port's `RELEASE_NOTES.md` does

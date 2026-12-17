@@ -246,9 +246,15 @@ class Bank:
         # the long labels: the remap shows the `long` text where the short en sits
         for s in self.strings:
             if s.get("long"):
-                self.by_key.setdefault(squash(s["long"]), dict(s, en=s["long"], key=squash(s["long"]),
-                                                               raw_rows=s["long"].split("￥"),
-                                                               rows=[COLOUR_RE.sub("", x) for x in s["long"].split("￥")]))
+                key = squash(s["long"])
+                rows = s["long"].split("￥")
+                rendered = dict(s, en=s["long"], key=key, raw_rows=rows,
+                                rows=[COLOUR_RE.sub("", row) for row in rows])
+                if key == s["key"] and self.by_key.get(key) is s:
+                    # The remap can keep the wording and change only the line breaks.
+                    self.by_key[key] = rendered
+                else:
+                    self.by_key.setdefault(key, rendered)
         self.keys_sorted = sorted(self.by_key, key=len, reverse=True)
         self.pf = pf
 
@@ -1812,8 +1818,13 @@ def lint(bank_names, log=print):
     pf = SatPairFont(json.load(open(SAT_TABLE)))
     for name in bank_names:
         b = Bank(BANK_OF[name], pf)
+        strings = []
+        for string in b.strings:
+            if string.get("long"):
+                string = dict(string, en=string["long"], raw_rows=string["long"].split("￥"))
+            strings.append(string)
         wide = []
-        for s in b.strings:
+        for s in strings:
             if not s["has_en"]:
                 continue
             width = TERM_W if (name in ("B030", "B040") and ("＠緑" in s["en"][:6] or "▽" in s["en"])) else BOX_W
@@ -1832,7 +1843,7 @@ def lint(bank_names, log=print):
         # entry over 4 rows, which scrolls its first row away. Both are counted.
         hang, full14, over4 = [], [], []
         if name in ("B030", "B040"):
-            for s in b.strings:
+            for s in strings:
                 if not s["has_en"] or not ("＠緑" in s["en"][:6] or "▽" in s["en"]):
                     continue                 # the terminal's text: ＠緑 entries and the ▽ headers
                 w = [b.width(r) for r in s["raw_rows"]]
@@ -1851,11 +1862,11 @@ def lint(bank_names, log=print):
                 log(f"  HANG (pristine layout) off {off}: widths {w}: {en!r}")
             for off, w, en in over4:
                 log(f"  SCROLL off {off}: widths {w}: {en!r}")
-        padded = [(s["off"], pads(s["en"])) for s in b.strings if s["has_en"] and pads(s["en"])]
-        omega = [s["off"] for s in b.strings if s["has_en"] and "ω" in s["en"]]
+        padded = [(s["off"], pads(s["en"])) for s in strings if s["has_en"] and pads(s["en"])]
+        omega = [s["off"] for s in strings if s["has_en"] and "ω" in s["en"]]
         if omega:
             log(f"{name}: {len(omega)} en strings carry the Saturn-only ω code (slot 0 = invisible in the pristine table; the build's table entry for SJIS 0x83D6 lies in the exec hole satexec allocates and draws garbage): offs {omega[:30]}")
-        log(f"{name}: {len(b.strings)} strings, {sum(s['has_en'] for s in b.strings)} en, {len(wide)} rows over the box, "
+        log(f"{name}: {len(b.strings)} strings, {sum(s['has_en'] for s in strings)} en, {len(wide)} rows over the box, "
             f"{len(padded)} strings with a visible pad before a colour code")
         for off, w, width, r in wide[:40]:
             log(f"  off {off}: {w} > {width}: {r!r}")

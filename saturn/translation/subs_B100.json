@@ -21,38 +21,61 @@
    "b1": 36709,
    "speaker": "Waiter",
    "colour": 7,
-   "en": "Welcome. Table for one?",
+   "en": "Bienvenido. ¿Una mesa para uno?",
    "rows": [
-    "Welcome. Table for one?"
+    "Bienvenido. ¿Una mesa para",
+    "uno?"
    ],
    "rows_plain": [
-    "Welcome. Table for one?"
+    "Bienvenido. ¿Una mesa para uno?"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Camarero"
   },
   {
-   "id": "B100_002",
+   "id": "B100_002_es1",
    "line": 139,
    "act": 1,
    "sector": 2675,
    "offset": 553,
    "size": 96136,
    "b0": 0,
+   "b1": 88625,
+   "speaker": "Thug",
+   "colour": 7,
+   "en": "¿Qué diablos? ¡Son JUNKER! ¡Lárguense, policías! ¡No pertenecen",
+   "rows": [
+    "¿Qué diablos? ¡Son JUNKER!",
+    "¡Lárguense, policías! ¡No",
+    "pertenecen"
+   ],
+   "rows_plain": [
+    "¿Qué diablos? ¡Son JUNKER!",
+    "¡Lárguense, policías! ¡No pertenecen"
+   ],
+   "enabled": true,
+   "label": "Matón"
+  },
+  {
+   "id": "B100_002_es2",
+   "line": 139,
+   "act": 1,
+   "sector": 2675,
+   "offset": 553,
+   "size": 96136,
+   "b0": 88625,
    "b1": 96136,
    "speaker": "Thug",
    "colour": 7,
-   "en": "What the hell? They're JUNKERs! JUNKERs? Get lost, cops! You don't belong here!",
+   "en": "aquí!",
    "rows": [
-    "What the hell? They're",
-    "JUNKERs! JUNKERs? Get lost,",
-    "cops! You don't belong here!"
+    "aquí!"
    ],
    "rows_plain": [
-    "What the hell? They're JUNKERs!",
-    "JUNKERs? Get lost, cops! You don't",
-    "belong here!"
+    "aquí!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Matón"
   },
   {
    "id": "B100_003",
@@ -65,18 +88,19 @@
    "b1": 54024,
    "speaker": "Master",
    "colour": 7,
-   "en": "Looks like you've come to the wrong place. Forget the bill. Just get out.",
+   "en": "Parece que has venido al lugar equivocado. Olvídate de la cuenta. Solo sal.",
    "rows": [
-    "Looks like you've come to",
-    "the wrong place. Forget the",
-    "bill. Just get out."
+    "Parece que has venido al",
+    "lugar equivocado. Olvídate",
+    "de la cuenta. Solo sal."
    ],
    "rows_plain": [
-    "Looks like you've come to the wrong",
-    "place. Forget the bill. Just get",
-    "out."
+    "Parece que has venido al lugar",
+    "equivocado. Olvídate de la cuenta.",
+    "Solo sal."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Dueño"
   },
   {
    "id": "B100_004",
@@ -89,12 +113,12 @@
    "b1": 6988,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Is he dead?",
+   "en": "¿Está muerto?",
    "rows": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "rows_plain": [
-    "Is he dead?"
+    "¿Está muerto?"
    ],
    "enabled": true
   },
@@ -109,14 +133,14 @@
    "b1": 58761,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He's just unconscious. Nice shot, right in the hand.",
+   "en": "Está inconsciente, buen disparo en la mano.",
    "rows": [
-    "He's just unconscious. Nice",
-    "shot, right in the hand."
+    "Está inconsciente, buen",
+    "disparo en la mano."
    ],
    "rows_plain": [
-    "He's just unconscious. Nice shot,",
-    "right in the hand."
+    "Está inconsciente, buen disparo en",
+    "la mano."
    ],
    "enabled": true
   },
@@ -131,13 +155,13 @@
    "b1": 23365,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's not where I was aiming.",
+   "en": "No es ahí donde estaba apuntando.",
    "rows": [
-    "That's not where I was",
-    "aiming."
+    "No es ahí donde estaba",
+    "apuntando."
    ],
    "rows_plain": [
-    "That's not where I was aiming."
+    "No es ahí donde estaba apuntando."
    ],
    "enabled": true
   },
@@ -152,14 +176,14 @@
    "b1": 27451,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hey! How long are you going to lie there?",
+   "en": "¡Oye! ¿Cuánto tiempo vas a estar ahí?",
    "rows": [
-    "Hey! How long are you going",
-    "to lie there?"
+    "¡Oye! ¿Cuánto tiempo vas a",
+    "estar ahí?"
    ],
    "rows_plain": [
-    "Hey! How long are you going to lie",
-    "there?"
+    "¡Oye! ¿Cuánto tiempo vas a estar",
+    "ahí?"
    ],
    "enabled": true
   },
@@ -174,14 +198,15 @@
    "b1": 19565,
    "speaker": "Thug",
    "colour": 7,
-   "en": "Aagh! H-help me!",
+   "en": "¡Ayúdenme!",
    "rows": [
-    "Aagh! H-help me!"
+    "¡Ayúdenme!"
    ],
    "rows_plain": [
-    "Aagh! H-help me!"
+    "¡Ayúdenme!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Matón"
   }
  ]
 }

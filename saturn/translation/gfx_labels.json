@@ -14,7 +14,7 @@
     "fill": 210
    },
    {
-    "text": "Number not in use.",
+    "text": "Fuera de servicio.",
     "y": 11,
     "span": [
      5,
@@ -39,7 +39,7 @@
     "fill": 30
    },
    {
-    "text": "No video signal",
+    "text": "Sin señal de vídeo",
     "y": 25,
     "span": [
      10,
@@ -49,7 +49,7 @@
     "shadow": 7
    },
    {
-    "text": "from the caller.",
+    "text": "del interlocutor.",
     "y": 39,
     "span": [
      10,
@@ -125,7 +125,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -136,7 +136,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -147,7 +147,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -192,7 +192,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -203,7 +203,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -214,7 +214,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -259,7 +259,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -270,7 +270,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -281,7 +281,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -326,7 +326,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -337,7 +337,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -348,7 +348,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -393,7 +393,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -404,7 +404,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -415,7 +415,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -460,7 +460,7 @@
     }
    },
    {
-    "text": "Search",
+    "text": "Busca",
     "y": 12,
     "x": "center",
     "span": [
@@ -471,7 +471,7 @@
     "font": "5x7"
    },
    {
-    "text": "the",
+    "text": "en la",
     "y": 20,
     "x": "center",
     "span": [
@@ -482,7 +482,7 @@
     "font": "5x7"
    },
    {
-    "text": "house",
+    "text": "casa",
     "y": 28,
     "x": "center",
     "span": [
@@ -611,14 +611,6 @@
     ]
    },
    {
-    "pixels": [
-     "###..####......##.",
-     "#..#.#........#..#",
-     "###..###......#..#",
-     "#..#.#........####",
-     "#..#.#........#..#",
-     "###..####.....#..#"
-    ],
     "x": "center",
     "span": [
      13,
@@ -626,17 +618,11 @@
     ],
     "y": 13,
     "ink": 13,
-    "drop": 35
+    "text": "¡HAZTE",
+    "font": "5x7",
+    "shadow": 35
    },
    {
-    "pixels": [
-     "#####..##...##..#",
-     "..#...#..#.#..#.#",
-     "..#...#..#.#..#.#",
-     "..#...#..#.#..#.#",
-     "..#...#..#.#..#..",
-     "..#....##...##..#"
-    ],
     "x": "center",
     "span": [
      13,
@@ -644,10 +630,12 @@
     ],
     "y": 31,
     "ink": 13,
-    "drop": 35
+    "text": "HOY!",
+    "font": "5x7",
+    "shadow": 35
    }
   ],
-  "_note": "JUNKER stays where Konami drew it; BE A / TOO! hand-set in its 4x6, 1-px-stroke lettering (the PS1's glyphs), drop shadow one row under in index 35"
+  "_note": "Se conserva el rótulo original JUNKER entre las dos líneas en español."
  },
  "252_not_home": {
   "chunk": 252,
@@ -663,7 +651,7 @@
     "fill": 0
    },
    {
-    "text": "Not home!",
+    "text": "¡No está!",
     "y": 0,
     "span": [
      0,
@@ -699,7 +687,7 @@
     "fill": 0
    },
    {
-    "text": "OPTION MENU",
+    "text": "OPCIONES",
     "y": 0,
     "x": 36,
     "ink": 27,
@@ -740,7 +728,7 @@
     ]
    },
    {
-    "text": "Mr. Araki, sulking",
+    "text": "Araki está de morros",
     "y": 53,
     "span": [
      0,
@@ -749,7 +737,7 @@
     "ink": 129
    },
    {
-    "text": "that he can't type",
+    "text": "porque no puede teclear",
     "y": 67,
     "span": [
      0,
@@ -758,7 +746,7 @@
     "ink": 129
    },
    {
-    "text": "with paws (approx.)",
+    "text": "con las patas (aprox.).",
     "y": 81,
     "span": [
      0,
@@ -843,7 +831,7 @@
     }
    },
    {
-    "text": "Not in.",
+    "text": "No está.",
     "y": 5,
     "span": [
      0,
@@ -872,7 +860,7 @@
     "fill": 0
    },
    {
-    "text": "Out right now.",
+    "text": "Ha salido.",
     "y": 16,
     "span": [
      40,
@@ -883,5 +871,192 @@
    }
   ],
   "_note": "the caption pieces are 48x8 + 64x8 (8 rows): 6x13's 9-px caps do not fit; 5x7 fits with the g descender (ink rows 16-22)"
+ },
+ "329_title": {
+  "chunk": 329,
+  "list": 1,
+  "edits": [
+   {
+    "erase": [
+     0,
+     0,
+     87,
+     39
+    ],
+    "fill": 0
+   },
+   {
+    "text": "NUEVA PARTIDA",
+    "font": "5x7",
+    "y": 1,
+    "span": [
+     0,
+     87
+    ],
+    "ink": 255,
+    "spacing": 1
+   },
+   {
+    "text": "CONTINUAR",
+    "font": "5x7",
+    "y": 17,
+    "span": [
+     0,
+     87
+    ],
+    "ink": 255,
+    "spacing": 1
+   },
+   {
+    "text": "OPCIONES",
+    "font": "5x7",
+    "y": 33,
+    "span": [
+     0,
+     87
+    ],
+    "ink": 255,
+    "spacing": 1
+   }
+  ]
+ },
+ "330_memory_card": {
+  "chunk": 330,
+  "bg": 2,
+  "palette": 0,
+  "edits": [
+   {
+    "erase": [
+     73,
+     4,
+     237,
+     18
+    ],
+    "fill": 0
+   },
+   {
+    "text": "TARJETA DE MEMORIA",
+    "font": "6x13",
+    "y": 4,
+    "span": [
+     74,
+     236
+    ],
+    "ink": 170,
+    "spacing": 1
+   },
+   {
+    "erase": [
+     15,
+     27,
+     76,
+     35
+    ],
+    "fill": 6
+   },
+   {
+    "text": "ARCHIVO 1",
+    "font": "5x7",
+    "y": 28,
+    "x": 15,
+    "ink": 170,
+    "spacing": 1
+   },
+   {
+    "erase": [
+     15,
+     43,
+     76,
+     51
+    ],
+    "fill": 6
+   },
+   {
+    "text": "ARCHIVO 2",
+    "font": "5x7",
+    "y": 44,
+    "x": 15,
+    "ink": 170,
+    "spacing": 1
+   },
+   {
+    "erase": [
+     15,
+     59,
+     76,
+     67
+    ],
+    "fill": 6
+   },
+   {
+    "text": "ARCHIVO 3",
+    "font": "5x7",
+    "y": 60,
+    "x": 15,
+    "ink": 170,
+    "spacing": 1
+   },
+   {
+    "erase": [
+     15,
+     75,
+     76,
+     83
+    ],
+    "fill": 6
+   },
+   {
+    "text": "ARCHIVO 4",
+    "font": "5x7",
+    "y": 76,
+    "x": 15,
+    "ink": 170,
+    "spacing": 1
+   },
+   {
+    "erase": [
+     15,
+     91,
+     76,
+     99
+    ],
+    "fill": 6
+   },
+   {
+    "text": "SALIR",
+    "font": "5x7",
+    "y": 92,
+    "x": 15,
+    "ink": 170,
+    "spacing": 1
+   }
+  ]
+ },
+ "330_empty_slot": {
+  "chunk": 330,
+  "list": 0,
+  "palette": 1,
+  "edits": [
+   {
+    "erase": [
+     0,
+     0,
+     79,
+     31
+    ],
+    "fill": 0
+   },
+   {
+    "text": "VACÍO",
+    "font": "5x7",
+    "y": 5,
+    "span": [
+     0,
+     79
+    ],
+    "ink": 2,
+    "spacing": 2
+   }
+  ]
  }
 }

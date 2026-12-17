@@ -33,7 +33,8 @@ ALIASES = {
     "arialbd.ttf": ["Arial_Bold.ttf", "Arial Bold.ttf"],
     "impact.ttf": ["Impact.ttf"],
     "times.ttf": ["Times_New_Roman.ttf", "Times New Roman.ttf"],
-    "msgothic.ttc": ["MS Gothic.ttc", "MSGOTHIC.TTC"],
+    "msgothic.ttc": ["MS Gothic.ttc", "MSGOTHIC.TTC", "MS Gothic.ttf"],
+    "arialnb.ttf": ["Arial Narrow Bold.ttf"],
 }
 SYSTEM_DIRS = [
     "/usr/share/fonts/truetype/msttcorefonts",

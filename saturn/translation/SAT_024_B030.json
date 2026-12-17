@@ -15,22 +15,23 @@
   {
    "off": 4877,
    "budget": 89,
-   "en": "＠緑I am JUNKER HQ's mother￥computer, AI system ＠黄Gaudi＠緑.",
+   "en": "＠緑Soy la computadora madre de￥sede de JUNKER, sistema de￥IA ＠黄Gaudi＠緑.",
    "src": "B030:5514",
    "carry": "exact",
-   "long": "＠緑I am ＠黄Gaudi＠緑, the artificial￥intelligence system in￥JUNKER headquarters' central￥computer."
+   "long": "＠緑Soy ＠黄Gaudi＠緑, la inteligencia￥artificial del ordenador￥central de JUNKER."
   },
   {
    "off": 4966,
    "budget": 39,
-   "en": "＠緑Please insert your ID card.",
+   "en": "Por favor, inserta su tarjeta de",
    "src": "B030:5603",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Por favor, inserte su￥tarjeta de identidad."
   },
   {
    "off": 5005,
    "budget": 31,
-   "en": "Huh?ω It has a personality?",
+   "en": "¿Eh?ω ¿Tiene personalidad?",
    "src": "B030:5642",
    "carry": "candidate_edit",
    "en_candidate": "Huh. It has a personality?",
@@ -40,498 +41,507 @@
   {
    "off": 5036,
    "budget": 57,
-   "en": "...Asks every single time.￥An inflexible machine.",
+   "en": "... pregunta cada vez. Una máquina￥inflexible.",
    "src": "B030:5671",
    "carry": "exact",
-   "long": "You ask every time? You're not a￥very flexible computer."
+   "long": "¿Otra vez con la misma pregunta? No eres￥una computadora muy flexible."
   },
   {
    "off": 5093,
    "budget": 11,
-   "en": "Use card",
+   "en": "Tarjeta de",
    "src": "B030:5728",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar carné"
   },
   {
    "off": 5104,
    "budget": 41,
-   "en": "All right. I'll insert my JUNKER￥card.",
+   "en": "De acuerdo, voy a insertar mi tarjeta",
    "src": "B030:5739",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "De acuerdo. Voy a introducir mi carné de￥JUNKER."
   },
   {
    "off": 5145,
    "budget": 29,
-   "en": "I'm putting the card in.",
+   "en": "Estoy poniendo la tarjeta.",
    "src": "B030:5780",
    "carry": "exact"
   },
   {
    "off": 5174,
    "budget": 17,
-   "en": "Don't use Gaudi",
+   "en": "Salir de Gaudi",
    "src": "B030:5809",
    "carry": "exact"
   },
   {
    "off": 5191,
    "budget": 29,
-   "en": "...Better leave it for now.",
+   "en": "...mejor que lo dejes por",
    "src": "B030:5826",
    "carry": "exact",
-   "long": "On second thought, I'll do it￥another time."
+   "long": "Pensándolo bien, lo haré otra vez."
   },
   {
    "off": 5220,
    "budget": 27,
-   "en": "Actually, forget it.",
+   "en": "En realidad, olvídalo.",
    "src": "B030:5855",
    "carry": "exact"
   },
   {
    "off": 5247,
    "budget": 57,
-   "en": "＠緑Gillian Seed. User ID￥confirmed.",
+   "en": "＠緑Gillian Seed, identificador￥confirmado.",
    "src": "B030:5882",
    "carry": "exact"
   },
   {
    "off": 5304,
    "budget": 31,
-   "en": "＠緑 What do you need?",
+   "en": "＠緑 ¿Qué es lo que necesitas?",
    "src": "B030:5939",
    "carry": "exact",
-   "long": "＠緑What information do you￥need?"
+   "long": "＠緑¿Qué información necesita?"
   },
   {
    "off": 5335,
    "budget": 41,
-   "en": "Good. It recognized me.",
+   "en": "Bien, me reconoció.",
    "src": "B030:5970",
    "carry": "exact"
   },
   {
    "off": 5376,
    "budget": 17,
-   "en": "Load person file",
+   "en": "Archivo de perso",
    "src": "B030:6011",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Buscar personas"
   },
   {
    "off": 5393,
    "budget": 69,
-   "en": "   ＠緑Person file.￥Enter the name with the￥cursor.",
+   "en": "   ＠緑Introduzca el nombre con￥el￥cursor.",
    "src": "B030:6028",
    "carry": "exact",
-   "long": "＠緑Personnel files. Use the￥cursor to enter the name of￥the person you want to find."
+   "long": "＠緑Utilice el cursor para￥escribir el nombre de la￥persona que desea encontrar."
   },
   {
    "off": 5462,
    "budget": 39,
-   "en": "＠緑Enter the name with no￥space.",
+   "en": "＠緑Ingrese el nombre sin￥espacio.",
    "src": "B030:6097",
    "carry": "exact",
-   "long": "＠緑Enter the name without a￥space between the first and￥last names."
+   "long": "＠緑Introduzca el nombre sin￥espacio entre el primer y￥apellido."
   },
   {
    "off": 5501,
    "budget": 79,
-   "en": "＠緑For example, enter Suzuki￥Konami as ＠黄\"SUZUKIKONAMI\"＠緑.",
+   "en": "＠緑Por ejemplo, introduzca￥Suzuki Konami como￥＠黄\"SUZUKIKONAMI\"＠緑.",
    "src": "B030:6136",
    "carry": "exact"
   },
   {
    "off": 5580,
    "budget": 71,
-   "en": "＠緑You can also search by￥entering just ＠黄\"SUZUKI\"＠緑.",
+   "en": "＠緑También puede buscar￥ingresando solo ＠黄\"SUZUKI\"＠緑.",
    "src": "B030:6215",
    "carry": "exact"
   },
   {
    "off": 5651,
    "budget": 17,
-   "en": "Load fact file",
+   "en": "Cargar el archiv",
    "src": "B030:6286",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Consultar archivos"
   },
   {
    "off": 5668,
    "budget": 63,
-   "en": "＠緑Topic file. Select the topic￥you want to search for.",
+   "en": "＠緑Seleccione el tema que desea￥buscar.",
    "src": "B030:6303",
    "carry": "exact",
-   "long": "＠緑Subject files. Select the￥subject you want to search￥for."
+   "long": "＠緑Seleccione el tema que desea￥buscar."
   },
   {
    "off": 5731,
    "budget": 17,
-   "en": "Create montage",
+   "en": "Crear montaje",
    "src": "B030:6366",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Crear retrato robot"
   },
   {
    "off": 5748,
    "budget": 69,
-   "en": "＠緑Montage mode.￥Select each facial part to￥build a likeness.",
+   "en": "＠緑Seleccione cada parte facial￥para crear una imagen.",
    "src": "B030:6383",
    "carry": "exact",
-   "long": "＠緑Composite portrait mode.￥Select each facial feature￥to build a face."
+   "long": "＠緑Modo retrato robot.￥Elija cada rasgo facial￥para componer el rostro."
   },
   {
    "off": 5817,
    "budget": 13,
-   "en": "Log off",
+   "en": "Salir",
    "src": "B030:6452",
    "carry": "exact"
   },
   {
    "off": 5830,
    "budget": 33,
-   "en": "＠緑Was this helpful?",
+   "en": "＠緑¿Ha sido de ayuda?",
    "src": "B030:6465",
    "carry": "exact"
   },
   {
    "off": 5863,
    "budget": 31,
-   "en": "＠緑 Good work today...",
+   "en": "＠緑 Buen trabajo hoy...",
    "src": "B030:6498",
    "carry": "exact",
-   "long": "＠緑Thank you for using this￥system."
+   "long": "＠緑Gracias por usar este￥sistema."
   },
   {
    "off": 5894,
    "budget": 33,
-   "en": "＠緑 ...Please come again...",
+   "en": "＠緑 Por favor vuelve...",
    "src": "B030:6529",
    "carry": "exact",
-   "long": "＠緑I look forward to your next￥visit."
+   "long": "＠緑Espero su próxima visita."
   },
   {
    "off": 5927,
    "budget": 5,
-   "en": "Hist",
+   "en": "Los",
    "src": "B030:6562",
    "carry": "exact",
-   "long": "History"
+   "long": "Historia"
   },
   {
    "off": 5932,
    "budget": 7,
-   "en": "Ruin",
+   "en": "Las",
    "src": "B030:6567",
    "carry": "exact",
-   "long": "The Catastrophe"
+   "long": "La Catástrofe"
   },
   {
    "off": 5939,
    "budget": 23,
-   "en": "＠緑 'The Catastrophe'",
+   "en": "＠緑 \"La Catástrofe",
    "src": "B030:6574",
    "carry": "exact"
   },
   {
    "off": 5962,
    "budget": 79,
-   "en": "＠緑▽June 6, 1991: a blast of￥unknown cause at Chernoton￥Institute, Moscow.",
+   "en": "6 de junio de 1991: una explosión de causa desconocida en el Instituto",
    "src": "B030:6597",
    "carry": "exact",
-   "long": "＠緑On June 6, 1991, an enormous￥explosion of unknown cause￥occurred at the Chernoton￥Research Institute in￥Moscow."
+   "long": "＠緑El 6 de junio de 1991, se￥produjo una enorme explosión￥de causa desconocida en el￥Instituto de Investigación￥Chernoton en Moscú."
   },
   {
    "off": 6041,
    "budget": 115,
-   "en": "＠緑The Soviet bio-weapon then￥in development, Lucifer￥Alpha, leaked into the air:￥history's worst biohazard.",
+   "en": "La arma biológica soviética en desarrollo, Lucifer Alpha, se filtró al aire: el peor peligro biológico de la",
    "src": "B030:6676",
    "carry": "exact",
-   "long": "＠緑Lucifer Alpha, a biological￥weapon under development by￥the former Soviet military,￥escaped into the atmosphere,￥causing history's worst￥biological disaster.",
+   "long": "＠緑Lucifer Alpha, un arma￥biológica en desarrollo por￥el ex ejército soviético,￥escapó a la atmósfera,￥causando el peor desastre￥biológico de la historia.",
    "note": "row 3,4 re-wrapped at 14"
   },
   {
    "off": 6156,
    "budget": 73,
-   "en": "＠緑In a week it wiped out 80%￥of Eastern Europe and￥Eurasia.",
+   "en": "＠緑En una semana eliminó el 80%￥de Europa del Este y￥Eurasia.",
    "src": "B030:6791",
    "carry": "exact",
-   "long": "＠緑Within a week, it had killed￥nearly 80% of the population￥of Eastern Europe and￥Eurasia."
+   "long": "＠緑En una semana, había matado￥a casi el 80% de la￥población de Europa del Este￥y Eurasia."
   },
   {
    "off": 6229,
    "budget": 81,
-   "en": "＠緑▽Six months on, nearing￥Asia, Lucifer Alpha mutated￥and became harmless.",
+   "en": "Seis meses después, cerca de Asia, Lucifer Alpha mutó y se volvió inofensivo.",
    "src": "B030:6864",
    "carry": "exact",
-   "long": "＠緑Six months later, Lucifer￥Alpha was approaching Asia￥when it mutated and became￥harmless."
+   "long": "＠緑Seis meses después, Lucifer￥Alpha se acercaba a Asia￥cuando mutó y se volvió￥inofensivo."
   },
   {
    "off": 6310,
    "budget": 101,
-   "en": "＠緑▽The emptied northern￥Eurasian region is UN￥neutral territory still,￥closely watched.",
+   "en": "La vacía región del norte de Eurasia es territorio neutro de la ONU todavía, vigilada de cerca.",
    "src": "B030:6945",
    "carry": "exact",
-   "long": "＠緑The depopulated northern￥Eurasian region has remained￥neutral territory under the￥UN ever since, drawing￥worldwide political￥attention."
+   "long": "＠緑Desde entonces, la región￥del norte de Eurasia￥deshabitada ha permanecido￥como territorio neutro bajo￥las Naciones Unidas,￥llamando la atención￥política de todo el mundo."
   },
   {
    "off": 6411,
    "budget": 43,
-   "en": "＠緑Known since as 'the￥Catastrophe'.",
+   "en": "Conocido desde entonces como \"la",
    "src": "B030:7046",
    "carry": "exact",
-   "long": "＠緑These events are known as￥the Catastrophe."
+   "long": "＠緑Estos eventos se conocen￥como la Catástrofe."
   },
   {
    "off": 6454,
    "budget": 79,
-   "en": "＠緑▽Vast reports were filed,￥yet the truth was never￥disclosed.",
+   "en": "＠緑▽Se presentaron numerosos￥informes, pero nunca se￥reveló la verdad.",
    "src": "B030:7089",
    "carry": "exact",
-   "long": "＠緑An enormous number of￥reports were submitted after￥the accident, but its true￥cause remains unknown."
+   "long": "＠緑Después del accidente se￥presentaron numerosos￥informes, pero la causa real￥de este sigue siendo￥desconocida."
   },
   {
    "off": 6533,
    "budget": 15,
-   "en": "World War III",
+   "en": "La Tercera",
    "src": "B030:7168",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "III Guerra Mundial"
   },
   {
    "off": 6548,
    "budget": 53,
-   "en": "＠緑World War III (2005-2006)",
+   "en": "＠緑Tercera Guerra Mundial￥(2005-2006)",
    "src": "B030:7183",
    "carry": "exact"
   },
   {
    "off": 6601,
    "budget": 117,
-   "en": "＠緑▽Aug 24, 2005: 14 years on,￥war broke out over the UN￥neutral zone, Earth's￥greatest buffer.",
+   "en": "24 de agosto de 2005: 14 años después, estalló la guerra sobre la zona neutral de la ONU, el mayor amortiguador de",
    "src": "B030:7236",
    "carry": "exact",
-   "long": "＠緑World War III broke out on￥August 24, 2005, over the UN￥neutral territory, the￥world's largest buffer zone￥for the fourteen years since￥the Catastrophe."
+   "long": "＠緑La III Guerra Mundial￥estalló el 24 de agosto de￥2005 por la zona neutral de￥la ONU, la mayor zona de￥separación del mundo desde￥la Catástrofe, catorce años￥antes."
   },
   {
    "off": 6718,
    "budget": 109,
-   "en": "＠緑▽Right-wing Soviet￥remnants, backed by China,￥moved to invade the neutral￥zone.",
+   "en": "＠緑▽Los restos de derecha￥soviéticos, apoyados por￥China, se movieron para￥invadir la zona neutral.",
    "src": "B030:7353",
    "carry": "exact",
-   "long": "＠緑China provided military￥support to right-wing￥remnants of the former￥Soviet army who had escaped￥the Catastrophe, backing￥their invasion of the￥neutral zone."
+   "long": "＠緑China proporcionó apoyo￥militar a los restos de￥derecha del ex ejército￥soviético que habían￥escapado de la Catástrofe,￥apoyando su invasión de la￥zona neutral."
   },
   {
    "off": 6827,
    "budget": 85,
-   "en": "＠緑▽A Western economic￥blockade forced China out at￥once, and the UN won.",
+   "en": "Un bloqueo económico occidental obligó a China a salir de inmediato, y la ONU ganó.",
    "src": "B030:7462",
    "carry": "exact",
-   "long": "＠緑However, a Western economic￥blockade quickly forced￥China to withdraw, securing￥victory for UN forces."
+   "long": "＠緑Sin embargo, un bloqueo￥económico occidental obligó￥rápidamente a China a￥retirarse, asegurando la￥victoria a las fuerzas de la￥ONU."
   },
   {
    "off": 6912,
    "budget": 61,
-   "en": "＠緑Over in six months, it is￥called the Half-Year War.",
+   "en": "Terminado en seis meses, se llama la Guerra de Medio Año.",
    "src": "B030:7547",
    "carry": "exact",
-   "long": "＠緑The conflict lasted just six￥months and became known as￥the Half-Year War."
+   "long": "＠緑El conflicto duró solo seis￥meses y se conoció como la￥Guerra de Medio Año."
   },
   {
    "off": 6973,
    "budget": 17,
-   "en": "Siberia",
+   "en": "Síberia",
    "src": "B030:7608",
    "carry": "exact",
-   "long": "Siberian Territory"
+   "long": "Territorio siberiano"
   },
   {
    "off": 6990,
    "budget": 29,
-   "en": " ＠緑'Siberian Territory'",
+   "en": " ＠緑\"Territorio siberiano\"",
    "src": "B030:7625",
    "carry": "exact",
-   "long": "＠緑Siberian Neutral Territory"
+   "long": "＠緑Zona neutral siberia"
   },
   {
    "off": 7019,
    "budget": 109,
-   "en": "＠緑▽Siberia, emptied by the￥Catastrophe, is UN-run,￥closed as a non-intervention￥zone for 50 years.",
+   "en": "Siberia, vaciada por la Catástrofe, es administrada por la ONU, cerrada como zona de no intervención durante",
    "src": "B030:7654",
    "carry": "exact",
-   "long": "＠緑The UN administers Siberia,￥depopulated by the￥Catastrophe. It has been￥left undisturbed as a￥nonintervention zone for￥fifty years.",
+   "long": "＠緑La ONU administra Siberia,￥despoblada por la￥Catástrofe, que ha￥permanecido intacta como￥zona de no intervención￥durante cincuenta años.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 7128,
    "budget": 89,
-   "en": "＠緑Lucifer Alpha's aftereffects￥leave nothing growing there￥for half a century.",
+   "en": "Los efectos secundarios de Lucifer Alpha no dejaron crecer nada allí durante medio",
    "src": "B030:7763",
    "carry": "exact",
-   "long": "＠緑The lingering effects of￥Lucifer Alpha will prevent￥any plants or animals from￥growing there for the next￥half century."
+   "long": "＠緑Los efectos persistentes de￥Lucifer Alpha impedirán que￥las plantas o animales￥crezcan allí durante el￥próximo medio siglo."
   },
   {
    "off": 7217,
    "budget": 103,
-   "en": "＠緑▽Fearing another war, the￥UN sends a Siberian survey￥team yearly to watch the￥zone.",
+   "en": "Temiendo otra guerra, la ONU envía anualmente un equipo de encuestas siberianas para vigilar la zona.",
    "src": "B030:7852",
    "carry": "exact",
-   "long": "＠緑To prevent a resurgence of￥World War III, the UN sends￥a Siberian Expedition every￥year to monitor the neutral￥zone."
+   "long": "＠緑Para evitar un resurgimiento￥de la Tercera Guerra￥Mundial, la ONU envía cada￥año una expedición siberiana￥para vigilar la zona￥neutral."
   },
   {
    "off": 7320,
    "budget": 9,
-   "en": "Nuclear",
+   "en": "La energ",
    "src": "B030:7955",
    "carry": "exact",
-   "long": "Nuclear Abolition"
+   "long": "Desarme nuclear"
   },
   {
    "off": 7329,
    "budget": 27,
-   "en": "  ＠緑'Nuclear Abolition'",
+   "en": "\"La abolición nuclear\"",
    "src": "B030:7964",
    "carry": "exact",
-   "long": "＠緑Elimination of Nuclear￥Weapons"
+   "long": "＠緑Eliminación de las armas￥nucleares"
   },
   {
    "off": 7356,
    "budget": 103,
-   "en": "＠緑▽Beginning with the INF￥Treaty of 1987, strategic￥nuclear arsenals were￥steadily reduced.",
+   "en": "A partir del Tratado INF de 1987, los arsenales nucleares estratégicos se redujeron constantemente.",
    "src": "B030:7991",
    "carry": "exact",
-   "long": "＠緑The 1987 Intermediate-Range￥Nuclear Forces Treaty led to￥ongoing reductions in￥strategic nuclear weapons."
+   "long": "＠緑El Tratado de Fuerzas￥Nucleares de Alcance￥Intermedio de 1987 llevó a￥una reducción continua de￥las armas nucleares￥estratégicas."
   },
   {
    "off": 7459,
    "budget": 107,
-   "en": "＠緑▽In 2007 the IAEA enacted￥its ban on production of￥weapons-grade fissile￥material...",
+   "en": "En 2007 el OIEA promulgó su prohibición de la producción de material fisible de grado de armas...",
    "src": "B030:8094",
    "carry": "exact",
-   "long": "＠緑In 2007, the International￥Atomic Energy Agency￥implemented an agreement to￥halt production of fissile￥material for weapons."
+   "long": "＠緑En 2007, la Agencia￥Internacional de Energía￥Atómica implementó un￥acuerdo para detener la￥producción de material fisil￥para armas."
   },
   {
    "off": 7566,
    "budget": 109,
-   "en": "＠緑and military nuclear arms￥ended in UN member states.￥Some non-members reportedly￥hold them still.",
+   "en": "en el caso de los Estados miembros de la ONU, algunos de los países no miembros de la ONU aún los tienen.",
    "src": "B030:8201",
    "carry": "exact",
-   "long": "＠緑This eliminated military￥nuclear weapons in UN member￥states. However, some￥nonmember states are said to￥still produce and possess￥them."
+   "long": "＠緑En este sentido, se ha￥eliminado el uso de armas￥nucleares militares en los￥Estados miembros de la ONU,￥aunque se dice que algunos￥países no miembros todavía￥las producen y las poseen."
   },
   {
    "off": 7675,
    "budget": 103,
-   "en": "＠緑Today only so-called￥deterrent nuclear arms￥remain, held under UN￥control for peace.",
+   "en": "Hoy solo quedan las llamadas armas nucleares disuasivas, mantenidas bajo control de la ONU para la",
    "src": "B030:8310",
    "carry": "exact",
-   "long": "＠緑Officially, only nuclear￥weapons held under UN￥control as a deterrent to￥preserve peace remain.",
+   "long": "＠緑Oficialmente, solo quedan￥armas nucleares bajo control￥de la ONU como elemento￥disuasorio para preservar la￥paz.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 7778,
    "budget": 9,
-   "en": "Hunts",
+   "en": "Las cace",
    "src": "B030:8413",
    "carry": "exact",
-   "long": "Witch hunts"
+   "long": "Caza de brujas"
   },
   {
    "off": 7787,
    "budget": 53,
-   "en": "＠緑Witch Hunts (Bioroid Hunts)",
+   "en": "＠緑Caza de brujas (caza de￥bioroides)",
    "src": "B030:8422",
    "carry": "exact"
   },
   {
    "off": 7840,
    "budget": 47,
-   "en": "＠緑▽Born of the Snatcher￥problem.",
+   "en": "＠緑▽Nacido del problema de￥Snatcher.",
    "src": "B030:8475",
    "carry": "exact",
-   "long": "＠緑A social phenomenon caused￥by the Snatcher crisis."
+   "long": "＠緑Un fenómeno social provocado￥por la crisis de Snatcher."
   },
   {
    "off": 7887,
    "budget": 113,
-   "en": "＠緑Terror of Snatcher￥infiltration drove￥hysterical mobs to denounce,￥injure and kill innocents.",
+   "en": "El terror de la infiltración de Snatcher llevó a multitudes histéricas a denunciar, herir y matar a inocentes.",
    "src": "B030:8522",
    "carry": "exact",
-   "long": "＠緑Fear of Snatcher￥infiltration drives mobs to￥accuse innocent people of￥being Snatchers, attacking￥and killing them.",
+   "long": "＠緑El miedo a la infiltración￥de los Snatcher impulsa a￥multitudes a acusar￥injustamente a personas￥inocentes, atacándolas y￥asesinándolas.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 8000,
    "budget": 105,
-   "en": "＠緑The victims were mainly the￥socially vulnerable.￥The name comes from the￥medieval witch hunts.",
+   "en": "Las víctimas eran principalmente las vulnerables, el nombre proviene de la caza de brujas medieval.",
    "src": "B030:8635",
    "carry": "exact",
-   "long": "＠緑The victims are mainly￥people with little social￥power. The name comes from￥the resemblance to medieval￥witch hunts."
+   "long": "＠緑Las víctimas suelen ser￥personas sin poder social.￥De ahí su parecido con las￥cazas de brujas medievales."
   },
   {
    "off": 8105,
    "budget": 107,
-   "en": "＠緑▽Worst of all, tied to the￥North-South divide, northern￥citizens attacked the￥southern slums...",
+   "en": "Lo peor de todo, vinculado a la división Norte-Sur, los ciudadanos del norte atacaron los barrios bajos",
    "src": "B030:8740",
    "carry": "exact",
-   "long": "＠緑One particularly serious￥development arose from the￥North-South divide: groups￥of northern citizens￥attacked residents of the￥southern slums."
+   "long": "＠緑Un desarrollo￥particularmente grave surgió￥de la división Norte-Sur:￥grupos de ciudadanos del￥norte atacaron a los￥residentes de los barrios￥marginales del sur."
   },
   {
    "off": 8212,
    "budget": 95,
-   "en": "＠緑fused with anti-slum￥feeling.￥Many with no Snatcher link￥lost their lives.",
+   "en": "＠緑muchos sin vínculo de￥Snatcher perdieron la vida.",
    "src": "B030:8847",
    "carry": "exact",
-   "long": "＠緑Fueled by hostility toward￥the slums, these attacks￥killed many people with no￥connection to Snatchers."
+   "long": "＠緑Impulsados por la hostilidad￥hacia los barrios￥marginales, estos ataques￥mataron a muchas personas￥sin relación con los￥Snatchers."
   },
   {
    "off": 8307,
    "budget": 101,
-   "en": "＠緑▽The witch hunts subsided￥once it became clear that￥only VIPs were targeted for￥snatching...",
+   "en": "La caza de brujas disminuyó una vez que quedó claro que solo los VIP fueron atacados por",
    "src": "B030:8942",
    "carry": "exact",
-   "long": "＠緑The witch hunts subsided￥once it became clear that￥Snatchers targeted only￥important people.",
+   "long": "＠緑La caza de brujas remitió al￥saberse que los Snatchers￥solo atacaban a personas￥influyentes.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 8408,
    "budget": 93,
-   "en": "＠緑but some cults keep up the￥atrocities, deepening the￥North-South rift.",
+   "en": "pero algunos cultos continúan con las atrocidades, profundizando la brecha Norte-Sur.",
    "src": "B030:9043",
    "carry": "exact",
-   "long": "＠緑However, some cults continue￥these atrocities, deepening￥the conflict between North￥and South."
+   "long": "＠緑Sin embargo, algunas sectas￥continúan con estas￥atrocidades, profundizando￥el conflicto entre el Norte￥y el Sur."
   },
   {
    "off": 8501,
    "budget": 15,
-   "en": "Back to menu",
+   "en": "De vuelta al",
    "src": "B030:9136",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Volver al menú"
   },
   {
    "off": 8516,
    "budget": 17,
-   "en": "JUNKER files",
+   "en": "Archivos de",
    "src": "B030:9151",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Archivos de JUNKER"
   },
   {
    "off": 8533,
    "budget": 9,
-   "en": "Makeup",
+   "en": "Maquilla",
    "src": "B030:9168",
    "carry": "exact",
-   "long": "Organization"
+   "long": "Organización"
   },
   {
    "off": 8542,
    "budget": 9,
-   "en": "The name",
+   "en": "El nombr",
    "src": "B030:9177",
    "carry": "exact",
-   "long": "Official name"
+   "long": "Nombre oficial"
   },
   {
    "off": 8551,
    "budget": 31,
-   "en": "＠緑JUNKER's Full Name",
+   "en": "El nombre completo de JUNKER",
    "src": "B030:9186",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Nombre de JUNKER"
   },
   {
    "off": 8582,
@@ -557,250 +567,251 @@
   {
    "off": 8901,
    "budget": 93,
-   "en": "＠緑It also carries the sense of￥'JUNK (scrap) + ER (person)￥ = scrap handler'.",
+   "en": "＠緑También tiene el sentido de￥\"JUNK (crap) + ER (personas)￥= manipulador de chatarra\".",
    "src": "B030:9536",
    "carry": "exact",
-   "long": "＠緑The name also combines￥\"junk\" (scrap metal) and￥\"-er\" (a person), meaning a￥scrap disposer."
+   "long": "＠緑El nombre también combina￥\"basura\" (metal de chatarra)￥y \"-er\" (una persona), lo￥que significa un desechador￥de chatarra."
   },
   {
    "off": 8994,
    "budget": 9,
-   "en": "Founding",
+   "en": "La funda",
    "src": "B030:9629",
    "carry": "exact",
-   "long": "Founding history"
+   "long": "Fundación"
   },
   {
    "off": 9003,
    "budget": 31,
-   "en": "＠緑JUNKER's History",
+   "en": "＠緑Historia de JUNKER",
    "src": "B030:9638",
    "carry": "exact"
   },
   {
    "off": 9034,
    "budget": 61,
-   "en": "＠緑▽April 2042 Police HQ forms￥an Anti-Snatcher Unit",
+   "en": "Abril 2042 La Policía forma una Unidad Anti-Snatchers",
    "src": "B030:9669",
    "carry": "exact",
-   "long": "＠緑April 2042: The Metropolitan￥Police establish a special￥anti-Snatcher unit."
+   "long": "＠緑Abril de 2042: La Policía￥Metropolitana crea una￥unidad especial contra los￥Snatcher."
   },
   {
    "off": 9095,
    "budget": 73,
-   "en": "＠緑▽May 2042 Government￥intelligence forms an￥anti-Snatcher team...",
+   "en": "mayo de 2042 la inteligencia gubernamental forma un equipo",
    "src": "B030:9730",
    "carry": "exact",
-   "long": "＠緑May 2042: Government￥intelligence establishes an￥anti-Snatcher science team",
+   "long": "＠緑Mayo de 2042: La￥inteligencia gubernamental￥establece un equipo￥científico anti-Snatcher",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 9168,
    "budget": 55,
-   "en": "＠緑called RUG HUNT, meaning￥\"scrap disposers.\"",
+   "en": "＠緑llamado RUG HUNT, que￥significa \"descargadores\".",
    "src": "B030:9803",
    "carry": "exact"
   },
   {
    "off": 9223,
    "budget": 101,
-   "en": "＠緑▽August 2042 Police team￥and Rug Hunt merge; JUNKER￥is founded under the￥government.",
+   "en": "＠緑▽Agosto 2042 equipo￥policial￥y Rug Hunt se fusionan;￥JUNKER se funda bajo el￥gobierno.",
    "src": "B030:9858",
    "carry": "exact",
-   "long": "＠緑August 2042: The police team￥and RUG HUNT merge.￥JUNKER is officially￥established as an agency￥reporting directly to the￥government."
+   "long": "＠緑Agosto de 2042: Se fusionan￥la unidad policial y RUG￥HUNT. Se funda JUNKER, que￥depende directamente del￥Gobierno."
   },
   {
    "off": 9324,
    "budget": 5,
-   "en": "Unit",
+   "en": "Unid",
    "src": "B030:9959",
    "carry": "exact",
-   "long": "Structure"
+   "long": "Estructura"
   },
   {
    "off": 9329,
    "budget": 29,
-   "en": "＠緑JUNKER's Organization",
+   "en": "La organización de JUNKER",
    "src": "B030:9964",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Organización de JUNKER"
   },
   {
    "off": 9358,
    "budget": 115,
-   "en": "＠緑Headed by the Chief (Brain),￥with Mechanic, Operator, the￥Runners in the field, and￥accompanying",
+   "en": "＠緑Dirigido por el Jefe￥(Cerebro), con el Mecánico,￥el Operador, los Corredores￥en el campo, y acompañando",
    "src": "B030:9993",
    "carry": "exact",
-   "long": "＠緑JUNKER consists of a Chief,￥called the Head or Brain, a￥Mechanic, an Operator, field￥investigators called￥Runners,"
+   "long": "＠緑JUNKER cuenta con un jefe,￥al que llaman Cabeza o￥Cerebro, un mecánico, un￥operador y agentes de campo,"
   },
   {
    "off": 9473,
    "budget": 69,
-   "en": "＠緑support robots that go with￥them, known as 'Navigators'.",
+   "en": "apoyo a los robots que van con ellos, conocidos como \"navegadores\".",
    "src": "B030:10108",
    "carry": "exact",
-   "long": "＠緑and support robots called￥Navigators who accompany the￥Runners."
+   "long": "＠緑además de los navegadores,￥robots de apoyo que￥acompañan a los agentes."
   },
   {
    "off": 9542,
    "budget": 65,
-   "en": "＠緑A forensics branch called￥JUNK serves as indirect￥support.",
+   "en": "＠緑Una rama forense llamada￥JUNK sirve como apoyo￥indirecto.",
    "src": "B030:10177",
    "carry": "exact",
-   "long": "＠緑A forensic division called￥JUNK provides additional￥support.",
+   "long": "＠緑Una división forense llamada￥JUNK proporciona apoyo￥adicional.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 9607,
    "budget": 87,
-   "en": "＠緑The Mechanic develops and￥maintains all equipment used￥by JUNKER.",
+   "en": "＠緑El Mecánico desarrolla y￥mantiene todo el equipo￥utilizado por JUNKER.",
    "src": "B030:10242",
    "carry": "exact"
   },
   {
    "off": 9694,
    "budget": 87,
-   "en": "＠緑▽The Operator processes all￥data sent back by the￥Navigators and others.",
+   "en": "＠緑▽El Operador procesa todos￥los datos enviados por los￥navegadores y otros.",
    "src": "B030:10329",
    "carry": "exact",
-   "long": "＠緑The Operator processes all￥incoming data, including￥transmissions from￥Navigators."
+   "long": "＠緑El operador procesa todos￥los datos entrantes,￥incluidas las transmisiones￥de los navegadores."
   },
   {
    "off": 9781,
    "budget": 79,
-   "en": "＠緑The Head monitors the entire￥situation and directs the￥Runners.",
+   "en": "＠緑El jefe supervisa las￥operaciones y dirige a los￥agentes de campo.",
    "src": "B030:10416",
    "carry": "exact"
   },
   {
    "off": 9860,
    "budget": 77,
-   "en": "＠緑▽The Runner works the field￥with a Navigator: risky￥duty.",
+   "en": "＠緑▽El Corredor trabaja en el￥campo con un Navegador.",
    "src": "B030:10495",
    "carry": "exact",
-   "long": "＠緑Runners conduct field￥investigations with￥Navigators. Their work is￥dangerous."
+   "long": "＠緑Los agentes investigan con￥sus navegadores. Su trabajo￥es peligroso."
   },
   {
    "off": 9937,
    "budget": 67,
-   "en": "＠緑▽JUNK handles aftercare at￥scenes Runners have cleared.",
+   "en": "JUNK maneja los cuidados posteriores en las escenas que los",
    "src": "B030:10572",
    "carry": "exact",
-   "long": "＠緑JUNK handles the follow-up￥work at scenes after the￥Runners finish."
+   "long": "＠緑JUNK se encarga del trabajo￥posterior en los lugares￥donde han intervenido los￥agentes de campo."
   },
   {
    "off": 10004,
    "budget": 9,
-   "en": "Staff",
+   "en": "Personal",
    "src": "B030:10639",
    "carry": "exact",
-   "long": "JUNKER Staff"
+   "long": "Personal de JUNKER"
   },
   {
    "off": 10013,
    "budget": 31,
-   "en": "＠緑JUNKER Staff",
+   "en": "＠緑Personal de JUNKER",
    "src": "B030:10648",
    "carry": "exact"
   },
   {
    "off": 10044,
    "budget": 105,
-   "en": "＠緑Benson Cunningham: Chief.￥Harry Benson: Mechanic.",
+   "en": "＠緑Benson Cunningham: Jefe.￥Harry Benson: Mecánico.",
    "src": "B030:10679",
    "carry": "exact"
   },
   {
    "off": 10149,
    "budget": 101,
-   "en": "＠緑Mika Slayton: Operator.￥Gillian Seed: Runner.",
+   "en": "＠緑Mika Slayton: operadora.￥Gillian Seed: agente de￥campo.",
    "src": "B030:10784",
    "carry": "exact"
   },
   {
    "off": 10250,
    "budget": 105,
-   "en": "＠緑Lewis Gilmore: Runner,￥killed in action. Sergio￥Glazer: Runner, killed in￥action.",
+   "en": "＠緑Lewis Gilmore y Sergio￥Glazer: agentes caídos en￥acto de servicio.",
    "src": "B030:10885",
    "carry": "exact"
   },
   {
    "off": 10355,
    "budget": 109,
-   "en": "＠緑David Johnson: Runner,￥retired. Schultz Deckard:￥Runner, killed in action.",
+   "en": "＠緑David Johnson: agente￥retirado. Schultz Deckard:￥caído en acto de servicio.",
    "src": "B030:10990",
    "carry": "exact"
   },
   {
    "off": 10464,
    "budget": 89,
-   "en": "＠緑Jean Jack Gibson: Runner,￥killed in action. Current as￥of December 2042.",
+   "en": "＠緑Jean Jack Gibson: caído en￥acto de servicio. Datos a￥diciembre de 2042.",
    "src": "B030:11099",
    "carry": "exact"
   },
   {
    "off": 10553,
    "budget": 113,
-   "en": "＠緑Benson Cunningham: Chief.￥Jean Jack Gibson: Runner.",
+   "en": "＠緑Benson Cunningham: jefe.￥Jean Jack Gibson: agente de￥campo.",
    "src": "B030:11188",
    "carry": "exact"
   },
   {
    "off": 10666,
    "budget": 101,
-   "en": "＠緑Harry Benson: Mechanic. Mika￥Slayton: Operator.",
+   "en": "＠緑Harry Benson: mecánico. Mika￥Slayton: operadora.",
    "src": "B030:11301",
    "carry": "exact"
   },
   {
    "off": 10767,
    "budget": 101,
-   "en": "＠緑Gillian Seed: Runner, newly￥assigned. Lewis Gilmore:￥Runner, killed in action.",
+   "en": "＠緑Gillian Seed: agente recién￥incorporado. Lewis Gilmore:￥caído en acto de servicio.",
    "src": "B030:11402",
    "carry": "exact"
   },
   {
    "off": 10868,
    "budget": 109,
-   "en": "＠緑Sergio Glazer: Runner,￥killed in action. David￥Johnson: Runner, retired.",
+   "en": "＠緑Sergio Glazer: caído en acto￥de servicio. David Johnson:￥agente retirado.",
    "src": "B030:11503",
    "carry": "exact"
   },
   {
    "off": 10977,
    "budget": 85,
-   "en": "＠緑Schultz Deckard: Runner,￥killed in action. Current as￥of December 2042.",
+   "en": "＠緑Schultz Deckard: caído en￥acto de servicio. Datos a￥diciembre de 2042.",
    "src": "B030:11612",
    "carry": "exact"
   },
   {
    "off": 11062,
    "budget": 9,
-   "en": "HQ rooms",
+   "en": "HQ habit",
    "src": "B030:11697",
    "carry": "exact",
-   "long": "HQ Facilities"
+   "long": "Instalaciones"
   },
   {
    "off": 11071,
    "budget": 31,
-   "en": "＠緑'JUNKER HQ Facilities'",
+   "en": "\"Fasilidades del cuartel",
    "src": "B030:11706",
    "carry": "exact",
-   "long": "＠緑JUNKER Headquarters￥Facilities"
+   "long": "＠緑Instalaciones del cuartel"
   },
   {
    "off": 11102,
    "budget": 107,
-   "en": "＠緑▽Front ▽Corridor￥▽Chief's office￥▽Mechanic room￥▽Range (Junker's Eye)",
+   "en": "＠緑▽Frente ▽Corredor￥▽La oficina del jefe￥▽Sala mecánica￥▽Rango (Ojo de Junker)",
    "src": "B030:11737",
    "carry": "exact",
-   "long": "＠緑Reception. Hallway. Chief's￥office. Mechanic room.￥Shooting range, featuring￥the JUNKER's Eye training￥system.",
+   "long": "＠緑Recepción, pasillo, despacho￥del jefe, taller y galería￥de tiro con el simulador￥JUNKER Eye.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 11209,
    "budget": 83,
-   "en": "＠緑Squad room.ωComputer room,￥housing the Gaudi AI.￥Tricycle parking area.",
+   "en": "＠緑Sala de escuadrones.ωSala￥de computadoras, alojamiento￥de la IA Gaudi.",
    "src": "B030:11844",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Squad room. Computer room,￥housing the Gaudi AI.￥Tricycle parking area.",
@@ -810,436 +821,454 @@
   {
    "off": 11292,
    "budget": 11,
-   "en": "HQ data",
+   "en": "Datos del",
    "src": "B030:11927",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Datos del cuartel"
   },
   {
    "off": 11303,
    "budget": 29,
-   "en": "＠緑'JUNKER Data'",
+   "en": "＠緑\"Datos de JUNKER\"",
    "src": "B030:11938",
    "carry": "exact",
-   "long": "＠緑JUNKER Contact Information"
+   "long": "＠緑Información de contacto de￥JUNKER"
   },
   {
    "off": 11332,
    "budget": 87,
-   "en": "＠緑Address: MT-7-3-2, Port￥Island, Central District,￥Neo Kobe City.",
+   "en": "＠緑Dirección: MT-7-3-2, Isla de￥Puerto, Distrito Central,￥Ciudad Neo Kobe.",
    "src": "B030:11967",
    "carry": "exact"
   },
   {
    "off": 11419,
    "budget": 45,
-   "en": "＠緑Konami Omni Building, 150th￥floor.",
+   "en": "＠緑Edificio Konami Omni, piso￥150.",
    "src": "B030:12054",
    "carry": "exact"
   },
   {
    "off": 11464,
    "budget": 83,
-   "en": "＠緑▽(Konami Omni Building: 165￥floors above ground, 35￥below, 630 meters tall)",
+   "en": "(Konami Omni Building: 165 pisos sobre el suelo, 35 abajo, 630 metros de altura)",
    "src": "B030:12099",
    "carry": "exact",
-   "long": "＠緑Konami Omni Building: 165￥floors above ground, 35￥below ground, 630 meters￥tall.",
+   "long": "＠緑Edificio Konami Omni: 165￥pisos sobre el suelo, 35￥bajo el suelo, 630 metros de￥altura.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 11547,
    "budget": 75,
-   "en": "＠緑Videophone: 256-128.￥Snatcher emergency hotline.",
+   "en": "＠緑Videofono: 256-128. Línea de￥emergencia de Snatcher.",
    "src": "B030:12182",
    "carry": "exact"
   },
   {
    "off": 11622,
    "budget": 7,
-   "en": "Rules",
+   "en": "Reglas",
    "src": "B030:12257",
    "carry": "exact",
-   "long": "Five rules"
+   "long": "Cinco normas"
   },
   {
    "off": 11629,
    "budget": 29,
-   "en": "＠緑The Five JUNKER Rules",
+   "en": "Las Cinco Reglas de Junker",
    "src": "B030:12264",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Las cinco normas de JUNKER"
   },
   {
    "off": 11658,
    "budget": 73,
-   "en": "＠緑These five rules govern￥JUNKER's conduct and￥investigations.",
+   "en": "Estas cinco reglas rigen la conducta y las investigaciones de JUNKER.",
    "src": "B030:12293",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Estas cinco reglas rigen la￥conducta y las￥investigaciones de JUNKER."
   },
   {
    "off": 11731,
    "budget": 77,
-   "en": "＠緑1. JUNKER's purpose is to￥eliminate the bioroids known￥as Snatchers.",
+   "en": "1. El propósito de JUNKER es eliminar los bioroides conocidos como",
    "src": "B030:12366",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑1. El propósito de JUNKER es￥eliminar los bioroides￥conocidos como Snatchers."
   },
   {
    "off": 11808,
    "budget": 85,
-   "en": "＠緑2. JUNKER must not harm￥humans, even when carrying￥out Article 1.",
+   "en": "2. JUNKER no debe dañar a los seres humanos, ni siquiera en el cumplimiento del",
    "src": "B030:12443",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑2. JUNKER no debe dañar a￥los seres humanos, ni￥siquiera en el cumplimiento￥del artículo 1."
   },
   {
    "off": 11893,
    "budget": 87,
-   "en": "＠緑3) Under Civil Law 18-12,￥Human Rights in Snatcher￥Cases,",
+   "en": "3) De acuerdo con la Ley Civil 18-12, Derechos Humanos en los casos de secuestradores,",
    "src": "B030:12528",
    "carry": "exact",
-   "long": "＠緑3. Under Civil Code Article￥18, Section 12, \"Human￥Rights Protection in￥Snatcher Cases,\""
+   "long": "＠緑3. Según el art. 18.12 del￥Código Civil, \"Protección de￥los derechos humanos ante￥Snatchers\","
   },
   {
    "off": 11980,
    "budget": 103,
-   "en": "＠緑without absolute proof of a￥Snatcher, no direct search￥or restraint may be￥performed.",
+   "en": "sin la prueba absoluta de un secuestrador, no se puede realizar una búsqueda directa o restricción.",
    "src": "B030:12615",
    "carry": "exact",
-   "long": "＠緑JUNKER may not directly￥examine or physically￥restrain a suspect without￥conclusive evidence that the￥suspect is a Snatcher."
+   "long": "＠緑JUNKER no puede examinar ni￥inmovilizar a un sospechoso￥sin pruebas concluyentes de￥que sea un Snatcher."
   },
   {
    "off": 12083,
    "budget": 85,
-   "en": "＠緑4. Under Criminal Code￥Special Provision 3,￥\"Assistance to Bounty￥Hunters,\"",
+   "en": "4. En virtud de la disposición especial 3 del Código Penal, \"Ayuda a los cazadores",
    "src": "B030:12718",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑4. En virtud de la￥disposición especial 3 del￥Código Penal, \"Ayuda a los￥cazadores de recompensas\","
   },
   {
    "off": 12168,
    "budget": 61,
-   "en": "＠緑JUNKER must cooperate with￥civilian bounty hunters.",
+   "en": "JUNKER debe cooperar con los cazadores de recompensas",
    "src": "B030:12803",
    "carry": "exact",
-   "long": "＠緑JUNKER must cooperate with￥and support civilian bounty￥hunters."
+   "long": "＠緑JUNKER debe colaborar con￥los cazarrecompensas civiles￥y prestarles apoyo."
   },
   {
    "off": 12229,
    "budget": 107,
-   "en": "＠緑5) To carry out rule one,￥JUNKER is authorized to￥carry the Blaster and a￥Navigator.",
+   "en": "＠緑5) Para llevar a cabo la￥regla uno, JUNKER está￥autorizado a llevar el￥Blaster y un Navigator.",
    "src": "B030:12864",
    "carry": "exact",
-   "long": "＠緑5. JUNKER personnel are￥specially authorized to￥carry Blasters and use￥Navigators to carry out￥Article 1."
+   "long": "＠緑5. Los agentes de JUNKER￥están autorizados a portar￥blásteres y usar navegadores￥para cumplir el artículo 1."
   },
   {
    "off": 12336,
    "budget": 17,
-   "en": "Scanning warrant",
+   "en": "Orden de explora",
    "src": "B030:12971",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Orden de registro"
   },
   {
    "off": 12353,
    "budget": 29,
-   "en": "＠緑Scanning Warrants",
+   "en": "＠緑Órdenes de registro",
    "src": "B030:12988",
    "carry": "exact"
   },
   {
    "off": 12382,
    "budget": 107,
-   "en": "＠緑Civil Code Article 18,￥Section 12, \"Human Rights￥Protection in Snatcher￥Cases,\"",
+   "en": "Artículo 18 del Código Civil, sección 12, \"Protección de los derechos humanos en casos de secuestradores\",",
    "src": "B030:13017",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Artículo 18 del Código￥Civil, sección 12,￥\"Protección de los derechos￥humanos en casos de￥Snatchers\","
   },
   {
    "off": 12489,
    "budget": 113,
-   "en": "＠緑gives citizens the right to￥refuse direct examination,￥or scanning, by JUNKER.",
+   "en": "＠緑Los ciudadanos tienen￥derecho a rechazar el examen￥directo o el escaneo por￥parte de JUNKER.",
    "src": "B030:13124",
    "carry": "exact"
   },
   {
    "off": 12602,
    "budget": 109,
-   "en": "＠緑JUNKER may conduct a direct￥scan only after presenting a￥court-issued scanning￥warrant.",
+   "en": "JUNKER podrá realizar una exploración directa solo después de presentar una orden de exploración emitida por",
    "src": "B030:13237",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑JUNKER solo puede examinar￥directamente a un sospechoso￥si presenta una orden￥judicial."
   },
   {
    "off": 12711,
    "budget": 69,
-   "en": "＠緑individual by sensor is thus￥banned until a warrant￥issues.",
+   "en": "el individuo por sensor se prohíbe hasta que se emita una orden.",
    "src": "B030:13346",
    "carry": "exact",
-   "long": "＠緑Until a warrant is issued,￥scientific scanning of￥individuals with any kind of￥sensor is prohibited."
+   "long": "＠緑Hasta que se emita una￥orden, el escaneo científico￥de individuos con cualquier￥tipo de sensor está￥prohibido."
   },
   {
    "off": 12780,
    "budget": 15,
-   "en": "Runner gear",
+   "en": "Equipo de corr",
    "src": "B030:13415",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Equipo del agente"
   },
   {
    "off": 12795,
    "budget": 15,
-   "en": "Life items",
+   "en": "Artículos de",
    "src": "B030:13430",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Útiles cotidianos"
   },
   {
    "off": 12810,
    "budget": 11,
-   "en": "JK card",
+   "en": "Carné de JUNKER",
    "src": "B030:13445",
    "carry": "exact"
   },
   {
    "off": 12821,
    "budget": 25,
-   "en": "＠緑JK Card",
+   "en": "＠緑Carné de JUNKER",
    "src": "B030:13456",
    "carry": "exact"
   },
   {
    "off": 12846,
    "budget": 53,
-   "en": "＠緑A JUNKER-only ID card built￥around an IC chip.",
+   "en": "Una tarjeta de identidad de JUNKER construida",
    "src": "B030:13481",
    "carry": "exact",
-   "long": "＠緑An ID card with an￥integrated circuit chip,￥issued exclusively to JUNKER￥personnel."
+   "long": "＠緑Carné con chip integrado,￥reservado al personal de￥JUNKER."
   },
   {
    "off": 12899,
    "budget": 89,
-   "en": "＠緑It records every detail of￥the bearer, DNA included,￥guaranteeing identity.",
+   "en": "＠緑Graba todos los detalles del￥portador, incluido el ADN,￥garantizando la identidad.",
    "src": "B030:13534",
    "carry": "exact",
-   "long": "＠緑It stores all the holder's￥personal data, including￥their DNA pattern, to verify￥their identity."
+   "long": "＠緑Almacena todos los datos￥personales del titular,￥incluido su patrón de ADN,￥para verificar su identidad."
   },
   {
    "off": 12988,
    "budget": 11,
-   "en": "JK coat",
+   "en": "Pantalón",
    "src": "B030:13623",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Abrigo JUNKER"
   },
   {
    "off": 12999,
    "budget": 25,
-   "en": "＠緑JK Coat",
+   "en": "＠緑Abrigo JUNKER",
    "src": "B030:13634",
    "carry": "exact"
   },
   {
    "off": 13024,
    "budget": 73,
-   "en": "＠緑The Runner's coat: aramid￥fiber plus flex-armor￥material.",
+   "en": "El abrigo del Corredor: fibra de aramid más material de blindaje",
    "src": "B030:13659",
    "carry": "exact",
-   "long": "＠緑A coat designed exclusively￥for Runners, made from￥aramid fibers and Flex￥Armor."
+   "long": "＠緑Abrigo de fibra de aramida y￥blindaje flexible, diseñado￥para los agentes de campo."
   },
   {
    "off": 13097,
    "budget": 117,
-   "en": "＠緑Two aramid types, meta-meta￥(heat resistant to 800C) and￥para-para (a 0.1mm strand￥bears 50kg),",
+   "en": "Dos tipos de aramid, meta-meta (resistente al calor a 800 gradosC) y para-para (una hebra de 0,1 mm lleva 50 kg),",
    "src": "B030:13732",
    "carry": "exact",
-   "long": "＠緑It uses two types of aramid￥fiber: meta-meta, which￥withstands heat up to 800￥degrees Celsius, and￥para-para, which supports 50￥kilograms at a diameter of￥0.1 millimeters."
+   "long": "＠緑Utiliza dos tipos de fibra￥aramida: meta-meta, que￥soporta calor de hasta 800￥grados centígrados, y￥para-para, que soporta 50￥kilogramos con un diámetro￥de 0,1 milímetros."
   },
   {
    "off": 13214,
    "budget": 103,
-   "en": "＠緑combine for heat and impact￥defense. Flex armor, which￥hardens under shock, backs￥the collar",
+   "en": "＠緑la armadura flexible, que se￥endurece bajo el choque,￥respalda el cuello",
    "src": "B030:13849",
    "carry": "exact",
-   "long": "＠緑Together, these fibers￥provide heat resistance and￥durability. Flex Armor￥hardens under pressure or￥impact"
+   "long": "＠緑Juntas, estas fibras￥proporcionan resistencia al￥calor y durabilidad."
   },
   {
    "off": 13317,
    "budget": 97,
-   "en": "＠緑to reinforce the collar and￥chest. These materials￥require each coat to be￥tailored",
+   "en": "＠緑para reforzar el cuello y el￥pecho. Estos materiales￥requieren que cada capa se￥adapte",
    "src": "B030:13952",
    "carry": "exact"
   },
   {
    "off": 13414,
    "budget": 31,
-   "en": "＠緑structure.",
+   "en": "＠緑la estructura.",
    "src": "B030:14049",
    "carry": "exact",
-   "long": "＠緑to the Runner's build and￥physique."
+   "long": "＠緑a la constitución física del￥agente."
   },
   {
    "off": 13445,
    "budget": 11,
-   "en": "JK belt",
+   "en": "Cinturón",
    "src": "B030:14080",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cinturón JK"
   },
   {
    "off": 13456,
    "budget": 25,
-   "en": "＠緑JK Belt",
+   "en": "＠緑Cinturón JK",
    "src": "B030:14091",
    "carry": "exact"
   },
   {
    "off": 13481,
    "budget": 89,
-   "en": "＠緑Made from shape-memory￥alloy, shape-memory ceramic,￥and flexible thermoplastic.",
+   "en": "Fabricado con aleación de memoria de forma, cerámica de memoria de forma y termoplástico",
    "src": "B030:14116",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Fabricado con aleación de￥memoria de forma, cerámica￥de memoria de forma y￥termoplástico flexible."
   },
   {
    "off": 13570,
    "budget": 65,
-   "en": "＠緑In emergencies, charging the￥buckle turns it into a￥baton.",
+   "en": "En emergencias, cargar la hebilla la convierte en un bastón.",
    "src": "B030:14205",
    "carry": "exact",
-   "long": "＠緑In an emergency, applying￥voltage to electrodes in the￥buckle turns it into a￥baton."
+   "long": "＠緑En caso de emergencia,￥aplicar tensión a los￥electrodos en la hebilla lo￥convierte en un bastón."
   },
   {
    "off": 13635,
    "budget": 17,
-   "en": "Skin spray",
+   "en": "Spray para la",
    "src": "B030:14270",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Piel en aerosol"
   },
   {
    "off": 13652,
    "budget": 27,
-   "en": "＠緑Artificial Skin Spray",
+   "en": "Spray de piel artificial",
    "src": "B030:14287",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Piel artificial en aerosol"
   },
   {
    "off": 13679,
    "budget": 89,
-   "en": "＠緑Artificial skin-tissue spray￥from protein engineering and￥biochemistry.",
+   "en": "＠緑Spray artificial de tejido￥cutáneo de ingeniería￥proteica y bioquímica.",
    "src": "B030:14314",
    "carry": "exact",
-   "long": "＠緑An artificial skin tissue￥spray developed through￥protein engineering and￥biochemistry."
+   "long": "＠緑Un spray de tejido￥artificial de la piel￥desarrollado a través de la￥ingeniería de proteínas y la￥bioquímica."
   },
   {
    "off": 13768,
    "budget": 75,
-   "en": "＠緑Applied to exposed skin it￥protects against heat and￥shock.",
+   "en": "＠緑Aplicado a la piel expuesta,￥protege contra el calor y el￥choque.",
    "src": "B030:14403",
    "carry": "exact",
-   "long": "＠緑Applied to exposed areas of￥the body, it protects the￥skin against heat and￥impact."
+   "long": "＠緑Aplicado a las áreas￥expuestas del cuerpo,￥protege la piel del calor y￥el impacto."
   },
   {
    "off": 13843,
    "budget": 95,
-   "en": "＠緑Oxygen passes, but sweat and￥waste do not, so remove it￥within 24 hours.",
+   "en": "El oxígeno pasa, pero el sudor y los desechos no, así que quítalo dentro de las 24 horas.",
    "src": "B030:14478",
    "carry": "exact",
-   "long": "＠緑It allows oxygen exchange￥but blocks perspiration and￥waste removal, so it must be￥peeled off within 24 hours."
+   "long": "＠緑Permite el intercambio de￥oxígeno pero bloquea la￥sudoración y la eliminación￥de desechos, por lo que debe￥ser retirado dentro de las￥24 horas."
   },
   {
    "off": 13938,
    "budget": 11,
-   "en": "J Blood",
+   "en": "Sangre J",
    "src": "B030:14573",
    "carry": "exact"
   },
   {
    "off": 13949,
    "budget": 25,
-   "en": "＠緑J Blood",
+   "en": "＠緑Sangre J",
    "src": "B030:14584",
    "carry": "exact"
   },
   {
    "off": 13974,
    "budget": 107,
-   "en": "＠緑Runners, so often wounded,￥raise survival odds with one￥of two blood exchange￥methods.",
+   "en": "Los corredores, tan a menudo heridos, aumentan las probabilidades de supervivencia con uno de los dos",
    "src": "B030:14609",
    "carry": "exact",
-   "long": "＠緑Runners are frequently￥injured. The following two￥blood replacement methods￥help improve their chances￥of survival and reduce￥fatalities."
+   "long": "＠緑Los agentes de campo sufren￥heridas a menudo. Estos dos￥métodos de transfusión￥mejoran su supervivencia y￥reducen las bajas."
   },
   {
    "off": 14081,
    "budget": 107,
-   "en": "＠緑(1) Artificial exchange: a￥Runner's blood is swapped￥for artificial and kept,￥returned as needed.",
+   "en": "(1) Intercambio artificial: la sangre de un Corredor es cambiada por artificial y se conserva, devuelta",
    "src": "B030:14716",
    "carry": "exact",
-   "long": "＠緑1. Artificial blood￥replacement. The Runner's￥blood is replaced with￥artificial blood and stored￥for transfusion back into￥the body as needed."
+   "long": "＠緑1. Sustitución de sangre￥artificial. La sangre del￥agente de campo se sustituye￥por sangre artificial y se￥almacena para transfusión de￥vuelta al cuerpo según sea￥necesario."
   },
   {
    "off": 14188,
    "budget": 71,
-   "en": "＠緑Artificial blood is￥unlimited, so blood loss is￥not fatal.",
+   "en": "La sangre artificial es ilimitada, por lo que la pérdida de sangre no",
    "src": "B030:14823",
    "carry": "exact",
-   "long": "＠緑Artificial blood can be￥produced and transfused in￥unlimited quantities,￥eliminating the danger of￥severe blood loss."
+   "long": "＠緑La sangre artificial se￥puede producir y transfundir￥en cantidades ilimitadas,￥eliminando el peligro de￥pérdida grave de sangre."
   },
   {
    "off": 14259,
    "budget": 73,
-   "en": "＠緑However, purifying it￥burdens the kidneys,￥requiring dialysis.",
+   "en": "Sin embargo, la limpieza de la sangre carga a los riñones, por lo que se",
    "src": "B030:14894",
    "carry": "exact",
-   "long": "＠緑However, filtering￥artificial blood strains the￥kidneys, making dialysis￥necessary."
+   "long": "＠緑Sin embargo, filtrar la￥sangre artificial afecta a￥los riñones, lo que hace￥necesaria la diálisis."
   },
   {
    "off": 14332,
    "budget": 111,
-   "en": "＠緑(2) Autologous exchange￥ (blood doping): the￥Runner's own blood is￥enriched and concentrated...",
+   "en": "(2) Intercambio autólogo (dopaje de sangre): la propia sangre del corredor se enriquece y se concentra...",
    "src": "B030:14967",
    "carry": "exact",
-   "long": "＠緑2. Frozen self-donated blood￥replacement, also called￥blood doping. The Runner's￥own blood is enriched with￥costly nutrients and￥concentrated in advance."
+   "long": "＠緑2. Dopaje sanguíneo: se￥reinfunde sangre propia￥congelada, previamente￥concentrada y enriquecida￥con costosos nutrientes."
   },
   {
    "off": 14443,
    "budget": 65,
-   "en": "＠緑then held at -42C and thawed￥for transfusion as needed.",
+   "en": "luego se mantiene en -42C y se descongela para la transfusión",
    "src": "B030:15078",
    "carry": "exact",
-   "long": "＠緑It is stored at minus 42￥degrees Celsius, then thawed￥and transfused back into the￥Runner as needed."
+   "long": "＠緑Se conserva a -42 grados￥Celsius. Cuando hace falta,￥se descongela y se￥transfunde al agente de￥campo."
   },
   {
    "off": 14508,
    "budget": 17,
-   "en": "Junker's High",
+   "en": "El Alto de",
    "src": "B030:15143",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "JUNKER High"
   },
   {
    "off": 14525,
    "budget": 29,
-   "en": "＠緑JUNKER's High",
+   "en": "＠緑JUNKER High",
    "src": "B030:15160",
    "carry": "exact"
   },
   {
    "off": 14554,
    "budget": 61,
-   "en": "＠緑Adrenaline chewing gum￥issued to JUNKER personnel.",
+   "en": "La goma de mascar adrenalina se emitió al personal de",
    "src": "B030:15189",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Chicle con adrenalina que se￥entrega a los agentes de￥JUNKER."
   },
   {
    "off": 14615,
    "budget": 81,
-   "en": "＠緑Military issue for emergency￥adrenaline. It drew notice￥in World War III.",
+   "en": "Un problema militar para la adrenalina de emergencia, que llamó la atención en",
    "src": "B030:15250",
    "carry": "exact",
-   "long": "＠緑A military product designed￥to supply adrenaline in￥emergencies. It gained￥attention during World War￥III."
+   "long": "＠緑Producto militar que aporta￥adrenalina en emergencias.￥Se hizo famoso en la III￥Guerra Mundial."
   },
   {
    "off": 14696,
    "budget": 83,
-   "en": "＠緑Adrenaline lifts a JUNKER's￥stability, reflexes and￥stamina in a crisis.",
+   "en": "La adrenalina eleva la estabilidad, los reflejos y la resistencia de un JUNKER en",
    "src": "B030:15331",
    "carry": "exact",
-   "long": "＠緑The adrenaline improves￥JUNKER personnel's￥physiological stability,￥reflexes, and strength in￥emergencies."
+   "long": "＠緑La adrenalina mejora la￥estabilidad fisiológica, los￥reflejos y la fuerza del￥personal de JUNKER en￥situaciones de emergencia."
   },
   {
    "off": 14779,
    "budget": 103,
-   "en": "＠緑Long use brings lethargy and￥fatigue. The trade calls it￥'bottled hysterical￥strength'.",
+   "en": "＠緑El uso prolongado trae￥letargo y fatiga.El comercio￥lo llama \"fuerza histérica￥embotellada\".",
    "src": "B030:15414",
    "carry": "exact",
-   "long": "＠緑Prolonged use causes￥weakness and fatigue. It is￥known in the field as￥\"instant emergency￥strength.\""
+   "long": "＠緑El uso prolongado causa￥debilidad y fatiga. Es￥conocido en el campo como￥\"fuerza de emergencia￥instantánea\"."
   },
   {
    "off": 14882,
@@ -1247,170 +1276,172 @@
    "en": "Nanobots",
    "src": "B030:15517",
    "carry": "exact",
-   "long": "Nanomachines"
+   "long": "Nanomáquinas"
   },
   {
    "off": 14893,
    "budget": 25,
-   "en": "＠緑Nanomachines",
+   "en": "Máquinas para la fabrica",
    "src": "B030:15528",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Nanomáquinas"
   },
   {
    "off": 14918,
    "budget": 93,
-   "en": "＠緑Microscopic medical robots￥developed by JUNKER Mechanic￥Harry Benson.",
+   "en": "＠緑Robots médicos microscópicos￥desarrollados por el￥mecánico JUNKER Harry￥Benson.",
    "src": "B030:15553",
    "carry": "exact"
   },
   {
    "off": 15011,
    "budget": 67,
-   "en": "＠緑Injected, they ride the￥blood and repair harm from￥within.",
+   "en": "Injectados, viajan con la sangre y reparan daños desde dentro.",
    "src": "B030:15646",
    "carry": "exact",
-   "long": "＠緑Once injected, they travel￥through the bloodstream and￥treat problems from inside￥the body."
+   "long": "＠緑Una vez inyectados, recorren￥el torrente sanguíneo y￥tratan problemas desde￥dentro del cuerpo."
   },
   {
    "off": 15078,
    "budget": 67,
-   "en": "＠緑A special coating prevents￥an antibody response.",
+   "en": "Un revestimiento especial impide una respuesta de anticuerpos.",
    "src": "B030:15713",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Un revestimiento especial￥evita la respuesta￥inmunitaria."
   },
   {
    "off": 15145,
    "budget": 13,
-   "en": "Navigator",
+   "en": "Navegador",
    "src": "B030:15780",
    "carry": "exact"
   },
   {
    "off": 15158,
    "budget": 27,
-   "en": "＠緑Navigators",
+   "en": "＠緑Navegadores",
    "src": "B030:15793",
    "carry": "exact"
   },
   {
    "off": 15185,
    "budget": 51,
-   "en": "＠緑An analysis robot aiding a￥Runner's work.",
+   "en": "Un robot de análisis que ayuda al trabajo de un",
    "src": "B030:15820",
    "carry": "exact",
-   "long": "＠緑Analytical robots that￥support Runners'￥investigations."
+   "long": "＠緑Robots de análisis que￥ayudan a los agentes en sus￥investigaciones."
   },
   {
    "off": 15236,
    "budget": 115,
-   "en": "＠緑Navigators handle analysis,￥records and comms, keeping a￥JUNKER's investigation￥smooth.",
+   "en": "Los navegantes manejan análisis, registros y comunicaciones, manteniendo la investigación de un JUNKER sin",
    "src": "B030:15871",
    "carry": "exact",
-   "long": "＠緑Navigators handle analysis,￥recording, and￥communications to keep￥JUNKER investigations￥running smoothly."
+   "long": "＠緑Los navegadores analizan￥pruebas, registran datos y￥gestionan las￥comunicaciones."
   },
   {
    "off": 15351,
    "budget": 113,
-   "en": "＠緑Each is programmed to suit￥its Runner, giving mental￥support to men under￥constant strain.",
+   "en": "Cada uno está programado para adaptarse a su Corredor, dando apoyo mental a los hombres bajo constante tensión.",
    "src": "B030:15986",
    "carry": "exact",
-   "long": "＠緑Each is programmed to suit￥its Runner's personality and￥provide psychological￥support during their￥stressful work."
+   "long": "＠緑Cada navegador se adapta a￥la personalidad de un agente￥y le brinda apoyo￥psicológico."
   },
   {
    "off": 15464,
    "budget": 67,
-   "en": "＠緑Carrying many sensors, it￥detects danger of any kind.",
+   "en": "＠緑Cargando muchos sensores,￥detecta cualquier peligro.",
    "src": "B030:16099",
    "carry": "exact",
-   "long": "＠緑They also carry a range of￥sensors to detect all kinds￥of danger."
+   "long": "＠緑También llevan una gama de￥sensores para detectar todo￥tipo de peligros."
   },
   {
    "off": 15531,
    "budget": 85,
-   "en": "＠緑Once a scanning warrant is￥issued, they can scan human￥bodies.",
+   "en": "＠緑Una vez que se emite una￥orden de escaneo, pueden￥escanear cuerpos humanos.",
    "src": "B030:16166",
    "carry": "exact"
   },
   {
    "off": 15616,
    "budget": 95,
-   "en": "＠緑Without a warrant, a control￥circuit leaves it￥unresponsive to any such￥order.",
+   "en": "＠緑Sin una orden, un circuito￥de control lo deja sin￥responder a tal orden.",
    "src": "B030:16251",
    "carry": "exact",
-   "long": "＠緑Without a warrant, however,￥a control circuit blocks all￥commands to perform such￥scans."
+   "long": "＠緑Sin embargo, sin una orden,￥un circuito de control￥bloquea todos los comandos￥para realizar tales￥escaneos."
   },
   {
    "off": 15711,
    "budget": 15,
-   "en": "Tricycle",
+   "en": "Triciclo",
    "src": "B030:16346",
    "carry": "exact"
   },
   {
    "off": 15726,
    "budget": 27,
-   "en": "＠緑Tricycle",
+   "en": "＠緑Triciclo",
    "src": "B030:16361",
    "carry": "exact"
   },
   {
    "off": 15753,
    "budget": 107,
-   "en": "＠緑JUNKER's air-ground vehicle.￥Three-wheel drive on land;￥wheels retract for hover and￥jet flight.",
+   "en": "Vehículo aéreo-terráneo de JUNKER, con tracción de tres ruedas en tierra; ruedas retractadas para el vuelo",
    "src": "B030:16388",
    "carry": "exact",
-   "long": "＠緑JUNKER's vehicle for ground￥and air travel. It uses￥three-wheel drive on the￥ground and retracts its￥wheels for jet-powered￥hovering and flight."
+   "long": "＠緑Vehículo terrestre y aéreo￥de JUNKER. Tiene tracción a￥las tres ruedas y se retraen￥para volar a reacción."
   },
   {
    "off": 15860,
    "budget": 97,
-   "en": "＠緑Tied to city traffic control￥for automatic driving. Auto￥and manual are switchable.",
+   "en": "＠緑Atado al control de tráfico￥de la ciudad para conducir￥automáticamente.",
    "src": "B030:16495",
    "carry": "exact",
-   "long": "＠緑It links directly to the￥city's traffic management￥system for automatic￥operation. Drivers can￥switch between automatic and￥manual control."
+   "long": "＠緑Se conecta directamente con￥el sistema de gestión del￥tráfico de la ciudad para￥funcionar automáticamente."
   },
   {
    "off": 15957,
    "budget": 105,
-   "en": "＠緑In manual mode the onboard￥computer assists according￥to each driver's skill and￥temperament.",
+   "en": "En el modo manual, la computadora de bordo ayuda de acuerdo con la habilidad y el temperamento de cada",
    "src": "B030:16592",
    "carry": "exact",
-   "long": "＠緑In manual mode, the onboard￥computer assists each driver￥according to their skill and￥personality."
+   "long": "＠緑En modo manual, la￥computadora de bordo ayuda a￥cada conductor según sus￥habilidades y personalidad."
   },
   {
    "off": 16062,
    "budget": 77,
-   "en": "＠緑A safety function can force￥a return to auto control.",
+   "en": "Una función de seguridad puede obligar a regresar al control automático.",
    "src": "B030:16697",
    "carry": "exact",
-   "long": "＠緑A safety function allows the￥computer to override the￥driver and switch to￥automatic control."
+   "long": "＠緑Una función de seguridad￥permite al ordenador anular￥al conductor y pasar al￥control automático."
   },
   {
    "off": 16139,
    "budget": 11,
-   "en": "Blaster",
+   "en": "Bláster",
    "src": "B030:16774",
    "carry": "exact"
   },
   {
    "off": 16150,
    "budget": 25,
-   "en": "＠緑Blaster",
+   "en": "＠緑Bláster",
    "src": "B030:16785",
    "carry": "exact"
   },
   {
    "off": 16175,
    "budget": 57,
-   "en": "＠緑The only official gun that￥can kill a Snatcher.",
+   "en": "El único arma oficial que puede matar a un Snatcher.",
    "src": "B030:16810",
    "carry": "exact",
-   "long": "＠緑The only officially approved￥firearm capable of￥destroying Snatchers."
+   "long": "＠緑El único arma de fuego￥oficialmente aprobada capaz￥de destruir a los Snatchers."
   },
   {
    "off": 16232,
    "budget": 111,
-   "en": "＠緑Its body is made from￥advanced engineering￥plastic, carbon fiber, and￥ceramic. It is extremely￥light",
+   "en": "＠緑Su cuerpo está hecho de￥plástico de ingeniería￥avanzada, fibra de carbono y￥cerámica",
    "src": "B030:16867",
    "carry": "exact",
    "note": "5 rows (box has 4)"
@@ -1418,25 +1449,26 @@
   {
    "off": 16343,
    "budget": 93,
-   "en": "＠緑temperature. Grip and￥trigger are ergonomically￥designed to fit the user's￥hand.",
+   "en": "el agarre y el gatillo están diseñados ergonómicamente para caber en la mano del usuario.",
    "src": "B030:16978",
    "carry": "exact",
-   "long": "＠緑and resists deformation from￥temperature changes. The￥grip and trigger are￥ergonomically designed to￥fit the user's hand."
+   "long": "＠緑El agarre y el gatillo están￥diseñados ergonómicamente￥para adaptarse a la mano del￥usuario."
   },
   {
    "off": 16436,
    "budget": 79,
-   "en": "＠緑Feedback raises fire rate￥without limit, matching the￥user's reflexes.",
+   "en": "La retroalimentación aumenta la velocidad de fuego sin límite, coincidiendo",
    "src": "B030:17071",
    "carry": "exact",
-   "long": "＠緑A feedback mechanism lets it￥fire as fast as the user's￥reflexes allow, with no￥upper limit."
+   "long": "＠緑Un mecanismo de￥retroalimentación le permite￥disparar tan rápido como los￥reflejos del usuario lo￥permiten, sin límite￥superior."
   },
   {
    "off": 16515,
    "budget": 17,
-   "en": "Snatcher files",
+   "en": "Archivos de",
    "src": "B030:17150",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sobre los Snatchers"
   },
   {
    "off": 16532,
@@ -1455,384 +1487,394 @@
   {
    "off": 16572,
    "budget": 57,
-   "en": "＠緑▽A spider robot Snatchers￥use as a warning sensor.",
+   "en": "Un robot araña que los Snatchers usan como sensor de",
    "src": "B030:17207",
    "carry": "exact",
-   "long": "＠緑A spider-shaped robot used￥by Snatchers as a warning￥sensor."
+   "long": "＠緑Un robot en forma de araña￥utilizado por los Snatchers￥como sensor de advertencia."
   },
   {
    "off": 16629,
    "budget": 117,
-   "en": "＠緑It spins sensor threads from￥its abdomen and needle-guns￥whatever touches them.￥Jet driven; it can jump.",
+   "en": "＠緑Gira los hilos de sensores￥desde su abdomen y las￥pistolas de aguja lo que les￥toca.",
    "src": "B030:17264",
    "carry": "exact",
-   "long": "＠緑It spins a network of sensor￥threads from its rear and￥fires its needle gun at￥anyone who touches them. It￥has jet propulsion and can￥jump."
+   "long": "＠緑Gira una red de hilos de￥sensores desde atrás y￥dispara con su pistola de￥aguja a cualquiera que los￥toque."
   },
   {
    "off": 16746,
    "budget": 99,
-   "en": "＠緑JUNK has attempted analysis￥many times, but the￥self-destruct device leaves￥much unknown.",
+   "en": "JUNK ha intentado analizarlo muchas veces, pero el dispositivo de autodestrucción deja mucho",
    "src": "B030:17381",
    "carry": "exact",
-   "long": "＠緑JUNK has repeatedly￥attempted to analyze￥Insectors, but their￥self-destruct devices have￥left many details unknown.",
+   "long": "＠緑JUNK ha intentado￥repetidamente analizar a los￥Insectores, pero sus￥dispositivos de￥autodestrucción han dejado￥muchos detalles￥desconocidos.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 16845,
    "budget": 41,
-   "en": "＠緑Body length 30cm.￥Weight 500g.",
+   "en": "La longitud del cuerpo es de 30 cm y el",
    "src": "B030:17480",
    "carry": "exact",
-   "long": "＠緑Length: 30 centimeters.￥Weight: 500 grams."
+   "long": "＠緑Longitud: 30 centímetros.￥Peso: 500 gramos."
   },
   {
    "off": 16886,
    "budget": 7,
-   "en": "Facts",
+   "en": "Los",
    "src": "B030:17521",
    "carry": "exact",
-   "long": "Findings"
+   "long": "Resultados"
   },
   {
    "off": 16893,
    "budget": 31,
-   "en": "＠緑'Known Facts on Snatchers'",
+   "en": "'Fatos conocidos sobre los",
    "src": "B030:17528",
    "carry": "exact",
-   "long": "＠緑Known Facts About Snatchers"
+   "long": "＠緑Hechos conocidos sobre los￥Snatchers"
   },
   {
    "off": 16924,
    "budget": 47,
-   "en": "＠緑1) Snatchers act in winter,￥by night.",
+   "en": "1) Los raptores actúan en invierno, por la",
    "src": "B030:17559",
    "carry": "exact",
-   "long": "＠緑1. Snatchers operate at￥night, during winter."
+   "long": "＠緑1. Los Snatchers operan de￥noche, durante el invierno."
   },
   {
    "off": 16971,
    "budget": 115,
-   "en": "＠緑2) Snatchers take only VIPs.￥Their aim seems to lie not￥in the snatch but its￥effects.",
+   "en": "2) Los secuestradores solo toman a los VIP. Su objetivo parece estar no en el secuestro sino en sus efectos.",
    "src": "B030:17606",
    "carry": "exact",
-   "long": "＠緑2. Snatchers replace only￥important people. Their aim￥appears to be the￥consequences of these￥replacements, rather than￥replacement itself."
+   "long": "＠緑2. Los Snatchers sustituyen￥solo a personas importantes.￥Su objetivo parece ser las￥consecuencias de estos￥reemplazos, no el reemplazo￥en sí mismo."
   },
   {
    "off": 17086,
    "budget": 115,
-   "en": "＠緑3) There are limits to the￥snatching ability. The￥joints and skeleton have￥fixed ranges of extension.",
+   "en": "3) Hay límites a la capacidad de arrancar: las articulaciones y el esqueleto tienen rangos fijos de extensión.",
    "src": "B030:17721",
    "carry": "exact",
-   "long": "＠緑3. Their ability to imitate￥humans has limits. Their￥body parts, joints, and￥skeletons can expand and￥contract only within a￥certain range."
+   "long": "＠緑3. Su capacidad de imitar a￥los humanos tiene límites.￥Sus partes corporales,￥articulaciones y esqueletos￥pueden expandirse y￥contraerse solo dentro de un￥rango determinado."
   },
   {
    "off": 17201,
    "budget": 117,
-   "en": "＠緑That range is estimated at￥150-180cm in height.￥Children and the elderly are￥thus thought unsnatchable.",
+   "en": "Este rango se estima en 150 a 180 cm de altura, por lo que se considera que los niños y los ancianos son",
    "src": "B030:17836",
    "carry": "exact",
-   "long": "＠緑Their estimated height range￥is 150 to 180 centimeters.￥They are therefore believed￥unable to replace children￥or elderly people.",
+   "long": "＠緑Se estima que el rango de￥altura es de 150 a 180￥centímetros, por lo que se￥cree que no pueden￥reemplazar a niños o￥personas mayores.",
    "note": "row 1,2 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 17318,
    "budget": 55,
-   "en": "＠緑4. Weapon: a laser cannon￥inside the mouth.",
+   "en": "＠緑4. Arma: un cañón láser￥dentro de la boca.",
    "src": "B030:17953",
    "carry": "exact"
   },
   {
    "off": 17373,
    "budget": 61,
-   "en": "＠緑5) Snatcher weak point: thin￥armor at the head slit.",
+   "en": "5) Punto débil del secuestrador: blindaje delgado en la",
    "src": "B030:18008",
    "carry": "exact",
-   "long": "＠緑5. Weak point: the thin￥armor around the slit in the￥head."
+   "long": "＠緑5. Punto débil: el delgado￥escudo alrededor de la￥hendidura en la cabeza."
   },
   {
    "off": 17434,
    "budget": 77,
-   "en": "＠緑6) Their flawed artificial￥skin turns cancerous under￥long UV.",
+   "en": "6) Su piel artificial defectuosa se vuelve cancerosa bajo el UV largo.",
    "src": "B030:18069",
    "carry": "exact",
-   "long": "＠緑6. Their imperfect￥artificial skin becomes￥cancerous after prolonged￥exposure to ultraviolet￥light."
+   "long": "＠緑6. Su piel artificial￥imperfecta se vuelve￥cancerosa tras exposición￥prolongada a la luz￥ultravioleta."
   },
   {
    "off": 17511,
    "budget": 95,
-   "en": "＠緑7) Snatchers are thought to￥hide where the snow cedar￥grows.",
+   "en": "＠緑7) Se cree que los cazadores￥se esconden donde crece￥cedro de las nieves.",
    "src": "B030:18146",
    "carry": "exact",
-   "long": "＠緑7. Snatchers are believed to￥hide in areas where a￥special variety of cedar￥called Snow Cedar grows."
+   "long": "＠緑7. Se cree que los Snatchers￥se esconden en las zonas￥donde crece una variedad￥especial de cedro llamada￥cedro de las nieves."
   },
   {
    "off": 17606,
    "budget": 5,
-   "en": "Log",
+   "en": "El",
    "src": "B030:18241",
    "carry": "exact",
-   "long": "Timeline"
+   "long": "Cronología"
   },
   {
    "off": 17611,
    "budget": 29,
-   "en": "＠緑Snatcher Chronology",
+   "en": "Cronología de los",
    "src": "B030:18246",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Cronología de los Snatchers"
   },
   {
    "off": 17640,
    "budget": 59,
-   "en": "＠緑December 22, 2039: First￥contact.",
+   "en": "＠緑22 de diciembre de 2039:￥Primer contacto.",
    "src": "B030:18275",
    "carry": "exact"
   },
   {
    "off": 17699,
    "budget": 75,
-   "en": "＠緑Bioroid wreckage found in￥flight SOS4003, downed on￥Mt. Rokko.",
+   "en": "Los restos de bioroides encontrados en el vuelo SOS4003, derribado en el",
    "src": "B030:18334",
    "carry": "exact",
-   "long": "＠緑Bioroid remains are￥discovered in the wreckage￥of SOS Flight 4003, which￥crashed in the Rokko￥Mountains."
+   "long": "＠緑Los restos de bioroides se￥encuentran en los restos del￥vuelo 4003 de SOS, que se￥estrelló en las montañas￥Rokko."
   },
   {
    "off": 17774,
    "budget": 111,
-   "en": "＠緑February 18, 2040: A￥Snatcher impersonating￥then-mayor B. O'Connor of￥Kobe is arrested but￥self-destructs during￥transport.",
+   "en": "18 de febrero de 2040: Un secuestrador que se hace pasar por el entonces alcalde B. O'Connor de Kobe es",
    "src": "B030:18409",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽February 18, 2041 A￥Snatcher posing as Kobe￥mayor B. O'Connor is￥caught, then self-destructs.",
    "sim": 0.96,
-   "note": "re-adapted 2026-09-30: own year 2040 kept; new PS1 long"
+   "note": "re-adapted 2026-09-30: own year 2040 kept; new PS1 long",
+   "long": "＠緑18 de febrero de 2040: Un￥Snatcher que se hace pasar￥por el entonces alcalde B.￥O'Connor de Kobe es￥arrestado pero se￥autodestruye durante el￥transporte."
   },
   {
    "off": 17885,
    "budget": 63,
-   "en": "＠緑December 2041: Panic￥grips Neo Kobe City.",
+   "en": "Diciembre 2041: El pánico se apodera de la ciudad de Neo Kobe.",
    "src": "B030:18520",
    "carry": "candidate_edit",
    "en_candidate": "＠緑December: Panic grips Neo￥Kobe City.",
    "sim": 0.91,
-   "note": "re-adapted 2026-09-30: extra year 2041; new PS1 wording"
+   "note": "re-adapted 2026-09-30: extra year 2041; new PS1 wording",
+   "long": "＠緑Diciembre 2041: El pánico se￥apodera de la ciudad de Neo￥Kobe."
   },
   {
    "off": 17948,
    "budget": 81,
-   "en": "＠緑Witch hunts called \"Bioroid￥Hunts\" break out across the￥city.",
+   "en": "Las cacerías de brujas llamadas \"Bioroid Hunts\" estallan por toda la ciudad.",
    "src": "B030:18573",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Se desatan por toda la￥ciudad cacerías de brujas￥contra los bioroides."
   },
   {
    "off": 18029,
    "budget": 107,
-   "en": "＠緑▽November 3, 2042 A KBC￥anchor is exposed as a￥Snatcher and disposed of.￥Remains self-destruct.",
+   "en": "＠緑▽3 de noviembre de 2042 Un￥anclaje de KBC es expuesto￥como un Snatcher y￥eliminado.",
    "src": "B030:18654",
    "carry": "exact",
-   "long": "＠緑November 3, 2042: A KBC news￥anchor is exposed as a￥Snatcher and eliminated. Its￥remains self-destruct."
+   "long": "＠緑El 3 de noviembre de 2042:￥Un presentador de noticias￥de KBC es expuesto como un￥Snatcher y eliminado."
   },
   {
    "off": 18136,
    "budget": 97,
-   "en": "＠緑▽November 15 A cult leader￥is exposed as a Snatcher;￥burns in a crash during￥pursuit.",
+   "en": "15 de noviembre Un líder de culto es expuesto como un Raptor; se quema en un accidente durante",
    "src": "B030:18761",
    "carry": "exact",
-   "long": "＠緑November 15: The leader of a￥progressive new religious￥group is exposed as a￥Snatcher. It catches fire in￥a traffic accident during￥pursuit."
+   "long": "＠緑15 de noviembre: El líder de￥un nuevo grupo religioso￥progresista es expuesto como￥un Snatcher."
   },
   {
    "off": 18233,
    "budget": 101,
-   "en": "＠緑▽November 20 A biotech￥ex-chief is exposed as a￥Snatcher, disposed of.￥Remains stolen.",
+   "en": "＠緑▽20 de noviembre Un ex jefe￥de biotecnología es expuesto￥como un raptor, eliminado.",
    "src": "B030:18858",
    "carry": "exact",
-   "long": "＠緑November 20: The former￥president of a biotechnology￥company is exposed as a￥Snatcher and eliminated. Its￥remains are stolen during￥transport."
+   "long": "＠緑20 de noviembre: el ex￥presidente de una empresa de￥biotecnología es expuesto￥como un Snatcher y￥eliminado."
   },
   {
    "off": 18334,
    "budget": 9,
-   "en": "Bounties",
+   "en": "Las reco",
    "src": "B030:18959",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Recompensas"
   },
   {
    "off": 18343,
    "budget": 57,
-   "en": "＠緑Bounty Hunter System",
+   "en": "＠緑Sistema de recompensas",
    "src": "B030:18968",
    "carry": "exact"
   },
   {
    "off": 18400,
    "budget": 103,
-   "en": "＠緑▽In late 2041 police sought￥public help against￥Snatchers and set up the￥bounty system.",
+   "en": "A finales de 2041 la policía buscó ayuda pública contra los Snatchers y estableció el sistema de",
    "src": "B030:19025",
    "carry": "exact",
-   "long": "＠緑At the end of 2041, the￥Metropolitan Police￥introduced the following￥bounty system to enlist￥public help in eliminating￥Snatchers."
+   "long": "＠緑A finales de 2041, la￥Policía Metropolitana￥introdujo el siguiente￥sistema de recompensas para￥reclutar ayuda pública para￥eliminar a los Snatchers."
   },
   {
    "off": 18503,
    "budget": 115,
-   "en": "＠緑Any Kobe citizen with the￥vote may register through￥simple steps (gun permit,￥psych test, JUNKER test...)",
+   "en": "Cualquier ciudadano de Kobe con el voto puede registrarse a través de pasos simples (permiso de arma, prueba",
    "src": "B030:19128",
    "carry": "exact",
-   "long": "＠緑Any Kobe citizen eligible to￥vote may complete a simple￥application process,￥including proof of firearm￥ownership, psychological￥testing, and a JUNKER test,",
+   "long": "＠緑Cualquier ciudadano de Kobe￥elegible para votar puede￥completar un proceso de￥solicitud simple, incluyendo￥prueba de posesión de armas￥de fuego, pruebas￥psicológicas y una prueba￥JUNKER,",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 18618,
    "budget": 77,
-   "en": "＠緑to register under the Bounty￥Hunter System.",
+   "en": "＠緑para registrarse bajo el￥sistema de caza de￥recompensas.",
    "src": "B030:19243",
    "carry": "exact"
   },
   {
    "off": 18695,
    "budget": 53,
-   "en": "＠緑Payment for a disposal is￥judged case by case.",
+   "en": "El pago de una disposición se juzga caso por caso.",
    "src": "B030:19320",
    "carry": "exact",
-   "long": "＠緑The reward for eliminating a￥Snatcher is determined by￥the circumstances."
+   "long": "＠緑La recompensa por eliminar a￥un Snatcher está determinada￥por las circunstancias."
   },
   {
    "off": 18748,
    "budget": 85,
-   "en": "＠緑Registered hunters carry￥heavy insurance for￥accidents while on duty.",
+   "en": "Los cazadores registrados tienen un seguro pesado por accidentes durante su",
    "src": "B030:19373",
    "carry": "exact",
-   "long": "＠緑Registered hunters also￥receive substantial￥insurance coverage for￥accidents that occur during￥their work."
+   "long": "＠緑Los cazadores registrados￥también reciben una￥cobertura de seguro￥sustancial para accidentes￥ocurridos durante su￥trabajo."
   },
   {
    "off": 18833,
    "budget": 17,
-   "en": "Neo Kobe files",
+   "en": "Archivos de Neo",
    "src": "B030:19458",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Archivos de Neo Kobe"
   },
   {
    "off": 18850,
    "budget": 17,
-   "en": "Neo Kobe data",
+   "en": "Datos de Neo",
    "src": "B030:19475",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Datos de Neo Kobe"
   },
   {
    "off": 18867,
    "budget": 31,
-   "en": "＠緑Neo Kobe City Data",
+   "en": "Datos de la ciudad Neo Kobe",
    "src": "B030:19492",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Ficha de Neo Kobe"
   },
   {
    "off": 18898,
    "budget": 117,
-   "en": "＠緑Total population: 5.83￥million. Ethnic makeup:￥Japanese 30%, Chinese 24%,￥Caucasian 16%,",
+   "en": "＠緑Población total: 5,83￥millones. Compuesto étnico:￥japonés 30%, chino 24%,￥caucásico 16%,",
    "src": "B030:19523",
    "carry": "exact"
   },
   {
    "off": 19015,
    "budget": 117,
-   "en": "＠緑Russian 10%, Spanish 5%,￥Filipino 5%, Jewish 3%,",
+   "en": "＠緑Ruso 10%, español 5%,￥filipino 5%, judío 3%,",
    "src": "B030:19640",
    "carry": "exact"
   },
   {
    "off": 19132,
    "budget": 89,
-   "en": "＠緑other 7%. Estimated￥unregistered population: 1.2￥million.",
+   "en": "＠緑7%. Población no registrada￥estimada: 1,2 millones.",
    "src": "B030:19757",
    "carry": "exact"
   },
   {
    "off": 19221,
    "budget": 33,
-   "en": "＠緑Total area: unknown.",
+   "en": "＠緑Área total: desconocida.",
    "src": "B030:19846",
    "carry": "exact"
   },
   {
    "off": 19254,
    "budget": 27,
-   "en": "＠緑The City's Origins",
+   "en": "Los orígenes de la ciudad",
    "src": "B030:19896",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Origen de la ciudad"
   },
   {
    "off": 19281,
    "budget": 117,
-   "en": "＠緑Late in the 20th century,￥work began linking the￥man-made isles of the Seto￥Sea: Port, Rokko, Shin-Kobe.",
+   "en": "A finales del siglo XX, se comenzó a trabajar en la conexión de las islas hechas por el hombre del mar de Seto:",
    "src": "B030:19923",
    "carry": "exact",
-   "long": "＠緑At the end of the twentieth￥century, work began to￥connect artificial islands￥in the Seto Inland Sea,￥including Port Island, Rokko￥Island, and New Kobe￥International Airport.",
+   "long": "＠緑A finales del siglo XX, se￥comenzó a trabajar para￥conectar islas artificiales￥en el mar interior de Seto,￥incluyendo la isla de￥Puerto, la isla de Rokko y￥el Aeropuerto Internacional￥de Nueva Kobe.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 19398,
    "budget": 109,
-   "en": "＠緑Early in the 21st century￥the Neo Kobe City Plan set￥out to unite the five island￥blocks into one.",
+   "en": "＠緑A principios del siglo XXI￥el Neo Kobe City Plan se￥propuso unir los cinco￥bloques insulares en uno.",
    "src": "B030:20040",
    "carry": "exact",
-   "long": "＠緑Early in the twenty-first￥century, the Neo Kobe City￥Project began merging the￥islands' five separate￥sections into one."
+   "long": "＠緑A principios del siglo XXI,￥el Proyecto Neo Kobe City￥comenzó a fusionar las cinco￥secciones separadas de las￥islas en una sola."
   },
   {
    "off": 19507,
    "budget": 113,
-   "en": "＠緑It finished ten years on￥with the Kobe Expo, a new￥world city taking in mass￥migration from Asia.",
+   "en": "Terminó diez años después con la Expo de Kobe, una nueva ciudad mundial que recibe la migración masiva desde",
    "src": "B030:20149",
    "carry": "exact",
-   "long": "＠緑Completed ten years later￥for the opening of the Kobe￥Expo, the new international￥city on reclaimed land￥welcomed large numbers of￥immigrants from Asia."
+   "long": "＠緑Completada diez años después￥para la inauguración de la￥Expo de Kobe, la nueva￥ciudad internacional en￥tierra recuperada recibió a￥un gran número de￥inmigrantes de Asia."
   },
   {
    "off": 19620,
    "budget": 69,
-   "en": "＠緑By 2040 it held a grim name:￥'Crime Ville', worst on￥Earth.",
+   "en": "Para 2040 tenía un nombre sombrío: 'Crime Ville', peor en la Tierra.",
    "src": "B030:20262",
    "carry": "exact",
-   "long": "＠緑By 2040, it had earned￥notoriety as \"Crimeville,\"￥the world's worst city for￥crime."
+   "long": "＠緑Para 2040, había ganado￥notoriedad como￥\"Crimeville\", la peor ciudad￥del mundo para el crimen."
   },
   {
    "off": 19689,
    "budget": 17,
-   "en": "Kobe Bridge",
+   "en": "Puente de Kobe",
    "src": "B030:20331",
    "carry": "exact"
   },
   {
    "off": 19706,
    "budget": 29,
-   "en": "＠緑Kobe Bridge",
+   "en": "＠緑Puente de Kobe",
    "src": "B030:20348",
    "carry": "exact"
   },
   {
    "off": 19735,
    "budget": 93,
-   "en": "＠緑▽December 1, 2042 Total￥isolation of Neo Kobe is￥enacted against Snatcher￥spread.",
+   "en": "El 1 de diciembre de 2042 se promulga el aislamiento total de Neo Kobe contra la propagación",
    "src": "B030:20377",
    "carry": "exact",
-   "long": "＠緑December 1, 2042: Neo Kobe￥is completely isolated to￥prevent the spread of￥Snatchers."
+   "long": "＠緑El 1 de diciembre de 2042:￥Neo Kobe es completamente￥aislado para evitar la￥propagación de los￥Snatchers."
   },
   {
    "off": 19828,
    "budget": 109,
-   "en": "＠緑Kobe Bridge, sole link to￥the mainland, shuts; air and￥sea routes pass to army and￥police control.",
+   "en": "El puente de Kobe, único enlace con el continente, se cierra; las rutas aéreas y marinas pasan al control",
    "src": "B030:20470",
    "carry": "exact",
-   "long": "＠緑Kobe Bridge, the city's only￥connection to the mainland,￥is closed. Air and sea￥routes are placed under￥military and city police￥control."
+   "long": "＠緑El puente de Kobe, la única￥conexión de la ciudad con el￥continente, está cerrado,￥las rutas aéreas y marítimas￥están bajo el control￥militar y policial de la￥ciudad."
   },
   {
    "off": 19937,
    "budget": 59,
-   "en": "＠緑Crossing needs a pass and a￥strict inspection.",
+   "en": "＠緑El cruce necesita un pase y￥una inspección estricta.",
    "src": "B030:20579",
    "carry": "exact",
-   "long": "＠緑Crossing the bridge requires￥a travel pass and a thorough￥inspection."
+   "long": "＠緑Cruzar el puente requiere un￥pase de viaje y una￥inspección exhaustiva."
   },
   {
    "off": 19996,
    "budget": 13,
-   "en": "Alphaville",
+   "en": "Alfabetizaci",
    "src": "B030:20638",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alphaville"
   },
   {
    "off": 20009,
@@ -1844,15 +1886,15 @@
   {
    "off": 20036,
    "budget": 69,
-   "en": "＠緑The mother computer system￥governing Neo Kobe City.",
+   "en": "＠緑El sistema de computadoras￥madre que gobierna Neo Kobe￥City.",
    "src": "B030:20678",
    "carry": "exact",
-   "long": "＠緑The central computer system￥that governs and manages Neo￥Kobe City."
+   "long": "＠緑El sistema informático￥central que gobierna y￥administra Neo Kobe City."
   },
   {
    "off": 20105,
    "budget": 117,
-   "en": "＠緑It links hundreds of￥computers throughout the￥city to simulate the neural￥circuits of the human brain",
+   "en": "＠緑Conecta cientos de￥computadoras en toda la￥ciudad para simular los￥circuitos neuronales del￥cerebro humano",
    "src": "B030:20747",
    "carry": "candidate_ok",
    "en_candidate": "＠緑It links hundreds of￥computers and simulates￥human neural circuits for￥ultra-fast processing:",
@@ -1862,201 +1904,207 @@
   {
    "off": 20222,
    "budget": 89,
-   "en": "＠緑as a massively parallel￥neural computer capable of￥extremely fast processing.￥As the city's central￥information system,",
+   "en": "como una computadora neuronal masivamente paralela capaz de procesar extremadamente",
    "src": "B030:20852",
    "carry": "candidate_edit",
    "en_candidate": "＠緑a massively parallel neuron￥computer.￥As the hub of information￥control it holds data on￥every...",
    "sim": 0.89,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "＠緑como una computadora￥neuronal masivamente￥paralela capaz de procesar￥extremadamente rápido."
   },
   {
    "off": 20311,
    "budget": 85,
-   "en": "＠緑person, company and group,￥running finance, trade and￥transport day to day.",
+   "en": "persona, empresa y grupo, que manejan las finanzas, el comercio y el transporte día",
    "src": "B030:20963",
    "carry": "exact",
-   "long": "＠緑it holds data on every￥individual, company, and￥organization, and manages￥everyday finance,￥distribution, and￥transportation."
+   "long": "＠緑tiene datos sobre cada￥individuo, empresa y￥organización, y gestiona las￥finanzas, la distribución y￥el transporte diarios."
   },
   {
    "off": 20396,
    "budget": 81,
-   "en": "＠緑Software maintenance is￥handled by Konami￥Corporation, Development 48.",
+   "en": "El mantenimiento del software es manejado por Konami Corporation, desarrollo 48.",
    "src": "B030:21048",
    "carry": "exact",
-   "long": "＠緑Konami Corporation's￥Development Division 48￥maintains Alphaville's￥software."
+   "long": "＠緑La División 48 de Desarrollo￥de Konami Corporation￥mantiene el software de￥Alphaville."
   },
   {
    "off": 20477,
    "budget": 11,
-   "en": "Snow cedar",
+   "en": "cedro de",
    "src": "B030:21184",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cedro de las nieves"
   },
   {
    "off": 20488,
    "budget": 25,
-   "en": "＠緑Snow Cedar",
+   "en": "＠緑Cedro de las nieves",
    "src": "B030:21195",
    "carry": "exact"
   },
   {
    "off": 20513,
    "budget": 81,
-   "en": "＠緑A cedar bred by gene￥splicing.￥(The name also covers its￥pollen.)",
+   "en": "＠緑Un cedro criado por el￥enlazamiento genético.",
    "src": "B030:21220",
    "carry": "exact",
-   "long": "＠緑A genetically modified￥variety of cedar. The name￥commonly refers to its￥pollen as well."
+   "long": "＠緑Una variedad modificada￥genéticamente del cedro,￥cuyo nombre se refiere￥comúnmente a su polen."
   },
   {
    "off": 20594,
    "budget": 67,
-   "en": "＠緑Built for military use; the￥pollen badly disrupts radio.",
+   "en": "Construido para uso militar; el polen perturba gravemente la",
    "src": "B030:21301",
    "carry": "exact",
-   "long": "＠緑Developed for military use,￥its pollen causes severe￥radio interference."
+   "long": "＠緑Desarrollado para uso￥militar, su polen causa￥graves interferencias de￥radio."
   },
   {
    "off": 20661,
    "budget": 99,
-   "en": "＠緑It harms people too: heavy￥inhalation causes￥respiratory failure and￥sometimes fatal shock.",
+   "en": "También daña a la gente: la inhalación pesada causa insuficiencia respiratoria y a veces choque",
    "src": "B030:21368",
    "carry": "exact",
-   "long": "＠緑It is also harmful to￥humans. Inhaling large￥quantities causes￥respiratory problems and can￥sometimes lead to fatal￥shock.",
+   "long": "＠緑La inhalación en grandes￥cantidades causa problemas￥respiratorios y, a veces,￥puede llevar a un choque￥fatal.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 20760,
    "budget": 73,
-   "en": "＠緑Even light exposure brings￥allergies: runny nose,￥sneezing.",
+   "en": "Incluso la exposición a la luz trae alergias: nariz corriente,",
    "src": "B030:21467",
    "carry": "exact",
-   "long": "＠緑Even small quantities cause￥allergic symptoms such as a￥runny nose and sneezing."
+   "long": "＠緑Incluso las pequeñas￥cantidades causan síntomas￥alérgicos como la nariz que￥corre y los estornudos."
   },
   {
    "off": 20833,
    "budget": 79,
-   "en": "＠緑Its pollen is larger than￥cedar and looks like snow,￥hence the name.",
+   "en": "Su polen es más grande que el cedro y se parece a la nieve, de ahí su nombre.",
    "src": "B030:21540",
    "carry": "exact",
-   "long": "＠緑Its pollen is larger than￥ordinary cedar pollen and￥resembles snow, giving Snow￥Cedar its name."
+   "long": "＠緑Su polen es más grande que￥el polen ordinario de cedro￥y se parece a la nieve, por￥lo que cedro de las nieves￥recibe su nombre."
   },
   {
    "off": 20912,
    "budget": 89,
-   "en": "＠緑It breeds fast and harms￥nature, so postwar removal￥cut its numbers sharply.",
+   "en": "Se reproduce rápidamente y daña a la naturaleza, por lo que la remoción de la posguerra",
    "src": "B030:21619",
    "carry": "exact",
-   "long": "＠緑It reproduces rapidly and￥harms the environment.￥Extensive removal efforts￥after the war reduced its￥numbers."
+   "long": "＠緑Se reproduce rápidamente y￥daña el medio ambiente. Los￥esfuerzos de eliminación￥amplios después de que la￥guerra redujera sus números."
   },
   {
    "off": 21001,
    "budget": 89,
-   "en": "＠緑Even so it grows widely in￥temperate and subarctic￥lands with plentiful water.",
+   "en": "＠緑Aun así, crece ampliamente￥en tierras templadas y￥subárticas con abundante￥agua.",
    "src": "B030:21708",
    "carry": "exact",
-   "long": "＠緑However, it still grows￥abundantly in areas with￥plentiful water, such as￥rivers, in temperate and￥subarctic climates."
+   "long": "＠緑Sin embargo, todavía crece￥abundantemente en áreas con￥abundante agua, como ríos,￥en climas templados y￥subárticos."
   },
   {
    "off": 21090,
    "budget": 77,
-   "en": "＠緑In the city, snow cedar is￥confirmed only along the Ina￥River basin.",
+   "en": "En la ciudad, cedro de las nieves se confirma solo a lo largo de la cuenca",
    "src": "B030:21797",
    "carry": "exact",
-   "long": "＠緑Within the city, Snow Cedar￥has only been confirmed in￥the Ina River basin."
+   "long": "＠緑Dentro de la ciudad, cedro￥de las nieves solo ha sido￥confirmado en la cuenca del￥río Ina."
   },
   {
    "off": 21167,
    "budget": 101,
-   "en": "＠緑Because the pollen turns up￥wherever Snatchers have￥been, the link draws growing￥attention.",
+   "en": "Debido a que el polen aparece dondequiera que hayan estado los Snatchers, el vínculo llama cada vez",
    "src": "B030:21874",
    "carry": "exact",
-   "long": "＠緑Its pollen is found at sites￥of Snatcher activity,￥drawing attention to a￥possible connection."
+   "long": "＠緑Su polen se encuentra en los￥sitios de actividad de￥Snatcher, llamando la￥atención sobre una posible￥conexión."
   },
   {
    "off": 21268,
    "budget": 9,
-   "en": "STBO",
+   "en": "OFICINA",
    "src": "B030:21975",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "STBO"
   },
   {
    "off": 21277,
    "budget": 25,
-   "en": "＠緑STBO",
+   "en": "OFICINA DE CONTROL DE LA",
    "src": "B030:21984",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Oficina de Control de la￥Información"
   },
   {
    "off": 21302,
    "budget": 65,
-   "en": "＠緑A disease of unknown origin,￥spread from France since￥2030.",
+   "en": "Una enfermedad de origen desconocido, que se extendió desde",
    "src": "B030:22009",
    "carry": "exact",
-   "long": "＠緑An unidentified disease that￥has spread since 2030,￥mainly in France.",
+   "long": "＠緑Una enfermedad no￥identificada que se ha￥extendido desde 2030,￥principalmente en Francia.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 21367,
    "budget": 61,
-   "en": "＠緑Neo Kobe's first patient was￥confirmed in summer 2035.",
+   "en": "El primer paciente de Neo Kobe fue confirmado en el verano",
    "src": "B030:22074",
    "carry": "exact",
-   "long": "＠緑Neo Kobe's first case was￥confirmed in the summer of￥2035."
+   "long": "＠緑El primer caso de Neo Kobe￥fue confirmado en el verano￥de 2035."
   },
   {
    "off": 21428,
    "budget": 103,
-   "en": "＠緑153,000 cases are recognized￥worldwide; latent carriers￥are said to number five￥times that.",
+   "en": "Se reconocen 153.000 casos en todo el mundo; se dice que los portadores latentes son cinco veces más",
    "src": "B030:22135",
    "carry": "exact",
-   "long": "＠緑There are currently 153,000￥confirmed STBO cases￥worldwide, but the number of￥undetected infections is￥thought to be at least five￥times higher."
+   "long": "＠緑Actualmente hay 153.000￥casos confirmados de STBO en￥todo el mundo, pero se cree￥que el número de infecciones￥no detectadas es al menos￥cinco veces mayor."
   },
   {
    "off": 21531,
    "budget": 107,
-   "en": "＠緑Fever, joint and muscle￥pain, diarrhea, swollen￥nodes, convulsions,￥pneumonia. Over 60% die.",
+   "en": "Fiebre, dolor articular y muscular, diarrea, nodos hinchados, convulsiones, neumonía. Más del 60% muere.",
    "src": "B030:22238",
    "carry": "exact",
-   "long": "＠緑Symptoms include fever,￥joint and muscle pain,￥diarrhea, lymph gland￥tumors, convulsions, and￥pneumonia. The fatality rate￥exceeds 60%.",
+   "long": "＠緑Los síntomas incluyen￥fiebre, dolor articular y￥muscular, diarrea, tumores￥de glándulas linfáticas,￥convulsiones y neumonía. La￥tasa de mortalidad supera el￥60%.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 21638,
    "budget": 115,
-   "en": "＠緑It spreads through blood,￥saliva and semen, most often￥by intercourse or￥intravenous injection.",
+   "en": "Se propaga a través de la sangre, la saliva y el semen, con mayor frecuencia mediante relaciones sexuales o",
    "src": "B030:22345",
    "carry": "exact",
-   "long": "＠緑Transmission through blood,￥saliva, and semen has been￥confirmed. Sexual contact￥and intravenous injections￥are thought to be common￥routes of infection."
+   "long": "＠緑Se ha confirmado la￥transmisión a través de￥sangre, saliva y semen. Se￥cree que el contacto sexual￥y las inyecciones￥intravenosas son rutas￥comunes de infección."
   },
   {
    "off": 21753,
    "budget": 109,
-   "en": "＠緑Some call it a mutation of￥the AIDS virus that spread￥fifty years ago, but as yet",
+   "en": "＠緑Algunos lo llaman una￥mutación del virus del SIDA￥que se propagó hace￥cincuenta años, pero todavía",
    "src": "B030:22460",
    "carry": "exact",
-   "long": "＠緑One theory holds that it is￥a mutation of the AIDS virus￥(human T-cell leukemia￥virus), which spread fifty￥years ago."
+   "long": "＠緑Una teoría sostiene que es￥una mutación del virus del￥SIDA (virus de la leucemia￥de células T humanas) que se￥extendió hace cincuenta￥años."
   },
   {
    "off": 21862,
    "budget": 61,
-   "en": "＠緑No effective vaccine or￥treatment has yet been￥found.",
+   "en": "Todavía no se ha encontrado una vacuna o tratamiento eficaz.",
    "src": "B030:22569",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Aún no se ha encontrado una￥vacuna o tratamiento eficaz."
   },
   {
    "off": 21923,
    "budget": 97,
-   "en": "＠緑Stimulants and dirty needles￥in back-alley clinics made￥it rampant among the poor.",
+   "en": "Los estimulantes y las agujas sucias en las clínicas de las calles traseras lo hicieron",
    "src": "B030:22630",
    "carry": "exact",
-   "long": "＠緑Stimulant injections and￥unsanitary needles used in￥underground clinics are￥driving a serious outbreak￥among the poor."
+   "long": "＠緑Las inyecciones estimulantes￥y las agujas insalubres￥utilizadas en clínicas￥subterráneas están￥provocando un brote grave￥entre los pobres."
   },
   {
    "off": 22020,
    "budget": 109,
-   "en": "＠緑The virus has broken down￥communication between￥people, indirectly helping￥Snatchers spread.",
+   "en": "El virus ha roto la comunicación entre las personas, ayudando indirectamente a los Snatchers a propagarse.",
    "src": "B030:22727",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑El virus ha roto la￥comunicación entre las￥personas, facilitando así la￥propagación de los￥Snatchers."
   },
   {
    "off": 22129,
@@ -2075,52 +2123,52 @@
   {
    "off": 22175,
    "budget": 51,
-   "en": "＠緑A new alkaloid hallucinogen￥(tripper drug).",
+   "en": "＠緑Un nuevo alcalóide￥alucinógeno.",
    "src": "B030:22882",
    "carry": "exact",
-   "long": "＠緑A new alkaloid hallucinogen,￥also called a tripper drug."
+   "long": "＠緑Un nuevo alcalóide￥alucinógeno, también￥conocido como droga del￥tripper."
   },
   {
    "off": 22226,
    "budget": 93,
-   "en": "＠緑Oral or injected. It hits￥the nervous system, causing￥thrill and visual￥distortion.",
+   "en": "Se inyecta por vía oral, golpea el sistema nervioso, causando emoción y distorsión visual.",
    "src": "B030:22933",
    "carry": "exact",
-   "long": "＠緑Taken orally or injected￥into a vein or under the￥skin, it strongly affects￥the nervous system, causing￥excitement and visual￥disturbances.",
+   "long": "＠緑Tomada por vía oral o￥inyectada en una vena o￥debajo de la piel, afecta￥fuertemente al sistema￥nervioso, causando emoción y￥distorsiones visuales.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 22319,
    "budget": 87,
-   "en": "＠緑Synthesized after the￥brain's own chemicals, it￥strips away anxiety and￥fear.",
+   "en": "Sintetizado a partir de los propios productos químicos del cerebro, elimina la",
    "src": "B030:23026",
    "carry": "exact",
-   "long": "＠緑Synthesized to mimic￥chemicals in the human￥brain, it specifically￥suppresses anxiety and fear.",
+   "long": "＠緑Sintetizado para imitar los￥químicos del cerebro humano,￥suprime específicamente la￥ansiedad y el miedo.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 22406,
    "budget": 115,
-   "en": "＠緑It spread fast among the￥young from the late 2030s.￥It curbs brain chemicals,￥and with long use",
+   "en": "＠緑Se propaga rápidamente entre￥los jóvenes a partir de￥finales de los años 2030",
    "src": "B030:23113",
    "carry": "exact",
-   "long": "＠緑Its use has spread rapidly￥among young people since the￥late 2030s. It suppresses￥the release of brain￥chemicals, and prolonged use"
+   "long": "＠緑Su uso se ha extendido￥rápidamente entre los￥jóvenes desde finales de los￥años 2030"
   },
   {
    "off": 22521,
    "budget": 69,
-   "en": "＠緑tolerance builds; quitting￥can leave the nerves￥failing.",
+   "en": "la tolerancia se construye; dejar de fumar puede dejar los nervios",
    "src": "B030:23228",
    "carry": "exact",
-   "long": "＠緑creates tolerance. Stopping￥use can cause central￥nervous system failure."
+   "long": "＠緑Dejar de usarlo puede causar￥una falla del sistema￥nervioso central."
   },
   {
    "off": 22590,
    "budget": 75,
-   "en": "＠緑In Neo Kobe the trade is run￥by Mr. Big (class-one￥wanted).",
+   "en": "En Neo Kobe el comercio es dirigido por el Sr. Big (buscado de primera",
    "src": "B030:23297",
    "carry": "exact",
-   "long": "＠緑Mr. Big, a top-priority￥wanted criminal, controls￥the trade in Neo Kobe City."
+   "long": "＠緑El Sr. Big, un criminal￥buscado de primera￥prioridad, controla el￥comercio en Neo Kobe City."
   },
   {
    "off": 22665,
@@ -2128,767 +2176,785 @@
    "en": "Mart",
    "src": "B030:23372",
    "carry": "exact",
-   "long": "Black market"
+   "long": "Mercado negro"
   },
   {
    "off": 22670,
    "budget": 23,
-   "en": "    ＠緑'Black Market'",
+   "en": "\"Mercado negro\"",
    "src": "B030:23377",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "    ＠緑\"Mercado negro\""
   },
   {
    "off": 22693,
    "budget": 57,
-   "en": "＠緑The illegal marketplace in￥Neo Kobe City.",
+   "en": "＠緑El mercado ilegal en Neo￥Kobe City.",
    "src": "B030:23400",
    "carry": "exact"
   },
   {
    "off": 22750,
    "budget": 81,
-   "en": "＠緑Being unlicensed, it deals￥in goods of every kind,￥legal or not.",
+   "en": "＠緑Siendo sin licencia, trata￥de bienes de todo tipo,￥legales o no.",
    "src": "B030:23457",
    "carry": "exact",
-   "long": "＠緑As an unauthorized market,￥it offers a wide range of￥goods, both legal and￥illegal."
+   "long": "＠緑Como mercado no autorizado,￥ofrece una amplia gama de￥bienes, tanto legales como￥ilegales."
   },
   {
    "off": 22831,
    "budget": 83,
-   "en": "＠緑Enterprising Chinese￥immigrants flowed in, and￥the market grew enormously.",
+   "en": "Entraron inmigrantes chinos emprendedores, y el mercado creció enormemente.",
    "src": "B030:23538",
    "carry": "exact",
-   "long": "＠緑An influx of Chinese￥immigrants with strong￥business skills greatly￥expanded the black market."
+   "long": "＠緑Una afluencia de inmigrantes￥chinos con fuertes￥habilidades empresariales￥amplió en gran medida el￥mercado negro."
   },
   {
    "off": 22914,
    "budget": 65,
-   "en": "＠緑It is even said to be larger￥than the legal market.",
+   "en": "＠緑Incluso se dice que es más￥grande que el mercado legal.",
    "src": "B030:23621",
    "carry": "exact"
   },
   {
    "off": 22979,
    "budget": 107,
-   "en": "＠緑Its customers were mainly￥mainland immigrants and￥illegal entrants, serving￥the underworld...",
+   "en": "Sus clientes eran principalmente inmigrantes continentales y entrantes ilegales, sirviendo al",
    "src": "B030:23686",
    "carry": "exact",
-   "long": "＠緑Its customers were mainly￥immigrants from the￥continent and people who￥entered illegally, making it￥a market for the underground￥economy."
+   "long": "＠緑Sus clientes eran￥principalmente inmigrantes￥del continente y personas￥que entraron ilegalmente, lo￥que lo convirtió en un￥mercado para la economía￥clandestina."
   },
   {
    "off": 23086,
    "budget": 103,
-   "en": "＠緑but lately ordinary citizens￥flock there for scale and￥low prices, hurting legal￥trade.",
+   "en": "pero últimamente los ciudadanos corrientes acuden allí por escalas y precios bajos, perjudicando el",
    "src": "B030:23793",
    "carry": "exact",
-   "long": "＠緑In recent years, its size￥and low prices have also￥attracted many ordinary￥citizens, hurting the legal￥market."
+   "long": "＠緑En los últimos años, su￥tamaño y sus bajos precios￥también han atraído a muchos￥ciudadanos comunes,￥perjudicando al mercado￥legal."
   },
   {
    "off": 23189,
    "budget": 89,
-   "en": "＠緑Joy Division is Neo Kobe's￥largest black market￥district.",
+   "en": "＠緑Joy Division es el mayor￥distrito del mercado negro￥de Neo Kobe.",
    "src": "B030:23896",
    "carry": "exact"
   },
   {
    "off": 23278,
    "budget": 5,
-   "en": "Ways",
+   "en": "Las",
    "src": "B030:23985",
    "carry": "exact",
-   "long": "Transport"
+   "long": "Transporte"
   },
   {
    "off": 23283,
    "budget": 17,
-   "en": "Tube liner",
+   "en": "Cubierta de",
    "src": "B030:23990",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tren tubular"
   },
   {
    "off": 23300,
    "budget": 29,
-   "en": "＠緑Tube Liner",
+   "en": "＠緑Tren tubular",
    "src": "B030:24007",
    "carry": "exact"
   },
   {
    "off": 23329,
    "budget": 49,
-   "en": "＠緑A superconducting￥linear-motor train.",
+   "en": "＠緑Un tren de motor￥superconductor.",
    "src": "B030:24036",
    "carry": "exact"
   },
   {
    "off": 23378,
    "budget": 105,
-   "en": "＠緑It carried the city forty￥years, then closed as the￥South became slums and auto￥traffic arrived.",
+   "en": "Llevaron la ciudad cuarenta años, luego cerraron a medida que el Sur se convirtió en barrios pobres y el",
    "src": "B030:24085",
    "carry": "exact",
-   "long": "＠緑It served the city for forty￥years after the war, but was￥discontinued as the South￥became a slum and the￥Automated Traffic System￥took over.",
+   "long": "＠緑Sirvió a la ciudad durante￥cuarenta años después de la￥guerra, pero fue￥descontinuado cuando el Sur￥se convirtió en un barrio￥pobre y el Sistema￥Automático de Tráfico asumió￥el control.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 23483,
    "budget": 115,
-   "en": "＠緑The first plan ran trains￥through near-vacuum tubes to￥cut air resistance to nearly￥zero, but...",
+   "en": "El primer plan puso trenes a través de tubos de vacío cercano para reducir la resistencia al aire a casi cero,",
    "src": "B030:24190",
    "carry": "candidate_ok",
    "en_candidate": "＠緑The first plan ran trains￥through near-vacuum tubes to￥cut air resistance to nearly￥zero, but...",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "＠緑The original plan called for￥trains to run through tubes￥containing almost no air,￥reducing air resistance to￥nearly zero."
+   "long": "＠緑El plan original exigía que￥los trenes circularan a￥través de tubos que￥contenían casi ningún aire,￥reduciendo la resistencia￥del aire a casi cero."
   },
   {
    "off": 23598,
    "budget": 61,
-   "en": "＠緑cost and soft island ground￥kept it from being built.",
+   "en": "el costo y el suelo suave de la isla impidieron su",
    "src": "B030:24307",
    "carry": "exact",
-   "long": "＠緑Rising costs and the￥artificial islands' unstable￥foundations prevented this￥from being realized."
+   "long": "＠緑El aumento de los costes y￥la inestabilidad de las￥islas artificiales￥impidieron que se realizara."
   },
   {
    "off": 23659,
    "budget": 89,
-   "en": "＠緑The abandoned Tube Liner￥tunnels still remain beneath￥the city.",
+   "en": "＠緑Los túneles abandonados del￥tren tubular siguen bajo la￥ciudad.",
    "src": "B030:24368",
    "carry": "exact"
   },
   {
    "off": 23748,
    "budget": 87,
-   "en": "＠緑Land disputes and weak￥ground left the old tube￥route untouched ever since.",
+   "en": "Las disputas de tierras y el suelo débil dejaron intacta la vieja ruta del metro desde",
    "src": "B030:24457",
    "carry": "exact",
-   "long": "＠緑Land ownership issues and￥ground conditions have left￥the former Tube Liner￥network untouched."
+   "long": "＠緑Los problemas de propiedad￥de la tierra y las￥condiciones del suelo han￥dejado intacta la antigua￥red del tren tubular."
   },
   {
    "off": 23835,
    "budget": 17,
-   "en": "Auto traffic",
+   "en": "Trafico automáti",
    "src": "B030:24544",
    "carry": "exact",
-   "long": "Automatic traffic"
+   "long": "Tráfico automático"
   },
   {
    "off": 23852,
    "budget": 29,
-   "en": "＠緑Automated Traffic System",
+   "en": "Sistema de tránsito",
    "src": "B030:24561",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Sistema de tránsito￥automatizado"
   },
   {
    "off": 23881,
    "budget": 117,
-   "en": "＠緑A system keeping order by￥managing every road,￥waterway and air route in￥Neo Kobe through Alphaville.",
+   "en": "Un sistema que mantiene el orden gestionando todas las carreteras, vías acuáticas y rutas aéreas en Neo Kobe a",
    "src": "B030:24590",
    "carry": "exact",
-   "long": "＠緑This system maintains￥orderly traffic by placing￥all of Neo Kobe's roads,￥waterways, and air routes￥under Alphaville's control."
+   "long": "＠緑Este sistema mantiene el￥tráfico ordenado al colocar￥todas las carreteras, vías￥fluviales y rutas aéreas de￥Neo Kobe bajo el control de￥Alphaville."
   },
   {
    "off": 23998,
    "budget": 117,
-   "en": "＠緑With advanced safety￥vehicles (ASV), road￥accidents and jams ended;￥traffic trouble is history.",
+   "en": "Con los vehículos de seguridad avanzados (ASV), los accidentes y atascos terminaron; los problemas de tráfico son",
    "src": "B030:24707",
    "carry": "exact",
-   "long": "＠緑Combined with Advanced￥Safety Vehicles (ASVs), it￥eliminated road accidents￥and congestion, making￥traffic problems a thing of￥the past.",
+   "long": "＠緑Combinado con los vehículos￥de seguridad avanzada (ASV),￥eliminó accidentes de￥tráfico y congestión,￥haciendo que los problemas￥de tráfico fueran algo del￥pasado.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 24115,
    "budget": 77,
-   "en": "＠緑This comprehensive automated￥system made mass transit￥unnecessary.",
+   "en": "Este sistema automatizado completo hizo innecesario el transporte masivo.",
    "src": "B030:24824",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Este sistema automatizado￥completo hizo innecesario el￥transporte masivo."
   },
   {
    "off": 24192,
    "budget": 11,
-   "en": "Black taxi",
+   "en": "Taxi negro",
    "src": "B030:24901",
    "carry": "exact"
   },
   {
    "off": 24203,
    "budget": 25,
-   "en": "＠緑Unlicensed Taxis",
+   "en": "＠緑Taxis sin licencia",
    "src": "B030:24912",
    "carry": "exact"
   },
   {
    "off": 24228,
    "budget": 33,
-   "en": "＠緑An illegal manned taxi.",
+   "en": "＠緑Un taxi tripulado ilegal.",
    "src": "B030:24937",
    "carry": "exact",
-   "long": "＠緑Illegal taxis operated by￥human drivers."
+   "long": "＠緑Taxis ilegales operados por￥conductores humanos."
   },
   {
    "off": 24261,
    "budget": 117,
-   "en": "＠緑'Taxi' normally means the￥unmanned, computer-run cars￥of the automatic system; but￥those need proof of",
+   "en": "\"Taxi\" significa normalmente los vehículos no tripulados y controlados por computadora del sistema automático; sin",
    "src": "B030:24970",
    "carry": "exact",
-   "long": "＠緑Ordinary taxis are￥driverless vehicles￥controlled by the Automated￥Traffic System. Riding one￥requires proof of￥citizenship."
+   "long": "＠緑Los taxis ordinarios son￥vehículos sin conductor￥controlados por el Sistema￥de Tráfico Automático."
   },
   {
    "off": 24378,
    "budget": 97,
-   "en": "＠緑citizenship to board, serve￥only controlled zones, and￥record every pickup and￥drop-off.",
+   "en": "la ciudadanía para abordar, servir solo zonas controladas, y grabar cada recogida y desembarco.",
    "src": "B030:25087",
    "carry": "exact",
-   "long": "＠緑They operate only within the￥central information system's￥coverage area, and record￥all pickup and drop-off￥locations.",
+   "long": "＠緑Sólo operan dentro del área￥de cobertura del sistema￥central de información y￥registran todas las￥ubicaciones de recogida y￥entrega.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 24475,
    "budget": 107,
-   "en": "＠緑So immigrants and illegals,￥said to top 25% of the￥people, cannot use unmanned￥taxis.",
+   "en": "Así que los inmigrantes e ilegales, se dice que el 25% de la gente, no pueden usar taxis no tripulados.",
    "src": "B030:25184",
    "carry": "exact",
-   "long": "＠緑Immigrants and people who￥entered illegally, said to￥account for over 25% of the￥city's population, therefore￥cannot use driverless taxis.",
+   "long": "＠緑Se dice que los inmigrantes￥y las personas que entraron￥ilegalmente, suponen más del￥25% de la población de la￥ciudad, por lo tanto no￥pueden usar taxis sin￥conductor.",
    "note": "row 1,2,3,4 re-wrapped at 14"
   },
   {
    "off": 24582,
    "budget": 115,
-   "en": "＠緑Black taxis ask no questions￥and go anywhere in the city,￥which makes them popular￥with riders.",
+   "en": "Los taxis negros no hacen preguntas y van a cualquier parte de la ciudad, lo que los hace populares entre los",
    "src": "B030:25291",
    "carry": "exact",
-   "long": "＠緑Unlicensed taxis ask no￥questions about a￥passenger's identity and can￥travel anywhere in the city,￥making them popular with￥passengers."
+   "long": "＠緑Estos taxis no identifican a￥sus pasajeros y pueden￥moverse por toda la ciudad.￥Por eso tienen tanto éxito."
   },
   {
    "off": 24697,
    "budget": 95,
-   "en": "＠緑Illegal though they are,￥black taxis operate openly￥and have even organized￥themselves.",
+   "en": "Aunque sean ilegales, los taxis negros operan abiertamente e incluso se han organizado.",
    "src": "B030:25406",
    "carry": "exact",
-   "long": "＠緑Despite being illegal, these￥taxis continue to operate￥openly and have even formed￥organizations.",
+   "long": "＠緑A pesar de ser ilegales,￥estos taxis siguen operando￥abiertamente e incluso han￥formado organizaciones.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 24792,
    "budget": 117,
-   "en": "＠緑The government can no longer￥ignore them. It is￥considering a new law to￥take effect next April",
+   "en": "＠緑El gobierno ya no puede￥ignorarlos. Está￥considerando una nueva ley￥para entrar en vigor el￥próximo abril.",
    "src": "B030:25501",
    "carry": "exact"
   },
   {
    "off": 24909,
    "budget": 67,
-   "en": "＠緑with a view to licensing and￥legalizing them after￥review.",
+   "en": "con miras a la concesión de licencias y la legalización después de",
    "src": "B030:25618",
    "carry": "exact",
-   "long": "＠緑that would legalize these￥operators by granting￥licenses after screening."
+   "long": "＠緑que legalizaría a los￥operadores que superasen un￥control previo."
   },
   {
    "off": 24976,
    "budget": 9,
-   "en": "Culture",
+   "en": "La cultu",
    "src": "B030:25685",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cultura"
   },
   {
    "off": 24985,
    "budget": 5,
-   "en": "Sci",
+   "en": "Cien",
    "src": "B030:25694",
    "carry": "exact",
-   "long": "Science"
+   "long": "Ciencia"
   },
   {
    "off": 24990,
    "budget": 9,
-   "en": "Space",
+   "en": "Espacio",
    "src": "B030:25699",
    "carry": "exact",
-   "long": "Space program"
+   "long": "Programa espacial"
   },
   {
    "off": 24999,
    "budget": 25,
-   "en": "＠緑Space Development",
+   "en": "＠緑Desarrollo espacial",
    "src": "B030:25708",
    "carry": "exact"
   },
   {
    "off": 25024,
    "budget": 113,
-   "en": "＠緑Plans to send humanity to￥space arose late in the 20th￥century; worsening warming￥and biohazard...",
+   "en": "Los planes para enviar a la humanidad al espacio surgieron a finales del siglo XX; el empeoramiento del",
    "src": "B030:25733",
    "carry": "exact",
-   "long": "＠緑Plans to send humanity into￥space emerged in the late￥twentieth century. Rapid￥global warming, biological￥disasters, and other threats"
+   "long": "＠緑Los planes para enviar a la￥humanidad al espacio￥surgieron a finales del￥siglo XX. El rápido￥calentamiento global, los￥desastres biológicos y otras￥amenazas"
   },
   {
    "off": 25137,
    "budget": 57,
-   "en": "＠緑only spurred the trend on.",
+   "en": "＠緑solo impulsó la tendencia.",
    "src": "B030:25846",
    "carry": "exact",
-   "long": "＠緑accelerated these plans as￥Earth's environment￥deteriorated."
+   "long": "＠緑aceleró estos planes a￥medida que el medio ambiente￥de la Tierra se deterioró."
   },
   {
    "off": 25194,
    "budget": 101,
-   "en": "＠緑The US station Freedom and￥fusion rocketry carried￥humanity into space by great￥strides.",
+   "en": "La estación estadounidense Freedom y los cohetes de fusión llevaron a la humanidad al espacio con",
    "src": "B030:25903",
    "carry": "exact",
-   "long": "＠緑The American space station￥Freedom and the development￥of fusion rockets brought￥major advances in humanity's￥expansion into space."
+   "long": "＠緑La estación espacial￥estadounidense Freedom y el￥desarrollo de cohetes de￥fusión trajeron grandes￥avances en la expansión de￥la humanidad al espacio."
   },
   {
    "off": 25295,
    "budget": 97,
-   "en": "＠緑In 2010 the first space￥colony, Beyond Coast, was￥completed, and emigration￥became real.",
+   "en": "En 2010 se completó la primera colonia espacial, Beyond Coast, y la emigración se hizo real.",
    "src": "B030:26004",
    "carry": "exact",
-   "long": "＠緑Humanity's first space￥colony, Beyond Coast, was￥completed in 2010, making￥settlement in space a￥reality.",
+   "long": "＠緑La primera colonia espacial￥de la humanidad, Beyond￥Coast, se completó en 2010,￥haciendo que el asentamiento￥en el espacio sea una￥realidad.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 25392,
    "budget": 85,
-   "en": "＠緑A lunar base mines helium-3￥for fusion, and Mars￥expansion is under way.",
+   "en": "Una base lunar mina helio-3 para la fusión, y la expansión de Marte está en marcha.",
    "src": "B030:26101",
    "carry": "exact",
-   "long": "＠緑A lunar base now mines￥helium-3 for nuclear fusion,￥and expansion onto Mars is￥progressing."
+   "long": "＠緑Una base lunar ahora extrae￥helio-3 para la fusión￥nuclear, y la expansión a￥Marte está progresando."
   },
   {
    "off": 25477,
    "budget": 11,
-   "en": "Mars log",
+   "en": "Marte log",
    "src": "B030:26186",
    "carry": "exact",
-   "long": "Mars Chronicles"
+   "long": "Crónicas de Marte"
   },
   {
    "off": 25488,
    "budget": 37,
-   "en": "＠緑Mars Exploration Data",
+   "en": "Datos de la exploración de Marte",
    "src": "B030:26197",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Exploración de Marte"
   },
   {
    "off": 25525,
    "budget": 113,
-   "en": "＠緑▽August 1988: Phobos 1 and￥2 survey Mars and its moons￥Phobos and Deimos.￥(USSR)",
+   "en": "＠緑▽Agosto 1988: Phobos 1 y 2￥exploran Marte y sus lunas￥Phobos y Deimos.",
    "src": "B030:26234",
    "carry": "exact",
-   "long": "＠緑August 1988: The former￥Soviet Union's Phobos￥Project sends Phobos 1 and 2￥to survey Mars and its￥moons, Phobos and Deimos."
+   "long": "＠緑Agosto de 1988: El Proyecto￥Phobos de la antigua Unión￥Soviética envía a Phobos 1 y￥2 a estudiar Marte y sus￥lunas, Phobos y Deimos."
   },
   {
    "off": 25638,
    "budget": 105,
-   "en": "＠緑October 1989: America's Mars￥Observer probe surveys the￥planet's weather and￥geology.",
+   "en": "octubre de 1989: la sonda estadounidense Mars Observer investiga el clima y la geología del planeta.",
    "src": "B030:26347",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑octubre de 1989: la sonda￥estadounidense Mars Observer￥investiga el clima y la￥geología del planeta."
   },
   {
    "off": 25743,
    "budget": 61,
-   "en": "＠緑▽1992: Vesta program.￥Mars, asteroid and comet￥survey.",
+   "en": "1992: Programa Vesta, encuesta de Marte, asteroides y",
    "src": "B030:26452",
    "carry": "exact",
-   "long": "＠緑1992: Project Vesta explores￥Mars, asteroids, and comets."
+   "long": "＠緑1992: El Proyecto Vesta￥explora Marte, asteroides y￥cometas."
   },
   {
    "off": 25804,
    "budget": 83,
-   "en": "＠緑Begun by Eastern Europe, it￥passed to US support after￥the Catastrophe.",
+   "en": "Comenzado por Europa del Este, pasó al apoyo de Estados Unidos después de la",
    "src": "B030:26513",
    "carry": "exact",
-   "long": "＠緑Originally led by Eastern￥European nations, it￥received American support￥after the chaos of the￥Catastrophe."
+   "long": "＠緑Originalmente dirigido por￥las naciones de Europa del￥Este, recibió el apoyo￥estadounidense después del￥caos de la Catástrofe."
   },
   {
    "off": 25887,
    "budget": 57,
-   "en": "＠緑▽2005￥Unmanned Mars robot factory￥'Wells' begun.",
+   "en": "2005 La fábrica de robots no tripulados de Marte 'Wells'",
    "src": "B030:26596",
    "carry": "exact",
-   "long": "＠緑2005: Work begins on Wells,￥an automated robot factory￥on Mars."
+   "long": "＠緑2005: Comienza el trabajo en￥Wells, una fábrica de robots￥automatizados en Marte."
   },
   {
    "off": 25944,
    "budget": 37,
-   "en": "＠緑▽2012￥First manned Mars trip.",
+   "en": "2012 Primer viaje tripulado a Marte.",
    "src": "B030:26653",
    "carry": "exact",
-   "long": "＠緑2012: The first crewed￥flight to Mars."
+   "long": "＠緑2012: El primer vuelo￥tripulado a Marte."
   },
   {
    "off": 25981,
    "budget": 51,
-   "en": "＠緑▽2015￥Manned test base 'Le Guin'￥begun.",
+   "en": "2015 La base de pruebas tripulada \"Le Guin\"",
    "src": "B030:26690",
    "carry": "exact",
-   "long": "＠緑2015: Work begins on Le￥Guin, a crewed experimental￥base."
+   "long": "＠緑2015: Comienza el trabajo en￥Le Guin, una base￥experimental tripulada."
   },
   {
    "off": 26032,
    "budget": 51,
-   "en": "＠緑▽2022￥Mars spaceport 'McCaffrey'￥begun.",
+   "en": "2022 el puerto espacial de Marte 'McCaffrey'",
    "src": "B030:26741",
    "carry": "exact",
-   "long": "＠緑2022: Work begins on￥McCaffrey Spaceport on Mars."
+   "long": "＠緑2022: Comienza el trabajo en￥McCaffrey Spaceport en￥Marte."
   },
   {
    "off": 26083,
    "budget": 53,
-   "en": "＠緑2025: Dick, the first Mars￥base, is completed.",
+   "en": "2025: Dick, la primera base de Marte, se completa.",
    "src": "B030:26792",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑2025: Dick, la primera base￥de Marte, se completa."
   },
   {
    "off": 26136,
    "budget": 57,
-   "en": "＠緑▽2030￥Full-scale base 'Burroughs'￥opens.",
+   "en": "＠緑▽2030 se abre la base a￥gran￥escala \"Burroughs\".",
    "src": "B030:26845",
    "carry": "exact",
-   "long": "＠緑2030: Burroughs, a￥full-scale Mars base, begins￥operations."
+   "long": "＠緑2030: Burroughs, una base de￥Marte a gran escala,￥comienza sus operaciones."
   },
   {
    "off": 26193,
    "budget": 51,
-   "en": "＠緑▽2035￥First Mars mine 'Asimov'￥opens.",
+   "en": "2035 La primera mina de Marte 'Asimov' se abre.",
    "src": "B030:26902",
    "carry": "exact",
-   "long": "＠緑2035: Asimov, the first mine￥on Mars, begins operations."
+   "long": "＠緑2035: Asimov, la primera￥mina en Marte, comienza sus￥operaciones."
   },
   {
    "off": 26244,
    "budget": 13,
-   "en": "Terraforming",
+   "en": "Terrafórmada",
    "src": "B030:26953",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Terraformación"
   },
   {
    "off": 26257,
    "budget": 27,
-   "en": "＠緑 'Mars Greening Plan'",
+   "en": "'El plan de ecología de",
    "src": "B030:26966",
    "carry": "exact",
-   "long": "＠緑Mars Terraforming Project"
+   "long": "＠緑Proyecto de Terraformación￥de Marte"
   },
   {
    "off": 26284,
    "budget": 71,
-   "en": "＠緑A plan to transform barren￥Mars into a green world like￥Earth.",
+   "en": "Un plan para transformar Marte estéril en un mundo verde como la",
    "src": "B030:26993",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Un plan para transformar￥Marte estéril en un mundo￥verde como la Tierra."
   },
   {
    "off": 26355,
    "budget": 111,
-   "en": "＠緑First, orbital mirrors raise￥the sunlight reaching the￥ground, while greenhouse gas￥is spread...",
+   "en": "Primero, los espejos orbitales elevan la luz solar que llega al suelo, mientras que el gas de efecto",
    "src": "B030:27064",
    "carry": "exact",
-   "long": "＠緑First, orbital mirrors will￥increase the sunlight￥reaching the surface, while￥greenhouse gases are￥released on the ground"
+   "long": "＠緑Primero, los espejos￥orbitales aumentarán la luz￥solar que llega a la￥superficie, mientras que los￥gases de efecto invernadero￥se liberarán en el suelo."
   },
   {
    "off": 26466,
    "budget": 61,
-   "en": "＠緑warming Mars until yeasts￥and bacteria can survive.",
+   "en": "calentando Marte hasta que las levaduras y las bacterias",
    "src": "B030:27175",
    "carry": "exact",
-   "long": "＠緑to warm Mars enough for￥yeast and bacteria to￥survive."
+   "long": "＠緑para calentar Marte lo￥suficiente como para que las￥levaduras y las bacterias￥sobrevivan."
   },
   {
    "off": 26527,
    "budget": 85,
-   "en": "＠緑Then the oxygen those￥organisms give off makes￥room for higher life.",
+   "en": "Entonces el oxígeno que esos organismos emiten hace espacio para una vida superior.",
    "src": "B030:27236",
    "carry": "exact",
-   "long": "＠緑The oxygen produced by these￥organisms would then allow￥more complex life to￥survive."
+   "long": "＠緑El oxígeno producido por￥estos organismos permitiría￥entonces la supervivencia de￥una vida más compleja."
   },
   {
    "off": 26612,
    "budget": 113,
-   "en": "＠緑Vast frozen water found￥underground by the Mars￥bases suddenly made the plan￥look practical.",
+   "en": "La gran cantidad de agua congelada que se encontró bajo tierra en las bases de Marte hizo que el plan pareciera",
    "src": "B030:27321",
    "carry": "exact",
-   "long": "＠緑Surveys from the Mars bases￥revealed vast reserves of￥underground ice, suddenly￥making the project seem￥feasible."
+   "long": "＠緑Las encuestas de las bases￥de Marte revelaron grandes￥reservas de hielo￥subterráneo, lo que de￥repente hizo que el proyecto￥pareciera factible."
   },
   {
    "off": 26725,
    "budget": 111,
-   "en": "＠緑It proceeds under the￥slogans 'green land from a￥red planet' and 'the new￥Mars colony'. First...",
+   "en": "＠緑Se desarrolla bajo los￥consignas \"Tierra verde de￥un planeta rojo\" y \"la nueva￥colonia de Marte\".",
    "src": "B030:27434",
    "carry": "exact",
-   "long": "＠緑The project is proceeding￥under the slogans \"Turn the￥Red Planet Green\" and \"Mars:￥A New Colony.\" Its first￥phase"
+   "long": "＠緑El proyecto continúa bajo￥los lemas \"Hagamos verde el￥planeta rojo\" y \"Marte, una￥nueva colonia\"."
   },
   {
    "off": 26836,
    "budget": 53,
-   "en": "＠緑will install solar mirrors￥in 2045.",
+   "en": "＠緑Instalarán espejos solares￥en 2045.",
    "src": "B030:27545",
    "carry": "exact"
   },
   {
    "off": 26889,
    "budget": 87,
-   "en": "＠緑The Beagle Jerusalem￥recently launched carrying￥the first Mars survey￥settlers.",
+   "en": "El Beagle Jerusalem se lanzó recientemente llevando a los primeros colonos de Marte.",
    "src": "B030:27598",
    "carry": "exact",
-   "long": "＠緑The Beagle Jerusalem￥recently launched with the￥first group of surveyors and￥settlers bound for Mars.",
+   "long": "＠緑El Beagle Jerusalem se lanzó￥recientemente con el primer￥grupo de investigadores y￥colonos que se dirigían a￥Marte.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 26976,
    "budget": 13,
-   "en": "Bio-comm",
+   "en": "Biocomunicac",
    "src": "B030:27685",
    "carry": "exact",
-   "long": "Biocommunication"
+   "long": "Biocomunicaciones"
   },
   {
    "off": 26989,
    "budget": 33,
-   "en": "＠緑Biocommunication",
+   "en": "＠緑Biocomunicación",
    "src": "B030:27698",
    "carry": "exact"
   },
   {
    "off": 27022,
    "budget": 107,
-   "en": "＠緑Wordless communication, by￥detecting an organism's￥chemical signals and turning￥them into data.",
+   "en": "Comunicación sin palabras, detectando las señales químicas de un organismo y convirtiéndolos en datos.",
    "src": "B030:27731",
    "carry": "exact",
-   "long": "＠緑Communication without￥language, using machines to￥detect biological responses￥such as chemicals released￥by living organisms and￥convert them into signals."
+   "long": "＠緑Comunicación sin lenguaje,￥utilizando máquinas para￥detectar respuestas￥biológicas como sustancias￥químicas liberadas por￥organismos vivos y￥convertirlas en señales."
   },
   {
    "off": 27129,
    "budget": 117,
-   "en": "＠緑It may eventually allow￥humans to communicate with￥other species. For now,￥ethical concerns restrict it",
+   "en": "Puede eventualmente permitir que los humanos se comuniquen con otras especies. Por ahora, las preocupaciones éticas",
    "src": "B030:27838",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Puede eventualmente permitir￥que los humanos se￥comuniquen con otras￥especies. Por ahora, las￥preocupaciones éticas la￥restringen."
   },
   {
    "off": 27246,
    "budget": 85,
-   "en": "＠緑observing and studying them.￥As for consciousness in￥vertebrates...",
+   "en": "＠緑en cuanto a la conciencia en￥los vertebrados...",
    "src": "B030:27955",
    "carry": "exact",
-   "long": "＠緑to one-way observation and￥study of other organisms by￥humans. Consciousness in￥vertebrates"
+   "long": "＠緑a la observación y el￥estudio de otros organismos￥por los humanos. Conciencia￥en los vertebrados"
   },
   {
    "off": 27331,
    "budget": 101,
-   "en": "＠緑together with PET scans of￥brain activity, we are￥coming close to￥understanding it.",
+   "en": "＠緑junto con tomografías PET de￥la actividad cerebral, nos￥estamos acercando a￥entenderlo.",
    "src": "B030:28040",
    "carry": "exact",
-   "long": "＠緑is now close to being￥understood, thanks also to￥studies of brain activity￥using PET (positron emission￥tomography)."
+   "long": "＠緑el estudio de la actividad￥cerebral mediante PET￥(tomografía por emisión de￥positrones) está ahora a￥punto de ser entendido."
   },
   {
    "off": 27432,
    "budget": 17,
-   "en": "Dream coder",
+   "en": "Codificador de",
    "src": "B030:28141",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Grabador de sueños"
   },
   {
    "off": 27449,
    "budget": 29,
-   "en": "＠緑Dream Coder",
+   "en": "＠緑Grabador de sueños",
    "src": "B030:28158",
    "carry": "exact"
   },
   {
    "off": 27478,
    "budget": 93,
-   "en": "＠緑A device recording dreams￥from brainwaves, rendering￥sight, sound, taste and￥touch.",
+   "en": "Un dispositivo que graba sueños de las ondas cerebrales, haciendo ver, oír, saborear y",
    "src": "B030:28187",
    "carry": "exact",
-   "long": "＠緑A device that records￥dreams. It uses brainwave￥signals and other data to￥reconstruct and record￥sights, sounds, tastes,￥touch, and other sensations."
+   "long": "＠緑Un dispositivo que registra￥sueños, utiliza señales de￥ondas cerebrales y otros￥datos para reconstruir y￥grabar vistas, sonidos,￥gustos, tacto y otras￥sensaciones."
   },
   {
    "off": 27571,
    "budget": 67,
-   "en": "＠緑Only qualified analysts or￥counselors may play them￥back.",
+   "en": "Sólo analistas o consejeros calificados pueden interpretarlas.",
    "src": "B030:28280",
    "carry": "exact",
-   "long": "＠緑Only qualified￥psychoanalysts or counselors￥may play these recordings￥back."
+   "long": "＠緑Sólo los psicoanalistas o￥consejeros calificados￥pueden reproducir estas￥grabaciones."
   },
   {
    "off": 27638,
    "budget": 51,
-   "en": "＠緑They are not yet accepted as￥legal evidence.",
+   "en": "Todavía no son aceptadas como evidencia legal.",
    "src": "B030:28347",
    "carry": "exact",
-   "long": "＠緑They are not currently￥admissible as legal￥evidence."
+   "long": "＠緑Actualmente no son￥admisibles como prueba￥legal."
   },
   {
    "off": 27689,
    "budget": 15,
-   "en": "Culture, sport",
+   "en": "Cultura,",
    "src": "B030:28398",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cultura, deporte"
   },
   {
    "off": 27704,
    "budget": 13,
-   "en": "Bio zoo",
+   "en": "Bio zoológic",
    "src": "B030:28413",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Biozoo"
   },
   {
    "off": 27717,
    "budget": 27,
-   "en": "＠緑Bio Zoo",
+   "en": "＠緑Biozoo",
    "src": "B030:28426",
    "carry": "exact"
   },
   {
    "off": 27744,
    "budget": 81,
-   "en": "＠緑A living gene museum of￥spliced rarities and￥protected extinct species.",
+   "en": "Un museo de genes vivos de raridades entrelazadas y especies protegidas",
    "src": "B030:28453",
    "carry": "exact",
-   "long": "＠緑A living museum of genes,￥housing protected animals,￥including genetically￥engineered creatures and￥revived extinct species."
+   "long": "＠緑Un museo vivo de genes, que￥alberga animales protegidos,￥incluyendo criaturas￥genéticamente modificadas y￥especies extintas revividas."
   },
   {
    "off": 27825,
    "budget": 113,
-   "en": "＠緑Built by the IUCN to￥protect, revive and breed￥endangered mammals and￥birds.",
+   "en": "＠緑Construido por la UICN para￥proteger, revivir y￥reproducir mamíferos y aves￥en peligro de extinción.",
    "src": "B030:28534",
    "carry": "exact",
-   "long": "＠緑The International Union for￥Conservation of Nature￥(IUCN) established it to￥protect, restore, and breed￥endangered mammals, birds,￥and other animals."
+   "long": "＠緑La Unión Internacional para￥la Conservación de la￥Naturaleza (UICN) la￥estableció para proteger,￥restaurar y reproducir￥mamíferos, aves y otros￥animales en peligro de￥extinción."
   },
   {
    "off": 27938,
    "budget": 73,
-   "en": "＠緑Besides live animals it￥keeps frozen genes of every￥species.",
+   "en": "Además de los animales vivos mantiene congelados los genes de todas las",
    "src": "B030:28647",
    "carry": "exact",
-   "long": "＠緑Besides keeping live￥animals, it also preserves￥frozen genetic material from￥all kinds of species."
+   "long": "＠緑Además de mantener a los￥animales vivos, también￥conserva el material￥genético congelado de todo￥tipo de especies."
   },
   {
    "off": 28011,
    "budget": 75,
-   "en": "＠緑In '42 a baby unicorn was￥born (a natural birth),￥making headlines.",
+   "en": "En '42 nació un bebé unicornio (nacimiento natural), haciendo titulares.",
    "src": "B030:28720",
    "carry": "exact",
-   "long": "＠緑The successful natural birth￥of a baby unicorn in 2042￥drew widespread attention.",
+   "long": "＠緑El éxito natural del￥nacimiento de un bebé￥unicornio en 2042 llamó la￥atención de todo el mundo.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 28086,
    "budget": 75,
-   "en": "＠緑The baby unicorn has also￥become Neo Kobe's mascot.",
+   "en": "El bebé unicornio también se ha convertido en la mascota de Neo Kobe.",
    "src": "B030:28795",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑El bebé unicornio también se￥ha convertido en la mascota￥de Neo Kobe."
   },
   {
    "off": 28161,
    "budget": 17,
    "en": "Robo musical",
    "src": "B030:28870",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Musical de robots"
   },
   {
    "off": 28178,
    "budget": 29,
-   "en": "＠緑Robot Musicals",
+   "en": "＠緑Musicales con robots",
    "src": "B030:28887",
    "carry": "exact"
   },
   {
    "off": 28207,
    "budget": 49,
-   "en": "＠緑Musicals performed by￥humanoid robots.",
+   "en": "Músicas interpretadas por robots humanoides.",
    "src": "B030:28916",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Músicas interpretadas por￥robots humanoides."
   },
   {
    "off": 28256,
    "budget": 97,
-   "en": "＠緑Faces and movement are￥sampled from real actors, so￥the acting is￥indistinguishable.",
+   "en": "Los rostros y los movimientos se muestran de actores reales, por lo que la actuación es",
    "src": "B030:28965",
    "carry": "exact",
-   "long": "＠緑Their expressions and￥movements are sampled from￥real actors, making their￥performances￥indistinguishable from the￥originals."
+   "long": "＠緑Sus expresiones y￥movimientos se basan en￥actores reales, haciendo que￥sus actuaciones sean￥indistinguibles de las￥originales."
   },
   {
    "off": 28353,
    "budget": 109,
-   "en": "＠緑Their appeal is that any￥actor's performance can be￥reproduced exactly, as many￥times as you like.",
+   "en": "Su atractivo es que la actuación de cualquier actor puede ser reproducida exactamente, tantas veces como",
    "src": "B030:29062",
    "carry": "exact",
-   "long": "＠緑Their popularity comes from￥the ability to recreate￥various actors' performances￥perfectly, time after time."
+   "long": "＠緑Su popularidad proviene de￥la capacidad de recrear￥perfectamente las￥actuaciones de diversos￥actores, una y otra vez."
   },
   {
    "off": 28462,
    "budget": 109,
-   "en": "＠緑Changing the software￥changes the play; lately￥kabuki and noh software have￥drawn crowds too.",
+   "en": "Cambiar el software cambia el juego; últimamente el software kabuki y noh también han atraído a multitudes.",
    "src": "B030:29171",
    "carry": "exact",
-   "long": "＠緑Changing the software lets￥them perform different￥shows. Programs for￥traditional arts such as￥kabuki and noh have recently￥become popular."
+   "long": "＠緑Los programas de arte￥tradicional como el kabuki y￥el noh se han vuelto￥populares recientemente."
   },
   {
    "off": 28571,
    "budget": 89,
-   "en": "＠緑Since old masters' acting￥and dancing revive, elderly￥fans support it too.",
+   "en": "Ya que la actuación y el baile de los viejos maestros reviven, los fanáticos de edad",
    "src": "B030:29280",
    "carry": "exact",
-   "long": "＠緑They can also recreate the￥acting and dancing of past￥stars, winning support from￥older theater fans."
+   "long": "＠緑También pueden recrear la￥actuación y el baile de￥estrellas pasadas, ganando￥el apoyo de los fans de￥teatro mayores."
   },
   {
    "off": 28660,
    "budget": 87,
-   "en": "＠緑As of 2042, The Phantom of￥the Opera continues its long￥run.",
+   "en": "＠緑A partir de 2042, El￥Fantasma de la Ópera￥continúa su larga temporada.",
    "src": "B030:29369",
    "carry": "exact"
   },
   {
    "off": 28747,
    "budget": 17,
-   "en": "Pochette pet",
+   "en": "Mascota de",
    "src": "B030:29456",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mascota-bolso"
   },
   {
    "off": 28764,
    "budget": 29,
-   "en": "＠緑Purse Pets",
+   "en": "＠緑Mascotas-bolso",
    "src": "B030:29473",
    "carry": "exact"
   },
   {
    "off": 28793,
    "budget": 59,
-   "en": "＠緑A pet bred from marsupials￥that doubles as a bag.",
+   "en": "Una mascota criada de marsupial que se duplica como una",
    "src": "B030:29502",
    "carry": "exact",
-   "long": "＠緑Pets developed from modified￥marsupials that can also￥serve as purses."
+   "long": "＠緑Las mascotas-bolso se￥crearon a partir de￥marsupiales modificados para￥servir de mascota y de￥bolso."
   },
   {
    "off": 28852,
    "budget": 83,
-   "en": "＠緑Adding bag duty to a pet￥made it a huge hit in the￥2040s.",
+   "en": "Añadir el deber de bolso a una mascota lo hizo un gran éxito en la década de 2040.",
    "src": "B030:29561",
    "carry": "exact",
-   "long": "＠緑The added usefulness of a￥pet that doubles as a bag￥made them a major hit in the￥2040s."
+   "long": "＠緑Su doble utilidad como￥mascota y bolso las￥convirtió en un gran éxito￥en la década de 2040."
   },
   {
    "off": 28935,
    "budget": 113,
-   "en": "＠緑It first appeared in a￥commercial for another￥purpose; the press seized on￥it and a boom followed.",
+   "en": "Apareció por primera vez en un anuncio con otro propósito; la prensa se apoderó de él y un boom siguió.",
    "src": "B030:29644",
    "carry": "exact",
-   "long": "＠緑They first appeared in a￥commercial for a different￥purpose. Media attention￥then sparked a huge craze￥for Purse Pets."
+   "long": "＠緑Aparecieron por primera vez￥en un comercial con un￥propósito diferente."
   },
   {
    "off": 29048,
    "budget": 71,
-   "en": "＠緑Several firms clashed then￥over the pochette pet￥copyright.",
+   "en": "Varias firmas se enfrentaron entonces por el derecho de autor de las",
    "src": "B030:29757",
    "carry": "exact",
-   "long": "＠緑Several companies disputed￥the copyright to Purse Pets￥at the time."
+   "long": "＠緑Varias compañías disputaron￥los derechos de autor de￥mascotas-bolso en ese￥momento."
   },
   {
    "off": 29119,
    "budget": 69,
-   "en": "＠緑An animal welfare complaint￥in '41 cooled the craze.",
+   "en": "＠緑Una queja de bienestar￥animal en el 41 enfrió la￥locura.",
    "src": "B030:29828",
    "carry": "exact",
-   "long": "＠緑Complaints from an animal￥welfare association in 2041￥briefly dampened their￥popularity."
+   "long": "＠緑Las quejas de una asociación￥de bienestar animal en 2041￥redujeron brevemente su￥popularidad."
   },
   {
    "off": 29188,
@@ -2907,34 +2973,35 @@
   {
    "off": 29224,
    "budget": 77,
-   "en": "＠緑A dish born when a student￥dropped okonomiyaki filling￥into broth.",
+   "en": "Un plato nacido cuando un estudiante dejó caer okonomiyaki llenando en",
    "src": "B030:29933",
    "carry": "exact",
-   "long": "＠緑A dish invented when a￥student dropped okonomiyaki￥ingredients into broth."
+   "long": "＠緑Un plato inventado cuando un￥estudiante dejó caer￥ingredientes de okonomiyaki￥en el caldo."
   },
   {
    "off": 29301,
    "budget": 71,
-   "en": "＠緑The name plays on how it￥floats up in the broth, and￥Neo Kobe.",
+   "en": "＠緑El nombre se basa en cómo￥flota en el caldo, y Neo￥Kobe.",
    "src": "B030:30010",
    "carry": "exact",
-   "long": "＠緑The name comes from the way￥the ingredients float to the￥surface, resembling Neo￥Kobe's islands."
+   "long": "＠緑El nombre proviene de la￥forma en que los￥ingredientes flotan a la￥superficie, asemejándose a￥las islas de Neo Kobe."
   },
   {
    "off": 29372,
    "budget": 65,
-   "en": "＠緑Countless varieties exist,￥according to what is put￥inside.",
+   "en": "Existen innumerables variedades, según lo que se coloca dentro.",
    "src": "B030:30081",
    "carry": "exact",
-   "long": "＠緑Countless varieties of Kobe￥Yaki exist, depending on the￥ingredients used.",
+   "long": "＠緑Existen innumerables￥variaciones de Kobe Yaki,￥dependiendo de los￥ingredientes utilizados.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 29437,
    "budget": 73,
-   "en": "＠緑It is now popular nationwide￥as a new addition to Kansai￥cuisine.",
+   "en": "Ahora es popular en todo el país como una nueva adición a la cocina",
    "src": "B030:30146",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Ahora es popular en todo el￥país como una nueva adición￥a la cocina Kansai."
   },
   {
    "off": 29510,
@@ -2942,97 +3009,98 @@
    "en": "Retina",
    "src": "B030:30219",
    "carry": "exact",
-   "long": "Retina Reading"
+   "long": "Escáner de retina"
   },
   {
    "off": 29519,
    "budget": 25,
-   "en": "＠緑'Retina Reading'",
+   "en": "\"Lectura de la retina\"",
    "src": "B030:30228",
    "carry": "exact",
-   "long": "＠緑Retinal Fortune-Telling"
+   "long": "＠緑Lectura de retina"
   },
   {
    "off": 29544,
    "budget": 73,
-   "en": "＠緑New high-tech fortune￥telling: fate read from the￥retina pattern.",
+   "en": "Nueva adivinación de alta tecnología: el destino se lee desde el patrón",
    "src": "B030:30253",
    "carry": "exact",
-   "long": "＠緑A new form of high-tech￥fortune-telling that reads a￥person's retinal pattern.",
+   "long": "＠緑Una nueva forma de￥adivinación de alta￥tecnología que lee el patrón￥de retina de una persona.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 29617,
    "budget": 71,
-   "en": "＠緑Like fingerprints and voice,￥retinal patterns differ.",
+   "en": "Al igual que las huellas dactilares y la voz, los patrones de la",
    "src": "B030:30326",
    "carry": "exact",
-   "long": "＠緑It is based on the fact that￥retinal patterns, like￥fingerprints and￥voiceprints, are unique to￥each individual."
+   "long": "＠緑Se basa en el hecho de que￥los patrones de la retina,￥como las huellas dactilares￥y las huellas de voz, son￥únicos para cada individuo."
   },
   {
    "off": 29688,
    "budget": 17,
-   "en": "Aero surfing",
+   "en": "Surf aéreo",
    "src": "B030:30397",
    "carry": "exact"
   },
   {
    "off": 29705,
    "budget": 29,
-   "en": "＠緑Aero Surfing",
+   "en": "＠緑Surf aéreo",
    "src": "B030:30414",
    "carry": "exact"
   },
   {
    "off": 29734,
    "budget": 49,
-   "en": "＠緑A sport wildly popular with￥the young.",
+   "en": "Es un deporte muy popular entre los jóvenes.",
    "src": "B030:30443",
    "carry": "exact",
-   "long": "＠緑A sport that has become￥enormously popular among￥young people."
+   "long": "＠緑Es un deporte que se ha￥vuelto enormemente popular￥entre los jóvenes."
   },
   {
    "off": 29783,
    "budget": 105,
-   "en": "＠緑With the sea polluted, a new￥surfing built on￥aerodynamics captured the￥city's surfers.",
+   "en": "Con el mar contaminado, un nuevo surf basado en la aerodinámica capturó a los surfistas de la ciudad.",
    "src": "B030:30492",
    "carry": "candidate_ok",
    "en_candidate": "＠緑With the sea polluted, a new￥surfing built on￥aerodynamics captured the￥city's surfers.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "＠緑With the city's seas￥polluted, this new form of￥surfing based on￥aerodynamics has excited a￥new generation of surfers."
+   "long": "＠緑Con los mares de la ciudad￥contaminados, esta nueva￥forma de surf basada en la￥aerodinámica ha excitado a￥una nueva generación de￥surfistas."
   },
   {
    "off": 29888,
    "budget": 111,
-   "en": "＠緑Aero surfing needs only￥protectors, an air surfboard￥and a simple air wave system￥to enjoy,",
+   "en": "El surf aéreo solo necesita protectores, una tabla de surf y un simple sistema de ondas de aire para",
    "src": "B030:30599",
    "carry": "exact",
-   "long": "＠緑All it takes is protective￥gear, an air surfboard, and￥a simple airwave generator,￥called an Air Wave System,",
+   "long": "＠緑Todo lo que se necesita es￥equipo de protección, una￥tabla de surf de aire y un￥simple generador de ondas de￥aire, llamado Sistema de￥Ondas de Aire,",
    "note": "row 2,3,4 re-wrapped at 14"
   },
   {
    "off": 29999,
    "budget": 67,
-   "en": "＠緑so it caught on hardest￥among the young of the￥slums.",
+   "en": "así que fue el más duro entre los jóvenes de los barrios bajos.",
    "src": "B030:30710",
    "carry": "exact",
-   "long": "＠緑making it easy to enjoy and￥especially popular among￥young people in the slums."
+   "long": "＠緑que hace que sea fácil de￥disfrutar y especialmente￥popular entre los jóvenes de￥los barrios bajos."
   },
   {
    "off": 30066,
    "budget": 93,
-   "en": "＠緑Wave height is controlled￥and it runs all year, so￥meets are held everywhere.",
+   "en": "La altura de las olas está controlada y se ejecuta durante todo el año, por lo que se",
    "src": "B030:30777",
    "carry": "exact",
-   "long": "＠緑Wave height can be freely￥adjusted, and it can be￥enjoyed all year, so￥competitions are held all￥over."
+   "long": "＠緑La altura de la ola se puede￥ajustar libremente, y se￥puede disfrutar todo el año,￥por lo que se realizan￥competiciones en todas￥partes."
   },
   {
    "off": 30159,
    "budget": 17,
-   "en": "Dragon Force",
+   "en": "Fuerza del",
    "src": "B030:30870",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Dragon Force"
   },
   {
    "off": 30176,
@@ -3044,472 +3112,481 @@
   {
    "off": 30205,
    "budget": 77,
-   "en": "＠緑A sport riding the winged￥dragon horse, created by￥gene splicing.",
+   "en": "Un deporte montado en el caballo de dragón alado, creado por la unión de",
    "src": "B030:30916",
    "carry": "exact",
-   "long": "＠緑A sport involving riding￥genetically engineered￥winged horses called Dragon￥Horses."
+   "long": "＠緑Un deporte que involucra￥montar caballos con alas￥genéticamente modificadas￥llamados Caballos Dragón."
   },
   {
    "off": 30282,
    "budget": 77,
-   "en": "＠緑A high-society sport from￥Britain, judged on glide￥range and time.",
+   "en": "Un deporte de alta sociedad de Gran Bretaña, juzgado por el alcance y el",
    "src": "B030:30993",
    "carry": "exact",
-   "long": "＠緑Imported from Britain, this￥upper-class sport tests￥gliding distance and time￥aloft."
+   "long": "＠緑Importado de Gran Bretaña,￥este deporte de clase alta￥pone a prueba la distancia￥de vuelo y el tiempo en el￥aire."
   },
   {
    "off": 30359,
    "budget": 89,
-   "en": "＠緑The dragon horse is￥pony-sized and flies some 40￥to 70 meters.",
+   "en": "＠緑El caballo dragón tiene el￥tamaño de un caballo y vuela￥unos 40 a 70 metros.",
    "src": "B030:31070",
    "carry": "exact",
-   "long": "＠緑Dragon Horses are about the￥size of small ponies and can￥fly roughly 40 to 70 meters."
+   "long": "＠緑Los caballos de dragón￥tienen el tamaño de unos￥pequeños ponies y pueden￥volar entre 40 y 70 metros."
   },
   {
    "off": 30448,
    "budget": 71,
-   "en": "＠緑Neo Kobe's first official￥meet was held offshore in￥'40.",
+   "en": "El primer encuentro oficial de Neo Kobe se llevó a cabo en alta mar en",
    "src": "B030:31159",
    "carry": "exact",
-   "long": "＠緑Neo Kobe's first official￥competition was held at an￥offshore facility in 2040."
+   "long": "＠緑La primera competencia￥oficial de Neo Kobe se￥celebró en una instalación￥offshore en 2040."
   },
   {
    "off": 30519,
    "budget": 117,
-   "en": "＠緑The first meet's official￥record: 82 meters, 30￥seconds, by invited foreign￥horse Oracion Highlander.",
+   "en": "El récord oficial del primer encuentro: 82 metros, 30 segundos, por el caballo extranjero invitado Oracion",
    "src": "B030:31230",
    "carry": "exact",
-   "long": "＠緑The inaugural winner flew 82￥meters in 30 seconds. It was￥a visiting horse from￥abroad, of the Oracion￥Highlander breed.",
+   "long": "＠緑El ganador inaugural voló 82￥metros en 30 segundos. Fue￥un caballo visitante del￥extranjero, de la raza￥Oracion Highlander.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 30636,
    "budget": 5,
-   "en": "Rule",
+   "en": "Regl",
    "src": "B030:31347",
    "carry": "exact",
-   "long": "Politics"
+   "long": "Política"
   },
   {
    "off": 30641,
    "budget": 15,
-   "en": "Isolation",
+   "en": "El aislamiento",
    "src": "B030:31352",
    "carry": "exact",
-   "long": "City isolation"
+   "long": "Aislamiento urbano"
   },
   {
    "off": 30656,
    "budget": 27,
-   "en": "＠緑City Quarantine Policy",
+   "en": "Política de cuarentena de",
    "src": "B030:31367",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Política de cuarentena de la￥ciudad"
   },
   {
    "off": 30683,
    "budget": 101,
-   "en": "＠緑Alarmed by Snatcher￥infiltration, the government￥designated Neo Kobe City a￥contaminated area.",
+   "en": "Alarmado por la infiltración de Snatcher, el gobierno designó Neo Kobe City como una zona",
    "src": "B030:31394",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "＠緑Alarmado por la infiltración￥de Snatcher, el gobierno￥designó Neo Kobe City como￥una zona contaminada."
   },
   {
    "off": 30784,
    "budget": 87,
-   "en": "＠緑The cabinet ordered all land￥and sea routes closed except￥for Neo Kobe Bridge.",
+   "en": "El gabinete ordenó que todas las rutas terrestres y marinas se cerraran excepto el",
    "src": "B030:31497",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑El gabinete ordenó que todas￥las rutas terrestres y￥marinas se cerraran excepto￥el puente Neo Kobe."
   },
   {
    "off": 30871,
    "budget": 51,
-   "en": "＠緑The policy took effect on￥December 1, 2042.",
+   "en": "La política entró en vigor el 1 de diciembre de",
    "src": "B030:31584",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑La política entró en vigor￥el 1 de diciembre de 2042."
   },
   {
    "off": 30922,
    "budget": 83,
-   "en": "＠緑Spread to other regions was￥stopped, but the city's￥isolation deepened.",
+   "en": "La extensión a otras regiones se detuvo, pero el aislamiento de la ciudad se",
    "src": "B030:31635",
    "carry": "exact",
-   "long": "＠緑This prevented Snatchers￥from spreading elsewhere but￥deepened the city's￥isolation."
+   "long": "＠緑Esto impidió que los￥Snatchers se extendieran a￥otros lugares, pero￥profundizó el aislamiento de￥la ciudad."
   },
   {
    "off": 31005,
    "budget": 81,
-   "en": "＠緑No lasting solution to the￥Snatcher problem has yet￥been found.",
+   "en": "＠緑Aún no se ha encontrado una￥solución duradera al￥problema de Snatcher.",
    "src": "B030:31718",
    "carry": "exact"
   },
   {
    "off": 31086,
    "budget": 9,
-   "en": "Divide",
+   "en": "Se divid",
    "src": "B030:31799",
    "carry": "exact",
-   "long": "North-South Divide"
+   "long": "División Norte-Sur"
   },
   {
    "off": 31095,
    "budget": 25,
-   "en": "＠緑'North-South Divide'",
+   "en": "＠緑'División Norte-Sur'",
    "src": "B030:31808",
    "carry": "exact",
-   "long": "＠緑The North-South Divide"
+   "long": "＠緑La división norte-sur"
   },
   {
    "off": 31120,
    "budget": 117,
-   "en": "＠緑Since the 2020 Multi-Ethnic￥City Declaration, many￥peoples have settled in Neo￥Kobe, which inevitably...",
+   "en": "Desde la Declaración de la Ciudad Multiétnica de 2020, muchos pueblos se han asentado en Neo Kobe, que",
    "src": "B030:31833",
    "carry": "exact",
-   "long": "＠緑Since its 2020 declaration￥as a multiethnic city, Neo￥Kobe has attracted￥immigrants of many￥ethnicities and races."
+   "long": "＠緑Desde su declaración en 2020￥como una ciudad multiétnica,￥Neo Kobe ha atraído a￥inmigrantes de muchas etnias￥y razas."
   },
   {
    "off": 31237,
    "budget": 47,
-   "en": "＠緑split society and bred a￥rich- poor gap.",
+   "en": "dividen la sociedad y crean una brecha entre",
    "src": "B030:31950",
    "carry": "exact",
-   "long": "＠緑This inevitably divided￥society and created a gap￥between rich and poor."
+   "long": "＠緑Esto inevitablemente dividió￥a la sociedad y creó una￥brecha entre ricos y pobres."
   },
   {
    "off": 31284,
    "budget": 117,
-   "en": "＠緑Wealthy old residents live￥by the government district￥north; poor newcomers took￥the southern districts.",
+   "en": "Los viejos residentes ricos viven cerca del distrito gubernamental al norte; los recién llegados pobres tomaron los",
    "src": "B030:31997",
    "carry": "exact",
-   "long": "＠緑Wealthy, established￥residents live mainly around￥the government district in￥the North. Poor newcomers￥settled in the newer areas￥of the South."
+   "long": "＠緑Los ricos de siempre viven￥en el norte, cerca del￥Gobierno. Los recién￥llegados pobres, en las￥nuevas zonas del sur."
   },
   {
    "off": 31401,
    "budget": 79,
-   "en": "＠緑The migrants who poured in￥after the Catastrophe drove￥this further.",
+   "en": "Los migrantes que llegaron después de la Catástrofe condujeron esto más lejos.",
    "src": "B030:32114",
    "carry": "exact",
-   "long": "＠緑The large influx of￥immigrants after the￥Catastrophe accelerated this￥trend."
+   "long": "＠緑La gran afluencia de￥inmigrantes después de la￥Catástrofe aceleró esta￥tendencia."
   },
   {
    "off": 31480,
    "budget": 111,
-   "en": "＠緑They built an underground￥society, dividing the city￥into two separate societies:￥North and South.",
+   "en": "＠緑Construyeron una sociedad￥subterránea, dividiendo la￥ciudad en dos sociedades￥separadas: Norte y Sur.",
    "src": "B030:32193",
    "carry": "exact"
   },
   {
    "off": 31591,
    "budget": 9,
-   "en": "Freemen",
+   "en": "Los homb",
    "src": "B030:32304",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Los hombres libres"
   },
   {
    "off": 31600,
    "budget": 25,
-   "en": "＠緑Freemen",
+   "en": "＠緑Los hombres libres",
    "src": "B030:32313",
    "carry": "exact"
   },
   {
    "off": 31625,
    "budget": 103,
-   "en": "＠緑Homeless who live with their￥personal data erased from￥state and communal￥databanks.",
+   "en": "Los sin hogar que viven con sus datos personales borrados de los bancos de datos estatales y",
    "src": "B030:32338",
    "carry": "exact",
-   "long": "＠緑Homeless people, also called￥Freemen, who erase their￥personal data from national￥and community databases."
+   "long": "＠緑Las personas sin hogar,￥también llamadas Freemen,￥que borran sus datos￥personales de las bases de￥datos nacionales y￥comunitarias."
   },
   {
    "off": 31728,
    "budget": 109,
-   "en": "＠緑In this information age,￥erasing that data denies￥your very social existence,￥and their numbers...",
+   "en": "＠緑En esta era de la￥información, borrar esos￥datos niega tu existencia￥social, y sus números...",
    "src": "B030:32441",
    "carry": "exact",
-   "long": "＠緑In today's highly￥computerized society,￥deleting personal records￥means giving up one's social￥identity. The growing number￥of Freemen"
+   "long": "＠緑En la sociedad altamente￥informática de hoy, borrar￥los registros personales￥significa renunciar a la￥identidad social"
   },
   {
    "off": 31837,
    "budget": 59,
-   "en": "＠緑weigh on public order and￥labour in places.",
+   "en": "pesa sobre el orden público y el trabajo en los lugares.",
    "src": "B030:32550",
    "carry": "exact",
-   "long": "＠緑has caused serious problems￥in some areas, particularly￥for public safety and￥employment."
+   "long": "＠緑la situación de los￥trabajadores en el mercado￥de trabajo ha causado graves￥problemas en algunos￥sectores, en particular en￥lo que se refiere a la￥seguridad pública y el￥empleo."
   },
   {
    "off": 31896,
    "budget": 117,
-   "en": "＠緑Many Freemen formerly worked￥in computer networking,￥making this a new problem of￥the information age.",
+   "en": "Muchos Freemen anteriormente trabajaban en redes informáticas, por lo que esto es un nuevo problema de la era de la",
    "src": "B030:32609",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Muchos Freemen anteriormente￥trabajaban en redes￥informáticas, por lo que￥esto es un nuevo problema de￥la era de la información."
   },
   {
    "off": 32013,
    "budget": 81,
-   "en": "＠緑Freemen settle outside the￥data zones, or below in the￥old tube route.",
+   "en": "Los hombres libres se establecen fuera de las zonas de datos, o por debajo en la",
    "src": "B030:32726",
    "carry": "exact",
-   "long": "＠緑Many live outside the city's￥information network or￥underground in the abandoned￥Tube Liner tunnels."
+   "long": "＠緑Muchos viven fuera de la red￥de información de la ciudad￥o bajo tierra en los túneles￥abandonados del tren￥tubular."
   },
   {
    "off": 32094,
    "budget": 9,
-   "en": "Migrants",
+   "en": "Migrante",
    "src": "B030:32807",
    "carry": "exact",
-   "long": "Migration Problem"
+   "long": "Problema migratorio"
   },
   {
    "off": 32103,
    "budget": 25,
-   "en": "＠緑Immigration",
+   "en": "＠緑Inmigración",
    "src": "B030:32816",
    "carry": "exact"
   },
   {
    "off": 32128,
    "budget": 95,
-   "en": "＠緑The Catastrophe drove￥Eurasians from their land,￥and mass migration became a￥problem.",
+   "en": "la Catástrofe expulsó a los eurasiáticos de sus tierras, y la migración masiva se convirtió en",
    "src": "B030:32841",
    "carry": "exact",
-   "long": "＠緑Eurasians who lost their￥homes in the Catastrophe￥fled abroad, creating a mass￥immigration crisis."
+   "long": "＠緑Los eurasiáticos que￥perdieron sus hogares en la￥Catástrofe huyeron al￥extranjero, generando una￥crisis de inmigración￥masiva."
   },
   {
    "off": 32223,
    "budget": 81,
-   "en": "＠緑Chinese migrants were most￥numerous: 100,000 entered￥Japan in five waves.",
+   "en": "Los migrantes chinos eran los más numerosos: 100.000 entraron en Japón en cinco",
    "src": "B030:32936",
    "carry": "exact",
-   "long": "＠緑Chinese immigrants were￥particularly numerous. A￥total of 100,000 arrived in￥Japan in five waves."
+   "long": "＠緑Los inmigrantes chinos eran￥especialmente numerosos, y￥en cinco olas llegaron a￥Japón un total de 100.000."
   },
   {
    "off": 32304,
    "budget": 107,
-   "en": "＠緑Japan sent most of those￥accepted to Neo Kobe City,￥then styled a multi-ethnic￥city.",
+   "en": "Japón envió a la mayoría de los aceptados a la Ciudad Neo Kobe, entonces llamada ciudad multiétnica.",
    "src": "B030:33017",
    "carry": "exact",
-   "long": "＠緑The Japanese government￥concentrated most of the￥immigrants it accepted in￥Neo Kobe, which was￥promoting itself as a￥multiethnic city."
+   "long": "＠緑El gobierno japonés￥concentró la mayoría de los￥inmigrantes que aceptó en￥Neo Kobe, que se estaba￥promoviendo como una ciudad￥multiétnica."
   },
   {
    "off": 32411,
    "budget": 109,
-   "en": "＠緑So the Chinese became second￥only to the Japanese, but￥their living standard was￥low, and most...",
+   "en": "Así que los chinos se convirtieron en los segundos después de los japoneses, pero su nivel de vida era bajo,",
    "src": "B030:33124",
    "carry": "exact",
-   "long": "＠緑As a result, the Chinese￥became the city's￥second-largest population￥group after the Japanese.￥Their living standards￥remain low, and most"
+   "long": "＠緑Como resultado, los chinos￥se convirtieron en el￥segundo grupo de población￥más grande de la ciudad￥después de los japoneses"
   },
   {
    "off": 32520,
    "budget": 53,
-   "en": "＠緑were forced to live in the￥southern slums.",
+   "en": "se vieron obligados a vivir en los barrios",
    "src": "B030:33233",
    "carry": "exact",
-   "long": "＠緑have no choice but to live￥in the southern slums."
+   "long": "＠緑no tienen más remedio que￥vivir en los barrios bajos￥del sur."
   },
   {
    "off": 32573,
    "budget": 113,
-   "en": "＠緑Many Chinese migrants resent￥this; most became an￥underground force, beyond￥official reach.",
+   "en": "Muchos migrantes chinos se molestan de esto; la mayoría se convirtieron en una fuerza clandestina, más allá del",
    "src": "B030:33286",
    "carry": "exact",
-   "long": "＠緑Many Chinese immigrants￥resent this situation. Most￥have joined underground￥groups, forming a society￥beyond the authorities'￥reach."
+   "long": "＠緑La mayoría se han unido a￥grupos clandestinos,￥formando una sociedad más￥allá del alcance de las￥autoridades."
   },
   {
    "off": 32686,
    "budget": 17,
-   "en": "Kyoto Summit",
+   "en": "Cumbre de Kioto",
    "src": "B030:33399",
    "carry": "exact"
   },
   {
    "off": 32703,
    "budget": 29,
-   "en": "＠緑Kyoto Summit",
+   "en": "＠緑Cumbre de Kioto",
    "src": "B030:33416",
    "carry": "exact"
   },
   {
    "off": 32732,
    "budget": 71,
-   "en": "＠緑A summit of leading nations,￥held in Kyoto in December￥2042.",
+   "en": "Una cumbre de las principales naciones, celebrada en Kioto en",
    "src": "B030:33445",
    "carry": "exact",
-   "long": "＠緑A summit of industrialized￥nations' leaders scheduled￥for December 2042 in Kyoto."
+   "long": "＠緑Una cumbre de líderes de las￥naciones industrializadas￥programada para diciembre de￥2042 en Kioto."
   },
   {
    "off": 32803,
    "budget": 113,
-   "en": "＠緑Its theme is resource rights￥in the Siberian neutral￥zone, but the press is loud￥about the Snatcher item.",
+   "en": "Su tema es los derechos de los recursos en la zona neutral siberiana, pero la prensa es alta sobre el artículo",
    "src": "B030:33516",
    "carry": "exact",
-   "long": "＠緑Its main topic is ownership￥of resources in the Siberian￥Neutral Zone, but the￥inclusion of the Snatcher￥problem has attracted media￥attention.",
+   "long": "＠緑Su tema principal es la￥propiedad de los recursos en￥la Zona Neutral Siberiana,￥pero la inclusión del￥problema de Snatcher ha￥atraído la atención de los￥medios.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 32916,
    "budget": 115,
-   "en": "＠緑Snatcher infection draws￥worldwide attention, yet￥none has been sighted￥outside Neo Kobe...",
+   "en": "La infección de Snatcher llama la atención de todo el mundo, sin embargo, ninguno ha sido visto fuera de Neo",
    "src": "B030:33629",
    "carry": "exact",
-   "long": "＠緑Snatcher infiltration has￥drawn worldwide attention,￥although no Snatchers have￥been sighted outside Neo￥Kobe."
+   "long": "＠緑La infiltración de Snatcher￥ha atraído la atención￥mundial, aunque no se han￥visto Snatchers fuera de Neo￥Kobe."
   },
   {
    "off": 33031,
    "budget": 77,
-   "en": "＠緑so talks are expected on￥preventing any spread beyond￥the city.",
+   "en": "así que se esperan conversaciones para evitar cualquier propagación más allá",
    "src": "B030:33744",
    "carry": "exact",
-   "long": "＠緑The summit is expected to￥consider ways to prevent￥them from leaving the city."
+   "long": "＠緑Se espera que la cumbre￥examine formas de evitar que￥abandonen la ciudad."
   },
   {
    "off": 33108,
    "budget": 103,
-   "en": "＠緑Attention soared when the￥French premier said the city￥should be wiped out by￥nuclear strike.",
+   "en": "La atención se disparó cuando el primer ministro francés dijo que la ciudad debía ser destruida por un",
    "src": "B030:33821",
    "carry": "exact",
-   "long": "＠緑Interest in the summit￥surged after the French￥prime minister called for￥the city's destruction with￥nuclear weapons."
+   "long": "＠緑El interés por la cumbre￥surgió después de que el￥primer ministro francés￥pidiera la destrucción de la￥ciudad con armas nucleares."
   },
   {
    "off": 33211,
    "budget": 15,
-   "en": "Free zones",
+   "en": "Zonas libres",
    "src": "B030:33924",
    "carry": "exact",
-   "long": "Uncensored areas"
+   "long": "Zonas sin censura"
   },
   {
    "off": 33226,
    "budget": 27,
-   "en": "  ＠緑Uncensored areas",
+   "en": "  ＠緑Áreas no censuradas",
    "src": "B030:33939",
    "carry": "exact",
-   "long": "＠緑Districts Outside the￥Information Network"
+   "long": "＠緑Distritos fuera de la red de￥información"
   },
   {
    "off": 33253,
    "budget": 107,
-   "en": "＠緑Neo Kobe divides into￥data-managed zones of fibre￥and satellite and slums￥outside them.",
+   "en": "Neo Kobe se divide en zonas administradas por datos de fibra y satélite y barrios bajos fuera de ellos.",
    "src": "B030:33966",
    "carry": "exact",
-   "long": "＠緑Neo Kobe is divided into￥districts managed through￥fiber-optic and satellite￥networks, and slum areas￥outside that system."
+   "long": "＠緑Neo Kobe se divide en￥distritos administrados a￥través de redes de fibra￥óptica y satélite, y áreas￥de barrios bajos fuera de￥ese sistema."
   },
   {
    "off": 33360,
    "budget": 77,
-   "en": "＠緑Those without proof of￥identity gather beyond the￥data net.",
+   "en": "Los que no tienen prueba de identidad se reúnen más allá de la red de datos.",
    "src": "B030:34073",
    "carry": "exact",
-   "long": "＠緑People unable to obtain￥identification or have their￥identity verified inevitably￥gather outside the managed￥districts."
+   "long": "＠緑Las personas que no pueden￥obtener una identificación o￥verificar su identidad se￥reúnen inevitablemente fuera￥de los distritos￥administrados."
   },
   {
    "off": 33437,
    "budget": 81,
-   "en": "＠緑No cards can be used there.￥Cash is the only accepted￥form of payment.",
+   "en": "No se pueden usar tarjetas allí. El efectivo es la única forma de pago aceptada.",
    "src": "B030:34150",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑No se pueden usar tarjetas￥allí. El efectivo es la￥única forma de pago￥aceptada."
   },
   {
    "off": 33518,
    "budget": 117,
-   "en": "＠緑The city has filed bills for￥years to clear these￥districts, but for many￥reasons none has passed.",
+   "en": "La ciudad ha presentado proyectos de ley durante años para limpiar estos distritos, pero por muchas razones ninguno",
    "src": "B030:34231",
    "carry": "exact",
-   "long": "＠緑For several years, the city￥has proposed legislation to￥clear these areas, but￥various obstacles have kept￥it from passing."
+   "long": "＠緑Durante varios años, la￥ciudad ha propuesto una￥legislación para despejar￥estas áreas, pero diversos￥obstáculos han impedido su￥aprobación."
   },
   {
    "off": 33635,
    "budget": 73,
-   "en": "＠緑In fact nearly 30% of the￥city is outside data￥control.",
+   "en": "De hecho, casi el 30% de la ciudad está fuera del control de datos.",
    "src": "B030:34348",
    "carry": "exact",
-   "long": "＠緑Nearly 30% of the city is￥officially classified as￥outside the information￥network."
+   "long": "＠緑Casi el 30% de la ciudad￥está oficialmente￥clasificado como fuera de la￥red de información."
   },
   {
    "off": 33708,
    "budget": 59,
-   "en": "＠緑With candidate areas not yet￥named, it reaches 40%.",
+   "en": "En el caso de las zonas candidatas que aún no han sido",
    "src": "B030:34421",
    "carry": "exact",
-   "long": "＠緑Including areas awaiting￥classification brings the￥total to 40%."
+   "long": "＠緑Incluyendo las zonas que￥esperan su clasificación, el￥total se eleva al 40%."
   },
   {
    "off": 33767,
    "budget": 37,
-   "en": "Let's play with the montage, then.",
+   "en": "Juguemos con el montaje, entonces.",
    "src": "B030:34480",
    "carry": "exact",
-   "long": "Let's have some fun with the￥composite portrait system."
+   "long": "Probemos el sistema de retratos robot."
   },
   {
    "off": 33804,
    "budget": 45,
-   "en": "But... the montage cannot be￥matched.",
+   "en": "Pero... el montaje no se puede igualar.",
    "src": "B030:34517",
    "carry": "exact",
-   "long": "You won't be able to search for a￥match, though."
+   "long": "Aunque no podrás buscar coincidencias."
   },
   {
    "off": 33849,
    "budget": 45,
-   "en": "Let's create a composite portrait.",
+   "en": "Vamos a crear un retrato robot.",
    "src": "B030:34562",
    "carry": "exact"
   },
   {
    "off": 33894,
    "budget": 69,
-   "en": "The montage you create can be￥searched with the 'Match' command.",
+   "en": "El montaje que crea se puede buscar con￥el comando 'Combinación'.",
    "src": "B030:34607",
    "carry": "exact",
-   "long": "Use the \"Match\" command to search￥for someone matching your portrait."
+   "long": "Usa \"Buscar\" para encontrar a alguien￥que coincida con tu retrato robot."
   },
   {
    "off": 33963,
    "budget": 11,
-   "en": "Stop",
+   "en": "Para",
    "src": "B030:34676",
    "carry": "exact",
-   "long": "Quit montage"
+   "long": "Salir del retrato"
   },
   {
    "off": 33974,
    "budget": 9,
-   "en": "Match",
+   "en": "Cerilla",
    "src": "B030:34687",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Buscar"
   },
   {
    "off": 33983,
    "budget": 33,
-   "en": "＠赤SEARCHING FILES＠Ｃ",
+   "en": "＠赤BUSCANDO...＠Ｃ",
    "src": "B030:34696",
    "carry": "exact"
   },
   {
    "off": 34016,
    "budget": 61,
-   "en": "＠緑Matching the montage against￥＠赤Alphaville＠緑.",
+   "en": "＠緑Aparece el montaje contra￥＠赤Alfabetización＠緑.",
    "src": "B030:34729",
    "carry": "exact",
-   "long": "＠緑Checking your composite￥portrait against￥＠赤Alphaville's＠緑 records."
+   "long": "＠緑Comparando el retrato robot￥con los registros de￥＠赤Alphaville＠緑."
   },
   {
    "off": 34077,
    "budget": 33,
-   "en": "＠黄MATCH FOUND＠Ｃ",
+   "en": "SE ENCUENTRAN COINCIDENCIAS",
    "src": "B030:34790",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠黄FICHA ENCONTRADA＠Ｃ"
   },
   {
    "off": 34110,
    "budget": 15,
-   "en": "We did it!",
+   "en": "¡Lo hicimos!",
    "src": "B030:34823",
    "carry": "exact"
   },
   {
    "off": 34125,
    "budget": 29,
-   "en": "You did it!ω Gillian!",
+   "en": "¡Tú lo hiciste!ω ¡Gillian!",
    "src": "B030:34838",
    "carry": "candidate_edit",
    "en_candidate": "You did it, Gillian!",
@@ -3519,30 +3596,30 @@
   {
    "off": 34154,
    "budget": 41,
-   "en": "＠緑2 persons match the montage￥photo.",
+   "en": "2 personas coinciden con la foto de",
    "src": "B030:34865",
    "carry": "exact",
-   "long": "＠緑Two people match the￥composite portrait."
+   "long": "＠緑Dos personas coinciden con￥el retrato robot."
   },
   {
    "off": 34195,
    "budget": 29,
-   "en": "＠緑 First, a 70% match",
+   "en": "Primero, un 70% de",
    "src": "B030:34906",
    "carry": "exact",
-   "long": "＠緑First match: 70% similarity."
+   "long": "＠緑Primera coincidencia: 70% de￥similitud."
   },
   {
    "off": 34224,
    "budget": 29,
-   "en": "＠緑Ivan Rodriguez",
+   "en": "＠緑Ivan Rodríguez",
    "src": "B030:34935",
    "carry": "exact"
   },
   {
    "off": 34253,
    "budget": 63,
-   "en": "＠緑Amateur aero surfer.￥Age: 27.",
+   "en": "＠緑Aficionado al surf aéreo.￥Edad: 27.",
    "src": "B030:34964",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Amateur air surfer. Age: 27.",
@@ -3552,18 +3629,18 @@
   {
    "off": 34316,
    "budget": 91,
-   "en": "＠緑▽Address: SN district,￥South Itayado 5-22 (outside￥data control)￥▽Family: none",
+   "en": "Dirección: Distrito SN, Itayado Sur 5-22 (fuera del control de datos) Familia: ninguno",
    "src": "B030:35027",
    "carry": "exact",
-   "long": "＠緑Address: 5-22 South Itayado,￥SN District. Note: outside￥the information network.￥Family: none."
+   "long": "＠緑Dirección: 5-22 Sur Itayado,￥Distrito SN. Nota: fuera de￥la red de información.￥Familia: ninguno."
   },
   {
    "off": 34407,
    "budget": 29,
-   "en": "＠緑 Second, 65% match",
+   "en": "En segundo lugar, el 65%",
    "src": "B030:35118",
    "carry": "exact",
-   "long": "＠緑Second match: 65%￥similarity."
+   "long": "＠緑Segunda coincidencia: 65% de￥similitud."
   },
   {
    "off": 34436,
@@ -3575,130 +3652,133 @@
   {
    "off": 34467,
    "budget": 65,
-   "en": "＠緑Independent taxi driver.￥Age: 29.",
+   "en": "＠緑Conductor de taxi￥independiente. Edad: 29.",
    "src": "B030:35178",
    "carry": "exact"
   },
   {
    "off": 34532,
    "budget": 95,
-   "en": "＠緑Address: Domitle Okamoto,￥Apartment 202, 3-7 New￥Okamoto, MR District.￥Family: wife, Lisa, age 25.",
+   "en": "Dirección: Domitle Okamoto, Apartamento 202, 3-7 Nueva Okamoto, Distrito MR. Familia: esposa,",
    "src": "B030:35243",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽Address: MR dist., New￥Okamoto 3-78, Domitle￥Okamoto 202￥▽Family: wife Lisa, 25.",
    "sim": 0.99,
-   "note": "re-adapted 2026-09-30: own address 3-7 kept; new PS1 long"
+   "note": "re-adapted 2026-09-30: own address 3-7 kept; new PS1 long",
+   "long": "＠緑Dirección: Domitle Okamoto,￥Apartamento 202, 3-7 Nueva￥Okamoto, Distrito MR.￥Familia: esposa, Lisa, 25￥años."
   },
   {
    "off": 34627,
    "budget": 45,
-   "en": "＠緑Printing the composite￥portrait.",
+   "en": "＠緑Imprimiendo el retrato￥robot.",
    "src": "B030:35340",
    "carry": "exact"
   },
   {
    "off": 34672,
    "budget": 53,
-   "en": "Gillian, the montage has been￥printed out.",
+   "en": "Gillian, el montaje ha sido impreso.",
    "src": "B030:35385",
    "carry": "exact",
-   "long": "Gillian, the composite portrait has￥finished printing."
+   "long": "Gillian, ya está impreso el retrato￥robot."
   },
   {
    "off": 34725,
    "budget": 19,
-   "en": "With this...",
+   "en": "Con esto...",
    "src": "B030:35438",
    "carry": "exact"
   },
   {
    "off": 34744,
    "budget": 81,
-   "en": "A rough 2D copy of the 3D image,￥but it should serve￥the investigation.",
+   "en": "Una copia en 2D de la imagen en 3D, pero￥debería servir a la investigación.",
    "src": "B030:35457",
    "carry": "exact",
-   "long": "It's a simplified two-dimensional￥version of the 3D image, but it￥should help our investigation."
+   "long": "Es una versión simplificada￥bidimensional de la imagen 3D, pero￥debería ayudar a nuestra investigación."
   },
   {
    "off": 34825,
    "budget": 55,
-   "en": "We have their names and addresses.￥Shall we head out?",
+   "en": "Tenemos sus nombres y direcciones.",
    "src": "B030:35538",
    "carry": "exact",
-   "long": "Now we have the suspects' names and￥addresses. Shall we go?"
+   "long": "Ahora tenemos los nombres y direcciones￥de los sospechosos. ¿Vamos?"
   },
   {
    "off": 34880,
    "budget": 59,
-   "en": "One of these two is the Snatcher who￥killed Jean.",
+   "en": "Uno de estos dos es el Snatcher que mató￥a Jean.",
    "src": "B030:35593",
    "carry": "exact"
   },
   {
    "off": 34939,
    "budget": 25,
-   "en": "We've come this far.",
+   "en": "Hemos llegado tan lejos.",
    "src": "B030:35652",
    "carry": "exact",
-   "long": "We've finally made some progress."
+   "long": "Por fin hemos progresado."
   },
   {
    "off": 34964,
    "budget": 45,
-   "en": "Let's go question the suspects,￥Gillian!",
+   "en": "¡Vamos a interrogar a los sospechosos,",
    "src": "B030:35677",
    "carry": "rebroken",
-   "long": "Let's go investigate the suspects,￥Gillian!",
+   "long": "Vamos a investigar a los sospechosos,￥Gillian.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 35009,
    "budget": 37,
-   "en": "＠赤FILE NOT FOUND＠Ｃ",
+   "en": "＠赤SIN RESULTADOS＠Ｃ",
    "src": "B030:35720",
    "carry": "exact"
   },
   {
    "off": 35046,
    "budget": 25,
-   "en": "Wrong face shape...?",
+   "en": "¿La forma de la cara",
    "src": "B030:35757",
    "carry": "exact",
-   "long": "Could the face shape be wrong?"
+   "long": "¿Podría estar mal la forma de la cara?"
   },
   {
    "off": 35071,
    "budget": 29,
-   "en": "Could the eyes be wrong?",
+   "en": "¿Podrían estar mal los ojos?",
    "src": "B030:35782",
    "carry": "exact"
   },
   {
    "off": 35100,
    "budget": 29,
-   "en": "Could the nose be wrong?",
+   "en": "¿Podría estar la nariz",
    "src": "B030:35811",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Podría estar la nariz equivocada?"
   },
   {
    "off": 35129,
    "budget": 29,
-   "en": "Could the mouth be wrong?",
+   "en": "¿Podría estar la boca",
    "src": "B030:35840",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Podría estar la boca equivocada?"
   },
   {
    "off": 35158,
    "budget": 25,
-   "en": "Wrong hair, perhaps...?",
+   "en": "¿El pelo equivocado,",
    "src": "B030:35869",
    "carry": "exact",
-   "long": "Could the hairstyle be wrong?"
+   "long": "¿Podría estar mal el peinado?"
   },
   {
    "off": 35183,
    "budget": 103,
-   "en": "Could the portrait be wrong?ω Try to￥remember the features and start￥again.",
+   "en": "¿Podría el retrato estar equivocado?ω￥Trata de recordar las características y￥empieza de nuevo.",
    "src": "B030:35894",
    "carry": "candidate_edit",
    "en_candidate": "Perhaps the portrait is wrong. Try￥to remember the features and start￥again.",
@@ -3708,198 +3788,199 @@
   {
    "off": 35286,
    "budget": 41,
-   "en": "Gillian, there isn't enough data￥here.",
+   "en": "Gillian, no hay suficientes datos aquí.",
    "src": "B030:35991",
    "carry": "exact"
   },
   {
    "off": 35327,
    "budget": 31,
-   "en": "Look carefully, Gillian.",
+   "en": "Mira bien, Gillian.",
    "src": "B030:36032",
    "carry": "exact"
   },
   {
    "off": 35358,
    "budget": 29,
-   "en": "The face data is missing.",
+   "en": "Los datos faciales faltan.",
    "src": "B030:36063",
    "carry": "exact",
-   "long": "You haven't entered the face shape."
+   "long": "No has introducido la forma de la cara."
   },
   {
    "off": 35387,
    "budget": 27,
-   "en": "The eye data is missing.",
+   "en": "Los datos de los ojos",
    "src": "B030:36092",
    "carry": "exact",
-   "long": "You haven't entered the eyes."
+   "long": "No has introducido los ojos."
   },
   {
    "off": 35414,
    "budget": 27,
-   "en": "The nose data is missing.",
+   "en": "Los datos de la nariz",
    "src": "B030:36119",
    "carry": "exact",
-   "long": "You haven't entered the nose."
+   "long": "No has introducido la nariz."
   },
   {
    "off": 35441,
    "budget": 27,
-   "en": "The mouth data is missing.",
+   "en": "Los datos de la boca",
    "src": "B030:36146",
    "carry": "exact",
-   "long": "You haven't entered the mouth."
+   "long": "No has entrado en la boca."
   },
   {
    "off": 35468,
    "budget": 29,
-   "en": "The hair data is missing.",
+   "en": "Los datos del cabello",
    "src": "B030:36173",
    "carry": "exact",
-   "long": "You haven't entered the hairstyle."
+   "long": "No has introducido el peinado."
   },
   {
    "off": 35497,
    "budget": 51,
-   "en": "Unfinished. That's no￥human face yet.",
+   "en": "No está terminado, no es una cara￥humana.",
    "src": "B030:36202",
    "carry": "exact",
-   "long": "It's still unfinished. You can't￥call that a human face."
+   "long": "Aún no está terminado. No se puede￥llamar cara humana."
   },
   {
    "off": 35548,
    "budget": 45,
-   "en": "You haven't entered anything yet.",
+   "en": "Aún no has introducido nada.",
    "src": "B030:36253",
    "carry": "exact"
   },
   {
    "off": 35593,
    "budget": 5,
-   "en": "Face",
+   "en": "Cara",
    "src": "B030:36298",
    "carry": "exact",
-   "long": "Outline"
+   "long": "Contorno"
   },
   {
    "off": 35598,
    "budget": 65,
-   "en": "Isabella said it was ＠赤\"kind of￥bony,\"＠白 remember?",
+   "en": "Isabella dijo que era \"una especie de hueso, \" ¿Te acuerdas?",
    "src": "B030:36303",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Isabella dijo que era ＠赤\"una especie de￥hueso\",＠白 ¿te acuerdas?"
   },
   {
    "off": 35663,
    "budget": 29,
-   "en": "I'd say number 2 or 3.",
+   "en": "Yo diría el número 2 o 3.",
    "src": "B030:36366",
    "carry": "exact"
   },
   {
    "off": 35692,
    "budget": 7,
-   "en": "Face 1",
+   "en": "Cara 1",
    "src": "B030:36395",
    "carry": "exact",
-   "long": "Outline 1"
+   "long": "Contorno 1"
   },
   {
    "off": 35699,
    "budget": 13,
-   "en": "Face 1.",
+   "en": "Cara 1.",
    "src": "B030:36402",
    "carry": "exact",
-   "long": "Face shape 1."
+   "long": "Forma del rostro 1."
   },
   {
    "off": 35712,
    "budget": 7,
-   "en": "Face 2",
+   "en": "Cara 2",
    "src": "B030:36415",
    "carry": "exact",
-   "long": "Outline 2"
+   "long": "Contorno 2"
   },
   {
    "off": 35719,
    "budget": 13,
-   "en": "Face 2.",
+   "en": "Cara 2.",
    "src": "B030:36422",
    "carry": "exact",
-   "long": "Face shape 2."
+   "long": "Forma del rostro 2."
   },
   {
    "off": 35732,
    "budget": 29,
-   "en": "...A bit too sharp?",
+   "en": "¿Un poco demasiado agudo?",
    "src": "B030:36435",
    "carry": "exact",
-   "long": "Maybe that's a little too pointed."
+   "long": "Tal vez eso es un poco demasiado￥apuntado."
   },
   {
    "off": 35761,
    "budget": 7,
-   "en": "Face 3",
+   "en": "Cara 3",
    "src": "B030:36464",
    "carry": "exact",
-   "long": "Outline 3"
+   "long": "Contorno 3"
   },
   {
    "off": 35768,
    "budget": 13,
-   "en": "Face 3.",
+   "en": "La cara 3.",
    "src": "B030:36471",
    "carry": "exact",
-   "long": "Face shape 3."
+   "long": "Forma del rostro 3."
   },
   {
    "off": 35781,
    "budget": 7,
-   "en": "Face 4",
+   "en": "Cara 4",
    "src": "B030:36484",
    "carry": "exact",
-   "long": "Outline 4"
+   "long": "Contorno 4"
   },
   {
    "off": 35788,
    "budget": 13,
-   "en": "Face 4.",
+   "en": "Cara 4.",
    "src": "B030:36491",
    "carry": "exact",
-   "long": "Face shape 4."
+   "long": "Forma del rostro 4."
   },
   {
    "off": 35801,
    "budget": 7,
-   "en": "Face 5",
+   "en": "Cara 5",
    "src": "B030:36504",
    "carry": "exact",
-   "long": "Outline 5"
+   "long": "Contorno 5"
   },
   {
    "off": 35808,
    "budget": 13,
-   "en": "Face 5.",
+   "en": "Cara 5.",
    "src": "B030:36511",
    "carry": "exact",
-   "long": "Face shape 5."
+   "long": "Forma del rostro 5."
   },
   {
    "off": 35821,
    "budget": 7,
-   "en": "Face 6",
+   "en": "Cara 6",
    "src": "B030:36524",
    "carry": "exact",
-   "long": "Outline 6"
+   "long": "Contorno 6"
   },
   {
    "off": 35828,
    "budget": 13,
-   "en": "Face 6.",
+   "en": "Cara 6.",
    "src": "B030:36531",
    "carry": "exact",
-   "long": "Face shape 6."
+   "long": "Forma del rostro 6."
   },
   {
    "off": 35841,
@@ -3907,19 +3988,19 @@
    "en": "Ey",
    "src": "B030:36544",
    "carry": "exact",
-   "long": "Eyes"
+   "long": "Ojos"
   },
   {
    "off": 35844,
    "budget": 79,
-   "en": "Isabella said, ＠赤\"He had sharp,￥threatening eyes.\"＠白",
+   "en": "Isabella dijo: ＠赤\"Tenía ojos agudos y￥amenazantes\".＠白",
    "src": "B030:36547",
    "carry": "exact"
   },
   {
    "off": 35923,
    "budget": 29,
-   "en": "I'd say number 3 or 6.",
+   "en": "Yo diría el número 3 o 6.",
    "src": "B030:36626",
    "carry": "exact"
   },
@@ -3929,12 +4010,12 @@
    "en": "E1",
    "src": "B030:36655",
    "carry": "exact",
-   "long": "Eyes 1"
+   "long": "Ojos 1"
   },
   {
    "off": 35957,
    "budget": 11,
-   "en": "Eyes 1.",
+   "en": "Ojos 1.",
    "src": "B030:36660",
    "carry": "exact"
   },
@@ -3944,14 +4025,15 @@
    "en": "E2",
    "src": "B030:36671",
    "carry": "exact",
-   "long": "Eyes 2"
+   "long": "Ojos 2"
   },
   {
    "off": 35973,
    "budget": 11,
-   "en": "Eyes 2.",
+   "en": "Los ojos",
    "src": "B030:36676",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ojos 2."
   },
   {
    "off": 35984,
@@ -3959,14 +4041,15 @@
    "en": "E3",
    "src": "B030:36687",
    "carry": "exact",
-   "long": "Eyes 3"
+   "long": "Ojos 3"
   },
   {
    "off": 35989,
    "budget": 11,
-   "en": "Eyes 3.",
+   "en": "Los ojos",
    "src": "B030:36692",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ojos 3."
   },
   {
    "off": 36000,
@@ -3974,14 +4057,15 @@
    "en": "E4",
    "src": "B030:36703",
    "carry": "exact",
-   "long": "Eyes 4"
+   "long": "Los ojos 4"
   },
   {
    "off": 36005,
    "budget": 11,
-   "en": "Eyes 4.",
+   "en": "Los ojos",
    "src": "B030:36708",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ojos 4."
   },
   {
    "off": 36016,
@@ -3989,14 +4073,15 @@
    "en": "E5",
    "src": "B030:36719",
    "carry": "exact",
-   "long": "Eyes 5"
+   "long": "Ojos 5"
   },
   {
    "off": 36021,
    "budget": 11,
-   "en": "Eyes 5.",
+   "en": "Los ojos",
    "src": "B030:36724",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Los ojos 5."
   },
   {
    "off": 36032,
@@ -4004,12 +4089,12 @@
    "en": "E6",
    "src": "B030:36735",
    "carry": "exact",
-   "long": "Eyes 6"
+   "long": "Ojos 6"
   },
   {
    "off": 36037,
    "budget": 11,
-   "en": "Eyes 6.",
+   "en": "Ojos 6.",
    "src": "B030:36740",
    "carry": "exact"
   },
@@ -4019,23 +4104,25 @@
    "en": "No",
    "src": "B030:36751",
    "carry": "exact",
-   "long": "Nose"
+   "long": "Nariz"
   },
   {
    "off": 36051,
    "budget": 67,
-   "en": "Isabella said it was ＠赤\"pointed, like￥an eagle's beak.\"＠白",
+   "en": "Isabella dijo que era \"puñado, como el pico de un águila\".",
    "src": "B030:36754",
    "carry": "candidate_ok",
    "en_candidate": "Isabella said it was ＠赤\"pointed, like￥an eagle's beak.\"＠白",
-   "sim": 0.99
+   "sim": 0.99,
+   "long": "Isabella dijo que era ＠赤\"punta, como el￥pico de un águila\".＠白"
   },
   {
    "off": 36118,
    "budget": 29,
-   "en": "I'd say number 1 or 3.",
+   "en": "Yo diría que el número 1 o",
    "src": "B030:36823",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Yo diría el 1 o el 3."
   },
   {
    "off": 36147,
@@ -4043,14 +4130,15 @@
    "en": "N1",
    "src": "B030:36852",
    "carry": "exact",
-   "long": "Nose 1"
+   "long": "Nariz 1"
   },
   {
    "off": 36152,
    "budget": 11,
-   "en": "Nose 1.",
+   "en": "La nariz",
    "src": "B030:36857",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 1."
   },
   {
    "off": 36163,
@@ -4058,14 +4146,15 @@
    "en": "N2",
    "src": "B030:36868",
    "carry": "exact",
-   "long": "Nose 2"
+   "long": "Nariz 2"
   },
   {
    "off": 36168,
    "budget": 11,
-   "en": "Nose 2.",
+   "en": "La nariz",
    "src": "B030:36873",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 2"
   },
   {
    "off": 36179,
@@ -4073,19 +4162,20 @@
    "en": "N3",
    "src": "B030:36884",
    "carry": "exact",
-   "long": "Nose 3"
+   "long": "Nariz 3"
   },
   {
    "off": 36184,
    "budget": 11,
-   "en": "Nose 3.",
+   "en": "La nariz",
    "src": "B030:36889",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 3."
   },
   {
    "off": 36195,
    "budget": 27,
-   "en": "That doesn't look right.",
+   "en": "Eso no se ve bien.",
    "src": "B030:36900",
    "carry": "exact"
   },
@@ -4095,14 +4185,15 @@
    "en": "N4",
    "src": "B030:36927",
    "carry": "exact",
-   "long": "Nose 4"
+   "long": "Nariz 4"
   },
   {
    "off": 36227,
    "budget": 11,
-   "en": "Nose 4.",
+   "en": "La nariz",
    "src": "B030:36932",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 4."
   },
   {
    "off": 36238,
@@ -4110,14 +4201,15 @@
    "en": "N5",
    "src": "B030:36943",
    "carry": "exact",
-   "long": "Nose 5"
+   "long": "Nariz 5"
   },
   {
    "off": 36243,
    "budget": 11,
-   "en": "Nose 5.",
+   "en": "La nariz",
    "src": "B030:36948",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 5."
   },
   {
    "off": 36254,
@@ -4125,14 +4217,15 @@
    "en": "N6",
    "src": "B030:36959",
    "carry": "exact",
-   "long": "Nose 6"
+   "long": "Nariz 6"
   },
   {
    "off": 36259,
    "budget": 11,
-   "en": "Nose 6.",
+   "en": "La nariz",
    "src": "B030:36964",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La nariz 6."
   },
   {
    "off": 36270,
@@ -4140,19 +4233,19 @@
    "en": "Mo",
    "src": "B030:36975",
    "carry": "exact",
-   "long": "Mouth"
+   "long": "Boca"
   },
   {
    "off": 36273,
    "budget": 67,
-   "en": "Isabella said, ＠赤\"Yes, his lips were￥thin.\"＠白",
+   "en": "Isabella dijo: ＠赤\"Sí, sus labios eran￥delgados\".＠白",
    "src": "B030:36978",
    "carry": "exact"
   },
   {
    "off": 36340,
    "budget": 41,
-   "en": "Thin, huh? Number 2 or 3, then.",
+   "en": "El número 2 o 3, entonces.",
    "src": "B030:37045",
    "carry": "exact"
   },
@@ -4162,12 +4255,12 @@
    "en": "M1",
    "src": "B030:37086",
    "carry": "exact",
-   "long": "Mouth 1"
+   "long": "Boca 1"
   },
   {
    "off": 36386,
    "budget": 11,
-   "en": "Mouth 1.",
+   "en": "La boca 1.",
    "src": "B030:37091",
    "carry": "exact"
   },
@@ -4177,12 +4270,12 @@
    "en": "M2",
    "src": "B030:37102",
    "carry": "exact",
-   "long": "Mouth 2"
+   "long": "Boca 2"
   },
   {
    "off": 36402,
    "budget": 11,
-   "en": "Mouth 2.",
+   "en": "La boca 2.",
    "src": "B030:37107",
    "carry": "exact"
   },
@@ -4192,12 +4285,12 @@
    "en": "M3",
    "src": "B030:37118",
    "carry": "exact",
-   "long": "Mouth 3"
+   "long": "Boca 3"
   },
   {
    "off": 36418,
    "budget": 11,
-   "en": "Mouth 3.",
+   "en": "La boca 3.",
    "src": "B030:37123",
    "carry": "exact"
   },
@@ -4207,12 +4300,12 @@
    "en": "M4",
    "src": "B030:37134",
    "carry": "exact",
-   "long": "Mouth 4"
+   "long": "Boca 4"
   },
   {
    "off": 36434,
    "budget": 11,
-   "en": "Mouth 4.",
+   "en": "La boca 4.",
    "src": "B030:37139",
    "carry": "exact"
   },
@@ -4222,12 +4315,12 @@
    "en": "M5",
    "src": "B030:37150",
    "carry": "exact",
-   "long": "Mouth 5"
+   "long": "Boca 5"
   },
   {
    "off": 36450,
    "budget": 11,
-   "en": "Mouth 5.",
+   "en": "La boca 5.",
    "src": "B030:37155",
    "carry": "exact"
   },
@@ -4237,119 +4330,128 @@
    "en": "M6",
    "src": "B030:37166",
    "carry": "exact",
-   "long": "Mouth 6"
+   "long": "Boca 6"
   },
   {
    "off": 36466,
    "budget": 11,
-   "en": "Mouth 6.",
+   "en": "Boca 6.",
    "src": "B030:37171",
    "carry": "exact"
   },
   {
    "off": 36477,
    "budget": 5,
-   "en": "Hair",
+   "en": "Cabe",
    "src": "B030:37182",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello"
   },
   {
    "off": 36482,
    "budget": 79,
-   "en": "Isabella said it was ＠赤\"smooth, swept￥back.\"＠白",
+   "en": "Isabella dijo que era ＠赤\"liso y peinado￥hacia atrás\".＠白",
    "src": "B030:37187",
    "carry": "exact"
   },
   {
    "off": 36561,
    "budget": 37,
-   "en": "Smooth? Maybe number 2 or 3.",
+   "en": "¿Liso? Quizá el número 2 o el 3.",
    "src": "B030:37266",
    "carry": "exact"
   },
   {
    "off": 36598,
    "budget": 7,
-   "en": "Hair 1",
+   "en": "Cabell",
    "src": "B030:37303",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 1"
   },
   {
    "off": 36605,
    "budget": 13,
-   "en": "Hairstyle 1.",
+   "en": "El peinado",
    "src": "B030:37310",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El peinado 1."
   },
   {
    "off": 36618,
    "budget": 7,
-   "en": "Hair 2",
+   "en": "Cabell",
    "src": "B030:37323",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 2"
   },
   {
    "off": 36625,
    "budget": 13,
-   "en": "Hairstyle 2.",
+   "en": "Peinado 2.",
    "src": "B030:37330",
    "carry": "exact"
   },
   {
    "off": 36638,
    "budget": 7,
-   "en": "Hair 3",
+   "en": "Cabell",
    "src": "B030:37343",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 3"
   },
   {
    "off": 36645,
    "budget": 13,
-   "en": "Hairstyle 3.",
+   "en": "Peinado 3.",
    "src": "B030:37350",
    "carry": "exact"
   },
   {
    "off": 36658,
    "budget": 7,
-   "en": "Hair 4",
+   "en": "Cabell",
    "src": "B030:37363",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 4"
   },
   {
    "off": 36665,
    "budget": 13,
-   "en": "Hairstyle 4.",
+   "en": "Peinado 4.",
    "src": "B030:37370",
    "carry": "exact"
   },
   {
    "off": 36678,
    "budget": 7,
-   "en": "Hair 5",
+   "en": "Cabell",
    "src": "B030:37383",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 5"
   },
   {
    "off": 36685,
    "budget": 13,
-   "en": "Hairstyle 5.",
+   "en": "Peinado 5.",
    "src": "B030:37390",
    "carry": "exact"
   },
   {
    "off": 36698,
    "budget": 7,
-   "en": "Hair 6",
+   "en": "Cabell",
    "src": "B030:37403",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabello 6"
   },
   {
    "off": 36705,
    "budget": 13,
-   "en": "Hairstyle 6.",
+   "en": "El peinado",
    "src": "B030:37410",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Peinado 6."
   },
   {
    "off": 36720,

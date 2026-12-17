@@ -21,15 +21,14 @@
    "b1": 61741,
    "speaker": "Harry",
    "colour": 5,
-   "en": "There you are, Gillian. I've restored Little John's memory chip.",
+   "en": "He restaurado el chip de memoria de Little John.",
    "rows": [
-    "There you are, Gillian. I've",
-    "restored Little John's",
-    "memory chip."
+    "He restaurado el chip de",
+    "memoria de Little John."
    ],
    "rows_plain": [
-    "There you are, Gillian. I've",
-    "restored Little John's memory chip."
+    "He restaurado el chip de memoria",
+    "de Little John."
    ],
    "enabled": true,
    "face": [
@@ -50,12 +49,12 @@
    "b1": 24987,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Was there anything on it?",
+   "en": "¿Había algo en él?",
    "rows": [
-    "Was there anything on it?"
+    "¿Había algo en él?"
    ],
    "rows_plain": [
-    "Was there anything on it?"
+    "¿Había algo en él?"
    ],
    "enabled": true,
    "face": [
@@ -76,14 +75,14 @@
    "b1": 47949,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Hold your horses. I'll play it now. Watch the monitor.",
+   "en": "Espérame, voy a reproducirlo ahora. Observa el monitor.",
    "rows": [
-    "Hold your horses. I'll play",
-    "it now. Watch the monitor."
+    "Espérame, voy a reproducirlo",
+    "ahora. Observa el monitor."
    ],
    "rows_plain": [
-    "Hold your horses. I'll play it now.",
-    "Watch the monitor."
+    "Espérame, voy a reproducirlo ahora.",
+    "Observa el monitor."
    ],
    "enabled": true
   },
@@ -98,14 +97,15 @@
    "b1": 35952,
    "speaker": "Harry",
    "colour": 5,
-   "en": "His memory was damaged almost beyond repair.",
+   "en": "Su memoria estaba dañada casi hasta el punto de no poder repararse.",
    "rows": [
-    "His memory was damaged",
-    "almost beyond repair."
+    "Su memoria estaba dañada",
+    "casi hasta el punto de no",
+    "poder repararse."
    ],
    "rows_plain": [
-    "His memory was damaged almost beyond",
-    "repair."
+    "Su memoria estaba dañada casi hasta",
+    "el punto de no poder repararse."
    ],
    "enabled": true
   },
@@ -120,14 +120,14 @@
    "b1": 78603,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Those Snatchers knew what they were doing.",
+   "en": "Aquellos Snatchers sabían lo que estaban haciendo.",
    "rows": [
-    "Those Snatchers knew what",
-    "they were doing."
+    "Aquellos Snatchers sabían lo",
+    "que estaban haciendo."
    ],
    "rows_plain": [
-    "Those Snatchers knew what they were",
-    "doing."
+    "Aquellos Snatchers sabían lo que",
+    "estaban haciendo."
    ],
    "enabled": true
   },
@@ -142,12 +142,12 @@
    "b1": 31265,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So there was nothing left?",
+   "en": "¿Así que no quedaba nada?",
    "rows": [
-    "So there was nothing left?"
+    "¿Así que no quedaba nada?"
    ],
    "rows_plain": [
-    "So there was nothing left?"
+    "¿Así que no quedaba nada?"
    ],
    "enabled": true
   },
@@ -162,15 +162,16 @@
    "b1": 92618,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Wait, don't rush me. I managed to restore one scene. Just the picture.",
+   "en": "Espera, no me apresures. Logré restaurar una escena, solo la imagen.",
    "rows": [
-    "Wait, don't rush me. I",
-    "managed to restore one",
-    "scene. Just the picture."
+    "Espera, no me apresures.",
+    "Logré restaurar una escena,",
+    "solo la imagen."
    ],
    "rows_plain": [
-    "Wait, don't rush me. I managed to",
-    "restore one scene. Just the picture."
+    "Espera, no me apresures. Logré",
+    "restaurar una escena, solo la",
+    "imagen."
    ],
    "enabled": true
   },
@@ -185,15 +186,16 @@
    "b1": 182876,
    "speaker": "Harry",
    "colour": 5,
-   "en": "I don't know what it means, but it's definitely something Jean witnessed.",
+   "en": "No sé lo que significa, pero definitivamente es algo que Jean vio.",
    "rows": [
-    "I don't know what it means,",
-    "but it's definitely",
-    "something Jean witnessed."
+    "No sé lo que significa, pero",
+    "definitivamente es algo que",
+    "Jean vio."
    ],
    "rows_plain": [
-    "I don't know what it means, but it's",
-    "definitely something Jean witnessed."
+    "No sé lo que significa, pero",
+    "definitivamente es algo que Jean",
+    "vio."
    ],
    "enabled": true
   },
@@ -208,12 +210,12 @@
    "b1": 25377,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Ready? Here it is!",
+   "en": "¿Listo? ¡Aquí está!",
    "rows": [
-    "Ready? Here it is!"
+    "¿Listo? ¡Aquí está!"
    ],
    "rows_plain": [
-    "Ready? Here it is!"
+    "¿Listo? ¡Aquí está!"
    ],
    "enabled": true
   },
@@ -228,12 +230,13 @@
    "b1": 23346,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Know what that is, Gillian?",
+   "en": "¿Sabes qué es eso, Gillian?",
    "rows": [
-    "Know what that is, Gillian?"
+    "¿Sabes qué es eso,",
+    "Gillian?"
    ],
    "rows_plain": [
-    "Know what that is, Gillian?"
+    "¿Sabes qué es eso, Gillian?"
    ],
    "enabled": true,
    "face": [
@@ -254,13 +257,12 @@
    "b1": 62489,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hospital OLEEN. Oleen Hospital?",
+   "en": "¿El hospital OLEEN?",
    "rows": [
-    "Hospital OLEEN. Oleen",
-    "Hospital?"
+    "¿El hospital OLEEN?"
    ],
    "rows_plain": [
-    "Hospital OLEEN. Oleen Hospital?"
+    "¿El hospital OLEEN?"
    ],
    "enabled": true
   },
@@ -275,40 +277,59 @@
    "b1": 140306,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Could this be the hospital Gibson found? The one occupied by the Snatchers?",
+   "en": "¿Podría ser el hospital que Gibson encontró, el ocupado por los Snatchers?",
    "rows": [
-    "Could this be the hospital",
-    "Gibson found? The one",
-    "occupied by the Snatchers?"
+    "¿Podría ser el hospital",
+    "que Gibson encontró, el",
+    "ocupado por los Snatchers?"
    ],
    "rows_plain": [
-    "Could this be the hospital Gibson",
-    "found? The one occupied by the",
+    "¿Podría ser el hospital que Gibson",
+    "encontró, el ocupado por los",
     "Snatchers?"
    ],
    "enabled": true
   },
   {
-   "id": "B150_f32_0",
+   "id": "B150_f32_0_es1",
    "line": 264,
    "act": 2,
    "sector": 265,
    "offset": 590,
    "size": 140680,
    "b0": 0,
+   "b1": 70612,
+   "speaker": "Harry",
+   "colour": 5,
+   "en": "Prueba a buscarlo en Gaudi. Pero si no tiene licencia, no puedes fiarte",
+   "rows": [
+    "Prueba a buscarlo en Gaudi.",
+    "Pero si no tiene licencia,",
+    "no puedes fiarte"
+   ],
+   "rows_plain": [
+    "Prueba a buscarlo en Gaudi. Pero si",
+    "no tiene licencia, no puedes fiarte"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B150_f32_0_es2",
+   "line": 264,
+   "act": 2,
+   "sector": 265,
+   "offset": 590,
+   "size": 140680,
+   "b0": 70612,
    "b1": 89033,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Try looking it up in Gaudi. But if it's unlicensed, you can't count on the records.",
+   "en": "de los registros.",
    "rows": [
-    "Try looking it up in Gaudi.",
-    "But if it's unlicensed, you",
-    "can't count on the records."
+    "de los registros."
    ],
    "rows_plain": [
-    "Try looking it up in Gaudi. But if",
-    "it's unlicensed, you can't count on",
-    "the records."
+    "de los registros."
    ],
    "enabled": true
   },
@@ -323,14 +344,14 @@
    "b1": 140680,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Neo Kobe is full of underground hospitals.",
+   "en": "Neo Kobe está lleno de hospitales subterráneos.",
    "rows": [
-    "Neo Kobe is full of",
-    "underground hospitals."
+    "Neo Kobe está lleno de",
+    "hospitales subterráneos."
    ],
    "rows_plain": [
-    "Neo Kobe is full of underground",
-    "hospitals."
+    "Neo Kobe está lleno de hospitales",
+    "subterráneos."
    ],
    "enabled": true
   },
@@ -345,15 +366,14 @@
    "b1": 59729,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Maybe the sign curves around and there's more after OLEEN.",
+   "en": "Tal vez el letrero se curve y haya más después de OLEEN.",
    "rows": [
-    "Maybe the sign curves around",
-    "and there's more after",
-    "OLEEN."
+    "Tal vez el letrero se curve",
+    "y haya más después de OLEEN."
    ],
    "rows_plain": [
-    "Maybe the sign curves around and",
-    "there's more after OLEEN."
+    "Tal vez el letrero se curve y haya",
+    "más después de OLEEN."
    ],
    "enabled": true
   },
@@ -368,14 +388,15 @@
    "b1": 32688,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I've saved the image. You can view it anytime.",
+   "en": "He guardado la imagen. Puedes verla en cualquier momento.",
    "rows": [
-    "I've saved the image. You",
-    "can view it anytime."
+    "He guardado la imagen.",
+    "Puedes verla en cualquier",
+    "momento."
    ],
    "rows_plain": [
-    "I've saved the image. You can view",
-    "it anytime."
+    "He guardado la imagen. Puedes verla",
+    "en cualquier momento."
    ],
    "enabled": true
   },
@@ -390,14 +411,14 @@
    "b1": 66263,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Select Video memory from your inventory.",
+   "en": "Selecciona la memoria de vídeo de tu inventario.",
    "rows": [
-    "Select Video memory from",
-    "your inventory."
+    "Selecciona la memoria de",
+    "vídeo de tu inventario."
    ],
    "rows_plain": [
-    "Select Video memory from your",
-    "inventory."
+    "Selecciona la memoria de vídeo de tu",
+    "inventario."
    ],
    "enabled": true
   }

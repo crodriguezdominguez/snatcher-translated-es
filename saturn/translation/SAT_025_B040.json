@@ -15,9 +15,10 @@
   {
    "off": 3941,
    "budget": 13,
-   "en": "Search name",
+   "en": "Nombre de",
    "src": "B040:3423",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Buscar por nombre"
   },
   {
    "off": 3954,
@@ -31,9 +32,10 @@
   {
    "off": 3957,
    "budget": 17,
-   "en": "NO SUCH PERSON",
+   "en": "NINGUNA PERSONA",
    "src": "B040:3439",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "SIN RESULTADOS"
   },
   {
    "off": 3974,
@@ -88,7 +90,7 @@
   {
    "off": 4029,
    "budget": 31,
-   "en": "＠緑It's Asada, not Asata.",
+   "en": "＠緑Es Asada, no Asata.",
    "src": "B040:3511",
    "carry": "exact"
   },
@@ -164,7 +166,7 @@
   {
    "off": 4143,
    "budget": 33,
-   "en": "＠緑It's Kazuki, not Kazunori.",
+   "en": "＠緑Es Kazuki, no Kazunori.",
    "src": "B040:3614",
    "carry": "exact"
   },
@@ -746,10 +748,10 @@
   {
    "off": 4864,
    "budget": 13,
-   "en": "＠緑Me.",
+   "en": "＠緑Yo.",
    "src": "B040:4181",
    "carry": "exact",
-   "long": "＠緑That's me."
+   "long": "＠緑Eso soy yo."
   },
   {
    "off": 4877,
@@ -870,7 +872,7 @@
   {
    "off": 5015,
    "budget": 33,
-   "en": "＠緑It's Toyama, not Sotoyama.",
+   "en": "＠緑Es Toyama, no Sotoyama.",
    "src": "B040:4284",
    "carry": "exact"
   },
@@ -897,7 +899,7 @@
   {
    "off": 5076,
    "budget": 53,
-   "en": "＠緑It's Makoto Toyama, not Shin￥Sotoyama.",
+   "en": "＠緑Es Makoto Toyama, no Shin￥Sotoyama.",
    "src": "B040:4345",
    "carry": "exact"
   },
@@ -1166,7 +1168,7 @@
   {
    "off": 5453,
    "budget": 31,
-   "en": "＠緑It is Takaki, not Takagi.",
+   "en": "＠緑Es Takaki, no Takagi.",
    "carry": "new"
   },
   {
@@ -1258,7 +1260,7 @@
   {
    "off": 5581,
    "budget": 29,
-   "en": "＠緑It's Makoto, not Shin.",
+   "en": "＠緑Es Makoto, no Shin.",
    "src": "B040:4727",
    "carry": "exact"
   },
@@ -2085,120 +2087,124 @@
   {
    "off": 6533,
    "budget": 15,
-   "en": "Stop search",
+   "en": "Dejar de",
    "src": "B040:5687",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cancelar búsqueda"
   },
   {
    "off": 6548,
    "budget": 41,
-   "en": "＠赤Unregistered term.￥Access denied!",
+   "en": "Termino no registrado, acceso negado.",
    "src": "B040:5702",
    "carry": "exact",
-   "long": "＠赤That term is prohibited. No results￥can be displayed!"
+   "long": "＠赤Ese término está prohibido. ¡No se￥pueden mostrar resultados!"
   },
   {
    "off": 6589,
    "budget": 33,
-   "en": "Gillian, you're a grown man!",
+   "en": "Gillian, eres un hombre adulto.",
    "src": "B040:5743",
    "carry": "exact"
   },
   {
    "off": 6622,
    "budget": 37,
-   "en": "I was just testing Gaudi.",
+   "en": "Sólo estaba probando a Gaudi.",
    "src": "B040:5776",
    "carry": "exact"
   },
   {
    "off": 6659,
    "budget": 57,
-   "en": "Gillian!￥Too old to enjoy searching￥for that, surely?",
+   "en": "Gillian, ¿es demasiado vieja para disfrutar de buscar",
    "src": "B040:5813",
    "carry": "exact",
-   "long": "Gillian! Aren't you too old to get a￥kick out of looking that up?"
+   "long": "Gillian, ¿no eres demasiado viejo para￥disfrutar de eso?"
   },
   {
    "off": 6716,
    "budget": 45,
-   "en": "I've lost those memories too. That's￥why.",
+   "en": "Yo también he perdido esos recuerdos.",
    "src": "B040:5870",
    "carry": "exact"
   },
   {
    "off": 6761,
    "budget": 13,
-   "en": "Honestly...",
+   "en": "Sinceramente",
    "src": "B040:5915",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sinceramente..."
   },
   {
    "off": 6774,
    "budget": 45,
-   "en": "Gillian, so that's what you're￥searching!!",
+   "en": "¡Gillian, entonces eso es lo que estás",
    "src": "B040:5928",
    "carry": "exact",
-   "long": "Gillian! So that's what you were￥looking up!"
+   "long": "¡Gillian! Así que eso es lo que estabas￥buscando."
   },
   {
    "off": 6819,
    "budget": 57,
-   "en": "All right, sorry. I just wanted to￥test Gaudi.",
+   "en": "De acuerdo, lo siento. Solo quería￥probar a Gaudi.",
    "src": "B040:5973",
    "carry": "exact"
   },
   {
    "off": 6876,
    "budget": 43,
-   "en": "Gillian! Don't look up things like￥that!",
+   "en": "Gillian, no busques cosas así.",
    "src": "B040:6030",
    "carry": "exact"
   },
   {
    "off": 6919,
    "budget": 47,
-   "en": "(...She's blushing.￥An innocent side.)",
+   "en": "(Está enrojeciendo, un lado inocente.)",
    "src": "B040:6073",
    "carry": "exact",
-   "long": "(She's embarrassed. I guess she has￥an innocent side.)"
+   "long": "(Ella está avergonzada. Supongo que￥tiene un lado inocente.)"
   },
   {
    "off": 6966,
    "budget": 27,
-   "en": "The Chief will scold you!",
+   "en": "¡El Jefe te regañará!",
    "src": "B040:6120",
    "carry": "exact",
-   "long": "The Chief will tell you off again!"
+   "long": "¡El Jefe te lo dirá otra vez!"
   },
   {
    "off": 6993,
    "budget": 77,
-   "en": "＠緑Masayuki Aizawa. Born August￥17, 1967. Leo. Blood type O.",
+   "en": "＠緑Masayuki Aizawa, nacido el￥17 de agosto de 1967.",
    "src": "B040:6147",
    "carry": "exact",
-   "note": "row 2 re-wrapped at 14"
+   "note": "row 2 re-wrapped at 14",
+   "long": "＠緑Masayuki Aizawa, nacido el￥17 de agosto de 1967. Leo.￥Tipo sanguíneo O."
   },
   {
    "off": 7070,
    "budget": 81,
-   "en": "＠緑▽Character: missile strikes￥ for the careless￥▽Role: husband and dad",
+   "en": "＠緑▽Caracter: ataques de￥misiles￥para los descuidados￥▽Papá y esposo",
    "src": "B040:6224",
    "carry": "rebroken",
-   "long": "＠緑Personality: Bombards￥careless people with￥missiles. Role: Husband and￥dad.",
+   "long": "＠緑Personalidad: Lanza misiles￥a personas descuidadas. Rol:￥Marido y padre.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
    "off": 7151,
    "budget": 81,
-   "en": "＠緑Message: I could only finish￥Snatcher thanks to my loving￥wife's support.",
+   "en": "Mensaje: Sólo pude terminar Snatcher gracias al apoyo de mi amorosa esposa.",
    "src": "B040:6307",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Mensaje: Solo pude terminar￥Snatcher gracias al apoyo de￥mi querida esposa."
   },
   {
    "off": 7232,
    "budget": 47,
-   "en": "＠緑Videophone: 65-4625.",
+   "en": "＠緑Videoteléfono: 65-4625.",
    "src": "B040:6388",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 00966.",
@@ -2208,36 +2214,37 @@
   {
    "off": 7279,
    "budget": 77,
-   "en": "＠緑Masaya Shiraishi. Born May￥23, 1968. Gemini. Blood type￥A.",
+   "en": "＠緑Masaya Shiraishi, nacido el￥23 de mayo de 1968.",
    "src": "B040:6431",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Masaya Shiraishi, nacido el￥23 de mayo de 1968. Géminis.￥Tipo sanguíneo A."
   },
   {
    "off": 7356,
    "budget": 53,
-   "en": "＠緑▽Character￥ nervous, rash￥▽Role￥ demo CG",
+   "en": "Nervio de carácter, erupción cutánea Demo de roles",
    "src": "B040:6508",
    "carry": "exact",
-   "long": "＠緑Personality: High-strung and￥out of control. Role:￥Cutscene CG."
+   "long": "＠緑Personalidad: Excitada y￥fuera de control. Rol:￥Escena de corte."
   },
   {
    "off": 7409,
    "budget": 47,
-   "en": "＠緑Message: Now this is￥cyberpunk!",
+   "en": "＠緑¡Ahora sí que es cyberpunk!",
    "src": "B040:6561",
    "carry": "exact"
   },
   {
    "off": 7456,
    "budget": 81,
-   "en": "＠緑Hiroyuki Asada. Born￥December 4, 1971.￥Sagittarius. 46XY.",
+   "en": "＠緑Hiroyuki Asada, nacido el 4￥de diciembre de 1971.￥Sagitario. 46XY.",
    "src": "B040:6608",
    "carry": "exact"
   },
   {
    "off": 7537,
    "budget": 53,
-   "en": "＠緑Personality: Hypocrite++.￥Role: Madoka.",
+   "en": "＠緑Personalidad: Hipócrita++.￥Rol: Madoka.",
    "src": "B040:6689",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Personality: Hypocrite.￥Role: Madoka.",
@@ -2247,15 +2254,15 @@
   {
    "off": 7590,
    "budget": 69,
-   "en": "＠緑▽Message￥If you have time to read￥this, play the game.",
+   "en": "＠緑▽Mensaje Si tienes tiempo￥para leer esto, juega el￥juego.",
    "src": "B040:6738",
    "carry": "exact",
-   "long": "＠緑Message: If you've got time￥to read this, you should get￥on with the game."
+   "long": "＠緑Mensaje: Si tienes tiempo￥para leer esto, deberías￥seguir con el juego."
   },
   {
    "off": 7659,
    "budget": 47,
-   "en": "＠緑Videophone: 56-4923.",
+   "en": "＠緑Videoteléfono: 56-4923.",
    "src": "B040:6807",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 25-0717.",
@@ -2265,30 +2272,31 @@
   {
    "off": 7706,
    "budget": 75,
-   "en": "＠緑Jun Asami. Born September 5,￥1971. Virgo. Blood type A.",
+   "en": "＠緑Jun Asami, nacido el 5 de￥septiembre de 1971. Blood￥type A.",
    "src": "B040:6854",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Jun Asami, nacido el 5 de￥septiembre de 1971. Virgo.￥Tipo sanguíneo A."
   },
   {
    "off": 7781,
    "budget": 57,
-   "en": "＠緑Personality: Stubborn and￥naive. Role: Design.",
+   "en": "＠緑Personalidad: Terca y￥ingenua. Rol: Diseño.",
    "src": "B040:6929",
    "carry": "exact"
   },
   {
    "off": 7838,
    "budget": 103,
-   "en": "＠緑▽Message￥A full game in my 2nd year.￥Hardship and setbacks, but a￥great education.",
+   "en": "＠緑▽Un juego completo en mi￥segundo año, dificultades y￥reveses, pero una gran￥educación.",
    "src": "B040:6986",
    "carry": "exact",
-   "long": "＠緑Message: My first full game￥project, in my second year￥at the company. It was one￥hardship after another, but￥I learned a lot.",
+   "long": "＠緑Mensaje: Mi primer proyecto￥de juego completo, en mi￥segundo año en la empresa.￥Fue una dificultad tras￥otra, pero aprendí mucho.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 7941,
    "budget": 47,
-   "en": "＠緑Videophone: 78-3465.",
+   "en": "＠緑Videoteléfono: 78-3465.",
    "src": "B040:7089",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 58-2809.",
@@ -2298,29 +2306,30 @@
   {
    "off": 7988,
    "budget": 75,
-   "en": "＠緑Tacchan. Born July 4, 1972.￥Cancer. Blood type B.",
+   "en": "＠緑Tacchan, nacido el 4 de￥julio de 1972.",
    "src": "B040:7136",
    "carry": "exact"
   },
   {
    "off": 8063,
    "budget": 49,
-   "en": "＠緑Personality: Short and￥stout. Role: 3D CG.",
+   "en": "Personalidad: corto y aturdido. Papel: CG 3D.",
    "src": "B040:7211",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Personalidad: corto y￥rechoncho. Rol: CG 3D."
   },
   {
    "off": 8112,
    "budget": 65,
-   "en": "＠緑▽Message￥Lucky to join such a title￥in my first year.",
+   "en": "Mensaje a Lucky para unirse a un título así en mi primer año.",
    "src": "B040:7260",
    "carry": "exact",
-   "long": "＠緑Message: I'm happy I could￥work on such a great game in￥my first year."
+   "long": "＠緑Mensaje: Estoy feliz de￥haber podido trabajar en un￥gran juego en mi primer año."
   },
   {
    "off": 8177,
    "budget": 47,
-   "en": "＠緑Videophone: 20-4673.",
+   "en": "＠緑Teléfono de vídeo: 20-4673.",
    "src": "B040:7325",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 59-7274.",
@@ -2330,50 +2339,52 @@
   {
    "off": 8224,
    "budget": 77,
-   "en": "＠緑Huggy. Born April 11, 1970.￥Aries. Blood type O.",
+   "en": "＠緑Huggy, nacido el 11 de abril￥de 1970. Aries. Tipo￥sanguíneo O.",
    "src": "B040:7372",
    "carry": "exact"
   },
   {
    "off": 8301,
    "budget": 67,
-   "en": "＠緑Personality: Loyal as a dog.￥Role: Looping intro demo.",
+   "en": "＠緑Personalidad: Leal como un￥perro.",
    "src": "B040:7449",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Personalidad: leal como un￥perro. Rol: introducción en￥bucle de demo."
   },
   {
    "off": 8368,
    "budget": 71,
-   "en": "＠緑Message: This gave me even￥more gray hairs. Oh, well.",
+   "en": "＠緑Mensaje: Esto me dio aún más￥pelos grises.",
    "src": "B040:7516",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Mensaje: Esto me ha dado aún￥más pelos grises. Oye, qué￥le vamos a hacer."
   },
   {
    "off": 8439,
    "budget": 77,
-   "en": "＠緑Kazuki Araki. Born March 14,￥1973. Pisces. Blood type AB.",
+   "en": "＠緑Kazuki Araki, nacido el 14￥de marzo de 1973.",
    "src": "B040:7587",
    "carry": "exact"
   },
   {
    "off": 8516,
    "budget": 59,
-   "en": "＠緑▽Role￥ some program or other￥▽Character￥ tail",
+   "en": "El papel de algún programa u otro La cola del personaje",
    "src": "B040:7664",
    "carry": "exact",
-   "long": "＠緑Role: Probably some of the￥programming. Personality:￥Tails."
+   "long": "＠緑Rol: probablemente parte del￥desarrollo de programación.￥Personalidad: colas."
   },
   {
    "off": 8575,
    "budget": 101,
-   "en": "＠緑Message: Everything in this￥world is tails. If only￥Snatchers had tails, too!",
+   "en": "＠緑Todo en este mundo son￥colas. ¡Si los Snatcher￥también tuvieran colas!",
    "src": "B040:7723",
    "carry": "exact"
   },
   {
    "off": 8676,
    "budget": 47,
-   "en": "＠緑Videophone: 88-0236.",
+   "en": "＠緑Teléfono de vídeo: 88-0236.",
    "src": "B040:7824",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 77-5014.",
@@ -2383,21 +2394,21 @@
   {
    "off": 8723,
    "budget": 77,
-   "en": "＠緑Takayuki Ando. Born August￥21, 1973. Leo. Blood type B.",
+   "en": "＠緑Takayuki Ando, nacido el 21￥de agosto de 1973.",
    "src": "B040:7871",
    "carry": "exact"
   },
   {
    "off": 8800,
    "budget": 65,
-   "en": "＠緑Role: I drew pixel art.￥Personality: Restless.",
+   "en": "＠緑Rol: dibujé arte de píxeles.￥Personalidad: inquieto.",
    "src": "B040:7948",
    "carry": "exact"
   },
   {
    "off": 8865,
    "budget": 71,
-   "en": "＠緑Message: Thank you for￥buying the Saturn version of￥Snatcher.",
+   "en": "＠緑Mensaje: Gracias por comprar￥la versión de Saturn de￥Snatcher.",
    "src": "B040:8013",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Message: Thank you for￥buying the PlayStation￥version of Snatcher.",
@@ -2407,7 +2418,7 @@
   {
    "off": 8936,
    "budget": 47,
-   "en": "＠緑Videophone: 76-1234.",
+   "en": "＠緑Teléfono de vídeo: 76-1234.",
    "src": "B040:8096",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 74-8500.",
@@ -2417,51 +2428,54 @@
   {
    "off": 8983,
    "budget": 77,
-   "en": "＠緑Kazuhiro Iwasaki. Born￥January 5, 1971. Capricorn.￥Blood type A.",
+   "en": "＠緑Kazuhiro Iwasaki, nacido el￥5 de enero de 1971.",
    "src": "B040:8143",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Kazuhiro Iwasaki, nacido el￥5 de enero de 1971.￥Capricornio. Tipo sanguíneo￥A."
   },
   {
    "off": 9060,
    "budget": 53,
-   "en": "＠緑Role: Package design.￥Personality: Simple.",
+   "en": "Role: diseño del paquete. Personalidad: simple.",
    "src": "B040:8220",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Rol: diseño del paquete.￥Personalidad: sencilla."
   },
   {
    "off": 9113,
    "budget": 69,
-   "en": "＠緑▽Message￥Can't imagine it being cold￥by release day.",
+   "en": "Mensaje No puedo imaginar que sea frío el día de la liberación.",
    "src": "B040:8273",
    "carry": "exact",
-   "long": "＠緑Message: It's hard to￥imagine it'll be cold by the￥time this comes out."
+   "long": "＠緑Mensaje: Es difícil imaginar￥que haga frío cuando salga."
   },
   {
    "off": 9182,
    "budget": 77,
-   "en": "＠緑Yohei Kiyohara. Born October￥9, 1971. Libra. Blood type￥O.",
+   "en": "＠緑Yohei Kiyohara, nacido el 9￥de octubre de 1971.",
    "src": "B040:8342",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Yohei Kiyohara, nacido el 9￥de octubre de 1971. Libra.￥Tipo sanguíneo O."
   },
   {
    "off": 9259,
    "budget": 63,
-   "en": "＠緑▽Character: not normal￥▽Role: I drew the pixel￥art.",
+   "en": "Caracter: no es normal Yo dibujé el arte de los píxeles.",
    "src": "B040:8419",
    "carry": "exact",
-   "long": "＠緑Personality: Anything but￥ordinary. Role: I drew pixel￥art."
+   "long": "＠緑Personalidad: Nada￥ordinario. Rol: dibujó arte￥de píxeles."
   },
   {
    "off": 9322,
    "budget": 75,
-   "en": "＠緑Message: Tell everyone how￥great Snatcher is!",
+   "en": "＠緑Mensaje: ¡Dígale a todo el￥mundo cuánto es genial￥Snatcher!",
    "src": "B040:8482",
    "carry": "exact"
   },
   {
    "off": 9397,
    "budget": 47,
-   "en": "＠緑Videophone: 49-8946.",
+   "en": "＠緑Telefono de vídeo: 49-8946.",
    "src": "B040:8557",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 96-7715.",
@@ -2471,65 +2485,67 @@
   {
    "off": 9444,
    "budget": 83,
-   "en": "＠緑Hideo Kojima. Born August￥24, 1963. Virgo. Pure Aa￥blood type.",
+   "en": "＠緑Hideo Kojima, nacido el 24￥de agosto de 1963. Virgo.￥Tipo A puro.",
    "src": "B040:8604",
    "carry": "exact"
   },
   {
    "off": 9527,
    "budget": 51,
-   "en": "＠緑Personality: Still stubborn￥and lonely.",
+   "en": "＠緑Personalidad: Todavía es￥terco y solitario.",
    "src": "B040:8687",
    "carry": "exact"
   },
   {
    "off": 9578,
    "budget": 73,
-   "en": "＠緑▽Message￥ In these seven years I￥married and became a father.",
+   "en": "＠緑▽En estos siete años me￥casé￥y me hice padre.",
    "src": "B040:8738",
    "carry": "exact",
-   "long": "＠緑Message: In these past seven￥years, I've married and￥become a father."
+   "long": "＠緑Mensaje: En estos últimos￥siete años, me he casado y￥me he convertido en padre."
   },
   {
    "off": 9651,
    "budget": 89,
-   "en": "＠緑Times have changed, but￥Snatcher still holds a￥special place in my heart.",
+   "en": "Los tiempos han cambiado, pero Snatcher todavía tiene un lugar especial en mi corazón.",
    "src": "B040:8811",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Los tiempos han cambiado,￥pero Snatcher todavía tiene￥un lugar especial en mi￥corazón."
   },
   {
    "off": 9740,
    "budget": 99,
-   "en": "＠緑I hope playing this game￥will stay with you too, as a￥cherished memory of your￥youth.",
+   "en": "Espero que jugar este juego se quede contigo también, como un preciado recuerdo de tu juventud.",
    "src": "B040:8900",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Espero que jugar este juego￥se quede contigo también,￥como un precioso recuerdo de￥tu juventud."
   },
   {
    "off": 9839,
    "budget": 79,
-   "en": "＠緑Rieko Komatsubara. Born￥March 12, 1974. Pisces.￥Blood type A.",
+   "en": "＠緑Rieko Komatsubara, nacida el￥12 de marzo de 1974.",
    "src": "B040:8999",
    "carry": "exact"
   },
   {
    "off": 9918,
    "budget": 71,
-   "en": "＠緑Role: I drew pixel art.￥Personality: Pachislot￥gambler.",
+   "en": "＠緑Rol: dibujó arte de píxeles.￥Personalidad: jugador de￥pachislot.",
    "src": "B040:9078",
    "carry": "exact"
   },
   {
    "off": 9989,
    "budget": 91,
-   "en": "＠緑▽Message￥Summer, and hot. No cooler￥at home. Ahh... the office￥is heaven.",
+   "en": "＠緑▽Mensaje de verano, y￥caliente. No hay más frío en￥casa.",
    "src": "B040:9149",
    "carry": "exact",
-   "long": "＠緑Message: It's summer, and￥it's hot! But I don't have￥air conditioning at home.￥The office is paradise."
+   "long": "＠緑Mensaje: Es verano y hace￥calor, pero no tengo aire￥acondicionado en casa; la￥oficina es un paraíso."
   },
   {
    "off": 10080,
    "budget": 47,
-   "en": "＠緑Videophone: 80-0349.",
+   "en": "＠緑Videoteléfono: 80-0349.",
    "src": "B040:9240",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 97-3312.",
@@ -2539,30 +2555,30 @@
   {
    "off": 10127,
    "budget": 83,
-   "en": "＠緑Yumiko Takahashi. Born￥January 26, 1975. Aquarius.￥Blood type A.",
+   "en": "＠緑Yumiko Takahashi, nacida el￥26 de enero de 1975.",
    "src": "B040:9287",
    "carry": "exact"
   },
   {
    "off": 10210,
    "budget": 55,
-   "en": "＠緑▽Character￥ messy, pushy, smug￥▽Role￥ art",
+   "en": "El carácter desordenado, agresivo, orgulloso Función",
    "src": "B040:9370",
    "carry": "exact",
-   "long": "＠緑Personality: Messy, pushy,￥and full of herself. Role:￥Pixel art."
+   "long": "＠緑Personalidad: Desordenada,￥insistente y orgullosa. Rol:￥Arte de píxeles."
   },
   {
    "off": 10265,
    "budget": 103,
-   "en": "＠緑▽Message￥I'm new. ...Don't mention￥the famous namesake (sob).￥Someone bring me new music.",
+   "en": "＠緑▽No menciones el famoso￥homónimo, alguien me traiga￥nueva música.",
    "src": "B040:9425",
    "carry": "exact",
-   "long": "＠緑Message: I'm new here.￥Please don't bring up the￥other person with my name.￥(Sob.) Someone give me some￥fresh music."
+   "long": "＠緑Mensaje: Soy nuevo aquí. Por￥favor no menciones a la otra￥persona con mi nombre.￥(Sob.) Alguien me dé música￥fres"
   },
   {
    "off": 10368,
    "budget": 47,
-   "en": "＠緑Videophone: 15-9360.",
+   "en": "＠緑Telefono de vídeo: 15-9360.",
    "src": "B040:9528",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 97-5126.",
@@ -2572,30 +2588,30 @@
   {
    "off": 10415,
    "budget": 79,
-   "en": "＠緑Makoto Toyama. Born￥September 27, 1970. Libra.￥Blood type O.",
+   "en": "＠緑Makoto Toyama, nacido el 27￥de septiembre de 1970.",
    "src": "B040:9575",
    "carry": "exact"
   },
   {
    "off": 10494,
    "budget": 67,
-   "en": "＠緑▽Character￥ exhausted￥▽Role￥ storyboards, art, pixels",
+   "en": "＠緑▽Personaje agotado￥▽Tales de papel, arte,￥píxeles",
    "src": "B040:9654",
    "carry": "exact",
-   "long": "＠緑Personality: Tired. Role:￥Storyboards, original￥artwork, pixel art."
+   "long": "＠緑Personalidad: Cansado.￥Papel: cuadros de cuentos,￥arte original, arte de￥píxeles."
   },
   {
    "off": 10561,
    "budget": 77,
-   "en": "＠緑▽Message￥I'd like an original next.￥But it'll be another port...",
+   "en": "＠緑▽Quiero un mensaje￥original,￥pero será otro puerto.",
    "src": "B040:9721",
    "carry": "exact",
-   "long": "＠緑Message: I'd like to work on￥an original game next. But￥it might be another port."
+   "long": "＠緑Me gustaría trabajar en un￥juego original, pero podría￥ser otro puerto."
   },
   {
    "off": 10638,
    "budget": 47,
-   "en": "＠緑Videophone: 13-0246.",
+   "en": "＠緑Telefono de vídeo: 13-0246.",
    "src": "B040:9798",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 573-013.",
@@ -2605,28 +2621,29 @@
   {
    "off": 10685,
    "budget": 81,
-   "en": "＠緑Naoya Hatsumi. Born April 7,￥1969. Aries. Blood type O.",
+   "en": "＠緑Naoya Hatsumi, nacido el 7￥de abril de 1969.",
    "src": "B040:9845",
    "carry": "exact"
   },
   {
    "off": 10766,
    "budget": 49,
-   "en": "＠緑Personality: Wild and fun.￥Role: Design.",
+   "en": "Personalidad: salvaje y divertido. Papel:",
    "src": "B040:9926",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Personalidad: salvaje y￥divertida. Papel: Diseño."
   },
   {
    "off": 10815,
    "budget": 55,
-   "en": "＠緑Message: Please keep￥supporting Konami.",
+   "en": "＠緑Por favor, sigan apoyando a￥Konami.",
    "src": "B040:9975",
    "carry": "exact"
   },
   {
    "off": 10870,
    "budget": 47,
-   "en": "＠緑Videophone: 98-7543.",
+   "en": "＠緑Videoteléfono: 98-7543.",
    "src": "B040:10030",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 29-6947.",
@@ -2636,30 +2653,30 @@
   {
    "off": 10917,
    "budget": 75,
-   "en": "＠緑Atsushi Mizutani. Born￥December 10, 1971.￥Sagittarius. Blood type A.",
+   "en": "＠緑Atsushi Mizutani, nacido el￥10 de diciembre de 1971.",
    "src": "B040:10357",
    "carry": "exact"
   },
   {
    "off": 10992,
    "budget": 73,
-   "en": "＠緑▽Character￥pretty cool!￥▽Message￥To make me happy,",
+   "en": "＠緑▽¡El carácter es muy bueno!￥▽Mensaje para hacerme￥feliz,",
    "src": "B040:10432",
    "carry": "exact",
-   "long": "＠緑Personality: Pretty cool!￥Message: If you'd like to￥make me happy,"
+   "long": "＠緑Personalidad: Muy bien.￥Mensaje: Si quieres hacerme￥feliz,"
   },
   {
    "off": 11065,
    "budget": 89,
-   "en": "＠緑write to Konami support,￥'make Mizutani happy' desk￥(ladies only, reply-paid).",
+   "en": "escriba al apoyo de Konami, \"hacer feliz a Mizutani\" escritorio (solo a las damas, pago",
    "src": "B040:10505",
    "carry": "exact",
-   "long": "＠緑write to Konami Customer￥Service, \"Make Mizutani￥Happy\" desk. Women only.￥Please use a reply-paid￥postcard."
+   "long": "＠緑escriba al servicio de￥atención al cliente de￥Konami, \"Make Mizutani￥Happy\" escritorio. Sólo para￥mujeres. Por favor, use una￥postal pagada con respuesta."
   },
   {
    "off": 11154,
    "budget": 47,
-   "en": "＠緑Videophone: 44-3667.",
+   "en": "＠緑Videoteléfono: 44-3667.",
    "src": "B040:10594",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 71-1220.",
@@ -2669,29 +2686,29 @@
   {
    "off": 11201,
    "budget": 75,
-   "en": "＠緑Kensuke Yoshitomi. Born June￥29, 1972. Cancer. Blood type￥O.",
+   "en": "＠緑Kensuke Yoshitomi, nacido el￥29 de junio de 1972.",
    "src": "B040:10836",
    "carry": "exact"
   },
   {
    "off": 11276,
    "budget": 59,
-   "en": "＠緑Personality: Depends on the￥day. Role: Scenario.",
+   "en": "＠緑Personalidad: depende del￥día.",
    "src": "B040:10911",
    "carry": "exact"
   },
   {
    "off": 11335,
    "budget": 95,
-   "en": "＠緑▽Message￥Poking into every corner￥like this is one proper way￥to play this game.",
+   "en": "＠緑▽Encargarse en cada esquina￥así es una forma apropiada￥de jugar este juego.",
    "src": "B040:10970",
    "carry": "exact",
-   "long": "＠緑Message: Poking into every￥little corner like this is￥one perfectly good way to￥play this game."
+   "long": "＠緑Mensaje: Entrar en cada￥rincón así es una forma￥perfectamente buena de jugar￥este juego."
   },
   {
    "off": 11430,
    "budget": 47,
-   "en": "＠緑Videophone: 53-0216.",
+   "en": "＠緑Telefono de vídeo: 53-0216.",
    "src": "B040:11065",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 52-7619.",
@@ -2701,44 +2718,47 @@
   {
    "off": 11477,
    "budget": 87,
-   "en": "＠緑God Adachi. Born 2500 BC.￥Blood type: 20,000 yen per￥bottle.",
+   "en": "Dios Adachi. Nacido en el año 2500 a.C. Tipo sanguíneo: 20.000 yenes por botella.",
    "src": "B040:11112",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Dios Adachi. Nacido en el￥año 2500 a.C. Tipo￥sanguíneo: 20.000 yenes por￥botella."
   },
   {
    "off": 11564,
    "budget": 73,
-   "en": "＠緑▽Sign  Gemini￥▽Role￥ sheets, mixing,￥ lookout, menace, prayer",
+   "en": "Signo Géminis Las hojas de papel, mezcla, vigilancia, amenaza, oración",
    "src": "B040:11199",
    "carry": "exact",
-   "long": "＠緑Gemini. Roles: Spreadsheets,￥music mixing, lookout,￥intimidation, prayer."
+   "long": "＠緑Roles: hojas de cálculo,￥mezcla de música,￥vigilancia, intimidación,￥oración."
   },
   {
    "off": 11637,
    "budget": 75,
-   "en": "＠緑Personality: A calm heart, a￥piercing stare, a filthy￥desk.",
+   "en": "Personalidad: Un corazón tranquilo, una mirada penetrante, un escritorio",
    "src": "B040:11272",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "＠緑Personalidad: Un corazón￥tranquilo, una mirada￥penetrante, un escritorio￥sucio."
   },
   {
    "off": 11712,
    "budget": 47,
-   "en": "＠緑Message: I mixed most of the￥music.",
+   "en": "Mensaje: Yo mezclé la mayor parte de la",
    "src": "B040:11349",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Mensaje: Yo mezclé la mayor￥parte de la música."
   },
   {
    "off": 11759,
    "budget": 115,
-   "en": "＠緑Lately I've been riding a￥Cub. My cool helmet gets￥everyone's attention. I get￥attention without it, too.",
+   "en": "＠緑Recientemente he estado￥montando un Cub y mi casco￥atractivo llama la atención￥de todos.",
    "src": "B040:11396",
    "carry": "exact"
   },
   {
    "off": 11874,
    "budget": 47,
-   "en": "＠緑Videophone: 33-5164.",
+   "en": "＠緑Teléfono de vídeo: 33-5164.",
    "src": "B040:11511",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 51-0606.",
@@ -2748,7 +2768,7 @@
   {
    "off": 11921,
    "budget": 61,
-   "en": "＠緑Sun Kida. Born February 18,￥1976.",
+   "en": "＠緑Sun Kida, nacido el 18 de￥febrero de 1976.",
    "src": "B040:11558",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Sun Kida. Born April 1,￥1990. Starting first grade￥soon.",
@@ -2758,23 +2778,25 @@
   {
    "off": 11982,
    "budget": 69,
-   "en": "＠緑Aquarius. Blood type B.￥Role: Still washing dishes.￥Personality: Selfish.",
+   "en": "Acuario, grupo sanguíneo B, papel: todavía lava platos,",
    "src": "B040:11647",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽Aquarius, type B￥▽Role  dishwashing￥▽Character  pudding and￥ bananas make me glad",
    "sim": 0.62,
-   "note": "re-adapted 2026-09-30: Saturn's own role/personality; new PS1 format"
+   "note": "re-adapted 2026-09-30: Saturn's own role/personality; new PS1 format",
+   "long": "＠緑Acuario, grupo sanguíneo B,￥papel: todavía lava platos,￥personalidad: egoísta."
   },
   {
    "off": 12051,
    "budget": 51,
-   "en": "＠緑▽Message￥Heart to heart, man and￥nature.",
-   "carry": "new"
+   "en": "Mensaje de corazón a corazón, hombre y naturaleza.",
+   "carry": "new",
+   "long": "＠緑▽Mensaje de corazón a￥corazón, hombre y￥naturaleza."
   },
   {
    "off": 12102,
    "budget": 47,
-   "en": "＠緑Videophone: 36-4892.",
+   "en": "＠緑Teléfono de vídeo: 36-4892.",
    "src": "B040:11511",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 51-0606.",
@@ -2784,37 +2806,38 @@
   {
    "off": 12149,
    "budget": 81,
-   "en": "＠緑Hiroe Noguchi. Born October￥12, 1972. Libra. Blood type￥O.",
+   "en": "＠緑Hiroe Noguchi, nacido el 12￥de octubre de 1972.",
    "src": "B040:11906",
    "carry": "exact"
   },
   {
    "off": 12230,
    "budget": 49,
-   "en": "＠緑▽Role￥ sound FX￥▽Character￥ big sis",
+   "en": "Sonido de roles FX El carácter de la hermana",
    "src": "B040:11987",
    "carry": "exact",
-   "long": "＠緑Role: Sound effects.￥Personality: Big sister."
+   "long": "＠緑Rol: efectos sonoros.￥Personalidad: hermana mayor."
   },
   {
    "off": 12279,
    "budget": 95,
-   "en": "＠緑▽Message￥I only joined this year, and￥at first I knew nothing at￥all.",
+   "en": "＠緑▽Mensaje al que solo me uní￥este año, y al principio no￥sabía nada.",
    "src": "B040:12036",
    "carry": "exact",
-   "long": "＠緑Message: I only joined the￥company this year. When I￥arrived, I didn't know the￥first thing about anything."
+   "long": "＠緑Mensaje: Sólo me uní a la￥compañía este año. Cuando￥llegué, no sabía la primera￥cosa sobre nada."
   },
   {
    "off": 12374,
    "budget": 77,
-   "en": "＠緑But lately I've started￥figuring things out. And now￥I'm worried.",
+   "en": "Pero últimamente he empezado a descubrir cosas y ahora estoy preocupado.",
    "src": "B040:12131",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Pero últimamente he empezado￥a descubrir cosas y ahora￥estoy preocupado."
   },
   {
    "off": 12451,
    "budget": 47,
-   "en": "＠緑Videophone: 90-9085.",
+   "en": "＠緑Teléfono de vídeo: 90-9085.",
    "src": "B040:12208",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 72-1012.",
@@ -2824,29 +2847,30 @@
   {
    "off": 12498,
    "budget": 89,
-   "en": "＠緑Noritada \"NOR\" Matsukawa.￥Born September 20, 1969.￥Virgo. Blood type B.",
+   "en": "＠緑Noritada \"NOR\" Matsukawa,￥nacido el 20 de septiembre￥de 1969.",
    "src": "B040:12255",
    "carry": "exact"
   },
   {
    "off": 12587,
    "budget": 73,
-   "en": "＠緑Role: Sound programming.￥Personality: Greasy and￥loves work.",
+   "en": "＠緑Role: Programación sonora.￥Personalidad: Grasa y ama￥trabajar.",
    "src": "B040:12344",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Rol: programación sonora.￥Personalidad: grasiento y le￥encanta trabajar."
   },
   {
    "off": 12660,
    "budget": 65,
-   "en": "＠緑▽Message￥No time to play games all￥day, you lot.",
+   "en": "＠緑▽No hay tiempo para jugar￥todo el día.",
    "src": "B040:12417",
    "carry": "exact",
-   "long": "＠緑Message: You guys can't just￥sit around playing games all￥day!"
+   "long": "＠緑¡No pueden quedarse sentados￥todo el día jugando!"
   },
   {
    "off": 12725,
    "budget": 47,
-   "en": "＠緑Videophone: 53-6044.",
+   "en": "＠緑Teléfono: 53-6044.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -2856,37 +2880,40 @@
   {
    "off": 12772,
    "budget": 73,
-   "en": "＠緑'Takao Yamagishi'￥▽Born￥ February 25, 1971￥▽Pisces, type O",
-   "carry": "new"
+   "en": "\"Takao Yamagishi\" Nacido el 25 de febrero de 1971 Piscis, tipo O",
+   "carry": "new",
+   "long": "＠緑\"Takao Yamagishi\"￥▽Nacido el 25 de febrero de￥1971￥▽Piscis, tipo O"
   },
   {
    "off": 12845,
    "budget": 65,
-   "en": "＠緑▽Role￥ scenario etc.￥▽Character￥ haphazard life",
+   "en": "＠緑▽Rol: escenario, etc.￥▽Personaje de vida al azar",
    "carry": "new"
   },
   {
    "off": 12910,
    "budget": 101,
-   "en": "＠緑▽Message￥Don't call me 'Yaba'!￥(sob) Folk far more intense￥than me are countless.",
+   "en": "＠緑▽¡No me llames 'Yaba'! ¡La￥gente mucho más intensa que￥yo son innumerables.",
    "carry": "new"
   },
   {
    "off": 13011,
    "budget": 79,
-   "en": "＠緑▽Message￥ So glad to join the port of￥'Snatchaa' I'd always￥wanted.",
-   "carry": "new"
+   "en": "Mensaje tan feliz de unirme al puerto de \"Snatchaa\" que siempre he querido.",
+   "carry": "new",
+   "long": "＠緑▽Mensaje tan feliz de￥unirme￥al puerto de \"Snatchaa\" que￥siempre he querido."
   },
   {
    "off": 13090,
    "budget": 77,
-   "en": "＠緑But the schedule's too￥tight!! (sob) I wanted to￥add more fun...",
-   "carry": "new"
+   "en": "¡Pero el horario es demasiado apretado! Quería agregar más diversión...",
+   "carry": "new",
+   "long": "＠緑¡Pero el horario es￥demasiado apretado! Quería￥agregar más diversión."
   },
   {
    "off": 13167,
    "budget": 47,
-   "en": "＠緑Videophone: 28-6682.",
+   "en": "＠緑Videoteléfono: 28-6682.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -2896,25 +2923,27 @@
   {
    "off": 13214,
    "budget": 81,
-   "en": "＠緑'Junko Koike'￥▽Born￥ January 23, 1972￥▽Aquarius, type AB",
+   "en": "＠緑\"Junko Koike\" ▽Nacida el 23￥de enero de 1972 ▽Acuario,￥tipo AB",
    "carry": "new"
   },
   {
    "off": 13295,
    "budget": 59,
-   "en": "＠緑▽Role￥ massage￥▽Character￥ eat, sleep, dance",
-   "carry": "new"
+   "en": "＠緑▽Masaje de papel￥▽Personaje comer, dormir,￥bailar",
+   "carry": "new",
+   "long": "＠緑▽Rol de masaje de papel￥▽Personaje que come,￥duerme, baila"
   },
   {
    "off": 13354,
    "budget": 43,
-   "en": "＠緑▽Message￥ Be nice to Marukodama too",
-   "carry": "new"
+   "en": "Mensaje, sea amable con Marukodama también",
+   "carry": "new",
+   "long": "＠緑▽Mensaje: sé amable con￥Marukodama también"
   },
   {
    "off": 13397,
    "budget": 47,
-   "en": "＠緑Videophone: 03-2128.",
+   "en": "＠緑Videoteléfono: 03-2128.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -2924,25 +2953,27 @@
   {
    "off": 13444,
    "budget": 75,
-   "en": "＠緑'Tadaaki Tsunashima'￥▽Born￥ June 29, 1970￥▽Cancer, type O",
-   "carry": "new"
+   "en": "\"Tadaaki Tsunashima\" Nacido el 29 de junio de 1970 Cáncer de tipo O",
+   "carry": "new",
+   "long": "＠緑\"Tadaaki Tsunashima\"￥▽Nacido el 29 de junio de￥1970 ▽Cáncer, tipo O"
   },
   {
    "off": 13519,
    "budget": 67,
-   "en": "＠緑▽Role￥ programs and chores￥▽Character￥ kind, terrifying",
+   "en": "＠緑▽Programas y tareas￥▽Carácter aterrador",
    "carry": "new"
   },
   {
    "off": 13586,
    "budget": 61,
-   "en": "＠緑▽Message￥ I want to make a game full￥of polygons.",
-   "carry": "new"
+   "en": "Mensaje que quiero hacer un juego lleno de polígonos.",
+   "carry": "new",
+   "long": "＠緑▽Mensaje: quiero hacer un￥juego lleno de polígonos"
   },
   {
    "off": 13647,
    "budget": 47,
-   "en": "＠緑Videophone: 47-0314.",
+   "en": "＠緑Telefono de vídeo: 47-0314.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -2952,26 +2983,29 @@
   {
    "off": 13694,
    "budget": 79,
-   "en": "＠緑'Mihoko Kimura'￥▽Born￥ January 16, 1970￥▽Southern Fish, type B",
+   "en": "\"Mihoko Kimura\" Nacido el 16 de enero de 1970 Pescado del sur, tipo B",
    "carry": "new",
-   "note": "南の魚座 = Piscis Austrinus, the joke sign"
+   "note": "南の魚座 = Piscis Austrinus, the joke sign",
+   "long": "＠緑\"Mihoko Kimura\"￥▽Nacido el 16 de enero de￥1970￥▽Pescado del sur, tipo B"
   },
   {
    "off": 13773,
    "budget": 45,
-   "en": "＠緑▽Role: design￥▽Character￥ east fox",
-   "carry": "new"
+   "en": "Role: diseño Personaje de zorro del este",
+   "carry": "new",
+   "long": "＠緑▽Role: diseño￥▽Personaje de zorro del￥este"
   },
   {
    "off": 13818,
    "budget": 79,
-   "en": "＠緑▽Message￥ How long have you been￥playing? Time to rest your￥eyes.",
-   "carry": "new"
+   "en": "＠緑▽Mensaje ¿Cuánto tiempo has￥estado jugando?",
+   "carry": "new",
+   "long": "＠緑▽Mensaje ¿Cuánto tiempo has￥estado jugando? Tiempo de￥descansar los ojos."
   },
   {
    "off": 13897,
    "budget": 47,
-   "en": "＠緑Videophone: 13-5953.",
+   "en": "＠緑Telefono de vídeo: 13-5953.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -2981,26 +3015,28 @@
   {
    "off": 13944,
    "budget": 77,
-   "en": "＠緑'Akinari Takaki'￥▽Born￥ November 13, 1970￥▽Scorpio, type A",
-   "carry": "new"
+   "en": "\"Akinari Takaki\" Nacido el 13 de noviembre de 1970 Escorpión, tipo A",
+   "carry": "new",
+   "long": "＠緑\"Akinari Takaki\"￥▽Nacido el 13 de noviembre￥de￥1970￥▽Escorpión, tipo A"
   },
   {
    "off": 14021,
    "budget": 51,
-   "en": "＠緑▽Role￥ program￥▽Character￥ mystery x5",
-   "carry": "new"
+   "en": "Programa de roles Misterio de carácter x5",
+   "carry": "new",
+   "long": "＠緑▽Programa de roles￥▽Misterio de carácter x5"
   },
   {
    "off": 14072,
    "budget": 95,
-   "en": "＠緑▽Message￥ 8F 6A 81 49￥ 88 C3 8D 86￥ 89 F0 93 C7",
+   "en": "＠緑▽Mensaje 8F 6A 81 49 88 C3￥8D￥86 89 F0 93 C7",
    "carry": "new",
    "note": "hex bytes as in the jp (a Shift-JIS puzzle), kept"
   },
   {
    "off": 14167,
    "budget": 47,
-   "en": "＠緑Videophone: 33-3288.",
+   "en": "＠緑Videoteléfono: 33-3288",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3010,25 +3046,27 @@
   {
    "off": 14214,
    "budget": 77,
-   "en": "＠緑'Shoichiro Hirata'￥▽Born￥ October 14, 1968￥▽Libra, type O",
+   "en": "＠緑\"Shoichiro Hirata\"￥▽Nacido el 14 de octubre de￥1968￥▽Libra, tipo O",
    "carry": "new"
   },
   {
    "off": 14291,
    "budget": 41,
-   "en": "＠緑▽Role: cook￥▽Character: mild",
-   "carry": "new"
+   "en": "Role: cocinero Características: suave",
+   "carry": "new",
+   "long": "＠緑▽Rol: cocinero ▽Carácter:￥suave"
   },
   {
    "off": 14332,
    "budget": 31,
-   "en": "＠緑▽Message￥Had your rice?",
-   "carry": "new"
+   "en": "¿Tiene el arroz en el mensaje?",
+   "carry": "new",
+   "long": "＠緑▽¿Tiene el mensaje del￥arroz?"
   },
   {
    "off": 14363,
    "budget": 47,
-   "en": "＠緑Videophone: 72-9709.",
+   "en": "＠緑Videoteléfono: 72-9709",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3038,26 +3076,27 @@
   {
    "off": 14410,
    "budget": 73,
-   "en": "＠緑'Keizo Nakamura'￥▽Born￥ April 8, 1963￥▽Aries, type O",
+   "en": "＠緑'Keizo Nakamura'￥▽Nacido el 8 de abril de￥1963￥▽Aries, tipo O",
    "carry": "new"
   },
   {
    "off": 14483,
    "budget": 59,
-   "en": "＠緑▽Role￥ sound FX￥▽Character￥ average Japanese",
-   "carry": "new"
+   "en": "Sonido de roles FX Promedio de caracteres japonés",
+   "carry": "new",
+   "long": "＠緑▽Sonido de rol FX￥▽Carácter promedio japonés"
   },
   {
    "off": 14542,
    "budget": 39,
-   "en": "＠緑▽Message￥Heat and cold pass.",
+   "en": "＠緑▽Mensaje: calor y frío￥pasan",
    "carry": "new",
    "note": "暑さ寒さも彼岸まで, the proverb"
   },
   {
    "off": 14581,
    "budget": 47,
-   "en": "＠緑Videophone: 99-7412.",
+   "en": "＠緑Videoteléfono: 99-7412",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3067,25 +3106,27 @@
   {
    "off": 14628,
    "budget": 75,
-   "en": "＠緑'Akiropito'￥▽Born￥ January 25, 2017￥▽Aquarius, type A",
+   "en": "＠緑\"Akiropito\"￥▽Nacido el 25 de enero de￥2017￥▽Acuario, tipo A",
    "carry": "new"
   },
   {
    "off": 14703,
    "budget": 57,
-   "en": "＠緑▽Role￥ special agent￥▽Character￥ scatterbrain",
-   "carry": "new"
+   "en": "Agente especial de papel Cerebro disperso de carácter",
+   "carry": "new",
+   "long": "＠緑▽Rol: agente especial￥▽Carácter: distraído"
   },
   {
    "off": 14760,
    "budget": 81,
-   "en": "＠緑▽Message￥Died on day one, a bomb slip￥taking 500 civilians with￥him.",
-   "carry": "new"
+   "en": "Mensaje murió el primer día, una bomba que llevaba 500 civiles con él.",
+   "carry": "new",
+   "long": "＠緑▽Mensaje: murió el primer￥día, una bomba que se llevó￥a 500 civiles con él"
   },
   {
    "off": 14841,
    "budget": 47,
-   "en": "＠緑Videophone: 81-5223.",
+   "en": "＠緑Videoteléfono: 81-5223",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3095,26 +3136,26 @@
   {
    "off": 14888,
    "budget": 29,
-   "en": "＠緑￥   N I J I N O 10 !!",
+   "en": "＠緑¡N I J I N O 10!",
    "carry": "new",
    "note": "虫工里予 = 虹野 split into radicals (fan code); spaced letters stand in"
   },
   {
    "off": 14917,
    "budget": 73,
-   "en": "＠緑'Saki Nijino'￥▽Born￥ January 13￥▽Capricorn, type A",
+   "en": "＠緑\"Saki Nijino\" ▽Nacida el 13￥de enero ▽Capricornio,￥tipo A",
    "carry": "new"
   },
   {
    "off": 14990,
    "budget": 71,
-   "en": "＠緑▽Height￥ 156cm￥▽Measurements￥ B 81cm W 59cm H 82cm",
+   "en": "＠緑▽Altura de 156 cm￥▽Mediciones B 81cm W 59cm H￥82cm",
    "carry": "new"
   },
   {
    "off": 15061,
    "budget": 49,
-   "en": "＠緑Videophone:￥ωωωω △×○−△△×",
+   "en": "＠緑El videoteléfono: ωωωω￥△×○−△△×",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3124,72 +3165,74 @@
   {
    "off": 15110,
    "budget": 77,
-   "en": "＠緑Kazuhisa Hashimoto. Born￥November 16, 1958.￥Scorpio. Blood type B.",
+   "en": "＠緑Kazuhisa Hashimoto. Nacido￥el 16 de noviembre de 1958.￥Escorpio.",
    "src": "B040:12529",
    "carry": "exact"
   },
   {
    "off": 15187,
    "budget": 45,
-   "en": "＠緑Role: Janitor. Personality:￥Harmless.",
+   "en": "Papel: Janitor. Personalidad: Inofensivo.",
    "src": "B040:12606",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "＠緑Papel: conserje.￥Personalidad: Inofensivo."
   },
   {
    "off": 15232,
    "budget": 47,
-   "en": "＠緑Message: Keep showing Konami￥some love!",
+   "en": "Mensaje: ¡Sigue mostrando algo de amor a",
    "src": "B040:12653",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Mensaje: ¡Sigue mostrando￥algo de amor a Konami!"
   },
   {
    "off": 15279,
    "budget": 23,
-   "en": "    ＠緑'Madoka'",
+   "en": "    ＠緑\"Madoka\"",
    "src": "B040:12700",
    "carry": "exact"
   },
   {
    "off": 15302,
    "budget": 75,
-   "en": "＠緑▽Age unknown Schoolgirl￥Granddaughter of Dr Murdock￥ of Donburi",
+   "en": "＠緑▽No se conoce su edad Niña￥de￥Dr. Murdock de Donburi",
    "src": "B040:12723",
    "carry": "exact",
-   "long": "＠緑Age unknown. Middle school￥student. Granddaughter of￥Dr. Murdock, a scientist on￥Donburi Island."
+   "long": "＠緑Edad desconocida, estudiante￥de secundaria, nieta del Dr.￥Murdock, científico de la￥isla de Donburi."
   },
   {
    "off": 15377,
    "budget": 103,
-   "en": "＠緑Her hobby is baking cookies.￥But chasing new recipes so￥hard, she has yet to make a￥normal one.",
+   "en": "Su pasatiempo es hornear galletas pero perseguir nuevas recetas tan duro que aún no ha hecho una",
    "src": "B040:12798",
    "carry": "exact",
-   "long": "＠緑She enjoys making cookies,￥but her obsession with new￥recipes means she's never￥made a normal batch.",
+   "long": "＠緑Le gusta hacer galletas,￥pero su obsesión por nuevas￥recetas significa que nunca￥ha hecho un lote normal.",
    "note": "row 2 re-wrapped at 14"
   },
   {
    "off": 15480,
    "budget": 67,
-   "en": "＠緑Reports say they wiped out￥poison gas on the island.",
+   "en": "Los informes dicen que eliminaron el gas venenoso en la isla.",
    "src": "B040:12901",
    "carry": "exact",
-   "long": "＠緑Reports say her cookies are￥powerful enough to eliminate￥the poison gas that attacked￥the island."
+   "long": "＠緑Los informes dicen que sus￥galletas son lo￥suficientemente poderosas￥como para eliminar el gas￥venenoso que atacó la isla."
   },
   {
    "off": 15547,
    "budget": 59,
-   "en": "＠緑An ordinary girl, yet￥trouble follows her around.",
+   "en": "＠緑Una chica común, pero con￥problemas.",
    "src": "B040:12968",
    "carry": "exact",
-   "long": "＠緑She ought to be an ordinary￥girl, but somehow she keeps￥getting caught up in￥trouble."
+   "long": "＠緑Debería ser una chica￥ordinaria, pero de alguna￥manera se queda atrapada en￥problemas."
   },
   {
    "off": 15606,
    "budget": 31,
-   "en": "＠緑Best work 'Squid Cookie'",
+   "en": "El mejor trabajo 'Squid",
    "src": "B040:13027",
    "carry": "exact",
-   "long": "＠緑Signature creation: Squid￥Ink Cookies."
+   "long": "＠緑Firma: Galletas de tinta de￥calamar."
   },
   {
    "off": 15637,
@@ -3201,50 +3244,51 @@
   {
    "off": 15668,
    "budget": 51,
-   "en": "＠緑Age: 24. Popular Hologram￥Vision actress.",
+   "en": "Edad: 24. Actrice popular de Holograma Vision.",
    "src": "B040:13089",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Edad: 24. Actriz popular de￥Visión Holográfica."
   },
   {
    "off": 15719,
    "budget": 105,
-   "en": "＠緑▽Discovered dancing at￥Outer Heaven by director￥Ridley Scotty, who gave her￥her debut.",
+   "en": "＠緑▽Descubrió bailar en Outer￥Heaven por el director￥Ridley Scotty, quien le dio￥su debut.",
    "src": "B040:13140",
    "carry": "exact",
-   "long": "＠緑Director Ridley Scotty￥discovered her while she was￥working as a dancer at Outer￥Heaven, launching her acting￥career."
+   "long": "＠緑El director Ridley Scotty la￥descubrió mientras trabajaba￥como bailarina en Outer￥Heaven, lanzando su carrera￥como actriz."
   },
   {
    "off": 15824,
    "budget": 91,
-   "en": "＠緑'40 Kobe International Film￥Festival Best Actress.￥'41 Cannes Special Jury￥Prize.",
+   "en": "'40 mejor actriz del Festival Internacional de Cine de Kobe. '41 Premio especial del",
    "src": "B040:13245",
    "carry": "exact",
-   "long": "＠緑Best Actress, 2040 Kobe￥International Film Festival.￥Special Jury Prize, 2041￥Cannes Film Festival.",
+   "long": "＠緑Mejor actriz, 2040 Kobe￥International Film Festival.￥Premio especial del jurado,￥2041 Cannes Film Festival.",
    "note": "row 1,2 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 15915,
    "budget": 55,
-   "en": "＠緑Oscar nominee two years￥running, '41 and '42.",
+   "en": "＠緑Nominado al Oscar dos años￥seguidos, 41 y 42.",
    "src": "B040:13336",
    "carry": "exact",
-   "long": "＠緑Oscar nominee for two￥consecutive years, 2041 and￥2042."
+   "long": "＠緑Nominado al Oscar por dos￥años consecutivos, 2041 y￥2042."
   },
   {
    "off": 15970,
    "budget": 107,
-   "en": "＠緑Notable holograms 'Bolero of￥Dangerous Love (39)' 'Kiss￥of the Bees (41)' 'Beyond￥Sorrow (41)",
+   "en": "Hologramas notables \"Bolero del amor peligroso\" (39) \"Beso de las abejas\" (41) \"Más allá del dolor (41)",
    "src": "B040:13391",
    "carry": "exact",
-   "long": "＠緑Notable holographic films:￥Bolero of Dangerous Love￥(2039), Kiss of the Honeybee￥(2041), Beyond Sorrow￥(2041)."
+   "long": "＠緑Películas holográficas￥notables: Bolero del amor￥peligroso (2039), El beso de￥la abeja (2041), Más allá de￥la pena (2041)."
   },
   {
    "off": 16077,
    "budget": 43,
-   "en": "＠緑▽Height 175cm ▽Blood type￥O",
+   "en": "Alturas de 175 cm Tipo sanguíneo O",
    "src": "B040:13498",
    "carry": "exact",
-   "long": "＠緑Height: 175 centimeters.￥Blood type O."
+   "long": "＠緑Altura: 175 centímetros.￥Tipo sanguíneo O."
   },
   {
    "off": 16120,
@@ -3252,19 +3296,19 @@
    "en": "＠緑▽B 87cm W 59cm H 88cm",
    "src": "B040:13541",
    "carry": "exact",
-   "long": "＠緑Bust: 87 centimeters. Waist:￥59 centimeters. Hips: 88￥centimeters."
+   "long": "＠緑Bust: 87 centímetros.￥cintura: 59 centímetros.￥caderas: 88 centímetros."
   },
   {
    "off": 16177,
    "budget": 29,
-   "en": "＠緑Ivan Rodriguez",
+   "en": "＠緑Ivan Rodríguez",
    "src": "B040:13598",
    "carry": "exact"
   },
   {
    "off": 16206,
    "budget": 71,
-   "en": "＠緑Age: 27. Unmarried. Amateur￥aero surfer.",
+   "en": "＠緑27 años, soltero, surfista￥de aire aficionado.",
    "src": "B040:13627",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Age: 27. Unmarried. Amateur￥air surfer. Family: none.",
@@ -3274,23 +3318,23 @@
   {
    "off": 16277,
    "budget": 99,
-   "en": "＠緑▽Address SN district, South￥ Itayado 5-22￥ (outside data control)￥▽Family: none",
+   "en": "＠緑▽Distrito SN, Itayado Sur￥5-22 (fuera de control de￥datos)￥▽Familia: ninguno",
    "src": "B040:13712",
    "carry": "exact",
-   "long": "＠緑Address: 5-22 South Itayado,￥SN District. Note: outside￥the information network.￥Family: none."
+   "long": "＠緑Dirección: 5-22 Sur Itayado,￥Distrito SN. Nota: fuera de￥la red de información.￥Familia: ninguno."
   },
   {
    "off": 16376,
    "budget": 57,
-   "en": "＠緑Home searched as a Snatcher￥suspect; held on drug.",
+   "en": "La casa fue registrada como un sospechoso de Snatcher;",
    "src": "B040:13811",
    "carry": "exact",
-   "long": "＠緑His home was searched on￥suspicion of being a￥Snatcher. Arrested for￥illegal drug possession."
+   "long": "＠緑Su casa fue registrada por￥sospecha de ser un Snatcher￥y fue arrestada por posesión￥ilegal de drogas."
   },
   {
    "off": 16433,
    "budget": 71,
-   "en": "＠緑Age: 27. Unmarried. Amateur￥aero surfer.",
+   "en": "＠緑27 años, soltero, surfista￥de aire aficionado.",
    "src": "B040:13868",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Age: 27. Unmarried. Amateur￥air surfer. Family: none.",
@@ -3300,134 +3344,140 @@
   {
    "off": 16504,
    "budget": 91,
-   "en": "＠緑▽Address SN district, South￥Itayado 5-22￥ (outside data control)￥▽Family: none",
+   "en": "＠緑▽Distrito SN, Itayado Sur￥5-22 (fuera de control de￥datos)￥▽Familia: ninguno",
    "src": "B040:13953",
    "carry": "exact",
-   "long": "＠緑Address: 5-22 South Itayado,￥SN District. Note: outside￥the information network.￥Family: none."
+   "long": "＠緑Dirección: 5-22 Sur Itayado,￥Distrito SN. Nota: fuera de￥la red de información.￥Familia: ninguno."
   },
   {
    "off": 16595,
    "budget": 25,
-   "en": "＠緑Data search failed.",
+   "en": "La búsqueda de datos",
    "src": "B040:14044",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑La búsqueda de datos falló."
   },
   {
    "off": 16620,
    "budget": 67,
-   "en": "＠緑Your ID cannot clear the￥security level on this data.",
+   "en": "Su identificación no puede limpiar el nivel de seguridad de estos",
    "src": "B040:14069",
    "carry": "exact",
-   "long": "＠緑Your ID does not have the￥security clearance needed to￥access this data."
+   "long": "＠緑Su identificación no tiene￥el nivel de seguridad￥necesario para acceder a￥estos datos."
   },
   {
    "off": 16687,
    "budget": 69,
-   "en": "＠緑An ID with level 7 clearance￥is required to unlock￥access.",
+   "en": "Se requiere una identificación con autorización de nivel 7 para",
    "src": "B040:14136",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Se requiere una￥identificación con￥autorización de nivel 7 para￥desbloquear el acceso."
   },
   {
    "off": 16756,
    "budget": 45,
-   "en": "Why can't I access my own data?",
+   "en": "¿Por qué no puedo acceder a mis propios",
    "src": "B040:14205",
    "carry": "candidate_ok",
    "en_candidate": "Why can't I access my own data?",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "¿Por qué no puedo acceder a mis propios￥datos?"
   },
   {
    "off": 16801,
    "budget": 29,
-   "en": "＠緑Data search failed.",
+   "en": "La búsqueda de datos falló.",
    "src": "B040:14248",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑La búsqueda de datos falló."
   },
   {
    "off": 16830,
    "budget": 65,
-   "en": "＠緑Your ID cannot clear the￥security level on this data",
+   "en": "Su identificación no puede limpiar el nivel de seguridad de",
    "src": "B040:14277",
    "carry": "exact",
-   "long": "＠緑Your ID does not have the￥security clearance needed to￥access this data."
+   "long": "＠緑Su identificación no tiene￥el nivel de seguridad￥necesario para acceder a￥estos datos."
   },
   {
    "off": 16895,
    "budget": 49,
-   "en": "Why can't I access Jamie's data?",
+   "en": "¿Por qué no puedo acceder a los datos de￥Jamie?",
    "src": "B040:14342",
    "carry": "exact"
   },
   {
    "off": 16944,
    "budget": 23,
-   "en": "   ＠緑'Chin Shu Ho'",
+   "en": "   ＠緑\"Chin Shu Ho\"",
    "src": "B040:14391",
    "carry": "exact"
   },
   {
    "off": 16967,
    "budget": 21,
-   "en": "＠緑Jobless Age 41",
+   "en": "41 años de desempleo",
    "src": "B040:14414",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑41 años, en paro"
   },
   {
    "off": 16988,
    "budget": 85,
-   "en": "＠緑▽Record￥Mar 2038: charged over￥illegal host-mother work;￥senior licence cut.",
+   "en": "Registro de marzo 2038: cargado por trabajo ilegal de madre anfitriona; reducción de",
    "src": "B040:14435",
    "carry": "exact",
-   "long": "＠緑Record: March 2038. Referred￥for prosecution for illegal￥Host Mother operations.￥Advanced medical license￥revoked.",
+   "long": "＠緑Registro: marzo de 2038.￥Enviado a procesamiento por￥operaciones ilegales de la￥Madre Huésped.",
    "note": "row 2 re-wrapped at 14"
   },
   {
    "off": 17073,
    "budget": 85,
-   "en": "＠緑Sep 2040: arrested for an￥unlicensed clinic (Queen);￥licence gone.",
+   "en": "Septiembre 2040: arrestado por una clínica sin licencia (Queen); licencia perdida.",
    "src": "B040:14520",
    "carry": "rebroken",
-   "long": "＠緑September 2040. Arrested for￥operating an unlicensed￥clinic, Queen Hospital.￥Intermediate medical license￥suspended.",
+   "long": "＠緑Septiembre de 2040,￥arrestado por operar una￥clínica sin licencia,￥Hospital Queen.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 17158,
    "budget": 107,
-   "en": "＠緑May 2041. Permanently barred￥from operating for violating￥physical containment safety￥standards.",
+   "en": "mayo de 2041. Prohibido de operar permanentemente por violar las normas de seguridad de contención física.",
    "src": "B040:14601",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Mayo de 2041. Prohibido de￥operar permanentemente por￥incumplimiento de normas de￥seguridad física."
   },
   {
    "off": 17265,
    "budget": 47,
-   "en": "＠緑Family: none. No updated￥data for 2042.",
+   "en": "＠緑No hay datos actualizados￥para 2042.",
    "src": "B040:14708",
    "carry": "exact"
   },
   {
    "off": 17312,
    "budget": 81,
-   "en": "＠緑Sep 2040: arrested for an￥unlicensed clinic (Queen);￥licence gone.",
+   "en": "Septiembre 2040: arrestado por una clínica sin licencia (Queen); licencia",
    "src": "B040:14520",
    "carry": "exact",
-   "long": "＠緑September 2040. Arrested for￥operating an unlicensed￥clinic, Queen Hospital.￥Intermediate medical license￥suspended."
+   "long": "＠緑Septiembre de 2040,￥arrestado por operar una￥clínica sin licencia,￥Hospital Queen."
   },
   {
    "off": 17393,
    "budget": 33,
-   "en": "￥ ＠緑Level class ID confirmed",
+   "en": "Identificación de clase de nivel",
    "src": "B040:14755",
    "carry": "exact",
-   "long": "＠緑ID clearance level￥confirmed."
+   "long": "＠緑Se confirmó el nivel de￥autorización de￥identificación."
   },
   {
    "off": 17426,
    "budget": 87,
-   "en": "＠赤Classified to protect the￥subject and their kin.￥Disclosure is forbidden.",
+   "en": "＠赤Se clasificó para proteger al sujeto y￥sus parientes.",
    "src": "B040:14788",
    "carry": "exact",
-   "long": "＠赤This data is strictly confidential￥to protect the subject and their￥relatives. Disclosure is prohibited."
+   "long": "＠赤Estos datos son estrictamente￥confidenciales para proteger al sujeto y￥a sus familiares. Su divulgación está￥prohibida."
   },
   {
    "off": 17513,
@@ -3439,49 +3489,50 @@
   {
    "off": 17542,
    "budget": 93,
-   "en": "＠緑Age: 55. Unmarried. JUNKER￥Mechanic. Former scientific￥staff member of RUG HUNT.",
+   "en": "Edad: 55 años, soltero, mecánico JUNKER, ex miembro del personal científico de RUG HUNT.",
    "src": "B040:14904",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Edad: 55 años, soltero,￥mecánico JUNKER, ex miembro￥del personal científico de￥RUG HUNT."
   },
   {
    "off": 17635,
    "budget": 89,
-   "en": "＠緑▽Lost his parents in the￥Catastrophe, raised by the￥state.￥Doctorate at 14.",
+   "en": "Perdieron a sus padres en la Catástrofe, criado por el estado. Doctorado a los 14.",
    "src": "B040:14997",
    "carry": "exact",
-   "long": "＠緑Orphaned by the Catastrophe,￥he entered government care￥as a young child. He earned￥his doctorate at just￥fourteen."
+   "long": "＠緑Huérfano por la Catástrofe,￥entró en la atención del￥gobierno cuando era un niño￥pequeño y obtuvo su￥doctorado a los catorce￥años."
   },
   {
    "off": 17724,
    "budget": 85,
-   "en": "＠緑In World War III he devised￥many new weapons on￥development staff, drawing",
+   "en": "En la Tercera Guerra Mundial ideó muchas nuevas armas en el personal de desarrollo,",
    "src": "B040:15086",
    "carry": "exact",
-   "long": "＠緑During World War III, he￥attracted attention by￥designing numerous new￥weapons as a military￥weapons developer."
+   "long": "＠緑Durante la Tercera Guerra￥Mundial, atrajo la atención￥al diseñar numerosas armas￥nuevas como desarrollador de￥armas militares."
   },
   {
    "off": 17809,
    "budget": 67,
-   "en": "＠緑After the war he moved to￥NASA and worked on ramjets.",
+   "en": "＠緑Después de la guerra se mudó￥a la NASA y trabajó en￥ramjets.",
    "src": "B040:15171",
    "carry": "exact",
-   "long": "＠緑After the war, he moved to￥NASA and worked on ramjet￥engine development."
+   "long": "＠緑Después de la guerra, se￥trasladó a la NASA y trabajó￥en el desarrollo de￥estatorreactores."
   },
   {
    "off": 17876,
    "budget": 53,
-   "en": "＠緑Three Nobel prizes and one￥Fields Medal.",
+   "en": "＠緑Tres premios Nobel y una￥Medalla Fields.",
    "src": "B040:15238",
    "carry": "exact",
-   "long": "＠緑He has received three Nobel￥Prizes and one Fields Medal."
+   "long": "＠緑Ha recibido tres premios￥Nobel y una Medalla Fields."
   },
   {
    "off": 17929,
    "budget": 63,
-   "en": "＠緑▽Height 168cm ▽Weight￥65kg ▽Blood type O",
+   "en": "＠緑▽Alto 168 cm ▽Peso de 65￥kg ▽Tipo sanguíneo O",
    "src": "B040:15291",
    "carry": "exact",
-   "long": "＠緑Height: 168 centimeters.￥Weight: 65 kilograms. Blood￥type O."
+   "long": "＠緑Alto: 168 centímetros. Peso:￥65 kilogramos. Tipo de￥sangre O."
   },
   {
    "off": 17992,
@@ -3493,7 +3544,7 @@
   {
    "off": 18023,
    "budget": 85,
-   "en": "＠緑Age: 29. Independent taxi￥driver. Wife: Lisa, age 25.",
+   "en": "＠緑Edad: 29. conductor de taxi￥independiente. esposa: Lisa,￥25 años.",
    "src": "B040:15385",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -3501,36 +3552,37 @@
   {
    "off": 18108,
    "budget": 79,
-   "en": "＠緑Address: Domitle Okamoto,￥Apartment 202, 3-7 New￥Okamoto, MR District.",
+   "en": "Dirección: Domitle Okamoto, Apartamento 202, 3-7 Nueva Okamoto, Distrito MR.",
    "src": "B040:15472",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Address: Doktor Okamoto,￥Apartment 202, 3-8 New￥Okamoto, MR District.",
    "sim": 0.95,
-   "note": "re-adapted 2026-09-30: own address (Domitle, 3-7) kept; new PS1 format"
+   "note": "re-adapted 2026-09-30: own address (Domitle, 3-7) kept; new PS1 format",
+   "long": "＠緑Dirección: Domitle Okamoto,￥Apartamento 202, 3-7 Nueva￥Okamoto, Distrito MR."
   },
   {
    "off": 18187,
    "budget": 89,
-   "en": "＠緑Identified as a Snatcher and￥disposed of by bounty hunter￥Randam Hajile.",
+   "en": "Identificado como un secuestrador y eliminado por el cazador de recompensas Randam",
    "src": "B040:15551",
    "carry": "exact",
-   "long": "＠緑Identified as a Snatcher￥during an investigation and￥eliminated by bounty hunter￥Randam Hajile."
+   "long": "＠緑Identificado como un￥Snatcher durante una￥investigación y eliminado￥por el cazador de￥recompensas Randam Hajile."
   },
   {
    "off": 18276,
    "budget": 43,
-   "en": "＠緑His own body has not been￥found.",
+   "en": "Su propio cuerpo no ha sido encontrado.",
    "src": "B040:15640",
    "carry": "exact",
-   "long": "＠緑The real Freddy's body has￥not yet been found."
+   "long": "＠緑El cuerpo real de Freddy aún￥no ha sido encontrado."
   },
   {
    "off": 18319,
    "budget": 37,
-   "en": "＠緑 ＠緑Level class ID confirmed",
+   "en": "Identificación de clase de nivel",
    "src": "B040:15683",
    "carry": "exact",
-   "long": "＠緑＠緑ID clearance level￥confirmed."
+   "long": "＠緑＠緑Se confirmó el nivel de￥autorización de￥identificación."
   },
   {
    "off": 18356,
@@ -3542,40 +3594,41 @@
   {
    "off": 18387,
    "budget": 33,
-   "en": "＠緑Age: 46. Chief of JUNKER.",
+   "en": "＠緑46 años, jefe de JUNKER.",
    "src": "B040:15751",
    "carry": "exact"
   },
   {
    "off": 18420,
    "budget": 113,
-   "en": "＠緑▽Snatcher countermeasure￥head in FOX HOUND, then￥anti-Snatcher squad leader,￥then JUNKER Chief.",
+   "en": "Snatcher jefe de contramedidas en Fox Hound, luego líder del escuadrón anti-Snatcher, luego Jefe de JUNKER.",
    "src": "B040:15784",
    "carry": "exact",
-   "long": "＠緑Appointed Chief of JUNKER￥after heading FOXHOUND's￥anti-Snatcher headquarters￥and the special￥anti-Snatcher unit."
+   "long": "＠緑Nombrado Jefe de JUNKER￥después de encabezar el￥cuartel general￥anti-Snatcher de FOXHOUND y￥la unidad especial￥anti-Snatcher."
   },
   {
    "off": 18533,
    "budget": 89,
-   "en": "＠緑In his twenties he taught￥strategy with the high-tech￥special force FOX HOUND.",
+   "en": "En sus veinte años enseñó estrategia con la fuerza especial de alta tecnología Fox",
    "src": "B040:15897",
    "carry": "exact",
-   "long": "＠緑In his twenties, he served￥as a strategy instructor in￥the high-tech special forces￥unit FOXHOUND."
+   "long": "＠緑A los veinte años, sirvió￥como instructor de￥estrategia en la unidad de￥fuerzas especiales de alta￥tecnología FOXHOUND."
   },
   {
    "off": 18622,
    "budget": 57,
-   "en": "＠緑Competed in judo at the 2028￥Wellington Olympics.",
+   "en": "Compitió en judo en los Juegos Olímpicos de Wellington",
    "src": "B040:15986",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Compitió en judo en los￥Juegos Olímpicos de￥Wellington de 2028."
   },
   {
    "off": 18679,
    "budget": 63,
-   "en": "＠緑▽Height 180cm ▽Weight￥75kg ▽Blood type B",
+   "en": "Altura de 180 cm Peso de 75 kg Grupo sanguíneo B",
    "src": "B040:16043",
    "carry": "exact",
-   "long": "＠緑Height: 180 centimeters.￥Weight: 75 kilograms. Blood￥type B."
+   "long": "＠緑Altura: 180 centímetros.￥Peso: 75 kilogramos. Tipo de￥sangre B."
   },
   {
    "off": 18742,
@@ -3587,45 +3640,45 @@
   {
    "off": 18771,
    "budget": 63,
-   "en": "＠緑▽23, unmarried￥ JUNKER HQ receptionist￥ and operator.",
+   "en": "23, soltero recepcionista y operador de la sede de JUNKER.",
    "src": "B040:16135",
    "carry": "exact",
-   "long": "＠緑Age: 23. Unmarried.￥Receptionist and Operator at￥JUNKER headquarters."
+   "long": "＠緑Edad: 23 años, soltera,￥recepcionista y operadora en￥la sede de JUNKER."
   },
   {
    "off": 18834,
    "budget": 117,
-   "en": "＠緑▽Studied criminal￥psychology and data￥processing at Kobe Gakuen.￥Kobe crime lab, then JUNKER.",
+   "en": "＠緑▽Estudió psicología￥criminal￥y procesamiento de datos en￥Kobe Gakuen.",
    "src": "B040:16198",
    "carry": "exact",
-   "long": "＠緑Studied criminal psychology￥and social information￥processing at Kobe Gakuen￥City University. After￥graduation, she worked at￥the Kobe Special Crime￥Research Institute before￥joining JUNKER.",
+   "long": "＠緑Estudió psicología criminal￥y procesamiento de￥información social en la￥Universidad de Kobe Gakuen.￥Después de la graduación,￥trabajó en el Instituto￥Especial de Investigación de￥Delitos de Kobe antes de￥unirse a JUNKER.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 18951,
    "budget": 101,
-   "en": "＠緑At the institute she handled￥many bizarre cases, using￥the risky 'element of crime'￥method.",
+   "en": "En el instituto manejó muchos casos extraños, utilizando el peligroso método del 'elegante del",
    "src": "B040:16315",
    "carry": "exact",
-   "long": "＠緑At the institute, she￥handled numerous bizarre￥crimes using the dangerous￥Element of Crime method.",
+   "long": "＠緑En el instituto, manejó￥numerosos crímenes extraños￥usando el peligroso método￥Element of Crime.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 19052,
    "budget": 113,
-   "en": "＠緑Every case was solved, but￥the mental strain led her to￥resign. The Chief￥recommended her to JUNKER.",
+   "en": "＠緑Todos los casos fueron￥resueltos, pero la tensión￥mental la llevó a renunciar.",
    "src": "B040:16416",
    "carry": "exact",
-   "long": "＠緑She solved every case, but￥the mental strain led her to￥resign. The Chief's￥recommendation brought her￥to JUNKER headquarters.",
+   "long": "＠緑Resolvió todos los casos,￥pero la tensión mental la￥llevó a dimitir. La￥recomendación del Jefe la￥trajo a la sede de JUNKER.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 19165,
    "budget": 43,
-   "en": "＠緑▽Height 167cm ▽Blood type￥A",
+   "en": "Alturas de 167 cm Grupo sanguíneo A",
    "src": "B040:16529",
    "carry": "exact",
-   "long": "＠緑Height: 167 centimeters.￥Blood type A."
+   "long": "＠緑Alto: 167 centímetros. Tipo￥sanguíneo A."
   },
   {
    "off": 19208,
@@ -3637,31 +3690,31 @@
   {
    "off": 19235,
    "budget": 45,
-   "en": "＠緑Manufactured September 13,￥2042.",
+   "en": "＠緑Fabricado el 13 de￥septiembre de 2042.",
    "src": "B040:16599",
    "carry": "exact"
   },
   {
    "off": 19280,
    "budget": 89,
-   "en": "＠緑Official designation: NAVI￥Metal Gear Mk. II. Designer:￥Harry Benson.",
+   "en": "＠緑Designación oficial: NAVI￥Metal Gear Mk. II.￥Diseñador: Harry Benson.",
    "src": "B040:16644",
    "carry": "exact"
   },
   {
    "off": 19369,
    "budget": 89,
-   "en": "＠緑Height: 980 mm. Length: 310￥mm. Width: 530 mm, including￥monitor.",
+   "en": "＠緑Alturas: 980 mm. Longeza:￥310 mm. Ancho: 530 mm,￥incluido el monitor.",
    "src": "B040:16733",
    "carry": "exact"
   },
   {
    "off": 19458,
    "budget": 47,
-   "en": "＠緑▽Weight 50kg ▽Load￥capacity 40 liters",
+   "en": "Peso de 50 kg Capacidad de carga 40 litros",
    "src": "B040:16822",
    "carry": "exact",
-   "long": "＠緑Weight: 50 kilograms.￥Storage capacity: 40 liters."
+   "long": "＠緑Peso: 50 kilogramos,￥capacidad de almacenamiento:￥40 litros."
   },
   {
    "off": 19505,
@@ -3673,38 +3726,38 @@
   {
    "off": 19532,
    "budget": 43,
-   "en": "＠緑Manufactured July 8, 2038.",
+   "en": "＠緑Fabricado el 8 de julio de￥2038.",
    "src": "B040:16896",
    "carry": "exact"
   },
   {
    "off": 19575,
    "budget": 99,
-   "en": "＠緑Official designation: NAVI￥Little John MSX011.￥Designer: Harry Benson.",
+   "en": "＠緑Designación oficial: NAVI￥Little John MSX011.￥Diseñador: Harry Benson.",
    "src": "B040:16939",
    "carry": "exact"
   },
   {
    "off": 19674,
    "budget": 83,
-   "en": "＠緑Height: 720 mm. Length: 420￥mm. Width: 520 mm, including￥monitor.",
+   "en": "＠緑Altura: 720 mm. Longitud:￥420 mm. Ancho: 520 mm,￥incluido el monitor.",
    "src": "B040:17038",
    "carry": "exact"
   },
   {
    "off": 19757,
    "budget": 21,
-   "en": "＠緑▽Weight 38kg",
+   "en": "＠緑▽Peso: 38 kg",
    "src": "B040:17121",
    "carry": "exact"
   },
   {
    "off": 19778,
    "budget": 49,
-   "en": "＠緑Dec 2042 Destroyed in M￥district ruin",
+   "en": "Dec 2042 Destruido en la ruina del distrito M",
    "src": "B040:17142",
    "carry": "exact",
-   "long": "＠緑December 2042: Destroyed at￥the factory ruins in M￥District."
+   "long": "＠緑Diciembre 2042: Destruido en￥las ruinas de la fábrica en￥el Distrito M."
   },
   {
    "off": 19827,
@@ -3716,55 +3769,56 @@
   {
    "off": 19856,
    "budget": 45,
-   "en": "＠緑25 years old Housewife￥Husband Freddy",
+   "en": "＠緑Mujer de casa de 25 años￥esposo Freddy",
    "src": "B040:17220",
    "carry": "exact",
-   "long": "＠緑Age: 25. Homemaker. Husband:￥Freddy, age 29."
+   "long": "＠緑Edad: 25 años, trabajadora￥doméstica, esposo: Freddy,￥de 29 años."
   },
   {
    "off": 19901,
    "budget": 81,
-   "en": "＠緑Identified as a Snatcher and￥disposed of by JUNKER￥Gillian Seed.",
+   "en": "＠緑Identificado como un￥Snatcher y eliminado por￥JUNKER Gillian Seed.",
    "src": "B040:17265",
    "carry": "exact",
-   "long": "＠緑Identified as a Snatcher￥during an investigation and￥eliminated by JUNKER Gillian￥Seed."
+   "long": "＠緑Identificado como un￥Snatcher durante una￥investigación y eliminado￥por JUNKER Gillian Seed."
   },
   {
    "off": 19982,
    "budget": 47,
-   "en": "Not registered in Alphaville either?",
+   "en": "¿También no está registrado en￥Alphaville?",
    "src": "B040:17346",
    "carry": "exact",
-   "long": "So he's not registered with￥Alphaville after all?"
+   "long": "¿Así que no está registrado en￥Alphaville después de todo?"
   },
   {
    "off": 20029,
    "budget": 91,
-   "en": "If that's a real name and it's not￥in Alphaville... a drifter or￥illegal immigrant.",
+   "en": "Si ese es un nombre real y no está en Alphaville... un vagabundo o un inmigrante ilegal.",
    "src": "B040:17393",
    "carry": "exact",
-   "long": "If that's his real name and he's not￥registered with Alphaville, he's￥probably a drifter or an illegal￥immigrant."
+   "long": "Si ese es su verdadero nombre y no está￥registrado en Alphaville, probablemente￥sea un vagabundo o un inmigrante ilegal."
   },
   {
    "off": 20120,
    "budget": 55,
-   "en": "This Randam isn't registered with￥Alphaville?",
+   "en": "¿Este Randam no está registrado en￥Alphaville?",
    "src": "B040:17484",
    "carry": "exact"
   },
   {
    "off": 20175,
    "budget": 15,
-   "en": "Strange...",
+   "en": "Extraño...",
    "src": "B040:17539",
    "carry": "exact"
   },
   {
    "off": 20190,
    "budget": 11,
-   "en": "Odd...",
+   "en": "Es extraño",
    "src": "B040:17554",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Extraño..."
   },
   {
    "off": 20201,
@@ -3776,25 +3830,25 @@
   {
    "off": 20232,
    "budget": 55,
-   "en": "＠緑Age: 14. Jean Jack Gibson's￥only daughter.",
+   "en": "＠緑La única hija de Jean Jack￥Gibson.",
    "src": "B040:17596",
    "carry": "exact"
   },
   {
    "off": 20287,
    "budget": 97,
-   "en": "＠緑▽'41: won the Miss Thirteen￥contest.￥Now a popular hologram-sign￥commercial model.",
+   "en": "＠緑▽'41: ganó el concurso Miss￥Trece. Ahora un popular￥modelo comercial￥holograma-sign.",
    "src": "B040:17651",
    "carry": "exact",
-   "long": "＠緑Won the Miss Thirteen￥contest in 2041. Now a￥popular model for￥holographic advertisements."
+   "long": "＠緑Ganó el concurso Miss￥Thirteen en 2041. Ahora es￥un modelo popular para￥anuncios holográficos."
   },
   {
    "off": 20384,
    "budget": 43,
-   "en": "＠緑▽Height 160cm ▽Blood type￥B",
+   "en": "Alturas de 160 cm Grupo sanguíneo B",
    "src": "B040:17748",
    "carry": "exact",
-   "long": "＠緑Height: 160 centimeters.￥Blood type B."
+   "long": "＠緑Altura: 160 centímetros.￥Tipo de sangre B."
   },
   {
    "off": 20427,
@@ -3802,12 +3856,12 @@
    "en": "＠赤▽B 81cm W 58cm H 83cm",
    "src": "B040:17791",
    "carry": "exact",
-   "long": "＠赤Bust: 81 centimeters. Waist:￥58 centimeters. Hips: 83￥centimeters."
+   "long": "＠赤Busto: 81 centímetros. Cintura: 58￥centímetros. Caderas: 83 centímetros."
   },
   {
    "off": 20484,
    "budget": 43,
-   "en": "A model, huh? She must be cute.",
+   "en": "¿Una modelo? Debe de ser guapa.",
    "src": "B040:17848",
    "carry": "exact"
   },
@@ -3821,34 +3875,34 @@
   {
    "off": 20582,
    "budget": 103,
-   "en": "＠緑Age: ＠赤55＠緑. JUNKER Runner.￥Wife: Alice, deceased.￥Eldest daughter: Catherine,￥age 14.",
+   "en": "＠緑Edad: ＠赤55＠緑La esposa, Alice,￥fallecida,￥la hija mayor, Catherine, de￥14 años.",
    "src": "B040:17946",
    "carry": "exact"
   },
   {
    "off": 20685,
    "budget": 117,
-   "en": "＠緑▽Science officer from 2010.￥After Snatchers killed his￥wife in the '41 panic, he￥moved to JUNKER.",
+   "en": "Oficial científico desde 2010. Después de que Snatchers mató a su esposa en el pánico de '41, se mudó a JUNKER.",
    "src": "B040:18049",
    "carry": "exact",
-   "long": "＠緑A forensic police officer￥since 2010. After a Snatcher￥killed his wife during the￥2041 Bioroid Panic, he￥requested a transfer to￥JUNKER.",
+   "long": "＠緑Un oficial de policía￥forense desde 2010. Después￥de que un Snatcher mató a su￥esposa durante el pánico a￥los bioroides de 2041,￥solicitó una transferencia a￥JUNKER.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 20802,
    "budget": 63,
-   "en": "＠緑▽Height 185cm ▽Weight￥78kg ▽Blood type O",
+   "en": "＠緑▽Alturas de 185 cm ▽Peso￥de 78 kg ▽Tipo sanguíneo O",
    "src": "B040:18166",
    "carry": "exact",
-   "long": "＠緑Height: 185 centimeters.￥Weight: 78 kilograms. Blood￥type O."
+   "long": "＠緑Altura: 185 centímetros,￥peso: 78 kilogramos, tipo de￥sangre O."
   },
   {
    "off": 20865,
    "budget": 51,
-   "en": "＠緑Dec 2042 Killed on duty￥chasing a Snatcher",
+   "en": "Dec. 2042 Matado en el servicio persiguiendo a un",
    "src": "B040:18229",
    "carry": "exact",
-   "long": "＠緑December 2042: Killed in the￥line of duty while pursuing￥a Snatcher."
+   "long": "＠緑Diciembre 2042: Matado en el￥cumplimiento de sus deberes￥mientras perseguía a un￥Snatcher."
   },
   {
    "off": 20916,
@@ -3860,109 +3914,114 @@
   {
    "off": 20945,
    "budget": 69,
-   "en": "＠緑▽Wife of Jean Jack Gibson.￥Eldest daughter Catherine,￥14.",
+   "en": "Esposa de Jean Jack Gibson, hija mayor Catherine, de 14 años.",
    "src": "B040:18309",
    "carry": "exact",
-   "long": "＠緑Wife of Jean Jack Gibson.￥Eldest daughter: Catherine,￥age 14."
+   "long": "＠緑Esposa de Jean Jack Gibson.￥Hija mayor: Catherine, de 14￥años."
   },
   {
    "off": 21014,
    "budget": 81,
-   "en": "＠緑Killed by a Snatcher during￥the 2041 Bioroid Panic. She￥was forty.",
+   "en": "＠緑Fue asesinada por un￥secuestrador durante el￥pánico bioroide de 2041.",
    "src": "B040:18378",
    "carry": "candidate_ok",
    "en_candidate": "＠緑Killed by a Snatcher during￥the 2041 Bioroid Panic. She￥was forty.",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "＠緑Fue asesinada por un￥Snatcher durante el pánico￥bioroide de 2041. Tenía￥cuarenta años."
   },
   {
    "off": 21095,
    "budget": 43,
-   "en": "＠緑▽Height 165cm ▽Blood type￥B",
+   "en": "Altura de 165 cm Grupo sanguíneo B",
    "src": "B040:18457",
    "carry": "exact",
-   "long": "＠緑Height: 165 centimeters.￥Blood type B."
+   "long": "＠緑Alto: 165 centímetros. Tipo￥sanguíneo B."
   },
   {
    "off": 21138,
    "budget": 75,
-   "en": "＠緑'Gabiin' Dubious sayings 1￥ Apparently expresses a￥heavy shock.",
+   "en": "＠緑\"Gabiin\" frases dudosas 1￥Aparentemente expresa un￥fuerte choque.",
    "carry": "new"
   },
   {
    "off": 21213,
    "budget": 69,
-   "en": "＠緑'Not my bug' Dubious sayings￥2￥ It's your bug, mate.￥Yours.",
+   "en": "＠緑\"No es mi insecto\" frases￥dudosas 2 Es tu insecto,￥amigo.",
    "carry": "new"
   },
   {
    "off": 21282,
    "budget": 89,
-   "en": "＠緑'A nice picture instead'￥Dubious sayings 3￥ Stop making it a trade, I￥said.",
-   "carry": "new"
+   "en": "\"Una buena imagen en su lugar\" Dicciones dudosas 3 Dejar de hacer de él un intercambio,",
+   "carry": "new",
+   "long": "＠緑\"Una buena imagen en su￥lugar\" frases dudosas 3￥Dejar de tratarlo como un￥intercambio, dije."
   },
   {
    "off": 21371,
    "budget": 91,
-   "en": "＠緑'It's Act 1' Dubious sayings￥4￥ Mr. So-and-so's words of￥resignation. Too sad...",
+   "en": "＠緑\"Es el Acto 1\" frases￥dudosas 4 Palabras de￥renuncia del Sr. Así",
    "carry": "new"
   },
   {
    "off": 21462,
    "budget": 99,
-   "en": "＠緑'Going home today...'￥Dubious sayings 5 Go game at￥home if you like, but fix￥bugs first.",
-   "carry": "new"
+   "en": "\"Voy a casa hoy\"... Dicimos dudosos 5 Ir al juego en casa si quieres, pero arreglar los insectos",
+   "carry": "new",
+   "long": "＠緑\"Voy a casa hoy\"... Dicimos￥dudosos 5 Ir al juego en￥casa si quieres, pero￥arreglar los insectos￥primero."
   },
   {
    "off": 21561,
    "budget": 91,
-   "en": "＠緑'Little elves' Dubious￥sayings 6 ♪I'm a little￥elf, fixing bugs at￥midnight. Sob.",
-   "carry": "new"
+   "en": "\"Pequeños elfos\" Dicciones dudosas 6 Soy un pequeño elfo, arreglando insectos a",
+   "carry": "new",
+   "long": "＠緑\"Pequeños elfos\" Dicciones￥dudosas 6 ♪Soy un pequeño￥elfo,￥arreglando insectos a￥medianoche."
   },
   {
    "off": 21652,
    "budget": 53,
-   "en": "＠緑'By design' Dubious sayings￥7￥ It's a bug!!!",
-   "carry": "new"
+   "en": "¡'Por diseño' Dicciones dudosas 7 Es un insecto!!!",
+   "carry": "new",
+   "long": "＠緑¡'Por diseño' Dicciones￥dudosas 7 Es un insecto!!!"
   },
   {
    "off": 21705,
    "budget": 49,
-   "en": "＠緑Mr. Big. Real name unknown.",
+   "en": "＠緑Sr. Big, nombre real￥desconocido.",
    "src": "B040:18500",
    "carry": "exact"
   },
   {
    "off": 21754,
    "budget": 35,
-   "en": "＠緑▽Age unknown ▽Race unknown",
+   "en": "Edad desconocida La raza",
    "src": "B040:18549",
    "carry": "exact",
-   "long": "＠緑Age: unknown. Ethnicity:￥unknown."
+   "long": "＠緑Edad: desconocida. Etnia:￥desconocida."
   },
   {
    "off": 21789,
    "budget": 95,
-   "en": "＠緑▽Rose from a small southern￥gang to the top of the￥underworld through Liquid￥Sky.",
+   "en": "Rose de una pequeña pandilla del sur a la cima del inframundo a través de Liquid Sky.",
    "src": "B040:18584",
    "carry": "exact",
-   "long": "＠緑Rose from a small southern￥gang to the top of the￥underworld by trafficking￥the hallucinogen Liquid Sky."
+   "long": "＠緑Pasó de una banda del sur a￥dominar el hampa gracias al￥tráfico del alucinógeno￥Liquid Sky."
   },
   {
    "off": 21884,
    "budget": 97,
-   "en": "＠緑Said to control Neo Kobe's￥black money, with rumoured￥ties to politics and￥business.",
+   "en": "Se dice que controla el dinero negro de Neo Kobe, con rumores de vínculos con la política y los",
    "src": "B040:18679",
    "carry": "exact",
-   "long": "＠緑He is said to control Neo￥Kobe's illicit money and is￥rumored to have corrupt ties￥to political and business￥leaders."
+   "long": "＠緑Se dice que controla el￥dinero ilícito de Neo Kobe y￥se rumorea que tiene￥vínculos corruptos con￥líderes políticos y￥empresariales."
   },
   {
    "off": 21981,
    "budget": 99,
-   "en": "＠緑Some say he is a fiction￥built by the syndicate to￥confuse police.￥His identity is unknown.",
+   "en": "＠緑Algunos dicen que es una￥ficción construida por el￥sindicato para confundir a￥la policía.",
    "src": "B040:18776",
    "carry": "exact",
-   "long": "＠緑His true identity remains a￥mystery. Some believe the￥organization invented him to￥confuse police￥investigations.",
+   "long": "＠緑Algunos creen que la￥organización lo inventó para￥confundir las￥investigaciones policiales.",
    "note": "row 1 re-wrapped at 14"
   },
   {
@@ -3975,18 +4034,18 @@
   {
    "off": 22109,
    "budget": 77,
-   "en": "＠緑▽Served in special force￥FOX HOUND, then volunteered￥for JUNKER.",
+   "en": "Sirvió en la fuerza especial Fox Hound, luego se ofreció como voluntario",
    "src": "B040:18904",
    "carry": "exact",
-   "long": "＠緑Served in the special forces￥unit FOXHOUND before￥volunteering to join JUNKER."
+   "long": "＠緑Sirvió en la unidad de￥fuerzas especiales FOXHOUND￥antes de voluntariamente￥unirse a JUNKER."
   },
   {
    "off": 22186,
    "budget": 83,
-   "en": "＠緑▽October 13, 2042: killed￥by an Insector while￥investigating.￥He was 28.",
+   "en": "＠緑▽13 de octubre de 2042:￥asesinado por un insecto￥mientras investigaba.",
    "src": "B040:18981",
    "carry": "exact",
-   "long": "＠緑October 13, 2042: Killed by￥an Insector during an￥investigation. He was￥twenty-eight."
+   "long": "＠緑El 13 de octubre de 2042 fue￥asesinado por un Insector￥durante una investigación.￥Tenía veintiocho años."
   },
   {
    "off": 22269,
@@ -3998,28 +4057,29 @@
   {
    "off": 22300,
    "budget": 77,
-   "en": "＠緑▽Served in FOX HOUND,￥joined JUNKER on the Chief's￥recommendation.",
+   "en": "＠緑▽Sirvió en Fox Hound, se￥unió￥a JUNKER por recomendación￥del Jefe.",
    "src": "B040:19095",
    "carry": "exact",
-   "long": "＠緑Served in FOXHOUND before￥joining JUNKER on the￥Chief's recommendation."
+   "long": "＠緑Sirvió en Foxhound antes de￥unirse a JUNKER por￥recomendación del jefe."
   },
   {
    "off": 22377,
    "budget": 117,
-   "en": "＠緑October 19, 2042: Critically￥wounded by a Snatcher's￥cannon blast to the head￥while investigating with￥colleague S. Glazer. Left in￥a vegetative state.",
+   "en": "19 de octubre de 2042: Herido críticamente por una explosión de un cañón de Snatcher en la cabeza mientras",
    "src": "B040:19172",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽October 19, 2042: on a￥case with colleague S.￥Glazer, took a Snatcher￥cannon to the head.￥Left a vegetable.",
    "sim": 0.97,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "＠緑19 de octubre de 2042:￥Herido críticamente por una￥explosión de un cañón de￥Snatcher en la cabeza￥mientras investigaba con su￥colega S. Glazer."
   },
   {
    "off": 22494,
    "budget": 49,
-   "en": "＠緑Still hospitalized at Neo￥Kobe Central.",
+   "en": "Todavía está hospitalizado en Neo Kobe Central.",
    "src": "B040:19295",
    "carry": "exact",
-   "long": "＠緑He remains hospitalized at￥Neo Kobe Central Hospital."
+   "long": "＠緑Él permanece hospitalizado￥en el Neo Kobe Central￥Hospital."
   },
   {
    "off": 22543,
@@ -4031,36 +4091,36 @@
   {
    "off": 22574,
    "budget": 67,
-   "en": "＠緑▽Transferred to JUNKER from￥the Neo Kobe homicide￥division.",
+   "en": "Trasladado a JUNKER de la división de homicidios de Neo Kobe.",
    "src": "B040:19375",
    "carry": "exact",
-   "long": "＠緑Requested a transfer to￥JUNKER from Neo Kobe￥Police's homicide division.",
+   "long": "＠緑Solicito una transferencia a￥JUNKER de la división de￥homicidios de la policía de￥Neo Kobe.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 22641,
    "budget": 115,
-   "en": "＠緑▽October 22, 2042: killed￥coming home from a case by a￥Snatcher lying in wait.￥He was 47.",
+   "en": "＠緑▽22 de octubre de 2042:￥murió￥viniendo de un caso por un￥Snatcher acostado en espera.￥Tenía 47.",
    "src": "B040:19442",
    "carry": "exact",
-   "long": "＠緑October 22, 2042: Killed by￥a Snatcher hiding in his￥home when he returned from￥an investigation. He was￥forty-seven.",
+   "long": "＠緑22 de octubre de 2042:￥asesinado por un Snatcher￥que se escondía en su casa￥cuando regresó de una￥investigación.",
    "note": "5 rows (box has 4)"
   },
   {
    "off": 22756,
    "budget": 111,
-   "en": "＠緑His wife Shinobu (45),￥daughter Rika (17) and son￥Show (13) had already been￥murdered that morning.",
+   "en": "＠緑Su esposa Shinobu (45), su￥hija Rika (17) y su hijo￥Show (13) ya habían sido￥asesinados esa mañana.",
    "src": "B040:19557",
    "carry": "exact",
-   "long": "＠緑His wife Shinobu, 45, eldest￥daughter Rika, 17, and￥eldest son Show, 13, had￥already been brutally￥murdered that morning."
+   "long": "＠緑Su esposa Shinobu, de 45￥años, su hija mayor Rika, de￥17, y su hijo mayor Show, de￥13, ya habían sido￥brutalmente asesinados esa￥mañana."
   },
   {
    "off": 22867,
    "budget": 99,
-   "en": "＠緑▽Deckard's resignation was￥accepted; he was to leave￥Oct 25 and move to Hawaii￥with kin.",
+   "en": "La renuncia de Deckard fue aceptada; debía dejar el 25 de octubre y mudarse a Hawai con",
    "src": "B040:19668",
    "carry": "exact",
-   "long": "＠緑His resignation had been￥accepted. He was due to￥retire on October 25 and￥move to Hawaii with his￥family.",
+   "long": "＠緑Su renuncia había sido￥aceptada y debía retirarse￥el 25 de octubre y mudarse a￥Hawai con su familia.",
    "note": "row 1 re-wrapped at 14"
   },
   {
@@ -4073,17 +4133,17 @@
   {
    "off": 22997,
    "budget": 115,
-   "en": "＠緑Wife of Schultz Deckard.￥October 22, 2042: Attacked￥and killed by a Snatcher at￥home. She was forty-five.",
+   "en": "＠緑Esposa de Schultz Deckard.￥22 de octubre de 2042:￥Atacada y asesinada por un￥Snatcher en su casa.",
    "src": "B040:19798",
    "carry": "exact"
   },
   {
    "off": 23112,
    "budget": 113,
-   "en": "＠緑With Rika (17) and Show￥(13), she is thought to have￥been caught up in her JUNKER￥husband's murder.",
+   "en": "＠緑Junto con Rika (17) y Show￥(13), se cree que estuvo￥involucrada en el asesinato￥de su marido JUNKER.",
    "src": "B040:19913",
    "carry": "exact",
-   "long": "＠緑She and her children, Rika,￥17, and Show, 13, are￥believed to have been killed￥as part of the attack on her￥husband, JUNKER Schultz￥Deckard."
+   "long": "＠緑Se cree que ella y sus￥hijos, Rika, de 17 años, y￥Show, de 13, murieron como￥parte del ataque contra su￥esposo, JUNKER Schultz￥Deckard."
   },
   {
    "off": 23225,
@@ -4095,25 +4155,25 @@
   {
    "off": 23254,
    "budget": 71,
-   "en": "＠緑▽Elder daughter of Schultz￥Deckard￥▽Second year, Neo Kobe.",
+   "en": "＠緑▽Hija mayor de Schultz￥Deckard￥▽Segundo año, Neo Kobe.",
    "src": "B040:20055",
    "carry": "exact",
-   "long": "＠緑Schultz Deckard's eldest￥daughter. Second-year￥student at Neo Kobe High￥School."
+   "long": "＠緑La hija mayor de Schultz￥Deckard, estudiante de￥segundo año en la Neo Kobe￥High School."
   },
   {
    "off": 23325,
    "budget": 87,
-   "en": "＠緑October 22, 2042: Attacked￥and killed by a Snatcher at￥home. She was seventeen.",
+   "en": "＠緑El 22 de octubre de 2042 fue￥atacada y asesinada por un￥Snatcher en su casa.",
    "src": "B040:20126",
    "carry": "exact"
   },
   {
    "off": 23412,
    "budget": 75,
-   "en": "＠緑Thought to have been caught￥up in the murder of her￥JUNKER father.",
+   "en": "＠緑Creía que estaba involucrada￥en el asesinato de su padre.",
    "src": "B040:20213",
    "carry": "exact",
-   "long": "＠緑Believed to have been caught￥in the attack targeting her￥father, JUNKER Schultz￥Deckard."
+   "long": "＠緑Se cree que fue capturada en￥el ataque dirigido a su￥padre, JUNKER Schultz￥Deckard."
   },
   {
    "off": 23487,
@@ -4125,15 +4185,15 @@
   {
    "off": 23516,
    "budget": 81,
-   "en": "＠緑▽Son of Schultz Deckard￥▽First year, Neo Kobe￥ Junior High School.",
+   "en": "＠緑▽Hijo de Schultz Deckard￥▽Primero año, Neo Kobe￥Junior￥High School.",
    "src": "B040:20317",
    "carry": "exact",
-   "long": "＠緑Schultz Deckard's eldest￥son. First-year student at￥Neo Kobe Junior High School."
+   "long": "＠緑El hijo mayor de Schultz￥Deckard, estudiante de￥primer año en la Neo Kobe￥Junior High School."
   },
   {
    "off": 23597,
    "budget": 87,
-   "en": "＠緑October 22, 2042: Attacked￥and killed by a Snatcher at￥home. He was thirteen.",
+   "en": "＠緑El 22 de octubre de 2042 fue￥atacado y asesinado por un￥Snatcher en su casa.",
    "src": "B040:20398",
    "carry": "exact"
   },
@@ -4147,29 +4207,30 @@
   {
    "off": 23715,
    "budget": 83,
-   "en": "＠緑Former Secret Service agent￥assigned to Neo Kobe mayor￥Brian O'Connor.",
+   "en": "Ex agente del Servicio Secreto asignado al alcalde de Neo Kobe, Brian O'Connor.",
    "src": "B040:20516",
    "carry": "candidate_ok",
    "en_candidate": "＠緑Former Secret Service agent￥assigned to Neo Kobe mayor￥Brian O'Connor.",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "＠緑Ex agente del Servicio￥Secreto asignado al alcalde￥de Neo Kobe, Brian O'Connor."
   },
   {
    "off": 23798,
    "budget": 115,
-   "en": "＠緑but feeling to blame for￥O'Connor's snatching, he￥joined the anti-Snatcher￥police squad, then JUNKER.",
+   "en": "pero sintiéndose culpable por el secuestro de O'Connor, se unió al equipo policial anti-Snatcher, luego JUNKER.",
    "src": "B040:20601",
    "carry": "exact",
-   "long": "＠緑Feeling responsible for￥O'Connor's replacement by a￥Snatcher, he volunteered for￥the Metropolitan Police's￥special anti-Snatcher unit￥and later joined JUNKER.",
+   "long": "＠緑Sentirse responsable de la￥sustitución de O'Connor por￥un Snatcher, se ofreció como￥voluntario para la unidad￥especial contra los Snatcher￥de la Policía Metropolitana￥y más tarde se unió a￥JUNKER.",
    "note": "row 1 re-wrapped at 14; 5 rows (box has 4)"
   },
   {
    "off": 23913,
    "budget": 111,
-   "en": "＠緑▽October 19, 2042: killed￥by a Snatcher cannon on a￥case with colleague D.￥Johnson. He was 33.",
+   "en": "＠緑▽19 de octubre de 2042:￥muerto por un cañón de￥Snatcher en un caso con el￥colega D. Johnson. Tenía 33.",
    "src": "B040:20716",
    "carry": "exact",
-   "long": "＠緑October 19, 2042: Killed by￥a Snatcher's cannon while￥investigating with colleague￥D. Johnson. He was￥thirty-three."
+   "long": "＠緑El 19 de octubre de 2042 fue￥asesinado por un cañón de￥Snatcher mientras￥investigaba con su colega D.￥Johnson."
   },
   {
    "off": 24024,
@@ -4181,188 +4242,193 @@
   {
    "off": 24055,
    "budget": 83,
-   "en": "＠緑Mayor of Neo Kobe City from￥2038 to February 2040.",
+   "en": "＠緑Alcalde de la ciudad de Neo￥Kobe desde 2038 hasta￥febrero de 2040.",
    "src": "B040:20858",
    "carry": "exact"
   },
   {
    "off": 24138,
    "budget": 67,
-   "en": "＠緑▽Took office at 38, the￥youngest mayor in city￥history.",
+   "en": "Asumió el cargo a los 38, el alcalde más joven en la historia de",
    "src": "B040:20941",
    "carry": "exact",
-   "long": "＠緑Took office at thirty-eight,￥attracting attention as the￥youngest mayor in the city's￥history."
+   "long": "＠緑Asumió el cargo a los￥treinta y ocho años,￥atrayendo la atención como￥el alcalde más joven en la￥historia de la ciudad."
   },
   {
    "off": 24205,
    "budget": 113,
-   "en": "＠緑He focused on resolving the￥largely neglected￥North-South divide, but was￥brutally murdered by a￥Snatcher in February 2040.",
+   "en": "Se centró en resolver la división Norte-Sur en gran medida descuidada, pero fue brutalmente asesinado por un",
    "src": "B040:21008",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽He worked hard on the￥untouched North-South￥divide, but in February 2040￥he was murdered by a￥Snatcher.",
    "sim": 0.95,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "＠緑Se centró en resolver la￥división Norte-Sur en gran￥medida descuidada, pero fue￥brutalmente asesinado por un￥Snatcher en febrero de 2040."
   },
   {
    "off": 24318,
    "budget": 95,
-   "en": "＠緑▽His body was found at the￥Ina River mouth; autopsy￥showed twelve days dead.",
+   "en": "Su cuerpo fue encontrado en la boca del río Ina; la autopsia mostró doce días muerto.",
    "src": "B040:21125",
    "carry": "exact",
-   "long": "＠緑His body was found at the￥mouth of the Ina River. The￥autopsy showed he had been￥dead for about twelve days."
+   "long": "＠緑Su cuerpo fue encontrado en￥la desfile del río Ina y la￥autopsia mostró que había￥estado muerto durante 12￥días."
   },
   {
    "off": 24413,
    "budget": 113,
-   "en": "＠緑▽The Snatcher replacing￥O'Connor was arrested after￥the body was found, but￥self-destructed.￥No sample.",
+   "en": "El Snatcher que reemplazó a O'Connor fue arrestado después de que se encontrara el cuerpo, pero se autodestruyó.",
    "src": "B040:21220",
    "carry": "candidate_edit",
    "en_candidate": "＠緑▽The Snatcher replacing￥O'Connor was arrested after￥the body was found, but￥self-destructed.￥No sample.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "＠緑The Snatcher impersonating￥him was arrested after his￥body was found, but￥self-destructed without￥leaving a specimen."
+   "long": "＠緑El Snatcher que se imitó a￥él fue arrestado después de￥que su cuerpo fue￥encontrado, pero se￥autodestruyó sin dejar una￥muestra."
   },
   {
    "off": 24526,
    "budget": 61,
-   "en": "＠緑Napoleon Bonaparte￥(1769-1821)",
+   "en": "＠緑Napoleón Bonaparte￥(1769-1821)",
    "src": "B040:21335",
    "carry": "exact"
   },
   {
    "off": 24587,
    "budget": 57,
-   "en": "＠緑▽Emperor of the First￥French Empire (1804-14, 15)",
+   "en": "Emperador del Primer Imperio francés (1804-14, 15)",
    "src": "B040:21396",
    "carry": "exact",
-   "long": "＠緑Emperor of the First French￥Empire, 1804-1814 and 1815."
+   "long": "＠緑Emperador del Primer Imperio￥francés, 1804-1814 y 1815."
   },
   {
    "off": 24644,
    "budget": 97,
-   "en": "＠緑▽Born August 15, 1769,￥second son of minor nobility￥at Ajaccio, west coast of￥Corsica.",
+   "en": "Nacido el 15 de agosto de 1769, segundo hijo de una nobleza menor en Ajaccio, costa oeste de",
    "src": "B040:21453",
    "carry": "exact",
-   "long": "＠緑Born August 15, 1769, in￥Ajaccio on the west coast of￥Genoese Corsica, the second￥son of a minor noble family."
+   "long": "＠緑Nacido el 15 de agosto de￥1769, en Ajaccio en la costa￥oeste de Córcega genovesa,￥el segundo hijo de una￥familia noble menor."
   },
   {
    "off": 24741,
    "budget": 71,
-   "en": "＠緑After Brienne and Paris,￥sent to a provincial￥artillery unit.",
+   "en": "Después de Brienne y París, enviado a una unidad de artillería",
    "src": "B040:21550",
    "carry": "exact",
-   "long": "＠緑Attended military school at￥Brienne, then graduated from￥the Paris military academy￥and was assigned to a￥provincial artillery￥regiment."
+   "long": "＠緑Asistió a la escuela militar￥de Brienne, luego se graduó￥de la academia militar de￥París y fue asignado a un￥regimiento de artillería￥provincial."
   },
   {
    "off": 24812,
    "budget": 53,
-   "en": "＠緑▽'93: artillery commander￥of the Italy army.",
+   "en": "'93: comandante de artillería del ejército italiano.",
    "src": "B040:21621",
    "carry": "exact",
-   "long": "＠緑1793: Appointed artillery￥commander of the army￥campaigning in Italy."
+   "long": "＠緑1793: Fue nombrado￥comandante de artillería del￥ejército que campañaba en￥Italia."
   },
   {
    "off": 24865,
    "budget": 65,
-   "en": "＠緑▽November '99: forms the￥Consulate by the Brumaire￥coup.",
+   "en": "Noviembre '99: forma el Consulado por el golpe de Brumaire.",
    "src": "B040:21674",
    "carry": "exact",
-   "long": "＠緑November 1799: Established￥the Consulate through the￥coup of Brumaire.",
+   "long": "＠緑noviembre de 1799:￥Establecido el Consulado a￥través del golpe de￥Brumaire.",
    "note": "row 1 re-wrapped at 14"
   },
   {
    "off": 24930,
    "budget": 79,
-   "en": "＠緑The '99 constitution came￥with the words ＠赤'the￥revolution is over'.",
+   "en": "La constitución del '99 vino con las palabras \"La revolución ha terminado\".",
    "src": "B040:21739",
    "carry": "exact",
-   "long": "＠緑The 1799 constitution was￥published with the￥proclamation ＠赤\"The￥Revolution is over.\"＠緑"
+   "long": "＠緑La constitución de 1799 se￥publicó con la proclamación￥＠赤\"La Revolución ha￥terminado\".＠緑"
   },
   {
    "off": 25009,
    "budget": 55,
-   "en": "＠緑▽March 1815: lands in￥France and enters Paris.",
+   "en": "Marzo de 1815: aterriza en Francia y entra en París.",
    "src": "B040:21818",
    "carry": "exact",
-   "long": "＠緑March 1815: Landed on the￥French mainland and entered￥Paris."
+   "long": "＠緑Marzo de 1815: Desembarcó en￥el continente francés y￥entró en París."
   },
   {
    "off": 25064,
    "budget": 117,
-   "en": "＠緑June 18: broken by Blucher￥and Wellington at Waterloo.￥This is called the ＠赤Hundred￥Days' Reign.＠緑",
+   "en": "＠緑El 18 de junio, se rompió￥entre Blucher y Wellington￥en Waterloo ＠赤El reinado de￥cien días.＠緑",
    "src": "B040:21873",
    "carry": "exact",
-   "long": "＠緑On June 18, Blucher and￥Wellington defeated him at￥Waterloo. This is called￥the ＠赤Hundred Days' Reign.＠緑"
+   "long": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo ＠赤El reinado de cien￥días.＠緑"
   },
   {
    "off": 25181,
    "budget": 49,
-   "en": "So now we understand Napoleon's code.",
+   "en": "Así que ahora entendemos el código de Napoleón.",
    "src": "B040:21990",
    "carry": "candidate_ok",
    "en_candidate": "Now we understand Napoleon's code.",
    "sim": 0.93,
-   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 wording + これで"
+   "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 wording + これで",
+   "long": "Así que ahora entendemos el código de￥Napoleón."
   },
   {
    "off": 25230,
    "budget": 41,
-   "en": "I see. \"Napoleon\" fits him￥perfectly.",
+   "en": "Ya veo. \"Napoleón\" le encaja",
    "src": "B040:22033",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ya veo. \"Napoleón\" le encaja￥perfectamente."
   },
   {
    "off": 25271,
    "budget": 31,
-   "en": "＠緑No matching person found.",
+   "en": "No encontramos a nadie que",
    "src": "B040:22074",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑No encontramos a nadie que￥coincida."
   },
   {
    "off": 25302,
    "budget": 65,
-   "en": "My data and Jamie's are locked away￥somehow.",
+   "en": "Mis datos y los de Jamie están￥encerrados de alguna manera.",
    "src": "B040:22105",
    "carry": "exact",
-   "long": "For some reason, access to my data￥and Jamie's has been blocked."
+   "long": "Por alguna razón, el acceso a mis datos￥y los de Jamie ha sido bloqueado."
   },
   {
    "off": 25367,
    "budget": 55,
-   "en": "Metal, who can access level 7￥information?",
+   "en": "Metal, ¿quién puede acceder a la información del nivel",
    "src": "B040:22170",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Metal, ¿quién puede acceder a la￥información del nivel 7?"
   },
   {
    "off": 25422,
    "budget": 41,
-   "en": "No one at JUNKER HQ can get near it.",
+   "en": "Nadie en el cuartel general de JUNKER",
    "src": "B040:22225",
    "carry": "exact",
-   "long": "No one at JUNKER headquarters has￥that clearance."
+   "long": "Nadie en la sede de JUNKER tiene esa￥autorización."
   },
   {
    "off": 25463,
    "budget": 13,
-   "en": "The Chief?",
+   "en": "¿El Jefe?",
    "src": "B040:22266",
    "carry": "exact",
-   "long": "Not even the Chief?"
+   "long": "¿Ni siquiera el Jefe?"
   },
   {
    "off": 25476,
    "budget": 17,
-   "en": "That's right....",
+   "en": "Eso es cierto...",
    "src": "B040:22279",
    "carry": "exact"
   },
   {
    "off": 25493,
    "budget": 17,
-   "en": "Metal, and you?",
+   "en": "¿Metal, y usted?",
    "src": "B040:22296",
    "carry": "exact",
-   "long": "What about you, Metal?"
+   "long": "¿Y tú, Metal?"
   },
   {
    "off": 25510,
@@ -4374,37 +4440,38 @@
   {
    "off": 25523,
    "budget": 17,
-   "en": "Don't you know?",
+   "en": "¿No lo sabes?",
    "src": "B040:22326",
    "carry": "exact",
-   "long": "Do you know anything?"
+   "long": "¿Sabes algo de esto?"
   },
   {
    "off": 25540,
    "budget": 29,
-   "en": "I don't know anything.",
+   "en": "No sé nada de eso.",
    "src": "B040:22343",
    "carry": "exact"
   },
   {
    "off": 25569,
    "budget": 33,
-   "en": "Mika, what is level 7 data?",
+   "en": "Mika, ¿qué son los datos del",
    "src": "B040:22372",
    "carry": "exact",
-   "long": "Mika, what's level 7 information?"
+   "long": "¿Mika, cuál es la información del nivel￥7?"
   },
   {
    "off": 25602,
    "budget": 51,
-   "en": "Level 7? Even the Chief can't access￥that.",
+   "en": "Ni siquiera el Jefe puede acceder a eso.",
    "src": "B040:22405",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Nivel 7? Ni siquiera el Jefe puede￥acceder a eso."
   },
   {
    "off": 25653,
    "budget": 17,
-   "en": "That's strange.",
+   "en": "Eso es raro.",
    "src": "B040:22456",
    "carry": "exact"
   },

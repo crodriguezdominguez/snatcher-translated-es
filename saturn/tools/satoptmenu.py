@@ -100,12 +100,12 @@ SCRIPT_END = 0x323C                      # pristine chunk 60 length
 SCRIPT_CAP = 0x3F00                      # the title reads chunk 60 as 1 x 0x3F00 (0x060B09DE)
 CITY = 0x148                             # the title's NBG1 picture
 PREVIEW = [c | satspecial.RAW for c in satspecial.PICTURES] + [None]   # rows 0..8 unswapped; 9 = black
-ROW_NAMES = ["ACT 1", "ACT 2", "ACT 3", "TWINBEE", "KONAMI", "TOKIMEKI", "ENDING", "GRADIUS", "TURBOCAR", "BLACK"]
+ROW_NAMES = ["ACTO 1", "ACTO 2", "ACTO 3", "TWINBEE", "KONAMI", "TOKIMEKI", "FINAL", "GRADIUS", "TURBOCAR", "NEGRO"]
 NROWS = len(ROW_NAMES)
 assert NROWS == len(PREVIEW) == satspecial.BLACK_ROW + 1
 MARK = satspecial.MAGIC << 8
-MENU_ROWS = ["MESSAGE SPEED", "CONTROL PAD", "SOUND MODE", "WALLPAPERS", "EXIT"]
-SUB_TITLE = "WALLPAPER"
+MENU_ROWS = ["VEL. TEXTO", "MANDO", "SONIDO", "FONDOS", "SALIR"]
+SUB_TITLE = "FONDOS"
 PITCH = 12                               # option rows
 ROW0_Y = 0x5C                            # first option row on screen (y 92)
 SUB_Y = 0x60                             # first WALLPAPER row on screen (y 96), same pitch, 5 per column
@@ -372,7 +372,7 @@ def check_sites():
 # codes whose second byte is 0xFD..0xFF / 0x00..0x3F - not Shift-JIS at all, so
 # no text draws them (alloc_spare still checks them against used_codes() and
 # that the bytes are zero). Each run is 134 bytes; the first that fits is used.
-SPARE_RUNS = [(0x060E806A + 0x200 * k, 0x060E80F0 + 0x200 * k) for k in range(8)]
+SPARE_RUNS = satexec.SPARE_RUNS
 
 
 def alloc_spare(exe, size):
@@ -604,14 +604,17 @@ def draw_text(img, W, gl, text, y, x=0, w=None):
     the span [x, x + w) of the image (the whole width by default)."""
     n = len(text)
     w = W if w is None else w
-    x0 = x + (w - 10 * n + 4) // 2 - 1
-    assert x0 >= 0, (text, W)
+    if not n:
+        return
+    pitch = min(10, w // n)
+    assert pitch >= 6, (text, w)
+    x0 = x + (w - pitch * n) // 2 + (pitch - 6) // 2
     for k, ch in enumerate(text):
         if ch == " ":
             continue
         g = gl[ch]
-        cx = x0 + 10 * k + (2 if len(g[0]) == 2 else 0)
-        assert 0 <= cx and cx + len(g[0]) <= W, (text, cx)
+        cx = x0 + pitch * k + (6 - len(g[0])) // 2
+        assert x <= cx and cx + len(g[0]) <= x + w, (text, cx)
         for yy in range(7):
             for xx, v in enumerate(g[yy]):
                 if v:
@@ -623,9 +626,15 @@ def build_gfx(dec):
     (t3, o3, s3), (t1, o1, s1), (t2, o2, s2) = secs
     assert (t3, t1, t2) == (3, 1, 2) and s3 == 0xE680
     gl = atlas(dec)
-    for word in MENU_ROWS + ROW_NAMES + [SUB_TITLE]:
-        missing = set(word.replace(" ", "")) - set(gl)
-        assert not missing, (word, missing)
+    import bdffont
+    face = bdffont.load("5x7")
+    secondary = {
+        "MESSAGE SPEED": "VEL. TEXTO", "FAST": "RÁPIDO", "NORMAL": "NORMAL", "SLOW": "LENTO",
+        "STEREO": "ESTÉREO", "MONO": "MONO", "CONTROLLER": "MANDO", "SOUND MODE": "SONIDO",
+        "CHOOSE": "ELEGIR", "CANCEL": "ATRÁS", "NEXT>": "MÁS>",
+    }
+    for ch in set("".join(MENU_ROWS + ROW_NAMES + [SUB_TITLE, "OPCIONES"] + list(secondary.values()))) - set(gl) - {" "}:
+        gl[ch] = [bytes(9 if pixel else 0 for pixel in row) for row in face.glyph(ch)]
     RW, RH = 128, 12 * len(MENU_ROWS)
     rows = bytearray(RW * RH)
     for i, t in enumerate(MENU_ROWS):
@@ -638,6 +647,23 @@ def build_gfx(dec):
         x0, x1 = SUB_COLS[i // 5]
         draw_text(sub, SW, gl, t, SUB_Y - top + PITCH * (i % 5) + 2, x0 - SUB_X, x1 - x0 + 1)
     spr = bytearray(dec[o3:o3 + s3])
+    title = bytearray(168 * 24)
+    for y, row in enumerate(face.render("OPCIONES")):
+        for x, pixel in enumerate(row):
+            if pixel:
+                for dy in range(3):
+                    start = (y * 3 + dy + 1) * 168 + (168 - len(row) * 3) // 2 + x * 3
+                    title[start:start + 3] = bytes([9]) * 3
+    for y in range(24):
+        spr[y * 128:(y + 1) * 128] = title[y * 168:y * 168 + 128]
+        start = 0x2C20 - o3 + y * 40
+        spr[start:start + 40] = title[y * 168 + 128:(y + 1) * 168]
+    for off, w, h, lines in satoptlabels.TEXTS[1:]:
+        for y, original in lines:
+            row = bytearray(w * 7)
+            draw_text(row, w, gl, secondary[original], 0)
+            start = off - o3 + y * w
+            spr[start:start + len(row)] = row
     rows_srca = len(spr) // 8
     spr += rows
     sub_srca = len(spr) // 8

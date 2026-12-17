@@ -21,14 +21,14 @@
    "b1": 41890,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll reconstruct each victim's head in turn.",
+   "en": "Reconstruiré la cabeza de cada víctima a su vez.",
    "rows": [
-    "I'll reconstruct each",
-    "victim's head in turn."
+    "Reconstruiré la cabeza de",
+    "cada víctima a su vez."
    ],
    "rows_plain": [
-    "I'll reconstruct each victim's head",
-    "in turn."
+    "Reconstruiré la cabeza de cada",
+    "víctima a su vez."
    ],
    "enabled": true,
    "face": [
@@ -49,36 +49,58 @@
    "b1": 23706,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First, body number one.",
+   "en": "Primero, el cuerpo número uno.",
    "rows": [
-    "First, body number one."
+    "Primero, el cuerpo número",
+    "uno."
    ],
    "rows_plain": [
-    "First, body number one."
+    "Primero, el cuerpo número uno."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f20_0",
+   "id": "B200_c7f20_0_es1",
    "line": 506,
    "act": 2,
    "sector": 4329,
    "offset": 1541,
    "size": 116215,
    "b0": 0,
+   "b1": 76028,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Generando datos del cráneo con rayos X, rayos X seccionales, resonancia",
+   "rows": [
+    "Generando datos del cráneo",
+    "con rayos X, rayos X",
+    "seccionales, resonancia"
+   ],
+   "rows_plain": [
+    "Generando datos del cráneo con rayos",
+    "X, rayos X seccionales, resonancia"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f20_0_es2",
+   "line": 506,
+   "act": 2,
+   "sector": 4329,
+   "offset": 1541,
+   "size": 116215,
+   "b0": 76028,
    "b1": 116215,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Creating skull data using X-rays, sectional X-rays, MRI, and positron CT scans.",
+   "en": "magnética y tomografía por emisión de positrones.",
    "rows": [
-    "Creating skull data using",
-    "X-rays, sectional X-rays,",
-    "MRI, and positron CT scans."
+    "magnética y tomografía por",
+    "emisión de positrones."
    ],
    "rows_plain": [
-    "Creating skull data using X-rays,",
-    "sectional X-rays, MRI, and positron",
-    "CT scans."
+    "magnética y tomografía por emisión",
+    "de positrones."
    ],
    "enabled": true
   },
@@ -93,12 +115,12 @@
    "b1": 17439,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Head data complete.",
+   "en": "Datos del cráneo completos.",
    "rows": [
-    "Head data complete."
+    "Datos del cráneo completos."
    ],
    "rows_plain": [
-    "Head data complete."
+    "Datos del cráneo completos."
    ],
    "enabled": true
   },
@@ -113,14 +135,14 @@
    "b1": 40959,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll reconstruct the face from this skull data.",
+   "en": "Reconstruiré la cara a partir de estos datos.",
    "rows": [
-    "I'll reconstruct the face",
-    "from this skull data."
+    "Reconstruiré la cara a",
+    "partir de estos datos."
    ],
    "rows_plain": [
-    "I'll reconstruct the face from this",
-    "skull data."
+    "Reconstruiré la cara a partir de",
+    "estos datos."
    ],
    "enabled": true
   },
@@ -135,12 +157,13 @@
    "b1": 31968,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First, the victim's age.",
+   "en": "Primero, la edad de la víctima.",
    "rows": [
-    "First, the victim's age."
+    "Primero, la edad de la",
+    "víctima."
    ],
    "rows_plain": [
-    "First, the victim's age."
+    "Primero, la edad de la víctima."
    ],
    "enabled": true
   },
@@ -155,15 +178,14 @@
    "b1": 98119,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "1. Whether fontanelles remain, and skull suture clarity.",
+   "en": "1. Fontanelas y definición de las suturas del cráneo.",
    "rows": [
-    "1. Whether fontanelles",
-    "remain, and skull suture",
-    "clarity."
+    "1. Fontanelas y definición",
+    "de las suturas del cráneo."
    ],
    "rows_plain": [
-    "1. Whether fontanelles remain, and",
-    "skull suture clarity."
+    "1. Fontanelas y definición de las",
+    "suturas del cráneo."
    ],
    "enabled": true
   },
@@ -178,13 +200,13 @@
    "b1": 148839,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "2. The area of the facial skeleton.",
+   "en": "2. El área del esqueleto facial.",
    "rows": [
-    "2. The area of the facial",
-    "skeleton."
+    "2. El área del esqueleto",
+    "facial."
    ],
    "rows_plain": [
-    "2. The area of the facial skeleton."
+    "2. El área del esqueleto facial."
    ],
    "enabled": true
   },
@@ -199,14 +221,15 @@
    "b1": 190774,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "3. The height of the upper and lower jaws,",
+   "en": "3. La altura de las mandíbulas superior e inferior,",
    "rows": [
-    "3. The height of the upper",
-    "and lower jaws,"
+    "3. La altura de las",
+    "mandíbulas superior e",
+    "inferior,"
    ],
    "rows_plain": [
-    "3. The height of the upper and lower",
-    "jaws,"
+    "3. La altura de las mandíbulas",
+    "superior e inferior,"
    ],
    "enabled": true
   },
@@ -221,14 +244,14 @@
    "b1": 218239,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "and development of the tooth-bearing ridges.",
+   "en": "y el desarrollo de las crestas dentales.",
    "rows": [
-    "and development of the",
-    "tooth-bearing ridges."
+    "y el desarrollo de las",
+    "crestas dentales."
    ],
    "rows_plain": [
-    "and development of the tooth-bearing",
-    "ridges."
+    "y el desarrollo de las crestas",
+    "dentales."
    ],
    "enabled": true
   },
@@ -243,13 +266,14 @@
    "b1": 255153,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "4. The skull's center of gravity.",
+   "en": "4. El centro de gravedad del cráneo.",
    "rows": [
-    "4. The skull's center of",
-    "gravity."
+    "4. El centro de gravedad",
+    "del cráneo."
    ],
    "rows_plain": [
-    "4. The skull's center of gravity."
+    "4. El centro de gravedad del",
+    "cráneo."
    ],
    "enabled": true
   },
@@ -264,12 +288,12 @@
    "b1": 11881,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Next, sex.",
+   "en": "Luego, el sexo.",
    "rows": [
-    "Next, sex."
+    "Luego, el sexo."
    ],
    "rows_plain": [
-    "Next, sex."
+    "Luego, el sexo."
    ],
    "enabled": true
   },
@@ -284,12 +308,13 @@
    "b1": 66344,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "1. Overall skull size.",
+   "en": "1. Tamaño general del cráneo.",
    "rows": [
-    "1. Overall skull size."
+    "1. Tamaño general del",
+    "cráneo."
    ],
    "rows_plain": [
-    "1. Overall skull size."
+    "1. Tamaño general del cráneo."
    ],
    "enabled": true
   },
@@ -304,13 +329,14 @@
    "b1": 104349,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "2. The angle and slope of the crown.",
+   "en": "2. El ángulo y la inclinación de la corona.",
    "rows": [
-    "2. The angle and slope of",
-    "the crown."
+    "2. El ángulo y la",
+    "inclinación de la corona."
    ],
    "rows_plain": [
-    "2. The angle and slope of the crown."
+    "2. El ángulo y la inclinación de la",
+    "corona."
    ],
    "enabled": true
   },
@@ -325,14 +351,14 @@
    "b1": 147594,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "3. Development of the facial skeleton.",
+   "en": "3. Desarrollo del esqueleto facial.",
    "rows": [
-    "3. Development of the facial",
-    "skeleton."
+    "3. Desarrollo del",
+    "esqueleto facial."
    ],
    "rows_plain": [
-    "3. Development of the facial",
-    "skeleton."
+    "3. Desarrollo del esqueleto",
+    "facial."
    ],
    "enabled": true
   },
@@ -347,12 +373,12 @@
    "b1": 31101,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Finally, race.",
+   "en": "Finalmente, la carrera.",
    "rows": [
-    "Finally, race."
+    "Finalmente, la carrera."
    ],
    "rows_plain": [
-    "Finally, race."
+    "Finalmente, la carrera."
    ],
    "enabled": true
   },
@@ -367,12 +393,12 @@
    "b1": 59770,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "1. Skull measurements.",
+   "en": "1. Medidas del cráneo.",
    "rows": [
-    "1. Skull measurements."
+    "1. Medidas del cráneo."
    ],
    "rows_plain": [
-    "1. Skull measurements."
+    "1. Medidas del cráneo."
    ],
    "enabled": true
   },
@@ -387,12 +413,13 @@
    "b1": 93524,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "2. Cranial cavity volume.",
+   "en": "2. Volumen de la cavidad craneal.",
    "rows": [
-    "2. Cranial cavity volume."
+    "2. Volumen de la cavidad",
+    "craneal."
    ],
    "rows_plain": [
-    "2. Cranial cavity volume."
+    "2. Volumen de la cavidad craneal."
    ],
    "enabled": true
   },
@@ -407,36 +434,55 @@
    "b1": 126173,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "3. Skull weight.",
+   "en": "3. Peso del cráneo.",
    "rows": [
-    "3. Skull weight."
+    "3. Peso del cráneo."
    ],
    "rows_plain": [
-    "3. Skull weight."
+    "3. Peso del cráneo."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f26_0",
+   "id": "B200_c7f26_0_es1",
    "line": 512,
    "act": 2,
    "sector": 4632,
    "offset": 902,
    "size": 54552,
    "b0": 0,
+   "b1": 38615,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "A partir de estos resultados, añadiré carne usando medias de",
+   "rows": [
+    "A partir de estos",
+    "resultados, añadiré carne",
+    "usando medias de"
+   ],
+   "rows_plain": [
+    "A partir de estos resultados,",
+    "añadiré carne usando medias de"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f26_0_es2",
+   "line": 512,
+   "act": 2,
+   "sector": 4632,
+   "offset": 902,
+   "size": 54552,
+   "b0": 38615,
    "b1": 54552,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "From these results, I'll add flesh using average measurements for each part.",
+   "en": "mediciones para cada parte.",
    "rows": [
-    "From these results, I'll add",
-    "flesh using average",
-    "measurements for each part."
+    "mediciones para cada parte."
    ],
    "rows_plain": [
-    "From these results, I'll add flesh",
-    "using average measurements for each",
-    "part."
+    "mediciones para cada parte."
    ],
    "enabled": true
   },
@@ -451,14 +497,15 @@
    "b1": 31123,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First stage of reconstruction complete.",
+   "en": "La primera etapa de la reconstrucción está completa.",
    "rows": [
-    "First stage of",
-    "reconstruction complete."
+    "La primera etapa de la",
+    "reconstrucción está",
+    "completa."
    ],
    "rows_plain": [
-    "First stage of reconstruction",
-    "complete."
+    "La primera etapa de la",
+    "reconstrucción está completa."
    ],
    "enabled": true
   },
@@ -473,14 +520,15 @@
    "b1": 73853,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Ten percent margin of error from racial averages.",
+   "en": "Un margen de error del diez por ciento de las medias raciales.",
    "rows": [
-    "Ten percent margin of error",
-    "from racial averages."
+    "Un margen de error del",
+    "diez por ciento de las",
+    "medias raciales."
    ],
    "rows_plain": [
-    "Ten percent margin of error from",
-    "racial averages."
+    "Un margen de error del diez por",
+    "ciento de las medias raciales."
    ],
    "enabled": true
   },
@@ -495,13 +543,14 @@
    "b1": 114735,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Adding estimated hairstyle and eyes.",
+   "en": "Añadiendo un estimado de peinado y ojos.",
    "rows": [
-    "Adding estimated hairstyle",
-    "and eyes."
+    "Añadiendo un estimado de",
+    "peinado y ojos."
    ],
    "rows_plain": [
-    "Adding estimated hairstyle and eyes."
+    "Añadiendo un estimado de peinado y",
+    "ojos."
    ],
    "enabled": true
   },
@@ -516,14 +565,14 @@
    "b1": 34373,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The first victim's head is reconstructed.",
+   "en": "La cabeza de la primera víctima es reconstruida.",
    "rows": [
-    "The first victim's head is",
-    "reconstructed."
+    "La cabeza de la primera",
+    "víctima es reconstruida."
    ],
    "rows_plain": [
-    "The first victim's head is",
-    "reconstructed."
+    "La cabeza de la primera víctima es",
+    "reconstruida."
    ],
    "enabled": true
   },
@@ -538,12 +587,12 @@
    "b1": 26830,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's Freddy Nielsen.",
+   "en": "Es Freddy Nielsen.",
    "rows": [
-    "It's Freddy Nielsen."
+    "Es Freddy Nielsen."
    ],
    "rows_plain": [
-    "It's Freddy Nielsen."
+    "Es Freddy Nielsen."
    ],
    "enabled": true
   },
@@ -558,14 +607,14 @@
    "b1": 36424,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now I'll reconstruct the second victim.",
+   "en": "Ahora reconstruiré a la segunda víctima.",
    "rows": [
-    "Now I'll reconstruct the",
-    "second victim."
+    "Ahora reconstruiré a la",
+    "segunda víctima."
    ],
    "rows_plain": [
-    "Now I'll reconstruct the second",
-    "victim."
+    "Ahora reconstruiré a la segunda",
+    "víctima."
    ],
    "enabled": true
   },
@@ -580,12 +629,12 @@
    "b1": 11536,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Body number two.",
+   "en": "El cuerpo número dos.",
    "rows": [
-    "Body number two."
+    "El cuerpo número dos."
    ],
    "rows_plain": [
-    "Body number two."
+    "El cuerpo número dos."
    ],
    "enabled": true
   },
@@ -600,14 +649,14 @@
    "b1": 48837,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Creating skull data using the same process.",
+   "en": "Creando datos del cráneo usando el mismo proceso.",
    "rows": [
-    "Creating skull data using",
-    "the same process."
+    "Creando datos del cráneo",
+    "usando el mismo proceso."
    ],
    "rows_plain": [
-    "Creating skull data using the same",
-    "process."
+    "Creando datos del cráneo usando el",
+    "mismo proceso."
    ],
    "enabled": true
   },
@@ -622,12 +671,12 @@
    "b1": 17224,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Head data complete.",
+   "en": "Datos de cabeza completos.",
    "rows": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "rows_plain": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "enabled": true
   },
@@ -642,14 +691,15 @@
    "b1": 45900,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Reconstructing from the skull data as before.",
+   "en": "Reconstruyendo de los datos del cráneo como antes.",
    "rows": [
-    "Reconstructing from the",
-    "skull data as before."
+    "Reconstruyendo de los",
+    "datos del cráneo como",
+    "antes."
    ],
    "rows_plain": [
-    "Reconstructing from the skull data",
-    "as before."
+    "Reconstruyendo de los datos del",
+    "cráneo como antes."
    ],
    "enabled": true
   },
@@ -664,14 +714,15 @@
    "b1": 30281,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First stage of reconstruction complete.",
+   "en": "La primera etapa de la reconstrucción está completa.",
    "rows": [
-    "First stage of",
-    "reconstruction complete."
+    "La primera etapa de la",
+    "reconstrucción está",
+    "completa."
    ],
    "rows_plain": [
-    "First stage of reconstruction",
-    "complete."
+    "La primera etapa de la",
+    "reconstrucción está completa."
    ],
    "enabled": true
   },
@@ -686,14 +737,15 @@
    "b1": 71844,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Ten percent margin of error from racial averages.",
+   "en": "Un margen de error del diez por ciento de las medias raciales.",
    "rows": [
-    "Ten percent margin of error",
-    "from racial averages."
+    "Un margen de error del",
+    "diez por ciento de las",
+    "medias raciales."
    ],
    "rows_plain": [
-    "Ten percent margin of error from",
-    "racial averages."
+    "Un margen de error del diez por",
+    "ciento de las medias raciales."
    ],
    "enabled": true
   },
@@ -708,13 +760,14 @@
    "b1": 111625,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Adding estimated hairstyle and eyes.",
+   "en": "Añadiendo un estimado de peinado y ojos.",
    "rows": [
-    "Adding estimated hairstyle",
-    "and eyes."
+    "Añadiendo un estimado de",
+    "peinado y ojos."
    ],
    "rows_plain": [
-    "Adding estimated hairstyle and eyes."
+    "Añadiendo un estimado de peinado y",
+    "ojos."
    ],
    "enabled": true
   },
@@ -729,14 +782,14 @@
    "b1": 34185,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The second victim's head is reconstructed.",
+   "en": "La cabeza de la segunda víctima es reconstruida.",
    "rows": [
-    "The second victim's head is",
-    "reconstructed."
+    "La cabeza de la segunda",
+    "víctima es reconstruida."
    ],
    "rows_plain": [
-    "The second victim's head is",
-    "reconstructed."
+    "La cabeza de la segunda víctima es",
+    "reconstruida."
    ],
    "enabled": true
   },
@@ -751,12 +804,12 @@
    "b1": 13625,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's Lisa Nielsen.",
+   "en": "Es Lisa Nielsen.",
    "rows": [
-    "It's Lisa Nielsen."
+    "Es Lisa Nielsen."
    ],
    "rows_plain": [
-    "It's Lisa Nielsen."
+    "Es Lisa Nielsen."
    ],
    "enabled": true
   },
@@ -771,14 +824,14 @@
    "b1": 30000,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now I'll reconstruct the third victim.",
+   "en": "Ahora reconstruiré a la tercera víctima.",
    "rows": [
-    "Now I'll reconstruct the",
-    "third victim."
+    "Ahora reconstruiré a la",
+    "tercera víctima."
    ],
    "rows_plain": [
-    "Now I'll reconstruct the third",
-    "victim."
+    "Ahora reconstruiré a la tercera",
+    "víctima."
    ],
    "enabled": true
   },
@@ -793,12 +846,12 @@
    "b1": 11801,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Body number three.",
+   "en": "El cuerpo número tres.",
    "rows": [
-    "Body number three."
+    "El cuerpo número tres."
    ],
    "rows_plain": [
-    "Body number three."
+    "El cuerpo número tres."
    ],
    "enabled": true
   },
@@ -813,14 +866,14 @@
    "b1": 45232,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Creating skull data using the same process.",
+   "en": "Creando datos del cráneo usando el mismo proceso.",
    "rows": [
-    "Creating skull data using",
-    "the same process."
+    "Creando datos del cráneo",
+    "usando el mismo proceso."
    ],
    "rows_plain": [
-    "Creating skull data using the same",
-    "process."
+    "Creando datos del cráneo usando el",
+    "mismo proceso."
    ],
    "enabled": true
   },
@@ -835,12 +888,12 @@
    "b1": 16685,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Head data complete.",
+   "en": "Datos de cabeza completos.",
    "rows": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "rows_plain": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "enabled": true
   },
@@ -855,14 +908,15 @@
    "b1": 43845,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Reconstructing from the skull data as before.",
+   "en": "Reconstruyendo de los datos del cráneo como antes.",
    "rows": [
-    "Reconstructing from the",
-    "skull data as before."
+    "Reconstruyendo de los",
+    "datos del cráneo como",
+    "antes."
    ],
    "rows_plain": [
-    "Reconstructing from the skull data",
-    "as before."
+    "Reconstruyendo de los datos del",
+    "cráneo como antes."
    ],
    "enabled": true
   },
@@ -877,14 +931,15 @@
    "b1": 37352,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First stage of reconstruction complete.",
+   "en": "La primera etapa de la reconstrucción está completa.",
    "rows": [
-    "First stage of",
-    "reconstruction complete."
+    "La primera etapa de la",
+    "reconstrucción está",
+    "completa."
    ],
    "rows_plain": [
-    "First stage of reconstruction",
-    "complete."
+    "La primera etapa de la",
+    "reconstrucción está completa."
    ],
    "enabled": true
   },
@@ -899,14 +954,15 @@
    "b1": 85099,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Ten percent margin of error from racial averages.",
+   "en": "Un margen de error del diez por ciento de las medias raciales.",
    "rows": [
-    "Ten percent margin of error",
-    "from racial averages."
+    "Un margen de error del",
+    "diez por ciento de las",
+    "medias raciales."
    ],
    "rows_plain": [
-    "Ten percent margin of error from",
-    "racial averages."
+    "Un margen de error del diez por",
+    "ciento de las medias raciales."
    ],
    "enabled": true
   },
@@ -921,13 +977,14 @@
    "b1": 114060,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Adding estimated hairstyle and eyes.",
+   "en": "Añadiendo un estimado de peinado y ojos.",
    "rows": [
-    "Adding estimated hairstyle",
-    "and eyes."
+    "Añadiendo un estimado de",
+    "peinado y ojos."
    ],
    "rows_plain": [
-    "Adding estimated hairstyle and eyes."
+    "Añadiendo un estimado de peinado y",
+    "ojos."
    ],
    "enabled": true
   },
@@ -942,14 +999,14 @@
    "b1": 36711,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The third victim's head is reconstructed.",
+   "en": "La cabeza de la tercera víctima está reconstruida.",
    "rows": [
-    "The third victim's head is",
-    "reconstructed."
+    "La cabeza de la tercera",
+    "víctima está reconstruida."
    ],
    "rows_plain": [
-    "The third victim's head is",
-    "reconstructed."
+    "La cabeza de la tercera víctima está",
+    "reconstruida."
    ],
    "enabled": true
   },
@@ -964,12 +1021,12 @@
    "b1": 11014,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who's this guy?",
+   "en": "¿Quién es este tipo?",
    "rows": [
-    "Who's this guy?"
+    "¿Quién es este tipo?"
    ],
    "rows_plain": [
-    "Who's this guy?"
+    "¿Quién es este tipo?"
    ],
    "enabled": true
   },
@@ -984,14 +1041,13 @@
    "b1": 38336,
    "speaker": "Randam",
    "colour": 3,
-   "en": "That's the director of Queen Hospital.",
+   "en": "Es el director del Hospital Queen.",
    "rows": [
-    "That's the director of Queen",
-    "Hospital."
+    "Es el director del",
+    "Hospital Queen."
    ],
    "rows_plain": [
-    "That's the director of Queen",
-    "Hospital."
+    "Es el director del Hospital Queen."
    ],
    "enabled": true
   },
@@ -1026,14 +1082,14 @@
    "b1": 29337,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now I'll reconstruct the last victim.",
+   "en": "Ahora reconstruiré a la última víctima.",
    "rows": [
-    "Now I'll reconstruct the",
-    "last victim."
+    "Ahora reconstruiré a la",
+    "última víctima."
    ],
    "rows_plain": [
-    "Now I'll reconstruct the last",
-    "victim."
+    "Ahora reconstruiré a la última",
+    "víctima."
    ],
    "enabled": true
   },
@@ -1048,14 +1104,14 @@
    "b1": 33776,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The most recent body. Still decomposing.",
+   "en": "El cuerpo más reciente, todavía en descomposición.",
    "rows": [
-    "The most recent body. Still",
-    "decomposing."
+    "El cuerpo más reciente,",
+    "todavía en descomposición."
    ],
    "rows_plain": [
-    "The most recent body. Still",
-    "decomposing."
+    "El cuerpo más reciente, todavía en",
+    "descomposición."
    ],
    "enabled": true
   },
@@ -1070,12 +1126,12 @@
    "b1": 11052,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The last body.",
+   "en": "El último cuerpo.",
    "rows": [
-    "The last body."
+    "El último cuerpo."
    ],
    "rows_plain": [
-    "The last body."
+    "El último cuerpo."
    ],
    "enabled": true
   },
@@ -1090,14 +1146,14 @@
    "b1": 47507,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Creating skull data using the same process.",
+   "en": "Creando datos del cráneo usando el mismo proceso.",
    "rows": [
-    "Creating skull data using",
-    "the same process."
+    "Creando datos del cráneo",
+    "usando el mismo proceso."
    ],
    "rows_plain": [
-    "Creating skull data using the same",
-    "process."
+    "Creando datos del cráneo usando el",
+    "mismo proceso."
    ],
    "enabled": true
   },
@@ -1112,12 +1168,12 @@
    "b1": 17379,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Head data complete.",
+   "en": "Datos de cabeza completos.",
    "rows": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "rows_plain": [
-    "Head data complete."
+    "Datos de cabeza completos."
    ],
    "enabled": true
   },
@@ -1132,14 +1188,15 @@
    "b1": 44553,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Reconstructing from the skull data as before.",
+   "en": "Reconstruyendo de los datos del cráneo como antes.",
    "rows": [
-    "Reconstructing from the",
-    "skull data as before."
+    "Reconstruyendo de los",
+    "datos del cráneo como",
+    "antes."
    ],
    "rows_plain": [
-    "Reconstructing from the skull data",
-    "as before."
+    "Reconstruyendo de los datos del",
+    "cráneo como antes."
    ],
    "enabled": true
   },
@@ -1154,14 +1211,15 @@
    "b1": 32382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "First stage of reconstruction complete.",
+   "en": "La primera etapa de la reconstrucción está completa.",
    "rows": [
-    "First stage of",
-    "reconstruction complete."
+    "La primera etapa de la",
+    "reconstrucción está",
+    "completa."
    ],
    "rows_plain": [
-    "First stage of reconstruction",
-    "complete."
+    "La primera etapa de la",
+    "reconstrucción está completa."
    ],
    "enabled": true
   },
@@ -1176,14 +1234,16 @@
    "b1": 76888,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Ten percent margin of error from racial averages.",
+   "en": "Un margen de error del diez por ciento respecto a las medias raciales.",
    "rows": [
-    "Ten percent margin of error",
-    "from racial averages."
+    "Un margen de error del diez",
+    "por ciento respecto a las",
+    "medias raciales."
    ],
    "rows_plain": [
-    "Ten percent margin of error from",
-    "racial averages."
+    "Un margen de error del diez por",
+    "ciento respecto a las medias",
+    "raciales."
    ],
    "enabled": true
   },
@@ -1198,13 +1258,14 @@
    "b1": 119472,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Adding estimated hairstyle and eyes.",
+   "en": "Añadiendo estimación de peinado y ojos.",
    "rows": [
-    "Adding estimated hairstyle",
-    "and eyes."
+    "Añadiendo estimación de",
+    "peinado y ojos."
    ],
    "rows_plain": [
-    "Adding estimated hairstyle and eyes."
+    "Añadiendo estimación de peinado y",
+    "ojos."
    ],
    "enabled": true
   },
@@ -1219,14 +1280,15 @@
    "b1": 27549,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The last victim's head is reconstructed.",
+   "en": "La cabeza de la última víctima ha sido reconstruida.",
    "rows": [
-    "The last victim's head is",
-    "reconstructed."
+    "La cabeza de la última",
+    "víctima ha sido",
+    "reconstruida."
    ],
    "rows_plain": [
-    "The last victim's head is",
-    "reconstructed."
+    "La cabeza de la última víctima ha",
+    "sido reconstruida."
    ],
    "enabled": true
   },
@@ -1241,12 +1303,12 @@
    "b1": 13554,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Chief!",
+   "en": "¡El Jefe!",
    "rows": [
-    "The Chief!"
+    "¡El Jefe!"
    ],
    "rows_plain": [
-    "The Chief!"
+    "¡El Jefe!"
    ],
    "enabled": true
   },
@@ -1261,12 +1323,12 @@
    "b1": 14759,
    "speaker": "Randam",
    "colour": 3,
-   "en": "What?!",
+   "en": "¿Qué?",
    "rows": [
-    "What?!"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?!"
+    "¿Qué?"
    ],
    "enabled": true
   },
@@ -1281,15 +1343,15 @@
    "b1": 70702,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Chief was a Snatcher! The Benson in the record was Benson Cunningham?",
+   "en": "El Jefe era un Snatcher. ¿El Benson del registro era Benson Cunningham?",
    "rows": [
-    "The Chief was a Snatcher!",
-    "The Benson in the record was",
+    "El Jefe era un Snatcher. ¿El",
+    "Benson del registro era",
     "Benson Cunningham?"
    ],
    "rows_plain": [
-    "The Chief was a Snatcher! The Benson",
-    "in the record was Benson Cunningham?"
+    "El Jefe era un Snatcher. ¿El Benson",
+    "del registro era Benson Cunningham?"
    ],
    "enabled": true,
    "face": [
@@ -1310,15 +1372,16 @@
    "b1": 57373,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Judging by the body's condition, he was snatched about a month ago.",
+   "en": "A juzgar por la condición del cuerpo, fue secuestrado hace un mes.",
    "rows": [
-    "Judging by the body's",
-    "condition, he was snatched",
-    "about a month ago."
+    "A juzgar por la condición",
+    "del cuerpo, fue",
+    "secuestrado hace un mes."
    ],
    "rows_plain": [
-    "Judging by the body's condition, he",
-    "was snatched about a month ago."
+    "A juzgar por la condición del",
+    "cuerpo, fue secuestrado hace un",
+    "mes."
    ],
    "enabled": true
   },
@@ -1333,37 +1396,57 @@
    "b1": 35707,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Chief sabotaged the Tricycle too.",
+   "en": "El Jefe también saboteó el triciclo.",
    "rows": [
-    "The Chief sabotaged the",
-    "Tricycle too."
+    "El Jefe también saboteó el",
+    "triciclo."
    ],
    "rows_plain": [
-    "The Chief sabotaged the Tricycle",
-    "too."
+    "El Jefe también saboteó el triciclo."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f60_0b",
+   "id": "B200_c7f60_0b_es1",
    "line": 546,
    "act": 2,
    "sector": 5237,
    "offset": 264,
    "size": 91649,
    "b0": 35707,
+   "b1": 81241,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Los fósforos del Outer Heaven en la habitación de Harry fueron plantados",
+   "rows": [
+    "Los fósforos del Outer",
+    "Heaven en la habitación de",
+    "Harry fueron plantados"
+   ],
+   "rows_plain": [
+    "Los fósforos del Outer Heaven en",
+    "la habitación de Harry fueron",
+    "plantados"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f60_0b_es2",
+   "line": 546,
+   "act": 2,
+   "sector": 5237,
+   "offset": 264,
+   "size": 91649,
+   "b0": 81241,
    "b1": 91649,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Outer Heaven matches in Harry's room were planted to frame him.",
+   "en": "para inculparlo.",
    "rows": [
-    "The Outer Heaven matches in",
-    "Harry's room were planted to",
-    "frame him."
+    "para inculparlo."
    ],
    "rows_plain": [
-    "The Outer Heaven matches in Harry's",
-    "room were planted to frame him."
+    "para inculparlo."
    ],
    "enabled": true
   },
@@ -1378,15 +1461,15 @@
    "b1": 61383,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Harry must have realized and left the \"Face to face\" note.",
+   "en": "Harry debe haberse dado cuenta y dejar la nota \"cara a cara\".",
    "rows": [
-    "Harry must have realized and",
-    "left the \"Face to face\"",
-    "note."
+    "Harry debe haberse dado",
+    "cuenta y dejar la nota \"cara",
+    "a cara\"."
    ],
    "rows_plain": [
-    "Harry must have realized and left",
-    "the \"Face to face\" note."
+    "Harry debe haberse dado cuenta y",
+    "dejar la nota \"cara a cara\"."
    ],
    "enabled": true
   },
@@ -1401,15 +1484,14 @@
    "b1": 59197,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Wait! Mika said Harry followed the Chief. That's right!",
+   "en": "¡Espera! Mika dijo que Harry seguía al Jefe. ¡Eso es!",
    "rows": [
-    "Wait! Mika said Harry",
-    "followed the Chief. That's",
-    "right!"
+    "¡Espera! Mika dijo que Harry",
+    "seguía al Jefe. ¡Eso es!"
    ],
    "rows_plain": [
-    "Wait! Mika said Harry followed the",
-    "Chief. That's right!"
+    "¡Espera! Mika dijo que Harry seguía",
+    "al Jefe. ¡Eso es!"
    ],
    "enabled": true,
    "face": [
@@ -1430,14 +1512,14 @@
    "b1": 47252,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So he went looking for evidence against the Chief.",
+   "en": "Así que fue a buscar pruebas contra el Jefe.",
    "rows": [
-    "So he went looking for",
-    "evidence against the Chief."
+    "Así que fue a buscar",
+    "pruebas contra el Jefe."
    ],
    "rows_plain": [
-    "So he went looking for evidence",
-    "against the Chief."
+    "Así que fue a buscar pruebas",
+    "contra el Jefe."
    ],
    "enabled": true
   },
@@ -1452,13 +1534,14 @@
    "b1": 21615,
    "speaker": "Randam",
    "colour": 3,
-   "en": "That old man's in danger, Gillian.",
+   "en": "Ese viejo está en peligro, Gillian.",
    "rows": [
-    "That old man's in danger,",
+    "Ese viejo está en peligro,",
     "Gillian."
    ],
    "rows_plain": [
-    "That old man's in danger, Gillian."
+    "Ese viejo está en peligro,",
+    "Gillian."
    ],
    "enabled": true
   },
@@ -1473,13 +1556,13 @@
    "b1": 30732,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "If the Chief sabotaged the Tricycle,",
+   "en": "Si el Jefe saboteó el triciclo,",
    "rows": [
-    "If the Chief sabotaged the",
-    "Tricycle,"
+    "Si el Jefe saboteó el",
+    "triciclo,"
    ],
    "rows_plain": [
-    "If the Chief sabotaged the Tricycle,"
+    "Si el Jefe saboteó el triciclo,"
    ],
    "enabled": true
   },
@@ -1494,14 +1577,14 @@
    "b1": 84899,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "he must already know we've discovered what he is.",
+   "en": "debe saber ya que hemos descubierto lo que es.",
    "rows": [
-    "he must already know we've",
-    "discovered what he is."
+    "debe saber ya que hemos",
+    "descubierto lo que es."
    ],
    "rows_plain": [
-    "he must already know we've",
-    "discovered what he is."
+    "debe saber ya que hemos descubierto",
+    "lo que es."
    ],
    "enabled": true
   },
@@ -1516,14 +1599,14 @@
    "b1": 26281,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Damn it! Harry and Mika are in danger!",
+   "en": "¡Maldición! Harry y Mika están en peligro.",
    "rows": [
-    "Damn it! Harry and Mika are",
-    "in danger!"
+    "¡Maldición! Harry y Mika",
+    "están en peligro."
    ],
    "rows_plain": [
-    "Damn it! Harry and Mika are in",
-    "danger!"
+    "¡Maldición! Harry y Mika están en",
+    "peligro."
    ],
    "enabled": true
   },
@@ -1538,15 +1621,15 @@
    "b1": 59691,
    "speaker": "Chin",
    "colour": 5,
-   "en": "That's far enough, JUNKER! Your little detective game is over!",
+   "en": "¡Ya basta, JUNKER! Tu pequeño juego de detective ha terminado.",
    "rows": [
-    "That's far enough, JUNKER!",
-    "Your little detective game",
-    "is over!"
+    "¡Ya basta, JUNKER! Tu",
+    "pequeño juego de detective",
+    "ha terminado."
    ],
    "rows_plain": [
-    "That's far enough, JUNKER! Your",
-    "little detective game is over!"
+    "¡Ya basta, JUNKER! Tu pequeño juego",
+    "de detective ha terminado."
    ],
    "enabled": true
   },
@@ -1561,14 +1644,13 @@
    "size": 860044,
    "speaker": "Chin",
    "colour": 5,
-   "en": "That's far enough, JUNKER. Your detective game is over.",
+   "en": "Tu juego de detective ha terminado.",
    "rows": [
-    "That's far enough, JUNKER.",
-    "Your detective game is over."
+    "Tu juego de detective ha",
+    "terminado."
    ],
    "rows_plain": [
-    "That's far enough, JUNKER. Your",
-    "detective game is over."
+    "Tu juego de detective ha terminado."
    ],
    "enabled": true,
    "face_char": 12
@@ -1584,13 +1666,12 @@
    "size": 860044,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's them! Snatchers! Get them!",
+   "en": "¡Son ellos, los Snatcher!",
    "rows": [
-    "It's them! Snatchers! Get",
-    "them!"
+    "¡Son ellos, los Snatcher!"
    ],
    "rows_plain": [
-    "It's them! Snatchers! Get them!"
+    "¡Son ellos, los Snatcher!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1606,14 +1687,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "My arm! My Blaster! My leg's been hit!",
+   "en": "¡Mi brazo, mi bláster, me han alcanzado!",
    "rows": [
-    "My arm! My Blaster! My leg's",
-    "been hit!"
+    "¡Mi brazo, mi bláster, me",
+    "han alcanzado!"
    ],
    "rows_plain": [
-    "My arm! My Blaster! My leg's been",
-    "hit!"
+    "¡Mi brazo, mi bláster, me han",
+    "alcanzado!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1629,12 +1710,13 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "What a sorry sight, JUNKER!",
+   "en": "¡Qué triste espectáculo, JUNKER!",
    "rows": [
-    "What a sorry sight, JUNKER!"
+    "¡Qué triste espectáculo,",
+    "JUNKER!"
    ],
    "rows_plain": [
-    "What a sorry sight, JUNKER!"
+    "¡Qué triste espectáculo, JUNKER!"
    ],
    "enabled": true,
    "face_char": 12
@@ -1650,14 +1732,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who's there? Chin! Chin Shu Ho, you bastard!",
+   "en": "¿Quién está ahí? ¡Chin! ¡Chin Shu Ho, miserable!",
    "rows": [
-    "Who's there? Chin! Chin Shu",
-    "Ho, you bastard!"
+    "¿Quién está ahí? ¡Chin!",
+    "¡Chin Shu Ho, miserable!"
    ],
    "rows_plain": [
-    "Who's there? Chin! Chin Shu Ho, you",
-    "bastard!"
+    "¿Quién está ahí? ¡Chin! ¡Chin Shu",
+    "Ho, miserable!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1673,14 +1755,14 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Still have some fight left, JUNKER? You're finished.",
+   "en": "¿Todavía te queda fuerza, JUNKER? Ya estás acabado.",
    "rows": [
-    "Still have some fight left,",
-    "JUNKER? You're finished."
+    "¿Todavía te queda fuerza,",
+    "JUNKER? Ya estás acabado."
    ],
    "rows_plain": [
-    "Still have some fight left, JUNKER?",
-    "You're finished."
+    "¿Todavía te queda fuerza, JUNKER? Ya",
+    "estás acabado."
    ],
    "enabled": true,
    "face_char": 12
@@ -1696,14 +1778,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Our plan is entering its second phase, Level 2.",
+   "en": "Nuestro plan está entrando en su segunda fase, nivel 2.",
    "rows": [
-    "Our plan is entering its",
-    "second phase, Level 2."
+    "Nuestro plan está entrando",
+    "en su segunda fase, nivel",
+    "2."
    ],
    "rows_plain": [
-    "Our plan is entering its second",
-    "phase, Level 2."
+    "Nuestro plan está entrando en su",
+    "segunda fase, nivel 2."
    ],
    "enabled": true,
    "face_char": 12
@@ -1719,14 +1802,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Then this city and the entire world will be ours.",
+   "en": "Entonces esta ciudad y el mundo entero serán nuestros.",
    "rows": [
-    "Then this city and the",
-    "entire world will be ours."
+    "Entonces esta ciudad y el",
+    "mundo entero serán",
+    "nuestros."
    ],
    "rows_plain": [
-    "Then this city and the entire world",
-    "will be ours."
+    "Entonces esta ciudad y el mundo",
+    "entero serán nuestros."
    ],
    "enabled": true,
    "face_char": 12
@@ -1742,38 +1826,59 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Second phase? What do you mean?",
+   "en": "¿Segunda fase? ¿Qué quieres decir con eso?",
    "rows": [
-    "Second phase? What do you",
-    "mean?"
+    "¿Segunda fase? ¿Qué quieres",
+    "decir con eso?"
    ],
    "rows_plain": [
-    "Second phase? What do you mean?"
+    "¿Segunda fase? ¿Qué quieres decir",
+    "con eso?"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_r_08",
+   "id": "B200_r_08_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 2194512,
+   "b1": 2471739,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "Como sabes, nuestros movimientos han estado limitados por nuestra piel",
+   "rows": [
+    "Como sabes, nuestros",
+    "movimientos han estado",
+    "limitados por nuestra piel"
+   ],
+   "rows_plain": [
+    "Como sabes, nuestros movimientos han",
+    "estado limitados por nuestra piel"
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_08_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 2471739,
    "b1": 2564148,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "As you know, our movements have been restricted by our imperfect artificial skin.",
+   "en": "artificial imperfecta.",
    "rows": [
-    "As you know, our movements",
-    "have been restricted by our",
-    "imperfect artificial skin."
+    "artificial imperfecta."
    ],
    "rows_plain": [
-    "As you know, our movements have been",
-    "restricted by our imperfect",
-    "artificial skin."
+    "artificial imperfecta."
    ],
    "enabled": true,
    "face_char": 12
@@ -1789,40 +1894,61 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "It forces us to avoid ultraviolet rays and hide underground.",
+   "en": "Nos obliga a evitar los rayos ultravioleta y a escondernos bajo tierra.",
    "rows": [
-    "It forces us to avoid",
-    "ultraviolet rays and hide",
-    "underground."
+    "Nos obliga a evitar los",
+    "rayos ultravioleta y a",
+    "escondernos bajo tierra."
    ],
    "rows_plain": [
-    "It forces us to avoid ultraviolet",
-    "rays and hide underground."
+    "Nos obliga a evitar los rayos",
+    "ultravioleta y a escondernos bajo",
+    "tierra."
    ],
    "enabled": true,
    "face_char": 12
   },
   {
-   "id": "B200_r_08c",
+   "id": "B200_r_08c_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 3002912,
+   "b1": 3298364,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "Sólo podemos actuar en noches de invierno, incluso necesitamos un",
+   "rows": [
+    "Sólo podemos actuar en",
+    "noches de invierno, incluso",
+    "necesitamos un"
+   ],
+   "rows_plain": [
+    "Sólo podemos actuar en noches de",
+    "invierno, incluso necesitamos un"
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_08c_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 3298364,
    "b1": 3382150,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We can only operate on winter nights. We even need a hospital like this.",
+   "en": "hospital como este.",
    "rows": [
-    "We can only operate on",
-    "winter nights. We even need",
-    "a hospital like this."
+    "hospital como este."
    ],
    "rows_plain": [
-    "We can only operate on winter",
-    "nights. We even need a hospital like",
-    "this."
+    "hospital como este."
    ],
    "enabled": true,
    "face_char": 12
@@ -1838,14 +1964,14 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "All because of our imperfect artificial skin.",
+   "en": "Todo por culpa de nuestra piel artificial imperfecta.",
    "rows": [
-    "All because of our imperfect",
-    "artificial skin."
+    "Todo por culpa de nuestra",
+    "piel artificial imperfecta."
    ],
    "rows_plain": [
-    "All because of our imperfect",
-    "artificial skin."
+    "Todo por culpa de nuestra piel",
+    "artificial imperfecta."
    ],
    "enabled": true,
    "face_char": 12
@@ -1861,14 +1987,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "It is the only difference between us and humans.",
+   "en": "Es la única diferencia entre nosotros y los humanos.",
    "rows": [
-    "It is the only difference",
-    "between us and humans."
+    "Es la única diferencia",
+    "entre nosotros y los",
+    "humanos."
    ],
    "rows_plain": [
-    "It is the only difference between us",
-    "and humans."
+    "Es la única diferencia entre",
+    "nosotros y los humanos."
    ],
    "enabled": true,
    "face_char": 12
@@ -1884,14 +2011,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "But at last, we can overcome that tiresome limitation.",
+   "en": "Pero por fin, podemos superar esa limitación molesta.",
    "rows": [
-    "But at last, we can overcome",
-    "that tiresome limitation."
+    "Pero por fin, podemos",
+    "superar esa limitación",
+    "molesta."
    ],
    "rows_plain": [
-    "But at last, we can overcome that",
-    "tiresome limitation."
+    "Pero por fin, podemos superar esa",
+    "limitación molesta."
    ],
    "enabled": true,
    "face_char": 12
@@ -1907,12 +2035,12 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What?",
+   "en": "¿Qué?",
    "rows": [
-    "What?"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?"
+    "¿Qué?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1928,14 +2056,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We've found the key to perfect artificial skin,",
+   "en": "Hemos encontrado la clave para una piel artificial perfecta,",
    "rows": [
-    "We've found the key to",
-    "perfect artificial skin,"
+    "Hemos encontrado la clave",
+    "para una piel artificial",
+    "perfecta,"
    ],
    "rows_plain": [
-    "We've found the key to perfect",
-    "artificial skin,"
+    "Hemos encontrado la clave para una",
+    "piel artificial perfecta,"
    ],
    "enabled": true,
    "face_char": 12
@@ -1951,13 +2080,13 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "thanks to a new collaborator.",
+   "en": "gracias a un nuevo colaborador.",
    "rows": [
-    "thanks to a new",
-    "collaborator."
+    "gracias a un nuevo",
+    "colaborador."
    ],
    "rows_plain": [
-    "thanks to a new collaborator."
+    "gracias a un nuevo colaborador."
    ],
    "enabled": true,
    "face_char": 12
@@ -1973,14 +2102,15 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Perfect artificial skin? A new collaborator?",
+   "en": "¿Una piel artificial perfecta? ¿Un nuevo colaborador?",
    "rows": [
-    "Perfect artificial skin? A",
-    "new collaborator?"
+    "¿Una piel artificial",
+    "perfecta? ¿Un nuevo",
+    "colaborador?"
    ],
    "rows_plain": [
-    "Perfect artificial skin? A new",
-    "collaborator?"
+    "¿Una piel artificial perfecta? ¿Un",
+    "nuevo colaborador?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1996,14 +2126,14 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Once it's complete, nothing will hold us back.",
+   "en": "Una vez que esté completo, nada nos detendrá.",
    "rows": [
-    "Once it's complete, nothing",
-    "will hold us back."
+    "Una vez que esté completo,",
+    "nada nos detendrá."
    ],
    "rows_plain": [
-    "Once it's complete, nothing will",
-    "hold us back."
+    "Una vez que esté completo, nada",
+    "nos detendrá."
    ],
    "enabled": true,
    "face_char": 12
@@ -2019,41 +2149,62 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "With that skin, our snatching plan will enter its second phase, Level 2.",
+   "en": "Con esa piel, nuestro plan de secuestro entrará en su segunda fase, nivel 2.",
    "rows": [
-    "With that skin, our",
-    "snatching plan will enter",
-    "its second phase, Level 2."
+    "Con esa piel, nuestro plan",
+    "de secuestro entrará en su",
+    "segunda fase, nivel 2."
    ],
    "rows_plain": [
-    "With that skin, our snatching plan",
-    "will enter its second phase, Level",
-    "2."
+    "Con esa piel, nuestro plan de",
+    "secuestro entrará en su segunda",
+    "fase, nivel 2."
    ],
    "enabled": true,
    "face_char": 12
   },
   {
-   "id": "B200_r_18c",
+   "id": "B200_r_18c_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 5521882,
+   "b1": 5712575,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "Nuestro experimento en esta ciudad se convertirá en una invasión a escala",
+   "rows": [
+    "Nuestro experimento en",
+    "esta ciudad se convertirá",
+    "en una invasión a escala"
+   ],
+   "rows_plain": [
+    "Nuestro experimento en esta ciudad",
+    "se convertirá en una invasión a",
+    "escala"
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_18c_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 5712575,
    "b1": 5734062,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Our experiment in this city will become a full-scale invasion of the world.",
+   "en": "mundial.",
    "rows": [
-    "Our experiment in this city",
-    "will become a full-scale",
-    "invasion of the world."
+    "mundial."
    ],
    "rows_plain": [
-    "Our experiment in this city will",
-    "become a full-scale invasion of the",
-    "world."
+    "mundial."
    ],
    "enabled": true,
    "face_char": 12
@@ -2069,15 +2220,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Don't get carried away. You won't leave this city so easily.",
+   "en": "No te dejes llevar, no vas a salir de esta ciudad tan fácilmente.",
    "rows": [
-    "Don't get carried away. You",
-    "won't leave this city so",
-    "easily."
+    "No te dejes llevar, no vas",
+    "a salir de esta ciudad tan",
+    "fácilmente."
    ],
    "rows_plain": [
-    "Don't get carried away. You won't",
-    "leave this city so easily."
+    "No te dejes llevar, no vas a salir",
+    "de esta ciudad tan fácilmente."
    ],
    "enabled": true,
    "face_char": 7
@@ -2093,13 +2244,14 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Humans are such hopeless fools.",
+   "en": "Los humanos sois idiotas sin remedio.",
    "rows": [
-    "Humans are such hopeless",
-    "fools."
+    "Los humanos sois idiotas sin",
+    "remedio."
    ],
    "rows_plain": [
-    "Humans are such hopeless fools."
+    "Los humanos sois idiotas sin",
+    "remedio."
    ],
    "enabled": true,
    "face_char": 12
@@ -2115,12 +2267,12 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "What?!",
+   "en": "¿Qué es eso?",
    "rows": [
-    "What?!"
+    "¿Qué es eso?"
    ],
    "rows_plain": [
-    "What?!"
+    "¿Qué es eso?"
    ],
    "enabled": true,
    "face_char": 7
@@ -2136,15 +2288,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "You know tomorrow's Kyoto summit will discuss the Snatchers.",
+   "en": "Sabes que la cumbre de Kyoto de mañana hablará de los Snatchers.",
    "rows": [
-    "You know tomorrow's Kyoto",
-    "summit will discuss the",
+    "Sabes que la cumbre de Kyoto",
+    "de mañana hablará de los",
     "Snatchers."
    ],
    "rows_plain": [
-    "You know tomorrow's Kyoto summit",
-    "will discuss the Snatchers."
+    "Sabes que la cumbre de Kyoto de",
+    "mañana hablará de los Snatchers."
    ],
    "enabled": true,
    "face_char": 12
@@ -2160,37 +2312,58 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We will attack the summit.",
+   "en": "Atacaremos la cumbre.",
    "rows": [
-    "We will attack the summit."
+    "Atacaremos la cumbre."
    ],
    "rows_plain": [
-    "We will attack the summit."
+    "Atacaremos la cumbre."
    ],
    "enabled": true,
    "face_char": 12
   },
   {
-   "id": "B200_r_26",
+   "id": "B200_r_26_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 6894498,
+   "b1": 7109139,
+   "size": 19325392,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "¡Mentira! La seguridad es muy estricta. No podrás ni acercarte, y menos",
+   "rows": [
+    "¡Mentira! La seguridad es",
+    "muy estricta. No podrás ni",
+    "acercarte, y menos"
+   ],
+   "rows_plain": [
+    "¡Mentira! La seguridad es muy",
+    "estricta. No podrás ni acercarte, y",
+    "menos"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B200_r_26_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 7109139,
    "b1": 7129722,
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Fool! Security's too tight. You won't even get close, let alone inside.",
+   "en": "entrar.",
    "rows": [
-    "Fool! Security's too tight.",
-    "You won't even get close,",
-    "let alone inside."
+    "entrar."
    ],
    "rows_plain": [
-    "Fool! Security's too tight. You",
-    "won't even get close, let alone",
-    "inside."
+    "entrar."
    ],
    "enabled": true,
    "face_char": 1
@@ -2206,13 +2379,13 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Must I explain everything, JUNKER?",
+   "en": "¿Debo explicarte todo, JUNKER?",
    "rows": [
-    "Must I explain everything,",
+    "¿Debo explicarte todo,",
     "JUNKER?"
    ],
    "rows_plain": [
-    "Must I explain everything, JUNKER?"
+    "¿Debo explicarte todo, JUNKER?"
    ],
    "enabled": true,
    "face_char": 12
@@ -2228,15 +2401,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Surely you've heard that a JUNKER will attend as a special adviser.",
+   "en": "Seguramente has oído que un JUNKER asistirá como asesor especial.",
    "rows": [
-    "Surely you've heard that a",
-    "JUNKER will attend as a",
-    "special adviser."
+    "Seguramente has oído que",
+    "un JUNKER asistirá como",
+    "asesor especial."
    ],
    "rows_plain": [
-    "Surely you've heard that a JUNKER",
-    "will attend as a special adviser."
+    "Seguramente has oído que un JUNKER",
+    "asistirá como asesor especial."
    ],
    "enabled": true,
    "face_char": 12
@@ -2252,14 +2425,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The Chief! Cunningham! That's why you snatched him!",
+   "en": "¡El jefe, Cunningham, por eso lo has secuestrado!",
    "rows": [
-    "The Chief! Cunningham!",
-    "That's why you snatched him!"
+    "¡El jefe, Cunningham, por",
+    "eso lo has secuestrado!"
    ],
    "rows_plain": [
-    "The Chief! Cunningham! That's why",
-    "you snatched him!"
+    "¡El jefe, Cunningham, por eso lo",
+    "has secuestrado!"
    ],
    "enabled": true,
    "face_char": 1
@@ -2275,14 +2448,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We've known for six months that the Chief would attend.",
+   "en": "Sabíamos desde hace seis meses que el jefe iba a asistir.",
    "rows": [
-    "We've known for six months",
-    "that the Chief would attend."
+    "Sabíamos desde hace seis",
+    "meses que el jefe iba a",
+    "asistir."
    ],
    "rows_plain": [
-    "We've known for six months that the",
-    "Chief would attend."
+    "Sabíamos desde hace seis meses que",
+    "el jefe iba a asistir."
    ],
    "enabled": true,
    "face_char": 12
@@ -2298,14 +2472,15 @@
    "size": 19325392,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The summit is tomorrow, Gillian. We must hurry!",
+   "en": "La cumbre es mañana, Gillian. ¡Debemos apresurarnos!",
    "rows": [
-    "The summit is tomorrow,",
-    "Gillian. We must hurry!"
+    "La cumbre es mañana,",
+    "Gillian. ¡Debemos",
+    "apresurarnos!"
    ],
    "rows_plain": [
-    "The summit is tomorrow, Gillian. We",
-    "must hurry!"
+    "La cumbre es mañana, Gillian.",
+    "¡Debemos apresurarnos!"
    ],
    "enabled": true,
    "face_char": 5
@@ -2321,15 +2496,14 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "The Chief and all of JUNKER are in our hands. This city too.",
+   "en": "El jefe y todo JUNKER están en nuestras manos.",
    "rows": [
-    "The Chief and all of JUNKER",
-    "are in our hands. This city",
-    "too."
+    "El jefe y todo JUNKER",
+    "están en nuestras manos."
    ],
    "rows_plain": [
-    "The Chief and all of JUNKER are in",
-    "our hands. This city too."
+    "El jefe y todo JUNKER están en",
+    "nuestras manos."
    ],
    "enabled": true,
    "face_char": 12
@@ -2345,15 +2519,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Tomorrow, the whole world. No one remains to stand in our way.",
+   "en": "Mañana nos haremos con el mundo. Ya no queda nadie que pueda impedirlo.",
    "rows": [
-    "Tomorrow, the whole world.",
-    "No one remains to stand in",
-    "our way."
+    "Mañana nos haremos con el",
+    "mundo. Ya no queda nadie que",
+    "pueda impedirlo."
    ],
    "rows_plain": [
-    "Tomorrow, the whole world. No one",
-    "remains to stand in our way."
+    "Mañana nos haremos con el mundo. Ya",
+    "no queda nadie que pueda impedirlo."
    ],
    "enabled": true,
    "face_char": 12
@@ -2369,14 +2543,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "At last, we will avenge what happened fifty years ago.",
+   "en": "Finalmente, vengaremos lo que sucedió hace cincuenta años.",
    "rows": [
-    "At last, we will avenge what",
-    "happened fifty years ago."
+    "Finalmente, vengaremos lo",
+    "que sucedió hace cincuenta",
+    "años."
    ],
    "rows_plain": [
-    "At last, we will avenge what",
-    "happened fifty years ago."
+    "Finalmente, vengaremos lo que",
+    "sucedió hace cincuenta años."
    ],
    "enabled": true,
    "face_char": 12
@@ -2392,12 +2567,12 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who the hell are you?",
+   "en": "¿Quién diablos eres tú?",
    "rows": [
-    "Who the hell are you?"
+    "¿Quién diablos eres tú?"
    ],
    "rows_plain": [
-    "Who the hell are you?"
+    "¿Quién diablos eres tú?"
    ],
    "enabled": true,
    "face_char": 1
@@ -2413,15 +2588,16 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Us? Deep within the Kremlin, our creator Madnar gave us life.",
+   "en": "En lo profundo del Kremlin, nuestro creador Madnar nos dio vida.",
    "rows": [
-    "Us? Deep within the Kremlin,",
-    "our creator Madnar gave us",
-    "life."
+    "En lo profundo del",
+    "Kremlin, nuestro creador",
+    "Madnar nos dio vida."
    ],
    "rows_plain": [
-    "Us? Deep within the Kremlin, our",
-    "creator Madnar gave us life."
+    "En lo profundo del Kremlin,",
+    "nuestro creador Madnar nos dio",
+    "vida."
    ],
    "enabled": true,
    "face_char": 12
@@ -2437,14 +2613,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We are the chosen people, the next stage of evolution.",
+   "en": "Somos el pueblo elegido, la siguiente etapa de la evolución.",
    "rows": [
-    "We are the chosen people,",
-    "the next stage of evolution."
+    "Somos el pueblo elegido,",
+    "la siguiente etapa de la",
+    "evolución."
    ],
    "rows_plain": [
-    "We are the chosen people, the next",
-    "stage of evolution."
+    "Somos el pueblo elegido, la",
+    "siguiente etapa de la evolución."
    ],
    "enabled": true,
    "face_char": 12
@@ -2460,14 +2637,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Madnar? Kremlin? Those names sound familiar.",
+   "en": "Madnar... Kremlin... Esos nombres suenan familiares.",
    "rows": [
-    "Madnar? Kremlin? Those names",
-    "sound familiar."
+    "Madnar... Kremlin... Esos",
+    "nombres suenan familiares."
    ],
    "rows_plain": [
-    "Madnar? Kremlin? Those names sound",
-    "familiar."
+    "Madnar... Kremlin... Esos nombres",
+    "suenan familiares."
    ],
    "enabled": true,
    "face_char": 1
@@ -2483,39 +2660,62 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Our goal is to snatch the world's VIPs.",
+   "en": "Nuestro objetivo es arrebatar a los VIP del mundo.",
    "rows": [
-    "Our goal is to snatch the",
-    "world's VIPs."
+    "Nuestro objetivo es",
+    "arrebatar a los VIP del",
+    "mundo."
    ],
    "rows_plain": [
-    "Our goal is to snatch the world's",
-    "VIPs."
+    "Nuestro objetivo es arrebatar a",
+    "los VIP del mundo."
    ],
    "enabled": true,
    "face_char": 12
   },
   {
-   "id": "B200_r_44",
+   "id": "B200_r_44_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 10704796,
+   "b1": 10960002,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "Entonces controlaremos los pensamientos de todas las razas, en todas partes, y",
+   "rows": [
+    "Entonces controlaremos los",
+    "pensamientos de todas las",
+    "razas, en todas partes, y"
+   ],
+   "rows_plain": [
+    "Entonces controlaremos los",
+    "pensamientos de todas las razas, en",
+    "todas partes, y"
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_44_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 10960002,
    "b1": 11046270,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Then control the thoughts of every race, everywhere, and unite all peoples.",
+   "en": "uniremos a todos los pueblos.",
    "rows": [
-    "Then control the thoughts of",
-    "every race, everywhere, and",
-    "unite all peoples."
+    "uniremos a todos los",
+    "pueblos."
    ],
    "rows_plain": [
-    "Then control the thoughts of every",
-    "race, everywhere, and unite all",
-    "peoples."
+    "uniremos a todos los pueblos."
    ],
    "enabled": true,
    "face_char": 12
@@ -2531,62 +2731,104 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who's controlling you?",
+   "en": "¿Quién te está controlando?",
    "rows": [
-    "Who's controlling you?"
+    "¿Quién te está",
+    "controlando?"
    ],
    "rows_plain": [
-    "Who's controlling you?"
+    "¿Quién te está controlando?"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_r_46",
+   "id": "B200_r_46_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 11191244,
-   "b1": 11604086,
+   "b1": 11563383,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Like the Nazis, we begin our invasion by terrorizing the human mind.",
+   "en": "Como los nazis, comenzamos nuestra invasión aterrorizando la mente",
    "rows": [
-    "Like the Nazis, we begin our",
-    "invasion by terrorizing the",
-    "human mind."
+    "Como los nazis, comenzamos",
+    "nuestra invasión",
+    "aterrorizando la mente"
    ],
    "rows_plain": [
-    "Like the Nazis, we begin our",
-    "invasion by terrorizing the human",
-    "mind."
+    "Como los nazis, comenzamos nuestra",
+    "invasión aterrorizando la mente"
    ],
    "enabled": true,
    "face_char": 12
   },
   {
-   "id": "B200_r_46b",
+   "id": "B200_r_46_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 11563383,
+   "b1": 11604086,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "humana.",
+   "rows": [
+    "humana."
+   ],
+   "rows_plain": [
+    "humana."
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_46b_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 11604086,
+   "b1": 11996334,
+   "size": 19325392,
+   "speaker": "Chin",
+   "colour": 5,
+   "en": "Provocamos y amplificamos la duda, la debilidad en la raíz de la psique",
+   "rows": [
+    "Provocamos y amplificamos",
+    "la duda, la debilidad en",
+    "la raíz de la psique"
+   ],
+   "rows_plain": [
+    "Provocamos y amplificamos la duda,",
+    "la debilidad en la raíz de la",
+    "psique"
+   ],
+   "enabled": true,
+   "face_char": 12
+  },
+  {
+   "id": "B200_r_46b_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 11996334,
    "b1": 12036128,
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "We provoke and amplify doubt, the weakness at the root of the human psyche.",
+   "en": "humana.",
    "rows": [
-    "We provoke and amplify",
-    "doubt, the weakness at the",
-    "root of the human psyche."
+    "humana."
    ],
    "rows_plain": [
-    "We provoke and amplify doubt, the",
-    "weakness at the root of the human",
-    "psyche."
+    "humana."
    ],
    "enabled": true,
    "face_char": 12
@@ -2602,14 +2844,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "That destroys trust, the foundation of human society.",
+   "en": "Eso destruye la confianza, el fundamento de la sociedad humana.",
    "rows": [
-    "That destroys trust, the",
-    "foundation of human society."
+    "Eso destruye la confianza,",
+    "el fundamento de la",
+    "sociedad humana."
    ],
    "rows_plain": [
-    "That destroys trust, the foundation",
-    "of human society."
+    "Eso destruye la confianza, el",
+    "fundamento de la sociedad humana."
    ],
    "enabled": true,
    "face_char": 12
@@ -2625,15 +2868,16 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Doubt is humanity's most primitive, and most fragile, weakness.",
+   "en": "La duda es la debilidad más primitiva y más frágil de la humanidad.",
    "rows": [
-    "Doubt is humanity's most",
-    "primitive, and most fragile,",
-    "weakness."
+    "La duda es la debilidad",
+    "más primitiva y más frágil",
+    "de la humanidad."
    ],
    "rows_plain": [
-    "Doubt is humanity's most primitive,",
-    "and most fragile, weakness."
+    "La duda es la debilidad más",
+    "primitiva y más frágil de la",
+    "humanidad."
    ],
    "enabled": true,
    "face_char": 12
@@ -2649,14 +2893,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Our plan needs only a gentle touch at that point.",
+   "en": "Nuestro plan solo necesita un toque suave en ese punto.",
    "rows": [
-    "Our plan needs only a gentle",
-    "touch at that point."
+    "Nuestro plan solo necesita",
+    "un toque suave en ese",
+    "punto."
    ],
    "rows_plain": [
-    "Our plan needs only a gentle touch",
-    "at that point."
+    "Nuestro plan solo necesita un",
+    "toque suave en ese punto."
    ],
    "enabled": true,
    "face_char": 12
@@ -2672,16 +2917,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "We'll all die if this goes on, Gillian. You have to make it back alive.",
+   "en": "Todos moriremos si esto continúa, Gillian. Tienes que regresar vivo.",
    "rows": [
-    "We'll all die if this goes",
-    "on, Gillian. You have to",
-    "make it back alive."
+    "Todos moriremos si esto",
+    "continúa, Gillian. Tienes",
+    "que regresar vivo."
    ],
    "rows_plain": [
-    "We'll all die if this goes on,",
-    "Gillian. You have to make it back",
-    "alive."
+    "Todos moriremos si esto continúa,",
+    "Gillian. Tienes que regresar vivo."
    ],
    "enabled": true,
    "face_char": 7
@@ -2697,12 +2941,12 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You're a JUNKER.",
+   "en": "Eres un JUNKER.",
    "rows": [
-    "You're a JUNKER."
+    "Eres un JUNKER."
    ],
    "rows_plain": [
-    "You're a JUNKER."
+    "Eres un JUNKER."
    ],
    "enabled": true,
    "face_char": 7
@@ -2718,13 +2962,12 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What are you planning, Randam?",
+   "en": "¿Qué estás tramando, Randam?",
    "rows": [
-    "What are you planning,",
-    "Randam?"
+    "¿Qué estás tramando, Randam?"
    ],
    "rows_plain": [
-    "What are you planning, Randam?"
+    "¿Qué estás tramando, Randam?"
    ],
    "enabled": true,
    "face_char": 1
@@ -2740,12 +2983,13 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Some big fireworks.",
+   "en": "Algunos fuegos artificiales.",
    "rows": [
-    "Some big fireworks."
+    "Algunos fuegos",
+    "artificiales."
    ],
    "rows_plain": [
-    "Some big fireworks."
+    "Algunos fuegos artificiales."
    ],
    "enabled": true,
    "face_char": 7
@@ -2761,15 +3005,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You'll blow yourself up before you let them snatch you?",
+   "en": "¿Prefieres volarte por los aires a que te suplanten?",
    "rows": [
-    "You'll blow yourself up",
-    "before you let them snatch",
-    "you?"
+    "¿Prefieres volarte por los",
+    "aires a que te suplanten?"
    ],
    "rows_plain": [
-    "You'll blow yourself up before you",
-    "let them snatch you?"
+    "¿Prefieres volarte por los aires a",
+    "que te suplanten?"
    ],
    "enabled": true,
    "face_char": 1
@@ -2785,38 +3028,58 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's fight them together, Randam!",
+   "en": "Luchemos juntos, Randam.",
    "rows": [
-    "Let's fight them together,",
-    "Randam!"
+    "Luchemos juntos, Randam."
    ],
    "rows_plain": [
-    "Let's fight them together, Randam!"
+    "Luchemos juntos, Randam."
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_r_57",
+   "id": "B200_r_57_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 13956000,
+   "b1": 14209557,
+   "size": 19325392,
+   "speaker": "Randam",
+   "colour": 3,
+   "en": "No. Me han dado en el muslo. Mierda. Un tiro en la pierna es la",
+   "rows": [
+    "No. Me han dado en el muslo.",
+    "Mierda. Un tiro en la pierna",
+    "es la"
+   ],
+   "rows_plain": [
+    "No. Me han dado en el muslo. Mierda.",
+    "Un tiro en la pierna es la"
+   ],
+   "enabled": true,
+   "face_char": 7
+  },
+  {
+   "id": "B200_r_57_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 14209557,
    "b1": 14345798,
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "No. My thigh's been hit. Damn it. A leg wound is fatal for a bounty hunter.",
+   "en": "perdición de un cazarrecompensas.",
    "rows": [
-    "No. My thigh's been hit.",
-    "Damn it. A leg wound is",
-    "fatal for a bounty hunter."
+    "perdición de un",
+    "cazarrecompensas."
    ],
    "rows_plain": [
-    "No. My thigh's been hit. Damn it. A",
-    "leg wound is fatal for a bounty",
-    "hunter."
+    "perdición de un cazarrecompensas."
    ],
    "enabled": true,
    "face_char": 7
@@ -2832,61 +3095,104 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Do you have a chance?",
+   "en": "¿Tienes alguna oportunidad?",
    "rows": [
-    "Do you have a chance?"
+    "¿Tienes alguna",
+    "oportunidad?"
    ],
    "rows_plain": [
-    "Do you have a chance?"
+    "¿Tienes alguna oportunidad?"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_r_60",
+   "id": "B200_r_60_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 14509014,
-   "b1": 14815284,
+   "b1": 14734104,
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I'm not a bounty hunter for nothing. I've prepared for situations like this.",
+   "en": "No soy un cazador de recompensas por nada. Me he preparado para",
    "rows": [
-    "I'm not a bounty hunter for",
-    "nothing. I've prepared for",
-    "situations like this."
+    "No soy un cazador de",
+    "recompensas por nada. Me he",
+    "preparado para"
    ],
    "rows_plain": [
-    "I'm not a bounty hunter for nothing.",
-    "I've prepared for situations like",
-    "this."
+    "No soy un cazador de recompensas por",
+    "nada. Me he preparado para"
    ],
    "enabled": true,
    "face_char": 7
   },
   {
-   "id": "B200_r_60b",
+   "id": "B200_r_60_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 14734104,
+   "b1": 14815284,
+   "size": 19325392,
+   "speaker": "Randam",
+   "colour": 3,
+   "en": "situaciones como esta.",
+   "rows": [
+    "situaciones como esta."
+   ],
+   "rows_plain": [
+    "situaciones como esta."
+   ],
+   "enabled": true,
+   "face_char": 7
+  },
+  {
+   "id": "B200_r_60b_es1",
    "reel": 97,
    "sdaif": "SDAIF_97.AIF",
    "rate": 24000,
    "frames": 9662669,
    "b0": 14815284,
+   "b1": 15298554,
+   "size": 19325392,
+   "speaker": "Randam",
+   "colour": 3,
+   "en": "Nunca se me ha dado bien soltar las cosas. Y en diciembre ya no tocan fuegos",
+   "rows": [
+    "Nunca se me ha dado bien",
+    "soltar las cosas. Y en",
+    "diciembre ya no tocan fuegos"
+   ],
+   "rows_plain": [
+    "Nunca se me ha dado bien soltar las",
+    "cosas. Y en diciembre ya no tocan",
+    "fuegos"
+   ],
+   "enabled": true,
+   "face_char": 7
+  },
+  {
+   "id": "B200_r_60b_es2",
+   "reel": 97,
+   "sdaif": "SDAIF_97.AIF",
+   "rate": 24000,
+   "frames": 9662669,
+   "b0": 15298554,
    "b1": 15396719,
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I've always held on to things. December's late for fireworks.",
+   "en": "artificiales.",
    "rows": [
-    "I've always held on to",
-    "things. December's late for",
-    "fireworks."
+    "artificiales."
    ],
    "rows_plain": [
-    "I've always held on to things.",
-    "December's late for fireworks."
+    "artificiales."
    ],
    "enabled": true,
    "face_char": 7
@@ -2902,15 +3208,16 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Call it a year-end show. My belt is packed with TNT-PX. Powerful stuff.",
+   "en": "Llámalo un espectáculo de fin de año. Mi cinturón está lleno de TNT-PX.",
    "rows": [
-    "Call it a year-end show. My",
-    "belt is packed with TNT-PX.",
-    "Powerful stuff."
+    "Llámalo un espectáculo de",
+    "fin de año. Mi cinturón está",
+    "lleno de TNT-PX."
    ],
    "rows_plain": [
-    "Call it a year-end show. My belt is",
-    "packed with TNT-PX. Powerful stuff."
+    "Llámalo un espectáculo de fin de",
+    "año. Mi cinturón está lleno de",
+    "TNT-PX."
    ],
    "enabled": true,
    "face_char": 7
@@ -2926,16 +3233,16 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "They use it in the mines on Mars. One button will blow this hospital sky-high.",
+   "en": "Se usa en las minas de Marte. Un botón bastará para volar este hospital.",
    "rows": [
-    "They use it in the mines on",
-    "Mars. One button will blow",
-    "this hospital sky-high."
+    "Se usa en las minas de",
+    "Marte. Un botón bastará para",
+    "volar este hospital."
    ],
    "rows_plain": [
-    "They use it in the mines on Mars.",
-    "One button will blow this hospital",
-    "sky-high."
+    "Se usa en las minas de Marte. Un",
+    "botón bastará para volar este",
+    "hospital."
    ],
    "enabled": true,
    "face_char": 7
@@ -2951,15 +3258,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "No time to think. Go, JUNKER! What are you waiting for, coward?",
+   "en": "No hay tiempo para pensar. ¡Vete, JUNKER! ¿Qué esperas, cobarde?",
    "rows": [
-    "No time to think. Go,",
-    "JUNKER! What are you waiting",
-    "for, coward?"
+    "No hay tiempo para pensar.",
+    "¡Vete, JUNKER! ¿Qué",
+    "esperas, cobarde?"
    ],
    "rows_plain": [
-    "No time to think. Go, JUNKER! What",
-    "are you waiting for, coward?"
+    "No hay tiempo para pensar. ¡Vete,",
+    "JUNKER! ¿Qué esperas, cobarde?"
    ],
    "enabled": true,
    "face_char": 7
@@ -2975,12 +3282,12 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Escape through this vent!",
+   "en": "¡Escapa por esta rejilla!",
    "rows": [
-    "Escape through this vent!"
+    "¡Escapa por esta rejilla!"
    ],
    "rows_plain": [
-    "Escape through this vent!"
+    "¡Escapa por esta rejilla!"
    ],
    "enabled": true,
    "face_char": 7
@@ -2996,15 +3303,14 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I'll set off a powerful flash to confuse their sensors.",
+   "en": "Provocaré un destello fuerte para confundir sus sensores.",
    "rows": [
-    "I'll set off a powerful",
-    "flash to confuse their",
-    "sensors."
+    "Provocaré un destello fuerte",
+    "para confundir sus sensores."
    ],
    "rows_plain": [
-    "I'll set off a powerful flash to",
-    "confuse their sensors."
+    "Provocaré un destello fuerte para",
+    "confundir sus sensores."
    ],
    "enabled": true,
    "face_char": 7
@@ -3020,14 +3326,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Use that chance to get as far away as you can. Got it?",
+   "en": "Aprovecha la oportunidad para alejarte lo más posible. ¿Entendido?",
    "rows": [
-    "Use that chance to get as",
-    "far away as you can. Got it?"
+    "Aprovecha la oportunidad",
+    "para alejarte lo más",
+    "posible. ¿Entendido?"
    ],
    "rows_plain": [
-    "Use that chance to get as far away",
-    "as you can. Got it?"
+    "Aprovecha la oportunidad para",
+    "alejarte lo más posible. ¿Entendido?"
    ],
    "enabled": true,
    "face_char": 7
@@ -3043,14 +3350,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Watch the fireworks from a distance, Gillian.",
+   "en": "Observa los fuegos artificiales desde lejos, Gillian.",
    "rows": [
-    "Watch the fireworks from a",
-    "distance, Gillian."
+    "Observa los fuegos",
+    "artificiales desde lejos,",
+    "Gillian."
    ],
    "rows_plain": [
-    "Watch the fireworks from a distance,",
-    "Gillian."
+    "Observa los fuegos artificiales",
+    "desde lejos, Gillian."
    ],
    "enabled": true,
    "face_char": 7
@@ -3066,16 +3374,16 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Finished your goodbyes? Then it's time for you to die. We have work to do.",
+   "en": "¿Hiciste tus despedidas? Entonces ha llegado tu hora. Tenemos trabajo que hacer.",
    "rows": [
-    "Finished your goodbyes? Then",
-    "it's time for you to die. We",
-    "have work to do."
+    "¿Hiciste tus despedidas?",
+    "Entonces ha llegado tu hora.",
+    "Tenemos trabajo que hacer."
    ],
    "rows_plain": [
-    "Finished your goodbyes? Then it's",
-    "time for you to die. We have work to",
-    "do."
+    "¿Hiciste tus despedidas? Entonces ha",
+    "llegado tu hora. Tenemos trabajo que",
+    "hacer."
    ],
    "enabled": true,
    "face_char": 12
@@ -3091,15 +3399,15 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "On my signal, break through the vent and run. Don't forget your Blaster.",
+   "en": "A mi señal, rompe la rejilla y corre. No te dejes el bláster.",
    "rows": [
-    "On my signal, break through",
-    "the vent and run. Don't",
-    "forget your Blaster."
+    "A mi señal, rompe la rejilla",
+    "y corre. No te dejes el",
+    "bláster."
    ],
    "rows_plain": [
-    "On my signal, break through the vent",
-    "and run. Don't forget your Blaster."
+    "A mi señal, rompe la rejilla y",
+    "corre. No te dejes el bláster."
    ],
    "enabled": true,
    "face_char": 7
@@ -3115,12 +3423,12 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Stay with me, Metal.",
+   "en": "Quédate conmigo, Metal.",
    "rows": [
-    "Stay with me, Metal."
+    "Quédate conmigo, Metal."
    ],
    "rows_plain": [
-    "Stay with me, Metal."
+    "Quédate conmigo, Metal."
    ],
    "enabled": true,
    "face_char": 1
@@ -3136,12 +3444,12 @@
    "size": 19325392,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes.",
+   "en": "Sí.",
    "rows": [
-    "Yes."
+    "Sí."
    ],
    "rows_plain": [
-    "Yes."
+    "Sí."
    ],
    "enabled": true,
    "face_char": 5
@@ -3157,12 +3465,12 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam!",
+   "en": "¡Randam!",
    "rows": [
-    "Randam!"
+    "¡Randam!"
    ],
    "rows_plain": [
-    "Randam!"
+    "¡Randam!"
    ],
    "enabled": true,
    "face_char": 1
@@ -3178,13 +3486,13 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Looks like you'll still owe me one, Gillian.",
+   "en": "Parece que aún me debes una, Gillian.",
    "rows": [
-    "Looks like you'll still owe",
-    "me one, Gillian."
+    "Parece que aún me debes",
+    "una, Gillian."
    ],
    "rows_plain": [
-    "Looks like you'll still owe me one,",
+    "Parece que aún me debes una,",
     "Gillian."
    ],
    "enabled": true,
@@ -3201,13 +3509,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'll pay them back for both of us.",
+   "en": "Yo me encargaré de pagarles por los dos.",
    "rows": [
-    "I'll pay them back for both",
-    "of us."
+    "Yo me encargaré de pagarles",
+    "por los dos."
    ],
    "rows_plain": [
-    "I'll pay them back for both of us."
+    "Yo me encargaré de pagarles por los",
+    "dos."
    ],
    "enabled": true,
    "face_char": 1
@@ -3223,12 +3532,12 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Go!",
+   "en": "¡Vamos!",
    "rows": [
-    "Go!"
+    "¡Vamos!"
    ],
    "rows_plain": [
-    "Go!"
+    "¡Vamos!"
    ],
    "enabled": true,
    "face_char": 7

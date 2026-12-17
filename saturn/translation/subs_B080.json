@@ -21,14 +21,14 @@
    "b1": 36838,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Hey! No eating and drinking binges on expenses!",
+   "en": "¡No hay comida ni bebida por gastos!",
    "rows": [
-    "Hey! No eating and drinking",
-    "binges on expenses!"
+    "¡No hay comida ni bebida",
+    "por gastos!"
    ],
    "rows_plain": [
-    "Hey! No eating and drinking binges",
-    "on expenses!"
+    "¡No hay comida ni bebida por",
+    "gastos!"
    ],
    "enabled": true,
    "face": [
@@ -36,7 +36,8 @@
     4,
     4
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B080_f2_0",
@@ -49,13 +50,12 @@
    "b1": 31417,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "W-what are you talking about?",
+   "en": "¿De qué estás hablando?",
    "rows": [
-    "W-what are you talking",
-    "about?"
+    "¿De qué estás hablando?"
    ],
    "rows_plain": [
-    "W-what are you talking about?"
+    "¿De qué estás hablando?"
    ],
    "enabled": true,
    "face": [
@@ -76,14 +76,14 @@
    "b1": 46010,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Don't play dumb. Metal Gear sends me all the data.",
+   "en": "Metal Gear me envía todos los datos.",
    "rows": [
-    "Don't play dumb. Metal Gear",
-    "sends me all the data."
+    "Metal Gear me envía todos",
+    "los datos."
    ],
    "rows_plain": [
-    "Don't play dumb. Metal Gear sends me",
-    "all the data."
+    "Metal Gear me envía todos los",
+    "datos."
    ],
    "enabled": true,
    "face": [
@@ -91,7 +91,8 @@
     4,
     4
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B080_f4_0",
@@ -104,12 +105,12 @@
    "b1": 6277,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal?",
+   "en": "¿El metal?",
    "rows": [
-    "Metal?"
+    "¿El metal?"
    ],
    "rows_plain": [
-    "Metal?"
+    "¿El metal?"
    ],
    "enabled": true,
    "face": [
@@ -130,12 +131,12 @@
    "b1": 33834,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Th-that's why I warned you.",
+   "en": "Es por eso que te advertí.",
    "rows": [
-    "Th-that's why I warned you."
+    "Es por eso que te advertí."
    ],
    "rows_plain": [
-    "Th-that's why I warned you."
+    "Es por eso que te advertí."
    ],
    "enabled": true,
    "face": [
@@ -156,12 +157,13 @@
    "b1": 20299,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Don't let it happen again.",
+   "en": "No dejes que vuelva a ocurrir.",
    "rows": [
-    "Don't let it happen again."
+    "No dejes que vuelva a",
+    "ocurrir."
    ],
    "rows_plain": [
-    "Don't let it happen again."
+    "No dejes que vuelva a ocurrir."
    ],
    "enabled": true,
    "face": [
@@ -169,7 +171,8 @@
     4,
     4
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Jefe"
   },
   {
    "id": "B080_042",
@@ -182,13 +185,13 @@
    "b1": 13226,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What kind of medicine is this?",
+   "en": "¿Qué clase de medicina es esta?",
    "rows": [
-    "What kind of medicine is",
-    "this?"
+    "¿Qué clase de medicina es",
+    "esta?"
    ],
    "rows_plain": [
-    "What kind of medicine is this?"
+    "¿Qué clase de medicina es esta?"
    ],
    "enabled": true,
    "face": [
@@ -209,12 +212,12 @@
    "b1": 16683,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll analyze it.",
+   "en": "Lo analizaré.",
    "rows": [
-    "I'll analyze it."
+    "Lo analizaré."
    ],
    "rows_plain": [
-    "I'll analyze it."
+    "Lo analizaré."
    ],
    "enabled": true,
    "face": [
@@ -225,26 +228,46 @@
    "face_src": "own"
   },
   {
-   "id": "B080_044",
+   "id": "B080_044_es1",
    "line": 8,
    "act": 1,
    "sector": 88,
    "offset": 72,
    "size": 73107,
    "b0": 0,
+   "b1": 63249,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Antiácidos, protectores de la mucosa, bloqueadores de H2, medicina para úlceras",
+   "rows": [
+    "Antiácidos, protectores de",
+    "la mucosa, bloqueadores de",
+    "H2, medicina para úlceras"
+   ],
+   "rows_plain": [
+    "Antiácidos, protectores de la",
+    "mucosa, bloqueadores de H2,",
+    "medicina para úlceras"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B080_044_es2",
+   "line": 8,
+   "act": 1,
+   "sector": 88,
+   "offset": 72,
+   "size": 73107,
+   "b0": 63249,
    "b1": 73107,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Antacids, mucosal protectants, H2 blockers. Medicine for stomach ulcers.",
+   "en": "estomacales.",
    "rows": [
-    "Antacids, mucosal",
-    "protectants, H2 blockers.",
-    "Medicine for stomach ulcers."
+    "estomacales."
    ],
    "rows_plain": [
-    "Antacids, mucosal protectants, H2",
-    "blockers. Medicine for stomach",
-    "ulcers."
+    "estomacales."
    ],
    "enabled": true
   },
@@ -259,15 +282,16 @@
    "b1": 54610,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gibson had serious stomach trouble, yet he ate whale meat.",
+   "en": "Gibson tenía problemas estomacales graves, pero comió carne de ballena.",
    "rows": [
-    "Gibson had serious stomach",
-    "trouble, yet he ate whale",
-    "meat."
+    "Gibson tenía problemas",
+    "estomacales graves, pero",
+    "comió carne de ballena."
    ],
    "rows_plain": [
-    "Gibson had serious stomach trouble,",
-    "yet he ate whale meat."
+    "Gibson tenía problemas estomacales",
+    "graves, pero comió carne de",
+    "ballena."
    ],
    "enabled": true,
    "face": [
@@ -288,15 +312,15 @@
    "b1": 128703,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "There's something behind this. He must have had a reason to eat it.",
+   "en": "Hay algo detrás de esto, debe haber tenido una razón para comerla.",
    "rows": [
-    "There's something behind",
-    "this. He must have had a",
-    "reason to eat it."
+    "Hay algo detrás de esto,",
+    "debe haber tenido una razón",
+    "para comerla."
    ],
    "rows_plain": [
-    "There's something behind this. He",
-    "must have had a reason to eat it."
+    "Hay algo detrás de esto, debe haber",
+    "tenido una razón para comerla."
    ],
    "enabled": true,
    "face": [
@@ -317,12 +341,14 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We're back at JUNKER HQ.",
+   "en": "Estamos de vuelta en la sede de JUNKER.",
    "rows": [
-    "We're back at JUNKER HQ."
+    "Estamos de vuelta en la",
+    "sede de JUNKER."
    ],
    "rows_plain": [
-    "We're back at JUNKER HQ."
+    "Estamos de vuelta en la sede de",
+    "JUNKER."
    ],
    "enabled": true,
    "face_char": 5
@@ -338,12 +364,12 @@
    "size": 3898884,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We're back.",
+   "en": "Ya hemos vuelto.",
    "rows": [
-    "We're back."
+    "Ya hemos vuelto."
    ],
    "rows_plain": [
-    "We're back."
+    "Ya hemos vuelto."
    ],
    "enabled": true,
    "face_char": 1
@@ -359,14 +385,13 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Going inside. We're at the front desk.",
+   "en": "Entramos, estamos en la recepción.",
    "rows": [
-    "Going inside. We're at the",
-    "front desk."
+    "Entramos, estamos en la",
+    "recepción."
    ],
    "rows_plain": [
-    "Going inside. We're at the front",
-    "desk."
+    "Entramos, estamos en la recepción."
    ],
    "enabled": true,
    "face_char": 5
@@ -382,12 +407,13 @@
    "size": 3898884,
    "speaker": "Mika",
    "colour": 3,
-   "en": "I heard about Jean, Gillian.",
+   "en": "He oído hablar de Jean, Gillian.",
    "rows": [
-    "I heard about Jean, Gillian."
+    "He oído hablar de Jean,",
+    "Gillian."
    ],
    "rows_plain": [
-    "I heard about Jean, Gillian."
+    "He oído hablar de Jean, Gillian."
    ],
    "enabled": true,
    "face_char": 2
@@ -403,13 +429,14 @@
    "size": 3898884,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm sorry. I was too inexperienced.",
+   "en": "Lo siento, era demasiado inexperto.",
    "rows": [
-    "I'm sorry. I was too",
-    "inexperienced."
+    "Lo siento, era demasiado",
+    "inexperto."
    ],
    "rows_plain": [
-    "I'm sorry. I was too inexperienced."
+    "Lo siento, era demasiado",
+    "inexperto."
    ],
    "enabled": true,
    "face_char": 1
@@ -425,12 +452,12 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You did well, Gillian.",
+   "en": "Lo hiciste bien, Gillian.",
    "rows": [
-    "You did well, Gillian."
+    "Lo hiciste bien, Gillian."
    ],
    "rows_plain": [
-    "You did well, Gillian."
+    "Lo hiciste bien, Gillian."
    ],
    "enabled": true,
    "face_char": 5
@@ -446,16 +473,15 @@
    "size": 3898884,
    "speaker": "Mika",
    "colour": 3,
-   "en": "That's right, Gillian. It wasn't your fault. The Chief is waiting, Gillian.",
+   "en": "Es cierto, Gillian, no fue tu culpa, el jefe está esperando.",
    "rows": [
-    "That's right, Gillian. It",
-    "wasn't your fault. The Chief",
-    "is waiting, Gillian."
+    "Es cierto, Gillian, no fue",
+    "tu culpa, el jefe está",
+    "esperando."
    ],
    "rows_plain": [
-    "That's right, Gillian. It wasn't",
-    "your fault. The Chief is waiting,",
-    "Gillian."
+    "Es cierto, Gillian, no fue tu",
+    "culpa, el jefe está esperando."
    ],
    "enabled": true,
    "face_char": 2
@@ -471,12 +497,12 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The Chief's office.",
+   "en": "La oficina del jefe.",
    "rows": [
-    "The Chief's office."
+    "La oficina del jefe."
    ],
    "rows_plain": [
-    "The Chief's office."
+    "La oficina del jefe."
    ],
    "enabled": true,
    "face_char": 5
@@ -492,17 +518,19 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "A rough start to your new job, Seed. Well done.",
+   "en": "Un comienzo difícil para tu nuevo trabajo, Seed. Bien hecho.",
    "rows": [
-    "A rough start to your new",
-    "job, Seed. Well done."
+    "Un comienzo difícil para tu",
+    "nuevo trabajo, Seed. Bien",
+    "hecho."
    ],
    "rows_plain": [
-    "A rough start to your new job, Seed.",
-    "Well done."
+    "Un comienzo difícil para tu nuevo",
+    "trabajo, Seed. Bien hecho."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B080_0_10b",
@@ -515,19 +543,20 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Metal Gear's data showed me what happened at the scene. I'm sorry about Gibson.",
+   "en": "Los datos de Metal Gear me mostraron lo que pasó en la escena.",
    "rows": [
-    "Metal Gear's data showed me",
-    "what happened at the scene.",
-    "I'm sorry about Gibson."
+    "Los datos de Metal Gear me",
+    "mostraron lo que pasó en",
+    "la escena."
    ],
    "rows_plain": [
-    "Metal Gear's data showed me what",
-    "happened at the scene. I'm sorry",
-    "about Gibson."
+    "Los datos de Metal Gear me",
+    "mostraron lo que pasó en la",
+    "escena."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B080_0_10bb",
@@ -540,19 +569,20 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Carry on for him too, Seed. You're the only one who can fight the Snatchers now.",
+   "en": "Lucha también por él, Seed. Solo tú puedes combatir ahora a los Snatchers.",
    "rows": [
-    "Carry on for him too, Seed.",
-    "You're the only one who can",
-    "fight the Snatchers now."
+    "Lucha también por él, Seed.",
+    "Solo tú puedes combatir",
+    "ahora a los Snatchers."
    ],
    "rows_plain": [
-    "Carry on for him too, Seed. You're",
-    "the only one who can fight the",
-    "Snatchers now."
+    "Lucha también por él, Seed. Solo tú",
+    "puedes combatir ahora a los",
+    "Snatchers."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B080_1_00",
@@ -565,12 +595,12 @@
    "size": 3632192,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Well, the JUNKER returns.",
+   "en": "Bueno, el JUNKER regresa.",
    "rows": [
-    "Well, the JUNKER returns."
+    "Bueno, el JUNKER regresa."
    ],
    "rows_plain": [
-    "Well, the JUNKER returns."
+    "Bueno, el JUNKER regresa."
    ],
    "enabled": true,
    "face_char": 4
@@ -586,14 +616,14 @@
    "size": 3632192,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'm detecting alcohol. He seems drunk.",
+   "en": "Estoy detectando alcohol. Parece borracho.",
    "rows": [
-    "I'm detecting alcohol. He",
-    "seems drunk."
+    "Estoy detectando alcohol.",
+    "Parece borracho."
    ],
    "rows_plain": [
-    "I'm detecting alcohol. He seems",
-    "drunk."
+    "Estoy detectando alcohol. Parece",
+    "borracho."
    ],
    "enabled": true,
    "face_char": 5
@@ -609,15 +639,15 @@
    "size": 3632192,
    "speaker": "Harry",
    "colour": 5,
-   "en": "I thought you were more capable than this. What good was the backup?",
+   "en": "Creí que eras más capaz de esto. ¿A qué sirvió el respaldo?",
    "rows": [
-    "I thought you were more",
-    "capable than this. What good",
-    "was the backup?"
+    "Creí que eras más capaz de",
+    "esto. ¿A qué sirvió el",
+    "respaldo?"
    ],
    "rows_plain": [
-    "I thought you were more capable than",
-    "this. What good was the backup?"
+    "Creí que eras más capaz de esto.",
+    "¿A qué sirvió el respaldo?"
    ],
    "enabled": true,
    "face_char": 4
@@ -633,15 +663,16 @@
    "size": 3632192,
    "speaker": "Harry",
    "colour": 5,
-   "en": "If you'd been a little more capable, Jean might not have had to die.",
+   "en": "Si hubieras sido un poco más capaz, Jean podría no haber tenido que morir.",
    "rows": [
-    "If you'd been a little more",
-    "capable, Jean might not have",
-    "had to die."
+    "Si hubieras sido un poco",
+    "más capaz, Jean podría no",
+    "haber tenido que morir."
    ],
    "rows_plain": [
-    "If you'd been a little more capable,",
-    "Jean might not have had to die."
+    "Si hubieras sido un poco más",
+    "capaz, Jean podría no haber tenido",
+    "que morir."
    ],
    "enabled": true,
    "face_char": 4
@@ -657,12 +688,12 @@
    "size": 3632192,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That's not true, Harry.",
+   "en": "Eso no es cierto, Harry.",
    "rows": [
-    "That's not true, Harry."
+    "Eso no es cierto, Harry."
    ],
    "rows_plain": [
-    "That's not true, Harry."
+    "Eso no es cierto, Harry."
    ],
    "enabled": true,
    "face_char": 5
@@ -678,14 +709,13 @@
    "size": 3632192,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's all right, Metal. Harry's right.",
+   "en": "Está bien, Metal. Harry tiene razón.",
    "rows": [
-    "It's all right, Metal.",
-    "Harry's right."
+    "Está bien, Metal. Harry",
+    "tiene razón."
    ],
    "rows_plain": [
-    "It's all right, Metal. Harry's",
-    "right."
+    "Está bien, Metal. Harry tiene razón."
    ],
    "enabled": true,
    "face_char": 1
@@ -701,39 +731,60 @@
    "size": 3632192,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Jean... I'm sorry, lad. It wasn't your fault.",
+   "en": "Jean... lo siento, muchacho. No fue tu culpa.",
    "rows": [
-    "Jean... I'm sorry, lad. It",
-    "wasn't your fault."
+    "Jean... lo siento, muchacho.",
+    "No fue tu culpa."
    ],
    "rows_plain": [
-    "Jean... I'm sorry, lad. It wasn't",
-    "your fault."
+    "Jean... lo siento, muchacho. No fue",
+    "tu culpa."
    ],
    "enabled": true,
    "face_char": 4
   },
   {
-   "id": "B080_1_09",
+   "id": "B080_1_09_es1",
    "reel": 121,
    "sdaif": "SDAIF_C1.AIF",
    "rate": 30000,
    "frames": 1816069,
    "b0": 2886862,
+   "b1": 3151944,
+   "size": 3632192,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Metal, dale a Harry el chip de memoria de Little John que encontramos",
+   "rows": [
+    "Metal, dale a Harry el chip",
+    "de memoria de Little John",
+    "que encontramos"
+   ],
+   "rows_plain": [
+    "Metal, dale a Harry el chip de",
+    "memoria de Little John que",
+    "encontramos"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B080_1_09_es2",
+   "reel": 121,
+   "sdaif": "SDAIF_C1.AIF",
+   "rate": 30000,
+   "frames": 1816069,
+   "b0": 3151944,
    "b1": 3201888,
    "size": 3632192,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, give Harry Little John's memory chip, the one we found at the scene.",
+   "en": "allí.",
    "rows": [
-    "Metal, give Harry Little",
-    "John's memory chip, the one",
-    "we found at the scene."
+    "allí."
    ],
    "rows_plain": [
-    "Metal, give Harry Little John's",
-    "memory chip, the one we found at the",
-    "scene."
+    "allí."
    ],
    "enabled": true,
    "face_char": 1
@@ -749,14 +800,15 @@
    "size": 3632192,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Understood. Here's Little John's memory, Harry.",
+   "en": "Entendido. Aquí tienes el chip de memoria de Little John, Harry.",
    "rows": [
-    "Understood. Here's Little",
-    "John's memory, Harry."
+    "Entendido. Aquí tienes el",
+    "chip de memoria de Little",
+    "John, Harry."
    ],
    "rows_plain": [
-    "Understood. Here's Little John's",
-    "memory, Harry."
+    "Entendido. Aquí tienes el chip de",
+    "memoria de Little John, Harry."
    ],
    "enabled": true,
    "face_char": 5
@@ -772,18 +824,19 @@
    "size": 9161248,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Let's go over your report again. Metal Gear, if you would.",
+   "en": "Vamos a repasar su informe de nuevo. Metal Gear, si puedes.",
    "rows": [
-    "Let's go over your report",
-    "again. Metal Gear, if you",
-    "would."
+    "Vamos a repasar su informe",
+    "de nuevo. Metal Gear, si",
+    "puedes."
    ],
    "rows_plain": [
-    "Let's go over your report again.",
-    "Metal Gear, if you would."
+    "Vamos a repasar su informe de nuevo.",
+    "Metal Gear, si puedes."
    ],
    "enabled": true,
-   "face_char": 3
+   "face_char": 3,
+   "label": "Jefe"
   },
   {
    "id": "B080_2_01",
@@ -796,14 +849,14 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. I'll play back the footage I recorded.",
+   "en": "Sí. Voy a reproducir las imágenes que grabé.",
    "rows": [
-    "Yes. I'll play back the",
-    "footage I recorded."
+    "Sí. Voy a reproducir las",
+    "imágenes que grabé."
    ],
    "rows_plain": [
-    "Yes. I'll play back the footage I",
-    "recorded."
+    "Sí. Voy a reproducir las imágenes",
+    "que grabé."
    ],
    "enabled": true,
    "face_char": 5
@@ -819,12 +872,13 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "After Gibson contacted you,",
+   "en": "Después de que Gibson te contactó,",
    "rows": [
-    "After Gibson contacted you,"
+    "Después de que Gibson te",
+    "contactó,"
    ],
    "rows_plain": [
-    "After Gibson contacted you,"
+    "Después de que Gibson te contactó,"
    ],
    "enabled": true,
    "face_char": 5
@@ -840,15 +894,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "you went straight to the factory ruins in the M district.",
+   "en": "fuiste directamente a las ruinas de la fábrica en el distrito M.",
    "rows": [
-    "you went straight to the",
-    "factory ruins in the M",
-    "district."
+    "fuiste directamente a las",
+    "ruinas de la fábrica en el",
+    "distrito M."
    ],
    "rows_plain": [
-    "you went straight to the factory",
-    "ruins in the M district."
+    "fuiste directamente a las ruinas de",
+    "la fábrica en el distrito M."
    ],
    "enabled": true,
    "face_char": 5
@@ -864,38 +918,62 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Someone had murdered Gibson inside the factory ruins.",
+   "en": "Alguien había asesinado a Gibson dentro de las ruinas de la fábrica.",
    "rows": [
-    "Someone had murdered Gibson",
-    "inside the factory ruins."
+    "Alguien había asesinado a",
+    "Gibson dentro de las",
+    "ruinas de la fábrica."
    ],
    "rows_plain": [
-    "Someone had murdered Gibson inside",
-    "the factory ruins."
+    "Alguien había asesinado a Gibson",
+    "dentro de las ruinas de la",
+    "fábrica."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B080_2_01e",
+   "id": "B080_2_01e_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 2013526,
+   "b1": 2348355,
+   "size": 9161248,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "El pelo y la piel encontrados en su cuerpo sugieren que dos Snatchers",
+   "rows": [
+    "El pelo y la piel",
+    "encontrados en su cuerpo",
+    "sugieren que dos Snatchers"
+   ],
+   "rows_plain": [
+    "El pelo y la piel encontrados en",
+    "su cuerpo sugieren que dos",
+    "Snatchers"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B080_2_01e_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 2348355,
    "b1": 2403327,
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Hair and skin found on his body suggest two Snatchers killed him,",
+   "en": "lo mataron,",
    "rows": [
-    "Hair and skin found on his",
-    "body suggest two Snatchers",
-    "killed him,"
+    "lo mataron,"
    ],
    "rows_plain": [
-    "Hair and skin found on his body",
-    "suggest two Snatchers killed him,"
+    "lo mataron,"
    ],
    "enabled": true,
    "face_char": 5
@@ -911,12 +989,12 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "one male and one female.",
+   "en": "un macho y una hembra.",
    "rows": [
-    "one male and one female."
+    "un macho y una hembra."
    ],
    "rows_plain": [
-    "one male and one female."
+    "un macho y una hembra."
    ],
    "enabled": true,
    "face_char": 5
@@ -932,13 +1010,14 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gibson's investigation records",
+   "en": "Los registros de investigación de Gibson",
    "rows": [
-    "Gibson's investigation",
-    "records"
+    "Los registros de",
+    "investigación de Gibson"
    ],
    "rows_plain": [
-    "Gibson's investigation records"
+    "Los registros de investigación de",
+    "Gibson"
    ],
    "enabled": true,
    "face_char": 5
@@ -954,15 +1033,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "on the floppy disk revealed a serious weakness in the Snatchers.",
+   "en": "en el disquete se reveló una grave debilidad en los Snatchers.",
    "rows": [
-    "on the floppy disk revealed",
-    "a serious weakness in the",
+    "en el disquete se reveló",
+    "una grave debilidad en los",
     "Snatchers."
    ],
    "rows_plain": [
-    "on the floppy disk revealed a",
-    "serious weakness in the Snatchers."
+    "en el disquete se reveló una grave",
+    "debilidad en los Snatchers."
    ],
    "enabled": true,
    "face_char": 5
@@ -978,15 +1057,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It seems the Snatchers killed Gibson because he discovered it.",
+   "en": "Parece que los Snatchers mataron a Gibson porque él lo descubrió.",
    "rows": [
-    "It seems the Snatchers",
-    "killed Gibson because he",
-    "discovered it."
+    "Parece que los Snatchers",
+    "mataron a Gibson porque él",
+    "lo descubrió."
    ],
    "rows_plain": [
-    "It seems the Snatchers killed Gibson",
-    "because he discovered it."
+    "Parece que los Snatchers mataron a",
+    "Gibson porque él lo descubrió."
    ],
    "enabled": true,
    "face_char": 5
@@ -1002,39 +1081,61 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Their weakness lies in how they differ from real humans.",
+   "en": "Su debilidad radica en cómo difieren de los humanos reales.",
    "rows": [
-    "Their weakness lies in how",
-    "they differ from real",
-    "humans."
+    "Su debilidad radica en",
+    "cómo difieren de los",
+    "humanos reales."
    ],
    "rows_plain": [
-    "Their weakness lies in how they",
-    "differ from real humans."
+    "Su debilidad radica en cómo",
+    "difieren de los humanos reales."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B080_2_01l",
+   "id": "B080_2_01l_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 3873838,
+   "b1": 4132301,
+   "size": 9161248,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "La exposición prolongada a los rayos UV hace que su piel artificial se vuelva",
+   "rows": [
+    "La exposición prolongada a",
+    "los rayos UV hace que su",
+    "piel artificial se vuelva"
+   ],
+   "rows_plain": [
+    "La exposición prolongada a los rayos",
+    "UV hace que su piel artificial se",
+    "vuelva"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B080_2_01l_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 4132301,
    "b1": 4169760,
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Prolonged UV exposure makes their artificial skin cancerous.",
+   "en": "cancerosa.",
    "rows": [
-    "Prolonged UV exposure makes",
-    "their artificial skin",
-    "cancerous."
+    "cancerosa."
    ],
    "rows_plain": [
-    "Prolonged UV exposure makes their",
-    "artificial skin cancerous."
+    "cancerosa."
    ],
    "enabled": true,
    "face_char": 5
@@ -1050,14 +1151,14 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It develops a form of malignant melanoma.",
+   "en": "Se desarrolla una forma de melanoma maligno.",
    "rows": [
-    "It develops a form of",
-    "malignant melanoma."
+    "Se desarrolla una forma de",
+    "melanoma maligno."
    ],
    "rows_plain": [
-    "It develops a form of malignant",
-    "melanoma."
+    "Se desarrolla una forma de",
+    "melanoma maligno."
    ],
    "enabled": true,
    "face_char": 5
@@ -1073,14 +1174,14 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This limits where and when they can operate.",
+   "en": "Esto limita dónde y cuándo pueden operar.",
    "rows": [
-    "This limits where and when",
-    "they can operate."
+    "Esto limita dónde y cuándo",
+    "pueden operar."
    ],
    "rows_plain": [
-    "This limits where and when they can",
-    "operate."
+    "Esto limita dónde y cuándo pueden",
+    "operar."
    ],
    "enabled": true,
    "face_char": 5
@@ -1096,14 +1197,16 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Only at night, in midwinter when the days are short.",
+   "en": "Sólo de noche, en mitad del invierno, cuando los días son cortos.",
    "rows": [
-    "Only at night, in midwinter",
-    "when the days are short."
+    "Sólo de noche, en mitad del",
+    "invierno, cuando los días",
+    "son cortos."
    ],
    "rows_plain": [
-    "Only at night, in midwinter when the",
-    "days are short."
+    "Sólo de noche, en mitad del",
+    "invierno, cuando los días son",
+    "cortos."
    ],
    "enabled": true,
    "face_char": 5
@@ -1119,15 +1222,16 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Their artificial skin needs at least six months to stabilize.",
+   "en": "Su piel artificial necesita al menos seis meses para estabilizarse.",
    "rows": [
-    "Their artificial skin needs",
-    "at least six months to",
-    "stabilize."
+    "Su piel artificial",
+    "necesita al menos seis",
+    "meses para estabilizarse."
    ],
    "rows_plain": [
-    "Their artificial skin needs at least",
-    "six months to stabilize."
+    "Su piel artificial necesita al",
+    "menos seis meses para",
+    "estabilizarse."
    ],
    "enabled": true,
    "face_char": 5
@@ -1143,13 +1247,13 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Those six months are their weakness.",
+   "en": "Esos seis meses son su debilidad.",
    "rows": [
-    "Those six months are their",
-    "weakness."
+    "Esos seis meses son su",
+    "debilidad."
    ],
    "rows_plain": [
-    "Those six months are their weakness."
+    "Esos seis meses son su debilidad."
    ],
    "enabled": true,
    "face_char": 5
@@ -1165,39 +1269,60 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They must stay out of UV light for that entire time.",
+   "en": "Deben mantenerse fuera de la luz UV durante todo ese tiempo.",
    "rows": [
-    "They must stay out of UV",
-    "light for that entire time."
+    "Deben mantenerse fuera de",
+    "la luz UV durante todo ese",
+    "tiempo."
    ],
    "rows_plain": [
-    "They must stay out of UV light for",
-    "that entire time."
+    "Deben mantenerse fuera de la luz",
+    "UV durante todo ese tiempo."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B080_2_01rb",
+   "id": "B080_2_01rb_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 6206426,
+   "b1": 6614435,
+   "size": 9161248,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Gibson debe haber descubierto esto usando sus habilidades como ex",
+   "rows": [
+    "Gibson debe haber",
+    "descubierto esto usando",
+    "sus habilidades como ex"
+   ],
+   "rows_plain": [
+    "Gibson debe haber descubierto esto",
+    "usando sus habilidades como ex"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B080_2_01rb_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 6614435,
    "b1": 6737486,
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gibson must have uncovered this using his skills as a former Science Cop.",
+   "en": "policía de ciencia.",
    "rows": [
-    "Gibson must have uncovered",
-    "this using his skills as a",
-    "former Science Cop."
+    "policía de ciencia."
    ],
    "rows_plain": [
-    "Gibson must have uncovered this",
-    "using his skills as a former Science",
-    "Cop."
+    "policía de ciencia."
    ],
    "enabled": true,
    "face_char": 5
@@ -1213,15 +1338,16 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That's why they wore sunscreen, even in midwinter.",
+   "en": "Es por eso que usaban protector solar, incluso en mitad del invierno.",
    "rows": [
-    "That's why they wore",
-    "sunscreen, even in",
-    "midwinter."
+    "Es por eso que usaban",
+    "protector solar, incluso en",
+    "mitad del invierno."
    ],
    "rows_plain": [
-    "That's why they wore sunscreen, even",
-    "in midwinter."
+    "Es por eso que usaban protector",
+    "solar, incluso en mitad del",
+    "invierno."
    ],
    "enabled": true,
    "face_char": 5
@@ -1237,14 +1363,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "All this means they need one thing to survive.",
+   "en": "Todo esto significa que necesitan una cosa para sobrevivir.",
    "rows": [
-    "All this means they need one",
-    "thing to survive."
+    "Todo esto significa que",
+    "necesitan una cosa para",
+    "sobrevivir."
    ],
    "rows_plain": [
-    "All this means they need one thing",
-    "to survive."
+    "Todo esto significa que necesitan",
+    "una cosa para sobrevivir."
    ],
    "enabled": true,
    "face_char": 5
@@ -1260,39 +1387,59 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A hospital that can maintain their cancerous artificial skin.",
+   "en": "Un hospital que pueda mantener su piel artificial cancerosa.",
    "rows": [
-    "A hospital that can maintain",
-    "their cancerous artificial",
-    "skin."
+    "Un hospital que pueda",
+    "mantener su piel artificial",
+    "cancerosa."
    ],
    "rows_plain": [
-    "A hospital that can maintain their",
-    "cancerous artificial skin."
+    "Un hospital que pueda mantener su",
+    "piel artificial cancerosa."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B080_2_01vb",
+   "id": "B080_2_01vb_es1",
    "reel": 151,
    "sdaif": "SDAIF_F1.AIF",
    "rate": 30000,
    "frames": 4580597,
    "b0": 7995558,
+   "b1": 8341953,
+   "size": 9161248,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Gibson pudo haber encontrado al hospital que realiza ese",
+   "rows": [
+    "Gibson pudo haber encontrado",
+    "al hospital que realiza ese"
+   ],
+   "rows_plain": [
+    "Gibson pudo haber encontrado al",
+    "hospital que realiza ese"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B080_2_01vb_es2",
+   "reel": 151,
+   "sdaif": "SDAIF_F1.AIF",
+   "rate": 30000,
+   "frames": 4580597,
+   "b0": 8341953,
    "b1": 8437042,
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gibson may have found the hospital doing that maintenance.",
+   "en": "mantenimiento.",
    "rows": [
-    "Gibson may have found the",
-    "hospital doing that",
-    "maintenance."
+    "mantenimiento."
    ],
    "rows_plain": [
-    "Gibson may have found the hospital",
-    "doing that maintenance."
+    "mantenimiento."
    ],
    "enabled": true,
    "face_char": 5
@@ -1308,14 +1455,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "To retrace Gibson's steps, you followed the whale meat",
+   "en": "Para seguir los pasos de Gibson, seguiste la carne de ballena",
    "rows": [
-    "To retrace Gibson's steps,",
-    "you followed the whale meat"
+    "Para seguir los pasos de",
+    "Gibson, seguiste la carne",
+    "de ballena"
    ],
    "rows_plain": [
-    "To retrace Gibson's steps, you",
-    "followed the whale meat"
+    "Para seguir los pasos de Gibson,",
+    "seguiste la carne de ballena"
    ],
    "enabled": true,
    "face_char": 5
@@ -1331,15 +1479,15 @@
    "size": 9161248,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "in his stomach to Outer Heaven, the only restaurant that serves it.",
+   "en": "en su estómago hasta Outer Heaven, el único restaurante que la sirve",
    "rows": [
-    "in his stomach to Outer",
-    "Heaven, the only restaurant",
-    "that serves it."
+    "en su estómago hasta Outer",
+    "Heaven, el único restaurante",
+    "que la sirve"
    ],
    "rows_plain": [
-    "in his stomach to Outer Heaven, the",
-    "only restaurant that serves it."
+    "en su estómago hasta Outer Heaven,",
+    "el único restaurante que la sirve"
    ],
    "enabled": true,
    "face_char": 5

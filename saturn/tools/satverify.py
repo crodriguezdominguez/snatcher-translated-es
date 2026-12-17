@@ -24,7 +24,7 @@ IMAGE = os.path.join(ROOT, "patched", "saturn", "Snatcher (Japan).cue")
 
 
 def verify(image=IMAGE, table_path=None, log=print):
-    import satfont, satpair, satmem, fontwatch
+    import satfont, satpair, satmem, fontwatch, satglyphs
     side = os.path.splitext(image)[0] + ".pair_table.json"
     table_path = table_path or (side if os.path.exists(side) else os.path.join(WORK, "saturn", "pair_table_sat.json"))
     pairs = json.load(open(table_path, encoding="utf-8"))
@@ -65,7 +65,7 @@ def verify(image=IMAGE, table_path=None, log=print):
             texts.append((os.path.basename(path)[5:-5], c["id"], c.get("en", "")))
     for where, key, text in texts:
         for ch in sorted(set(text)):
-            if ord(ch) < 0x80 or ch in SKIP:
+            if satglyphs.is_pair_char(ch) or ch in SKIP:
                 continue
             try:
                 sj = int.from_bytes(ch.encode("cp932"), "big")

@@ -22,32 +22,33 @@
   {
    "off": 6756,
    "budget": 85,
-   "en": "＠赤The internal RAM has not been￥set up for backup.￥(It is not formatted.)",
+   "en": "＠赤La RAM interna no está formateada.￥No permite guardar partidas.",
    "carry": "new"
   },
   {
    "off": 6841,
    "budget": 107,
-   "en": "＠白Before the game can start, all￥data in the internal RAM must be￥erased.￥(It must be formatted.)",
+   "en": "＠白Para empezar hay que borrar todos los￥datos de la RAM interna y formatearla.",
    "carry": "new"
   },
   {
    "off": 6948,
    "budget": 49,
-   "en": "Erase all the internal RAM data?",
+   "en": "¿Borrar todos los datos de la RAM￥interna?",
    "carry": "new"
   },
   {
    "off": 6997,
    "budget": 5,
-   "en": "Yes",
+   "en": "Sí",
    "carry": "new"
   },
   {
    "off": 7002,
    "budget": 65,
-   "en": "All internal RAM data will now￥be erased.￥(Formatting.)",
-   "carry": "new"
+   "en": "Todos los datos de la memoria RAM￥interna se borrarán ahora.",
+   "carry": "new",
+   "long": "Se están borrando todos los datos de la￥RAM interna. Formateando..."
   },
   {
    "off": 7067,
@@ -58,453 +59,474 @@
   {
    "off": 7074,
    "budget": 91,
-   "en": "＠赤The cartridge RAM has not been￥set up for backup.￥(It is not formatted.)",
+   "en": "＠赤La RAM del cartucho no está formateada.￥No se puede guardar en ella.",
    "carry": "new"
   },
   {
    "off": 7165,
    "budget": 113,
-   "en": "＠白Before the game can start, all￥data in the cartridge RAM must be￥erased.￥(It must be formatted.)",
+   "en": "＠白Para empezar hay que borrar todos los￥datos de la RAM del cartucho y￥formatearla.",
    "carry": "new"
   },
   {
    "off": 7278,
    "budget": 91,
-   "en": "Erase all the cartridge RAM data?￥(Format it?)",
+   "en": "¿Borrar todos los datos de la RAM del￥cartucho y formatearla?",
    "carry": "new"
   },
   {
    "off": 7369,
    "budget": 71,
-   "en": "All cartridge RAM data will now￥be erased.￥(Formatting.)",
-   "carry": "new"
+   "en": "Todos los datos de la memoria RAM del￥cartucho ahora se borrarán.",
+   "carry": "new",
+   "long": "Se están borrando todos los datos de la￥RAM del cartucho. Formateando..."
   },
   {
    "off": 7440,
    "budget": 105,
-   "en": "＠赤Neither the internal RAM nor the￥cartridge RAM is set up for￥backup.￥(Neither is formatted.)",
+   "en": "＠赤La RAM interna y la del cartucho carecen￥de formato para guardar partidas.",
    "carry": "new"
   },
   {
    "off": 7545,
    "budget": 97,
-   "en": "＠白Before the game can start, all￥internal RAM and cartridge RAM￥data must be erased.",
-   "carry": "new"
+   "en": "Antes de que el juego pueda comenzar, todos los datos de RAM interna y cartucho RAM deben ser",
+   "carry": "new",
+   "long": "＠白Para empezar hay que borrar todos los￥datos de la RAM interna y del cartucho."
   },
   {
    "off": 7642,
    "budget": 71,
-   "en": "Erase all the data in the internal RAM￥and in the cartridge RAM?",
-   "carry": "new"
+   "en": "¿Borrar todos los datos en la memoria RAM interna y en la memoria RAM",
+   "carry": "new",
+   "long": "¿Borrar los datos de la RAM interna y￥del cartucho?"
   },
   {
    "off": 7713,
    "budget": 83,
-   "en": "All internal RAM and cartridge￥RAM data will now be erased.￥(Formatting.)",
+   "en": "Se están borrando los datos de la RAM￥interna y del cartucho. Formateando...",
    "carry": "new"
   },
   {
    "off": 7796,
    "budget": 57,
-   "en": "All internal RAM data has been￥erased.￥(Formatted.)",
-   "carry": "new"
+   "en": "Se han borrado todos los datos de la memoria RAM",
+   "carry": "new",
+   "long": "RAM interna formateada. Se han borrado￥todos los datos."
   },
   {
    "off": 7853,
    "budget": 35,
-   "en": "It is write-protected.",
+   "en": "Tiene protección contra escritura.",
    "carry": "new"
   },
   {
    "off": 7888,
    "budget": 81,
-   "en": "The data in the internal RAM could￥not be erased.￥(Formatting failed.)",
+   "en": "Los datos en la memoria RAM interna no￥se pudieron borrar.",
    "carry": "new"
   },
   {
    "off": 7969,
    "budget": 43,
-   "en": "Try again?￥(Format it?)",
+   "en": "¿Volver a intentar el formateo?",
    "carry": "new"
   },
   {
    "off": 8012,
    "budget": 67,
-   "en": "All cartridge RAM data has been￥erased.￥(Formatted.)",
-   "carry": "new"
+   "en": "Todos los datos de la memoria RAM del cartucho han sido borrados.",
+   "carry": "new",
+   "long": "Todos los datos de la memoria RAM del￥cartucho han sido borrados."
   },
   {
    "off": 8079,
    "budget": 89,
-   "en": "The data in the cartridge RAM could￥not be erased.￥(Formatting failed.)",
+   "en": "Los datos en la memoria RAM del cartucho￥no se pudieron borrar.",
    "carry": "new"
   },
   {
    "off": 8168,
    "budget": 75,
-   "en": "There is not enough free space in￥the backup RAM to save data.",
-   "carry": "new"
+   "en": "No hay suficiente espacio libre en la memoria RAM de copia de seguridad",
+   "carry": "new",
+   "long": "No hay suficiente espacio libre en la￥memoria RAM de copia de seguridad para￥guardar datos."
   },
   {
    "off": 8243,
    "budget": 57,
-   "en": "Saving new data needs 64 blocks￥of free space.",
+   "en": "Necesitas 64 bloques libres para￥guardar.",
    "carry": "new"
   },
   {
    "off": 8300,
    "budget": 101,
-   "en": "If you start the game as is, new￥data cannot be saved unless the￥old data is erased.",
-   "carry": "new"
+   "en": "Podrás jugar, pero para guardar tendrás￥que borrar los datos anteriores.",
+   "carry": "new",
+   "long": "Si comienzas el juego como está, no se￥pueden guardar nuevos datos a menos que￥se borren los antiguos."
   },
   {
    "off": 8401,
    "budget": 23,
-   "en": "Start the game?",
+   "en": "¿Comenzar el juego?",
    "carry": "new"
   },
   {
    "off": 8424,
    "budget": 37,
-   "en": "No save data was found.",
+   "en": "No hay partidas guardadas.",
    "carry": "new"
   },
   {
    "off": 8461,
    "budget": 29,
-   "en": "Loading cancelled.",
+   "en": "La carga ha sido cancelada.",
    "carry": "new"
   },
   {
    "off": 8490,
    "budget": 69,
-   "en": "If you start the game as is,￥data cannot be saved.",
+   "en": "Si comienzas el juego como está, los￥datos no se pueden guardar.",
    "carry": "new"
   },
   {
    "off": 8559,
    "budget": 121,
-   "en": "In the Saturn's Memory Manager￥screen, erase other data or copy￥it to the cartridge RAM and then￥restart the game.",
-   "carry": "new"
+   "en": "En la pantalla del administrador de memoria de Saturno, borra otros datos o copia a la memoria RAM del cartucho y luego",
+   "carry": "new",
+   "long": "En la pantalla del administrador de￥memoria de Saturno, borra otros datos o￥copia a la memoria RAM del cartucho y￥luego reinicia el juego."
   },
   {
    "off": 8680,
    "budget": 27,
-   "en": "Entering debug mode.",
-   "carry": "new"
+   "en": "Entrando en el modo de",
+   "carry": "new",
+   "long": "Entrando en modo de depuración."
   },
   {
    "off": 8707,
    "budget": 111,
-   "en": "＠赤A problem occurred during the￥backup RAM check. Please check the￥backup RAM.",
-   "carry": "new"
+   "en": "Se produjo un problema durante la verificación de la memoria RAM de copia de seguridad. Por favor, verifique",
+   "carry": "new",
+   "long": "＠赤Se produjo un problema durante la￥verificación de la memoria RAM de copia￥de seguridad. Por favor, verifica la￥memoria RAM de copia de seguridad."
   },
   {
    "off": 8818,
    "budget": 9,
-   "en": "Checked",
+   "en": "Verifica",
    "src": "B050:2404",
    "carry": "exact",
-   "long": "Confirmed",
+   "long": "Confirmado",
    "note": "from B050"
   },
   {
    "off": 8827,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "carry": "new",
    "note": "menu item"
   },
   {
    "off": 8840,
    "budget": 31,
-   "en": "Quitting the game, then.",
+   "en": "Dejar el juego, entonces.",
    "carry": "new"
   },
   {
    "off": 8871,
    "budget": 87,
-   "en": "Both the internal RAM and the￥cartridge RAM hold data.￥Which do you want to load?",
-   "carry": "new"
+   "en": "Tanto la memoria RAM interna como la memoria RAM del cartucho guardan datos. ¿Cuál",
+   "carry": "new",
+   "long": "Tanto la memoria RAM interna como la del￥cartucho guardan datos. ¿Cuál quieres￥cargar?"
   },
   {
    "off": 8958,
    "budget": 11,
-   "en": "Internal",
+   "en": "Interna",
    "carry": "new",
-   "long": "Internal RAM",
+   "long": "RAM interna",
    "note": "menu item"
   },
   {
    "off": 8969,
    "budget": 39,
-   "en": "Loading the internal RAM data.",
-   "carry": "new"
+   "en": "Cargando los datos de memoria RAM",
+   "carry": "new",
+   "long": "Cargando los datos de memoria RAM￥interna."
   },
   {
    "off": 9008,
    "budget": 19,
-   "en": "Cartridge RAM",
+   "en": "RAM del cartucho",
    "carry": "new",
    "note": "menu item"
   },
   {
    "off": 9027,
    "budget": 49,
-   "en": "Loading the cartridge RAM data.",
-   "carry": "new"
+   "en": "Cargando los datos de memoria RAM del cartucho.",
+   "carry": "new",
+   "long": "Cargando los datos de memoria RAM del￥cartucho."
   },
   {
    "off": 9076,
    "budget": 19,
-   "en": "1 NO DATA",
+   "en": "1 NO HAY DATOS",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9095,
    "budget": 13,
-   "en": "1 ACT 1",
+   "en": "1 ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9108,
    "budget": 13,
-   "en": "1 ACT 2",
+   "en": "1 ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9121,
    "budget": 13,
-   "en": "1 ACT 3",
+   "en": "1 ACTO 3",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9134,
    "budget": 19,
-   "en": "1 ACT 1 END",
+   "en": "1 FIN ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9153,
    "budget": 19,
-   "en": "1 ACT 2 END",
+   "en": "1 FIN ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9172,
    "budget": 19,
-   "en": "2 NO DATA",
+   "en": "2 NO HAY DATOS",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9191,
    "budget": 13,
-   "en": "2 ACT 1",
+   "en": "2 ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9204,
    "budget": 13,
-   "en": "2 ACT 2",
+   "en": "2 ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9217,
    "budget": 13,
-   "en": "2 ACT 3",
+   "en": "2 ACTO 3",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9230,
    "budget": 19,
-   "en": "2 ACT 1 END",
+   "en": "2 FIN ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9249,
    "budget": 19,
-   "en": "2 ACT 2 END",
+   "en": "2 FIN ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9268,
    "budget": 19,
-   "en": "3 NO DATA",
+   "en": "3 NO HAY DATOS",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9287,
    "budget": 13,
-   "en": "3 ACT 1",
+   "en": "3 ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9300,
    "budget": 13,
-   "en": "3 ACT 2",
+   "en": "3 ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9313,
    "budget": 13,
-   "en": "3 ACT 3",
+   "en": "3 ACTO 3",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9326,
    "budget": 19,
-   "en": "3 ACT 1 END",
+   "en": "3 FIN ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9345,
    "budget": 19,
-   "en": "3 ACT 2 END",
+   "en": "3 FIN ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9364,
    "budget": 19,
-   "en": "4 NO DATA",
+   "en": "4 NO HAY DATOS",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9383,
    "budget": 13,
-   "en": "4 ACT 1",
+   "en": "4 ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9396,
    "budget": 13,
-   "en": "4 ACT 2",
+   "en": "4 ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9409,
    "budget": 13,
-   "en": "4 ACT 3",
+   "en": "4 ACTO 3",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9422,
    "budget": 19,
-   "en": "4 ACT 1 END",
+   "en": "4 FIN ACTO 1",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9441,
    "budget": 19,
-   "en": "4 ACT 2 END",
+   "en": "4 FIN ACTO 2",
    "carry": "new",
    "note": "save slot label"
   },
   {
    "off": 9460,
    "budget": 13,
-   "en": "Don't load",
+   "en": "No cargar",
    "carry": "new",
    "note": "menu item"
   },
   {
    "off": 9473,
    "budget": 27,
-   "en": "Cancelling the load, then.",
-   "carry": "new"
+   "en": "Cancela la carga,",
+   "carry": "new",
+   "long": "Cancela la carga, entonces."
   },
   {
    "off": 9500,
    "budget": 41,
-   "en": "No backup RAM is connected.",
-   "carry": "new"
+   "en": "No hay memoria RAM de respaldo",
+   "carry": "new",
+   "long": "No hay memoria RAM de respaldo￥conectada."
   },
   {
    "off": 9541,
    "budget": 71,
-   "en": "The backup RAM is not ready.￥(It is not formatted.)",
-   "carry": "new"
+   "en": "La memoria RAM de copia de seguridad no￥está lista.",
+   "carry": "new",
+   "long": "La memoria RAM de copia de seguridad no￥está lista. (No está formateada.)"
   },
   {
    "off": 9612,
    "budget": 87,
-   "en": "In the Saturn's Memory Manager,￥please erase all data in the￥backup RAM.",
-   "carry": "new"
+   "en": "En el administrador de memoria de Saturno, borra todos los datos de la memoria RAM de",
+   "carry": "new",
+   "long": "En el administrador de memoria de￥Saturno, borra todos los datos de la￥memoria RAM de respaldo."
   },
   {
    "off": 9699,
    "budget": 35,
-   "en": "No save data was found",
-   "carry": "new"
+   "en": "No se encontraron datos de",
+   "carry": "new",
+   "long": "No se encontraron datos de￥almacenamiento"
   },
   {
    "off": 9734,
    "budget": 35,
-   "en": "This save data cannot be used.",
-   "carry": "new"
+   "en": "No se pueden utilizar estos datos",
+   "carry": "new",
+   "long": "No se pueden utilizar estos datos￥guardados."
   },
   {
    "off": 9769,
    "budget": 67,
-   "en": "Please erase this data in the￥Saturn's Memory Manager.",
-   "carry": "new"
+   "en": "Por favor borra estos datos en el administrador de memoria de",
+   "carry": "new",
+   "long": "Por favor, borra estos datos en el￥administrador de memoria de Saturno."
   },
   {
    "off": 9836,
    "budget": 9,
-   "en": "ACT 1",
+   "en": "ACTO 1",
    "src": "B000:3873",
    "carry": "exact"
   },
   {
    "off": 9845,
    "budget": 9,
-   "en": "ACT 2",
+   "en": "ACTO 2",
    "src": "B000:3882",
    "carry": "exact"
   },
   {
    "off": 9854,
    "budget": 9,
-   "en": "ACT 3",
+   "en": "ACTO 3",
    "src": "B000:3891",
    "carry": "exact"
   },
   {
    "off": 9863,
    "budget": 7,
-   "en": "Others",
+   "en": "Otros",
    "src": "B000:3900",
    "carry": "exact"
   },
   {
    "off": 9870,
    "budget": 11,
-   "en": "Answer Qs",
+   "en": "Respuestas",
    "src": "B000:3907",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Responder preguntas"
   },
   {
    "off": 9881,
@@ -516,16 +538,18 @@
   {
    "off": 9892,
    "budget": 17,
-   "en": "Gibson's door",
+   "en": "La puerta de",
    "src": "B000:3929",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Puerta de Gibson"
   },
   {
    "off": 9909,
    "budget": 15,
-   "en": "After shower",
+   "en": "Después de la",
    "src": "B000:3946",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Después de la ducha"
   },
   {
    "off": 9924,
@@ -537,77 +561,83 @@
   {
    "off": 9935,
    "budget": 5,
-   "en": "Tel.",
+   "en": "Por",
    "src": "B000:3972",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Por teléfono"
   },
   {
    "off": 9940,
    "budget": 11,
-   "en": "In Outer",
+   "en": "En el exte",
    "src": "B000:3977",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En Outer Heaven"
   },
   {
    "off": 9951,
    "budget": 7,
-   "en": "BGM",
+   "en": "Música",
    "src": "B000:3988",
    "carry": "exact"
   },
   {
    "off": 9958,
    "budget": 11,
-   "en": "MG appears",
+   "en": "Aparece la",
    "src": "B000:3995",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Llega Metal Gear"
   },
   {
    "off": 9969,
    "budget": 13,
-   "en": "Car to plant",
+   "en": "Auto para la",
    "src": "B000:4006",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Viaje a la fábrica"
   },
   {
    "off": 9982,
    "budget": 13,
-   "en": "Plant return",
+   "en": "Retorno de",
    "src": "B000:4019",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vuelta de fábrica"
   },
   {
    "off": 9995,
    "budget": 11,
-   "en": "Drunk H.",
+   "en": "Beber H.",
    "src": "B000:4032",
    "carry": "exact"
   },
   {
    "off": 10006,
    "budget": 13,
-   "en": "Randam shows",
+   "en": "Randam muest",
    "src": "B000:4043",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Aparece Randam"
   },
   {
    "off": 10019,
    "budget": 9,
-   "en": "Rampage",
+   "en": "Furia",
    "src": "B000:4056",
    "carry": "exact"
   },
   {
    "off": 10028,
    "budget": 11,
-   "en": "Chief 1",
+   "en": "Jefe 1",
    "src": "B000:4065",
    "carry": "exact"
   },
   {
    "off": 10039,
    "budget": 11,
-   "en": "Chief 2",
+   "en": "Jefe 2",
    "src": "B000:4076",
    "carry": "exact"
   },
@@ -616,28 +646,32 @@
    "budget": 15,
    "en": "Jamie TEL",
    "src": "B000:4087",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Llamada de Jamie"
   },
   {
    "off": 10065,
    "budget": 5,
-   "en": "Riot",
+   "en": "Los",
    "src": "B000:4102",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Disturbios 1"
   },
   {
    "off": 10070,
    "budget": 7,
    "en": "Riot2",
    "src": "B000:4107",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Disturbios 2"
   },
   {
    "off": 10077,
    "budget": 7,
-   "en": "Morgue",
+   "en": "La",
    "src": "B000:4114",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Morgue"
   },
   {
    "off": 10084,
@@ -649,100 +683,109 @@
   {
    "off": 10089,
    "budget": 11,
-   "en": "Harry dies",
+   "en": "Harry",
    "src": "B000:4126",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Harry muere"
   },
   {
    "off": 10100,
    "budget": 9,
-   "en": "ChiefDie",
+   "en": "Jefe de",
    "src": "B000:4137",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Muerte del jefe"
   },
   {
    "off": 10109,
    "budget": 13,
-   "en": "Mika joins",
+   "en": "Mika se une",
    "src": "B000:4163",
    "carry": "exact"
   },
   {
    "off": 10122,
    "budget": 7,
-   "en": "Beam",
+   "en": "Rastre",
    "src": "B000:4176",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Rayo"
   },
   {
    "off": 10129,
    "budget": 5,
-   "en": "Port",
+   "en": "Puer",
    "src": "B000:4183",
    "carry": "exact",
-   "long": "Airport"
+   "long": "Aeropuerto"
   },
   {
    "off": 10134,
    "budget": 13,
-   "en": "Araki sneeze",
+   "en": "Estornudo de",
    "src": "B000:4188",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estornudo de Araki"
   },
   {
    "off": 10147,
    "budget": 5,
-   "en": "Fact",
+   "en": "El",
    "src": "B000:4201",
    "carry": "exact",
-   "long": "Factory"
+   "long": "Fábrica"
   },
   {
    "off": 10152,
    "budget": 7,
-   "en": "Fact 1",
+   "en": "Hecho",
    "src": "B000:4206",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Fábrica 1"
   },
   {
    "off": 10159,
    "budget": 7,
-   "en": "Fact 2",
+   "en": "Hecho",
    "src": "B000:4213",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Fábrica 2"
   },
   {
    "off": 10166,
    "budget": 7,
-   "en": "Fact 3",
+   "en": "El",
    "src": "B000:4220",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Fábrica 3"
   },
   {
    "off": 10173,
    "budget": 11,
    "en": "Freddy hm",
    "src": "B000:4227",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Casa de Freddy"
   },
   {
    "off": 10184,
    "budget": 11,
    "en": "Gibson hm",
    "src": "B000:4238",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Casa de Gibson"
   },
   {
    "off": 10195,
    "budget": 9,
-   "en": "Tunnel 1",
+   "en": "Túnel 1",
    "src": "B000:4249",
    "carry": "exact"
   },
   {
    "off": 10204,
    "budget": 9,
-   "en": "Tunnel 2",
+   "en": "Túnel 2",
    "src": "B000:4258",
    "carry": "exact"
   },
@@ -765,127 +808,140 @@
   {
    "off": 10231,
    "budget": 5,
-   "en": "Back",
+   "en": "Atrá",
    "src": "B000:4285",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Atrás"
   },
   {
    "off": 10236,
    "budget": 15,
-   "en": "ACT 1 ends",
+   "en": "Fin del acto 1",
    "src": "B000:4290",
    "carry": "exact"
   },
   {
    "off": 10251,
    "budget": 15,
-   "en": "ACT 2 ends",
+   "en": "Fin del acto 2",
    "src": "B000:4305",
    "carry": "exact"
   },
   {
    "off": 10266,
    "budget": 13,
-   "en": "ACT1 half1",
+   "en": "ACT1 mitad1",
    "src": "B000:4320",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Acto 1, mitad 1"
   },
   {
    "off": 10279,
    "budget": 5,
-   "en": "HQ",
+   "en": "Sede",
    "src": "B000:4333",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuartel"
   },
   {
    "off": 10284,
    "budget": 9,
-   "en": "From top",
+   "en": "Desde",
    "src": "B000:4338",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Desde el principio"
   },
   {
    "off": 10293,
    "budget": 17,
-   "en": "Chief talk ends",
+   "en": "La charla del",
    "src": "B000:4347",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras hablar al jefe"
   },
   {
    "off": 10310,
    "budget": 9,
-   "en": "Shooting",
+   "en": "El dispa",
    "src": "B000:4364",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiro"
   },
   {
    "off": 10319,
    "budget": 15,
-   "en": "Tricycle",
+   "en": "Triciclo",
    "src": "B000:4397",
    "carry": "exact"
   },
   {
    "off": 10334,
    "budget": 9,
-   "en": "At plant",
+   "en": "En la",
    "src": "B000:4412",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En la fábrica"
   },
   {
    "off": 10343,
    "budget": 13,
-   "en": "Get memory",
+   "en": "Obtenga",
    "src": "B000:4421",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Recoger memoria"
   },
   {
    "off": 10356,
    "budget": 13,
-   "en": "Find Gibson",
+   "en": "Encuentra a",
    "src": "B000:4434",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Encontrar a Gibson"
   },
   {
    "off": 10369,
    "budget": 9,
-   "en": "Motion",
+   "en": "Proposic",
    "src": "B000:4447",
    "carry": "exact",
-   "long": "Motion detector"
+   "long": "Sensor de movimiento"
   },
   {
    "off": 10378,
    "budget": 9,
-   "en": "Sneeze",
+   "en": "Estornud",
    "src": "B000:4456",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estornudo"
   },
   {
    "off": 10387,
    "budget": 9,
-   "en": "Gunfire",
+   "en": "Fuego de",
    "src": "B000:4465",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Disparos"
   },
   {
    "off": 10396,
    "budget": 7,
-   "en": "Yard 1",
+   "en": "Jardín",
    "src": "B000:4474",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Patio 1"
   },
   {
    "off": 10403,
    "budget": 7,
-   "en": "Yard 2",
+   "en": "Jardín",
    "src": "B000:4481",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Patio 2"
   },
   {
    "off": 10410,
    "budget": 9,
-   "en": "NDE",
+   "en": "ECM",
    "src": "B000:4488",
    "carry": "exact"
   },
@@ -894,14 +950,16 @@
    "budget": 7,
    "en": "PreBmb",
    "src": "B000:4497",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Antes de la bomba"
   },
   {
    "off": 10426,
    "budget": 7,
-   "en": "HQ 2",
+   "en": "CUARTE",
    "src": "B000:4504",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuartel 2"
   },
   {
    "off": 10433,
@@ -913,72 +971,80 @@
   {
    "off": 10442,
    "budget": 11,
-   "en": "Proof done",
+   "en": "Prueba",
    "src": "B000:4520",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pruebas analizadas"
   },
   {
    "off": 10453,
    "budget": 21,
-   "en": "Proof OK, mech room",
+   "en": "Prueba OK, sala de",
    "src": "B000:4531",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pruebas OK, taller"
   },
   {
    "off": 10474,
    "budget": 17,
-   "en": "Chief mad-costs",
+   "en": "El jefe de costo",
    "src": "B000:4552",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Bronca por gastos"
   },
   {
    "off": 10491,
    "budget": 13,
-   "en": "ACT1 half2",
+   "en": "ACT1 mitad2",
    "src": "B000:4569",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Acto 1, mitad 2"
   },
   {
    "off": 10504,
    "budget": 7,
-   "en": "AtHome",
+   "en": "En",
    "src": "B000:4582",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En casa"
   },
   {
    "off": 10511,
    "budget": 9,
-   "en": "PostQs",
+   "en": "Puestos",
    "src": "B000:4589",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras preguntas"
   },
   {
    "off": 10520,
    "budget": 11,
-   "en": "At PC",
+   "en": "En el PC",
    "src": "B000:4598",
    "carry": "exact"
   },
   {
    "off": 10531,
    "budget": 9,
-   "en": "Doggy",
+   "en": "Perrita",
    "src": "B000:4609",
    "carry": "exact"
   },
   {
    "off": 10540,
    "budget": 5,
-   "en": "Car",
+   "en": "Carr",
    "src": "B000:4618",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Coche"
   },
   {
    "off": 10545,
    "budget": 13,
-   "en": "Gillian home",
+   "en": "Gillian en",
    "src": "B000:4623",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gillian en casa"
   },
   {
    "off": 10558,
@@ -990,30 +1056,34 @@
   {
    "off": 10569,
    "budget": 11,
-   "en": "At Alta",
+   "en": "En Alta",
    "src": "B000:4647",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En Altamira"
   },
   {
    "off": 10580,
    "budget": 11,
-   "en": "Meet Napo",
+   "en": "Conozca a",
    "src": "B000:4658",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Conocer a Napoleon"
   },
   {
    "off": 10591,
    "budget": 9,
-   "en": "Diviner",
+   "en": "El adivi",
    "src": "B000:4669",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vidente"
   },
   {
    "off": 10600,
    "budget": 15,
-   "en": "Can flirt",
+   "en": "Puedo coquetea",
    "src": "B000:4678",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Se puede ligar"
   },
   {
    "off": 10615,
@@ -1025,9 +1095,10 @@
   {
    "off": 10634,
    "budget": 11,
-   "en": "At Joy",
+   "en": "En la aleg",
    "src": "B000:4712",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En Joy Division"
   },
   {
    "off": 10645,
@@ -1039,9 +1110,10 @@
   {
    "off": 10660,
    "budget": 15,
-   "en": "Buy adult vid",
+   "en": "Comprar vid",
    "src": "B000:4738",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Comprar vídeo adulto"
   },
   {
    "off": 10675,
@@ -1053,163 +1125,183 @@
   {
    "off": 10690,
    "budget": 11,
-   "en": "Ivan case",
+   "en": "El caso de",
    "src": "B000:4768",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El caso de Ivan"
   },
   {
    "off": 10701,
    "budget": 13,
-   "en": "At Ivan home",
+   "en": "En la casa",
    "src": "B000:4779",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En casa de Ivan"
   },
   {
    "off": 10714,
    "budget": 13,
-   "en": "Ivan's door",
+   "en": "La puerta de",
    "src": "B000:4792",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Puerta de Ivan"
   },
   {
    "off": 10727,
    "budget": 7,
    "en": "PreGun",
    "src": "B000:4805",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Antes del tiroteo"
   },
   {
    "off": 10734,
    "budget": 11,
-   "en": "PostGun LR",
+   "en": "R.L. despu",
    "src": "B000:4812",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Salón tras tiroteo"
   },
   {
    "off": 10745,
    "budget": 13,
-   "en": "LR pre-bath",
+   "en": "LR antes del",
    "src": "B000:4823",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Salón antes del baño"
   },
   {
    "off": 10758,
    "budget": 13,
-   "en": "Bath checked",
+   "en": "El baño comp",
    "src": "B000:4836",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Baño examinado"
   },
   {
    "off": 10771,
    "budget": 15,
-   "en": "Post scan",
+   "en": "Escaneo de",
    "src": "B000:4849",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras el escáner"
   },
   {
    "off": 10786,
    "budget": 13,
-   "en": "Freddy case",
+   "en": "El caso",
    "src": "B000:4864",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El caso Freddy"
   },
   {
    "off": 10799,
    "budget": 15,
-   "en": "At Freddy hm",
+   "en": "Casa de Freddy",
    "src": "B000:4877",
    "carry": "exact"
   },
   {
    "off": 10814,
    "budget": 15,
-   "en": "Let inside",
+   "en": "Deja entrar",
    "src": "B000:4892",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Permitir entrada"
   },
   {
    "off": 10829,
    "budget": 11,
-   "en": "Qs done",
+   "en": "Se ha term",
    "src": "B000:4907",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras preguntas"
   },
   {
    "off": 10840,
    "budget": 9,
-   "en": "In bath",
+   "en": "En el",
    "src": "B000:4918",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En el baño"
   },
   {
    "off": 10849,
    "budget": 9,
-   "en": "Lisa gun",
+   "en": "Pistola",
    "src": "B000:4927",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiroteo con Lisa"
   },
   {
    "off": 10858,
    "budget": 11,
    "en": "PostLisa",
    "src": "B000:4936",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Después de Lisa"
   },
   {
    "off": 10869,
    "budget": 7,
-   "en": "GoOut",
+   "en": "Salir",
    "src": "B000:4947",
    "carry": "exact"
   },
   {
    "off": 10876,
    "budget": 7,
-   "en": "GoIn",
+   "en": "¡Entra",
    "src": "B000:4954",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Entrar"
   },
   {
    "off": 10883,
    "budget": 9,
-   "en": "Bath 2",
+   "en": "Baño 2",
    "src": "B000:4961",
    "carry": "exact"
   },
   {
    "off": 10892,
    "budget": 9,
-   "en": "Restore",
+   "en": "Restaura",
    "src": "B000:4970",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Restaurar"
   },
   {
    "off": 10901,
    "budget": 13,
-   "en": "ACT2 half1",
+   "en": "ACT2 mitad1",
    "src": "B000:4979",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Acto 2, mitad 1"
   },
   {
    "off": 10914,
    "budget": 13,
-   "en": "ACT 2 start",
+   "en": "ACT 2 comien",
    "src": "B000:4992",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Inicio del acto 2"
   },
   {
    "off": 10927,
    "budget": 13,
-   "en": "Chief talked",
+   "en": "El jefe",
    "src": "B000:5005",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras hablar al jefe"
   },
   {
    "off": 10940,
    "budget": 9,
-   "en": "Diviner2",
+   "en": "Divinado",
    "src": "B000:5018",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vidente 2"
   },
   {
    "off": 10949,
@@ -1228,16 +1320,18 @@
   {
    "off": 10973,
    "budget": 17,
-   "en": "Napo parts ways",
+   "en": "Las formas de",
    "src": "B000:5051",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Napoleon se despide"
   },
   {
    "off": 10990,
    "budget": 19,
-   "en": "Find Catherine",
+   "en": "Encuentra a",
    "carry": "new",
-   "note": "Konami debug scene-select label, not player-visible"
+   "note": "Konami debug scene-select label, not player-visible",
+   "long": "Buscar a Catherine"
   },
   {
    "off": 11009,
@@ -1249,7 +1343,7 @@
   {
    "off": 11022,
    "budget": 5,
-   "en": "Here",
+   "en": "Aquí",
    "src": "B000:5081",
    "carry": "exact"
   },
@@ -1258,63 +1352,70 @@
    "budget": 7,
    "en": "PreTlk",
    "src": "B000:5086",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Antes de hablar"
   },
   {
    "off": 11034,
    "budget": 11,
-   "en": "Gibson hse",
+   "en": "Gibson Hse",
    "src": "B000:5093",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Casa de Gibson"
   },
   {
    "off": 11045,
    "budget": 15,
-   "en": "Twitchy Alice",
+   "en": "Alice torcedor",
    "src": "B000:5104",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alice inquieta"
   },
   {
    "off": 11060,
    "budget": 55,
-   "en": "Petrovich here!￥Let's be friends!",
+   "en": "¡Petrovich está aquí, seamos amigos!",
    "src": "B000:5119",
    "carry": "exact"
   },
   {
    "off": 11115,
    "budget": 5,
-   "en": "Home",
+   "en": "El",
    "src": "B000:5174",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Casa"
   },
   {
    "off": 11120,
    "budget": 9,
-   "en": "At home",
+   "en": "En casa",
    "src": "B000:5179",
    "carry": "exact"
   },
   {
    "off": 11129,
    "budget": 17,
-   "en": "Shower booth opn",
+   "en": "Abriendo la cabi",
    "src": "B000:5188",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ducha abierta"
   },
   {
    "off": 11146,
    "budget": 17,
-   "en": "Catherine search",
+   "en": "Busca de Catheri",
    "src": "B000:5205",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Buscar a Catherine"
   },
   {
    "off": 11163,
    "budget": 11,
-   "en": "PostSearch",
+   "en": "La búsqued",
    "src": "B000:5222",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras la búsqueda"
   },
   {
    "off": 11174,
@@ -1322,61 +1423,67 @@
    "en": "Queen Hosp 1",
    "src": "B000:5233",
    "carry": "exact",
-   "long": "Queen Hospital 1"
+   "long": "Hospital Queen 1"
   },
   {
    "off": 11189,
    "budget": 9,
-   "en": "At hosp",
+   "en": "En el",
    "src": "B000:5248",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En el hospital"
   },
   {
    "off": 11198,
    "budget": 11,
-   "en": "Pre-Light",
+   "en": "Pre-luz",
    "src": "B000:5257",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Antes de la luz"
   },
   {
    "off": 11209,
    "budget": 13,
-   "en": "ACT2 half2",
+   "en": "ACT2 mitad 2",
    "src": "B000:5268",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Acto 2, mitad 2"
   },
   {
    "off": 11222,
    "budget": 17,
-   "en": "Outer Heaven 2",
+   "en": "El Outer Heaven",
    "src": "B000:5281",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Outer Heaven 2"
   },
   {
    "off": 11239,
    "budget": 5,
-   "en": "Shop",
+   "en": "Tien",
    "src": "B000:5298",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tienda"
   },
   {
    "off": 11244,
    "budget": 17,
-   "en": "Pre-Benson guess",
+   "en": "Adivinación",
    "src": "B000:5303",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Antes de deducir"
   },
   {
    "off": 11261,
    "budget": 15,
-   "en": "HQ empty",
+   "en": "Cuartel vacío",
    "src": "B000:5320",
    "carry": "exact"
   },
   {
    "off": 11276,
    "budget": 25,
-   "en": "Queen w/ Randam",
+   "en": "Queen con Randam",
    "src": "B000:5335",
    "carry": "exact"
   },
@@ -1385,98 +1492,110 @@
    "budget": 11,
    "en": "Janken",
    "src": "B000:5360",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Piedra-papel-tijera"
   },
   {
    "off": 11312,
    "budget": 13,
-   "en": "OR gun 1",
+   "en": "Pistola ORA",
    "src": "B000:5371",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiroteo quirófano 1"
   },
   {
    "off": 11325,
    "budget": 13,
-   "en": "OR gun 2",
+   "en": "Pistola O.R.",
    "src": "B000:5384",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiroteo quirófano 2"
   },
   {
    "off": 11338,
    "budget": 17,
-   "en": "Queen basement",
+   "en": "El sótano de la",
    "src": "B000:5397",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sótano de Queen"
   },
   {
    "off": 11355,
    "budget": 11,
-   "en": "B1 hallway",
+   "en": "Corredor",
    "src": "B000:5414",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Pasillo sótano 1"
   },
   {
    "off": 11366,
    "budget": 11,
    "en": "B1 morgue",
    "src": "B000:5425",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Morgue sótano 1"
   },
   {
    "off": 11377,
    "budget": 9,
-   "en": "Rebuild",
+   "en": "Reconstr",
    "src": "B000:5436",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Reconstruir"
   },
   {
    "off": 11386,
    "budget": 17,
-   "en": "What a shock!",
+   "en": "¡Qué sorpresa!",
    "src": "B000:5445",
    "carry": "exact"
   },
   {
    "off": 11403,
    "budget": 7,
-   "en": "Chin 1",
+   "en": "Cuello",
    "src": "B000:5462",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Chin 1"
   },
   {
    "off": 11410,
    "budget": 7,
-   "en": "Chin 2",
+   "en": "Cuello",
    "src": "B000:5469",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Chin 2"
   },
   {
    "off": 11417,
    "budget": 17,
-   "en": "Tunnel and taxi",
+   "en": "Túneles y taxis",
    "src": "B000:5476",
    "carry": "exact"
   },
   {
    "off": 11434,
    "budget": 5,
-   "en": "Maze",
+   "en": "El",
    "src": "B000:5493",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Laberinto"
   },
   {
    "off": 11439,
    "budget": 7,
-   "en": "Subway",
+   "en": "Subter",
    "src": "B000:5498",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Metro"
   },
   {
    "off": 11446,
    "budget": 15,
-   "en": "Freddy's bath",
+   "en": "El baño de",
    "src": "B000:5505",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Baño de Freddy"
   },
   {
    "off": 11461,
@@ -1488,35 +1607,39 @@
   {
    "off": 11470,
    "budget": 11,
-   "en": "Last HQ",
+   "en": "Última",
    "src": "B000:5529",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Último cuartel"
   },
   {
    "off": 11481,
    "budget": 9,
-   "en": "At HQ",
+   "en": "En la",
    "src": "B000:5540",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En el cuartel"
   },
   {
    "off": 11490,
    "budget": 11,
    "en": "BoothOpen",
    "src": "B000:5549",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabina abierta"
   },
   {
    "off": 11501,
    "budget": 11,
-   "en": "Harry dead",
+   "en": "Harry está",
    "src": "B000:5560",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Harry muerto"
   },
   {
    "off": 11512,
    "budget": 9,
-   "en": "Ceiling",
+   "en": "Techo",
    "src": "B000:5571",
    "carry": "exact"
   },
@@ -1526,7 +1649,7 @@
    "en": "1",
    "src": "B000:5580",
    "carry": "exact",
-   "long": "Before"
+   "long": "Antes"
   },
   {
    "off": 11524,
@@ -1534,162 +1657,177 @@
    "en": "2",
    "src": "B000:5583",
    "carry": "exact",
-   "long": "After"
+   "long": "Después de"
   },
   {
    "off": 11527,
    "budget": 13,
-   "en": "Front Chief",
+   "en": "Jefe del",
    "src": "B000:5586",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Frente al jefe"
   },
   {
    "off": 11540,
    "budget": 13,
-   "en": "At front",
+   "en": "Delante",
    "src": "B000:5599",
    "carry": "exact"
   },
   {
    "off": 11553,
    "budget": 13,
-   "en": "Chief death",
+   "en": "Muerte del",
    "src": "B000:5612",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Muerte del jefe"
   },
   {
    "off": 11566,
    "budget": 13,
-   "en": "ACT 3 start",
+   "en": "ACT 3 comien",
    "src": "B000:5634",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Inicio del acto 3"
   },
   {
    "off": 11579,
    "budget": 13,
-   "en": "Old man!",
+   "en": "¡Viejo!",
    "src": "B000:5647",
    "carry": "exact"
   },
   {
    "off": 11592,
    "budget": 11,
-   "en": "Solved it!",
+   "en": "¡Lo he",
    "src": "B000:5660",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Lo he resuelto!"
   },
   {
    "off": 11603,
    "budget": 5,
-   "en": "Chur",
+   "en": "-",
    "src": "B000:5671",
    "carry": "exact",
-   "long": "Church"
+   "long": "Iglesia"
   },
   {
    "off": 11608,
    "budget": 9,
-   "en": "ToChurch",
+   "en": "A la",
    "src": "B000:5676",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ir a la iglesia"
   },
   {
    "off": 11617,
    "budget": 9,
-   "en": "AtChurch",
+   "en": "En la",
    "src": "B000:5685",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "En la iglesia"
   },
   {
    "off": 11626,
    "budget": 7,
-   "en": "Chapel",
+   "en": "Capill",
    "src": "B000:5694",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Capilla"
   },
   {
    "off": 11633,
    "budget": 7,
-   "en": "Vault",
+   "en": "El",
    "src": "B000:5701",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Bóveda"
   },
   {
    "off": 11640,
    "budget": 11,
-   "en": "Culture rm",
+   "en": "Cultura rm",
    "src": "B000:5708",
    "carry": "exact",
-   "long": "Culture room"
+   "long": "Sala de cultivo"
   },
   {
    "off": 11651,
    "budget": 15,
-   "en": "At culture rm",
+   "en": "En la cultura",
    "src": "B000:5719",
    "carry": "exact",
-   "long": "At the culture room"
+   "long": "En sala de cultivo"
   },
   {
    "off": 11666,
    "budget": 13,
-   "en": "Snatch proc",
+   "en": "¿Qué es eso?",
    "src": "B000:5734",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Proceso Snatcher"
   },
   {
    "off": 11679,
    "budget": 17,
-   "en": "Boss Snatcher",
+   "en": "Jefe Snatcher",
    "src": "B000:5747",
    "carry": "exact"
   },
   {
    "off": 11696,
    "budget": 11,
-   "en": "Church bug",
+   "en": "El insecto",
    "src": "B000:5764",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Insecto en iglesia"
   },
   {
    "off": 11707,
    "budget": 13,
-   "en": "Church-Sna",
+   "en": "Iglesia-Sna",
    "src": "B000:5775",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Snatcher iglesia"
   },
   {
    "off": 11720,
    "budget": 15,
-   "en": "Jamie reunion2",
+   "en": "Reunión de",
    "src": "B000:5788",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Reencuentro Jamie 2"
   },
   {
    "off": 11735,
    "budget": 13,
-   "en": "Randam jar 1",
+   "en": "Randam jarro",
    "src": "B000:5803",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cápsula de Randam 1"
   },
   {
    "off": 11748,
    "budget": 15,
-   "en": "Jamie reunion",
+   "en": "La reunión de",
    "src": "B000:5816",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Reencuentro Jamie"
   },
   {
    "off": 11763,
    "budget": 9,
-   "en": "Army art",
+   "en": "Arte",
    "src": "B000:5831",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Artillería militar"
   },
   {
    "off": 11772,
    "budget": 15,
-   "en": "You're CIA",
+   "en": "Eres de la CIA",
    "src": "B000:5840",
    "carry": "exact"
   },
@@ -1710,156 +1848,174 @@
   {
    "off": 11811,
    "budget": 7,
-   "en": "Politi",
+   "en": "Políti",
    "src": "B000:5879",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Política"
   },
   {
    "off": 11818,
    "budget": 17,
-   "en": "What's this?!",
+   "en": "¡¿Qué es esto?!",
    "src": "B000:5886",
    "carry": "exact"
   },
   {
    "off": 11835,
    "budget": 13,
-   "en": "Randam jar 2",
+   "en": "Un frasco",
    "src": "B000:5903",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cápsula de Randam 2"
   },
   {
    "off": 11848,
    "budget": 15,
-   "en": "Randam jarred",
+   "en": "Jarrado de",
    "src": "B000:5916",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Randam en cápsula"
   },
   {
    "off": 11863,
    "budget": 17,
-   "en": "Silly scene 71",
+   "en": "Es una estúpida",
    "src": "B000:5931",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Escena cómica 71"
   },
   {
    "off": 11880,
    "budget": 11,
-   "en": "Scene 76",
+   "en": "Escena 76",
    "src": "B000:5948",
    "carry": "exact"
   },
   {
    "off": 11891,
    "budget": 13,
-   "en": "Bra shot",
+   "en": "Brazo",
    "src": "B000:5959",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Disparo al sujetador"
   },
   {
    "off": 11904,
    "budget": 13,
-   "en": "Randam runs",
+   "en": "Randam corre",
    "src": "B000:5972",
    "carry": "exact"
   },
   {
    "off": 11917,
    "budget": 9,
-   "en": "Sorry",
+   "en": "Lo sient",
    "src": "B000:5985",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Lo siento"
   },
   {
    "off": 11926,
    "budget": 9,
-   "en": "For Asa.",
+   "en": "Para",
    "src": "B000:5994",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Para Asa."
   },
   {
    "off": 11935,
    "budget": 7,
    "en": "RnFace",
    "src": "B000:6003",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cara de Randam"
   },
   {
    "off": 11942,
    "budget": 11,
-   "en": "As thought",
+   "en": "Como se",
    "src": "B000:6010",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Como se esperaba"
   },
   {
    "off": 11953,
    "budget": 9,
-   "en": "Backward",
+   "en": "Al revés",
    "src": "B000:6021",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hacia atrás"
   },
   {
    "off": 11962,
    "budget": 13,
-   "en": "Is he dead?",
+   "en": "¿Está muerto",
    "src": "B000:6030",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Está muerto?"
   },
   {
    "off": 11975,
    "budget": 15,
-   "en": "Summit over?",
+   "en": "¿La cumbre ha",
    "src": "B000:6043",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿La cumbre ha terminado?"
   },
   {
    "off": 11990,
    "budget": 19,
-   "en": "What of summit",
+   "en": "¿Qué hay de la",
    "src": "B000:6058",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Sobre la cumbre"
   },
   {
    "off": 12009,
    "budget": 11,
-   "en": "Last 2",
+   "en": "Últimos 2",
    "src": "B000:6077",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Últimos dos"
   },
   {
    "off": 12020,
    "budget": 7,
-   "en": "End",
+   "en": "Final",
    "src": "B000:6088",
    "carry": "exact"
   },
   {
    "off": 12027,
    "budget": 13,
-   "en": "ACT1 range",
+   "en": "Intervalo",
    "src": "B000:6095",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiro, acto 1"
   },
   {
    "off": 12040,
    "budget": 11,
-   "en": "HQ drill 1",
+   "en": "HQ taladro",
    "src": "B000:6108",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entrenamiento CG 1"
   },
   {
    "off": 12051,
    "budget": 9,
    "en": "PlantGun",
    "src": "B000:6119",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiroteo en fábrica"
   },
   {
    "off": 12060,
    "budget": 11,
-   "en": "HQ drill 2",
+   "en": "HQ taladro",
    "src": "B000:6128",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entrenamiento CG 2"
   },
   {
    "off": 12071,
@@ -1871,9 +2027,10 @@
   {
    "off": 12078,
    "budget": 7,
-   "en": "PostGn",
+   "en": "En el",
    "src": "B000:6146",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras el tiroteo"
   },
   {
    "off": 12085,
@@ -1892,94 +2049,105 @@
   {
    "off": 12099,
    "budget": 13,
-   "en": "ACT2 range",
+   "en": "Intervalo",
    "src": "B000:6167",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiro, acto 2"
   },
   {
    "off": 12112,
    "budget": 9,
-   "en": "HQ drill",
+   "en": "HQ talad",
    "src": "B000:6180",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entrenamiento CG"
   },
   {
    "off": 12121,
    "budget": 13,
-   "en": "Queen Hosp",
+   "en": "Reina Hosp",
    "src": "B000:6189",
    "carry": "exact",
-   "long": "Queen Hospital"
+   "long": "Hospital Queen"
   },
   {
    "off": 12134,
    "budget": 17,
-   "en": "Queen OR 1",
+   "en": "Reina O 1",
    "src": "B000:6202",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Quirófano de Queen 1"
   },
   {
    "off": 12151,
    "budget": 17,
-   "en": "Queen OR 2",
+   "en": "Reina O 2",
    "src": "B000:6219",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Quirófano de Queen 2"
   },
   {
    "off": 12168,
    "budget": 9,
    "en": "MazeBugW",
    "src": "B000:6236",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Insecto laberinto W"
   },
   {
    "off": 12177,
    "budget": 9,
-   "en": "MazeBugS",
+   "en": "MazeBugs",
    "src": "B000:6245",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Insecto laberinto S"
   },
   {
    "off": 12186,
    "budget": 17,
-   "en": "Taxi man Chin",
+   "en": "El taxista Chin",
    "src": "B000:6254",
    "carry": "exact"
   },
   {
    "off": 12203,
    "budget": 13,
-   "en": "ACT3 range",
+   "en": "Intervalo de",
    "src": "B000:6271",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiro, acto 3"
   },
   {
    "off": 12216,
    "budget": 7,
-   "en": "ChBug",
+   "en": "Cachor",
    "src": "B000:6284",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Insecto iglesia"
   },
   {
    "off": 12223,
    "budget": 9,
    "en": "ChSnatch",
    "src": "B000:6291",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Snatcher iglesia"
   },
   {
    "off": 12232,
    "budget": 11,
-   "en": "For ACT1",
+   "en": "Para ACT1",
    "src": "B000:6573",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Para el acto 1"
   },
   {
    "off": 12243,
    "budget": 11,
-   "en": "For ACT2",
+   "en": "Para ACT2",
    "src": "B000:6584",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Para el acto 2"
   },
   {
    "off": 12254,
@@ -1998,16 +2166,17 @@
   {
    "off": 12282,
    "budget": 15,
-   "en": "VRAM anim",
+   "en": "Animación VRAM",
    "src": "B000:6623",
    "carry": "exact"
   },
   {
    "off": 12297,
    "budget": 9,
-   "en": "To plant",
+   "en": "Para",
    "src": "B000:6638",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ir a la fábrica"
   },
   {
    "off": 12306,
@@ -2019,7 +2188,7 @@
   {
    "off": 12315,
    "budget": 69,
-   "en": "I'll drop you at Gillian's place;￥choose 'get in car' there!",
+   "en": "Te dejaré en casa de Gillian; elige￥'entrar en el coche' allí.",
    "src": "B000:6656",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2027,30 +2196,34 @@
   {
    "off": 12384,
    "budget": 9,
-   "en": "Fr. Mika",
+   "en": "El padre",
    "src": "B000:6723",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "De Mika"
   },
   {
    "off": 12393,
    "budget": 9,
-   "en": "From TEL",
+   "en": "Desde",
    "src": "B000:6732",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Por videoteléfono"
   },
   {
    "off": 12402,
    "budget": 7,
    "en": "PstTEL",
    "src": "B000:6741",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tras videollamada"
   },
   {
    "off": 12409,
    "budget": 13,
-   "en": "Montage",
+   "en": "El montaje",
    "src": "B000:6762",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Retrato robot"
   },
   {
    "off": 12424,

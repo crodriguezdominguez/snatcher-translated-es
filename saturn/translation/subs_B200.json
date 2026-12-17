@@ -21,12 +21,12 @@
    "b1": 17663,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh? What's this?",
+   "en": "¿Qué es esto?",
    "rows": [
-    "Huh? What's this?"
+    "¿Qué es esto?"
    ],
    "rows_plain": [
-    "Huh? What's this?"
+    "¿Qué es esto?"
    ],
    "enabled": true,
    "face": [
@@ -47,13 +47,14 @@
    "b1": 23099,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Isn't this the hospital corridor?",
+   "en": "¿No es este el pasillo del hospital?",
    "rows": [
-    "Isn't this the hospital",
-    "corridor?"
+    "¿No es este el pasillo del",
+    "hospital?"
    ],
    "rows_plain": [
-    "Isn't this the hospital corridor?"
+    "¿No es este el pasillo del",
+    "hospital?"
    ],
    "enabled": true
   },
@@ -68,14 +69,14 @@
    "b1": 50824,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It looks the same, but this isn't the ground floor.",
+   "en": "Parece lo mismo, pero esta no es la planta baja.",
    "rows": [
-    "It looks the same, but this",
-    "isn't the ground floor."
+    "Parece lo mismo, pero esta",
+    "no es la planta baja."
    ],
    "rows_plain": [
-    "It looks the same, but this isn't",
-    "the ground floor."
+    "Parece lo mismo, pero esta no es",
+    "la planta baja."
    ],
    "enabled": true
   },
@@ -90,12 +91,12 @@
    "b1": 14586,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's going on?",
+   "en": "¿Qué está pasando?",
    "rows": [
-    "What's going on?"
+    "¿Qué está pasando?"
    ],
    "rows_plain": [
-    "What's going on?"
+    "¿Qué está pasando?"
    ],
    "enabled": true
   },
@@ -110,15 +111,15 @@
    "b1": 50206,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A whole floor of Queen Hospital is duplicated underground.",
+   "en": "Un piso entero del Hospital Queen está duplicado bajo tierra.",
    "rows": [
-    "A whole floor of Queen",
-    "Hospital is duplicated",
-    "underground."
+    "Un piso entero del",
+    "Hospital Queen está",
+    "duplicado bajo tierra."
    ],
    "rows_plain": [
-    "A whole floor of Queen Hospital is",
-    "duplicated underground."
+    "Un piso entero del Hospital Queen",
+    "está duplicado bajo tierra."
    ],
    "enabled": true
   },
@@ -133,15 +134,15 @@
    "b1": 37159,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So there are identical floors above and below ground.",
+   "en": "Así que hay pisos idénticos por encima y por debajo del suelo.",
    "rows": [
-    "So there are identical",
-    "floors above and below",
-    "ground."
+    "Así que hay pisos",
+    "idénticos por encima y por",
+    "debajo del suelo."
    ],
    "rows_plain": [
-    "So there are identical floors above",
-    "and below ground."
+    "Así que hay pisos idénticos por",
+    "encima y por debajo del suelo."
    ],
    "enabled": true
   },
@@ -156,38 +157,57 @@
    "b1": 59510,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The run-down ground floor is a decoy to hide this level.",
+   "en": "La planta baja es un engaño para ocultar este nivel.",
    "rows": [
-    "The run-down ground floor is",
-    "a decoy to hide this level."
+    "La planta baja es un engaño",
+    "para ocultar este nivel."
    ],
    "rows_plain": [
-    "The run-down ground floor is a decoy",
-    "to hide this level."
+    "La planta baja es un engaño para",
+    "ocultar este nivel."
    ],
    "enabled": true
   },
   {
-   "id": "B200_f84_1",
+   "id": "B200_f84_1_es1",
    "line": 484,
    "act": 2,
    "sector": 3838,
    "offset": 153,
    "size": 122284,
    "b0": 59510,
+   "b1": 112104,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Lo hicieron parecer abandonado, mientras trabajaban las 24 horas",
+   "rows": [
+    "Lo hicieron parecer",
+    "abandonado, mientras",
+    "trabajaban las 24 horas"
+   ],
+   "rows_plain": [
+    "Lo hicieron parecer abandonado,",
+    "mientras trabajaban las 24 horas"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_f84_1_es2",
+   "line": 484,
+   "act": 2,
+   "sector": 3838,
+   "offset": 153,
+   "size": 122284,
+   "b0": 112104,
    "b1": 122284,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They made it look abandoned, while working around the clock underground.",
+   "en": "bajo tierra.",
    "rows": [
-    "They made it look abandoned,",
-    "while working around the",
-    "clock underground."
+    "bajo tierra."
    ],
    "rows_plain": [
-    "They made it look abandoned, while",
-    "working around the clock",
-    "underground."
+    "bajo tierra."
    ],
    "enabled": true
   },
@@ -202,15 +222,16 @@
    "b1": 45525,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That means we're already inside the Snatchers' base, Gillian.",
+   "en": "Eso significa que ya estamos dentro de la base de los Snatchers, Gillian.",
    "rows": [
-    "That means we're already",
-    "inside the Snatchers' base,",
-    "Gillian."
+    "Eso significa que ya",
+    "estamos dentro de la base",
+    "de los Snatchers, Gillian."
    ],
    "rows_plain": [
-    "That means we're already inside the",
-    "Snatchers' base, Gillian."
+    "Eso significa que ya estamos",
+    "dentro de la base de los",
+    "Snatchers, Gillian."
    ],
    "enabled": true
   },
@@ -225,12 +246,12 @@
    "b1": 68251,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's proceed carefully.",
+   "en": "Vamos con cuidado.",
    "rows": [
-    "Let's proceed carefully."
+    "Vamos con cuidado."
    ],
    "rows_plain": [
-    "Let's proceed carefully."
+    "Vamos con cuidado."
    ],
    "enabled": true
   },
@@ -245,14 +266,14 @@
    "b1": 30321,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's try pressing both buttons at once.",
+   "en": "Intentemos presionar ambos botones a la vez.",
    "rows": [
-    "Let's try pressing both",
-    "buttons at once."
+    "Intentemos presionar ambos",
+    "botones a la vez."
    ],
    "rows_plain": [
-    "Let's try pressing both buttons at",
-    "once."
+    "Intentemos presionar ambos botones",
+    "a la vez."
    ],
    "enabled": true,
    "face": [
@@ -273,14 +294,15 @@
    "b1": 51009,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They're too far apart for one person to press both.",
+   "en": "Están demasiado separados para que una sola persona los active.",
    "rows": [
-    "They're too far apart for",
-    "one person to press both."
+    "Están demasiado separados",
+    "para que una sola persona",
+    "los active."
    ],
    "rows_plain": [
-    "They're too far apart for one person",
-    "to press both."
+    "Están demasiado separados para que",
+    "una sola persona los active."
    ],
    "enabled": true
   },
@@ -295,13 +317,13 @@
    "b1": 72362,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "But two people might manage it.",
+   "en": "Pero dos personas podrían hacerlo.",
    "rows": [
-    "But two people might manage",
-    "it."
+    "Pero dos personas podrían",
+    "hacerlo."
    ],
    "rows_plain": [
-    "But two people might manage it."
+    "Pero dos personas podrían hacerlo."
    ],
    "enabled": true
   },
@@ -316,38 +338,58 @@
    "b1": 47919,
    "speaker": "Randam",
    "colour": 3,
-   "en": "That's it, Gillian. A popular method in the late twentieth century.",
+   "en": "Eso es, Gillian, un método popular a finales del siglo XX.",
    "rows": [
-    "That's it, Gillian. A",
-    "popular method in the late",
-    "twentieth century."
+    "Eso es, Gillian, un método",
+    "popular a finales del",
+    "siglo XX."
    ],
    "rows_plain": [
-    "That's it, Gillian. A popular method",
-    "in the late twentieth century."
+    "Eso es, Gillian, un método popular",
+    "a finales del siglo XX."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f2_0b",
+   "id": "B200_c7f2_0b_es1",
    "line": 488,
    "act": 2,
    "sector": 3964,
    "offset": 547,
    "size": 80706,
    "b0": 47919,
+   "b1": 74833,
+   "speaker": "Randam",
+   "colour": 3,
+   "en": "Los silos nucleares lo usaron para evitar lanzamientos no",
+   "rows": [
+    "Los silos nucleares lo",
+    "usaron para evitar",
+    "lanzamientos no"
+   ],
+   "rows_plain": [
+    "Los silos nucleares lo usaron para",
+    "evitar lanzamientos no"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f2_0b_es2",
+   "line": 488,
+   "act": 2,
+   "sector": 3964,
+   "offset": 547,
+   "size": 80706,
+   "b0": 74833,
    "b1": 80706,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Nuclear silos used it to prevent unauthorized launches.",
+   "en": "autorizados.",
    "rows": [
-    "Nuclear silos used it to",
-    "prevent unauthorized",
-    "launches."
+    "autorizados."
    ],
    "rows_plain": [
-    "Nuclear silos used it to prevent",
-    "unauthorized launches."
+    "autorizados."
    ],
    "enabled": true
   },
@@ -362,15 +404,14 @@
    "b1": 82245,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hard to say for sure. Let's try it anyway. I'll press number 1.",
+   "en": "No es seguro, pero probemos. Pulsaré el número 1.",
    "rows": [
-    "Hard to say for sure. Let's",
-    "try it anyway. I'll press",
-    "number 1."
+    "No es seguro, pero probemos.",
+    "Pulsaré el número 1."
    ],
    "rows_plain": [
-    "Hard to say for sure. Let's try it",
-    "anyway. I'll press number 1."
+    "No es seguro, pero probemos. Pulsaré",
+    "el número 1."
    ],
    "enabled": true
   },
@@ -385,12 +426,13 @@
    "b1": 100588,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam, you press number 2.",
+   "en": "Randam, presiona el número 2.",
    "rows": [
-    "Randam, you press number 2."
+    "Randam, presiona el número",
+    "2."
    ],
    "rows_plain": [
-    "Randam, you press number 2."
+    "Randam, presiona el número 2."
    ],
    "enabled": true
   },
@@ -405,12 +447,12 @@
    "b1": 16686,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ready? Now!",
+   "en": "¿Estás listo? Ahora.",
    "rows": [
-    "Ready? Now!"
+    "¿Estás listo? Ahora."
    ],
    "rows_plain": [
-    "Ready? Now!"
+    "¿Estás listo? Ahora."
    ],
    "enabled": true
   },
@@ -425,12 +467,12 @@
    "b1": 5165,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Now!",
+   "en": "¡Ahora!",
    "rows": [
-    "Now!"
+    "¡Ahora!"
    ],
    "rows_plain": [
-    "Now!"
+    "¡Ahora!"
    ],
    "enabled": true
   },
@@ -445,12 +487,13 @@
    "b1": 34757,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It worked! Door 3 is open!",
+   "en": "¡Funcionó! La puerta 3 está abierta.",
    "rows": [
-    "It worked! Door 3 is open!"
+    "¡Funcionó! La puerta 3 está",
+    "abierta."
    ],
    "rows_plain": [
-    "It worked! Door 3 is open!"
+    "¡Funcionó! La puerta 3 está abierta."
    ],
    "enabled": true
   },
@@ -465,13 +508,14 @@
    "b1": 36642,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Must be a pretty important room.",
+   "en": "Debe de ser una habitación muy importante.",
    "rows": [
-    "Must be a pretty important",
-    "room."
+    "Debe de ser una habitación",
+    "muy importante."
    ],
    "rows_plain": [
-    "Must be a pretty important room."
+    "Debe de ser una habitación muy",
+    "importante."
    ],
    "enabled": true
   },
@@ -486,12 +530,12 @@
    "b1": 5289,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Did we get it?",
+   "en": "¿Lo hemos conseguido?",
    "rows": [
-    "Did we get it?"
+    "¿Lo hemos conseguido?"
    ],
    "rows_plain": [
-    "Did we get it?"
+    "¿Lo hemos conseguido?"
    ],
    "enabled": true,
    "face": [
@@ -512,12 +556,12 @@
    "b1": 17789,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The Snatcher has shut down.",
+   "en": "El Snatcher se ha cerrado.",
    "rows": [
-    "The Snatcher has shut down."
+    "El Snatcher se ha cerrado."
    ],
    "rows_plain": [
-    "The Snatcher has shut down."
+    "El Snatcher se ha cerrado."
    ],
    "enabled": true
   },
@@ -532,37 +576,58 @@
    "b1": 43868,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "So this really is their maintenance hospital.",
+   "en": "Así que este es realmente su hospital de mantenimiento.",
    "rows": [
-    "So this really is their",
-    "maintenance hospital."
+    "Así que este es realmente",
+    "su hospital de",
+    "mantenimiento."
    ],
    "rows_plain": [
-    "So this really is their maintenance",
-    "hospital."
+    "Así que este es realmente su",
+    "hospital de mantenimiento."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f10_0b",
+   "id": "B200_c7f10_0b_es1",
    "line": 496,
    "act": 2,
    "sector": 4092,
    "offset": 697,
    "size": 99425,
    "b0": 43868,
+   "b1": 90817,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Este Snatcher probablemente aún no había sido cubierto de piel",
+   "rows": [
+    "Este Snatcher",
+    "probablemente aún no había",
+    "sido cubierto de piel"
+   ],
+   "rows_plain": [
+    "Este Snatcher probablemente aún no",
+    "había sido cubierto de piel"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f10_0b_es2",
+   "line": 496,
+   "act": 2,
+   "sector": 4092,
+   "offset": 697,
+   "size": 99425,
+   "b0": 90817,
    "b1": 99425,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This Snatcher probably hadn't been covered with artificial skin yet.",
+   "en": "artificial.",
    "rows": [
-    "This Snatcher probably",
-    "hadn't been covered with",
-    "artificial skin yet."
+    "artificial."
    ],
    "rows_plain": [
-    "This Snatcher probably hadn't been",
-    "covered with artificial skin yet."
+    "artificial."
    ],
    "enabled": true
   },
@@ -577,14 +642,15 @@
    "b1": 22026,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So this is what a Snatcher really looks like.",
+   "en": "Así que esto es lo que un Snatcher realmente se parece.",
    "rows": [
-    "So this is what a Snatcher",
-    "really looks like."
+    "Así que esto es lo que un",
+    "Snatcher realmente se",
+    "parece."
    ],
    "rows_plain": [
-    "So this is what a Snatcher really",
-    "looks like."
+    "Así que esto es lo que un Snatcher",
+    "realmente se parece."
    ],
    "enabled": true
   },
@@ -599,37 +665,59 @@
    "b1": 60150,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "This must be their original form. An endoskeleton.",
+   "en": "Este debe ser su forma original: un esqueleto interno.",
    "rows": [
-    "This must be their original",
-    "form. An endoskeleton."
+    "Este debe ser su forma",
+    "original: un esqueleto",
+    "interno."
    ],
    "rows_plain": [
-    "This must be their original form. An",
-    "endoskeleton."
+    "Este debe ser su forma original: un",
+    "esqueleto interno."
    ],
    "enabled": true
   },
   {
-   "id": "B200_c7f12_0b",
+   "id": "B200_c7f12_0b_es1",
    "line": 498,
    "act": 2,
    "sector": 4144,
    "offset": 1300,
    "size": 128242,
    "b0": 60150,
+   "b1": 118028,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Se llevan a la gente y se ponen piel falsa, ajustando sus cuerpos para",
+   "rows": [
+    "Se llevan a la gente y se",
+    "ponen piel falsa,",
+    "ajustando sus cuerpos para"
+   ],
+   "rows_plain": [
+    "Se llevan a la gente y se ponen",
+    "piel falsa, ajustando sus cuerpos",
+    "para"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B200_c7f12_0b_es2",
+   "line": 498,
+   "act": 2,
+   "sector": 4144,
+   "offset": 1300,
+   "size": 128242,
+   "b0": 118028,
    "b1": 128242,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They snatch people and put on false skin, adjusting their bodies to fit.",
+   "en": "que encajen.",
    "rows": [
-    "They snatch people and put",
-    "on false skin, adjusting",
-    "their bodies to fit."
+    "que encajen."
    ],
    "rows_plain": [
-    "They snatch people and put on false",
-    "skin, adjusting their bodies to fit."
+    "que encajen."
    ],
    "enabled": true
   },
@@ -644,14 +732,15 @@
    "b1": 27683,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What's truly frightening is that once covered in skin,",
+   "en": "Lo que es realmente aterrador es que una vez cubiertos de piel,",
    "rows": [
-    "What's truly frightening is",
-    "that once covered in skin,"
+    "Lo que es realmente",
+    "aterrador es que una vez",
+    "cubiertos de piel,"
    ],
    "rows_plain": [
-    "What's truly frightening is that",
-    "once covered in skin,"
+    "Lo que es realmente aterrador es que",
+    "una vez cubiertos de piel,"
    ],
    "enabled": true
   },
@@ -666,14 +755,14 @@
    "b1": 70680,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "they're indistinguishable from humans.",
+   "en": "son indistinguibles de los humanos.",
    "rows": [
-    "they're indistinguishable",
-    "from humans."
+    "son indistinguibles de los",
+    "humanos."
    ],
    "rows_plain": [
-    "they're indistinguishable from",
-    "humans."
+    "son indistinguibles de los",
+    "humanos."
    ],
    "enabled": true
   },
@@ -688,14 +777,15 @@
    "b1": 53111,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Human or Snatcher? Human weakness leads to mistakes.",
+   "en": "Humano o Snatcher? La debilidad humana conduce a errores.",
    "rows": [
-    "Human or Snatcher? Human",
-    "weakness leads to mistakes."
+    "Humano o Snatcher? La",
+    "debilidad humana conduce a",
+    "errores."
    ],
    "rows_plain": [
-    "Human or Snatcher? Human weakness",
-    "leads to mistakes."
+    "Humano o Snatcher? La debilidad",
+    "humana conduce a errores."
    ],
    "enabled": true
   },
@@ -710,14 +800,13 @@
    "b1": 33485,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "And they take advantage of that weakness.",
+   "en": "Y aprovechan esa debilidad.",
    "rows": [
-    "And they take advantage of",
-    "that weakness."
+    "Y aprovechan esa",
+    "debilidad."
    ],
    "rows_plain": [
-    "And they take advantage of that",
-    "weakness."
+    "Y aprovechan esa debilidad."
    ],
    "enabled": true
   },
@@ -732,15 +821,15 @@
    "b1": 43764,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's go, Metal, Randam. HQ's junk squad can handle this.",
+   "en": "Vamos, Metal, Randam, el equipo de chatarra de HQ puede manejar esto.",
    "rows": [
-    "Let's go, Metal, Randam.",
-    "HQ's junk squad can handle",
-    "this."
+    "Vamos, Metal, Randam, el",
+    "equipo de chatarra de HQ",
+    "puede manejar esto."
    ],
    "rows_plain": [
-    "Let's go, Metal, Randam. HQ's junk",
-    "squad can handle this."
+    "Vamos, Metal, Randam, el equipo de",
+    "chatarra de HQ puede manejar esto."
    ],
    "enabled": true
   },
@@ -755,13 +844,14 @@
    "b1": 65721,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We have an investigation to finish.",
+   "en": "Tenemos que terminar una investigación.",
    "rows": [
-    "We have an investigation to",
-    "finish."
+    "Tenemos que terminar una",
+    "investigación."
    ],
    "rows_plain": [
-    "We have an investigation to finish."
+    "Tenemos que terminar una",
+    "investigación."
    ],
    "enabled": true
   },
@@ -776,12 +866,12 @@
    "b1": 13346,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Behind you, Gillian!",
+   "en": "¡Después de ti, Gillian!",
    "rows": [
-    "Behind you, Gillian!"
+    "¡Después de ti, Gillian!"
    ],
    "rows_plain": [
-    "Behind you, Gillian!"
+    "¡Después de ti, Gillian!"
    ],
    "enabled": true,
    "face": [
@@ -802,12 +892,12 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What the hell?",
+   "en": "¿Qué diablos es eso?",
    "rows": [
-    "What the hell?"
+    "¿Qué diablos es eso?"
    ],
    "rows_plain": [
-    "What the hell?"
+    "¿Qué diablos es eso?"
    ],
    "enabled": true,
    "face_char": 1
@@ -823,12 +913,13 @@
    "size": 11951426,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Four skeletal bodies.",
+   "en": "Cuatro cuerpos esqueléticos.",
    "rows": [
-    "Four skeletal bodies."
+    "Cuatro cuerpos",
+    "esqueléticos."
    ],
    "rows_plain": [
-    "Four skeletal bodies."
+    "Cuatro cuerpos esqueléticos."
    ],
    "enabled": true,
    "face_char": 5
@@ -844,12 +935,12 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "It's a morgue, all right.",
+   "en": "Sí, es una morgue.",
    "rows": [
-    "It's a morgue, all right."
+    "Sí, es una morgue."
    ],
    "rows_plain": [
-    "It's a morgue, all right."
+    "Sí, es una morgue."
    ],
    "enabled": true,
    "face_char": 7
@@ -865,13 +956,13 @@
    "size": 11951426,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Could they be Snatcher victims?",
+   "en": "¿Podrían ser víctimas de Snatcher?",
    "rows": [
-    "Could they be Snatcher",
-    "victims?"
+    "¿Podrían ser víctimas de",
+    "Snatcher?"
    ],
    "rows_plain": [
-    "Could they be Snatcher victims?"
+    "¿Podrían ser víctimas de Snatcher?"
    ],
    "enabled": true,
    "face_char": 5
@@ -887,14 +978,14 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "These guys sure aren't resting in peace.",
+   "en": "Estos tipos no están descansando en paz.",
    "rows": [
-    "These guys sure aren't",
-    "resting in peace."
+    "Estos tipos no están",
+    "descansando en paz."
    ],
    "rows_plain": [
-    "These guys sure aren't resting in",
-    "peace."
+    "Estos tipos no están descansando",
+    "en paz."
    ],
    "enabled": true,
    "face_char": 7
@@ -910,62 +1001,106 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So they are Snatcher victims?",
+   "en": "¿Entonces son víctimas de Snatcher?",
    "rows": [
-    "So they are Snatcher",
-    "victims?"
+    "¿Entonces son víctimas de",
+    "Snatcher?"
    ],
    "rows_plain": [
-    "So they are Snatcher victims?"
+    "¿Entonces son víctimas de",
+    "Snatcher?"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_m_05",
+   "id": "B200_m_05_es1",
    "reel": 166,
    "sdaif": "SDAIF_G6.AIF",
    "rate": 30000,
    "frames": 2987843,
    "b0": 3025662,
-   "b1": 3824274,
+   "b1": 3664551,
    "size": 11951426,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The Snatchers chose their victims at places like Outer Heaven, then killed them.",
+   "en": "Los Snatchers escogieron a sus víctimas en lugares como el Outer Heaven,",
    "rows": [
-    "The Snatchers chose their",
-    "victims at places like Outer",
-    "Heaven, then killed them."
+    "Los Snatchers escogieron a",
+    "sus víctimas en lugares como",
+    "el Outer Heaven,"
    ],
    "rows_plain": [
-    "The Snatchers chose their victims at",
-    "places like Outer Heaven, then",
-    "killed them."
+    "Los Snatchers escogieron a sus",
+    "víctimas en lugares como el Outer",
+    "Heaven,"
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B200_m_05b",
+   "id": "B200_m_05_es2",
+   "reel": 166,
+   "sdaif": "SDAIF_G6.AIF",
+   "rate": 30000,
+   "frames": 2987843,
+   "b0": 3664551,
+   "b1": 3824274,
+   "size": 11951426,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "y luego las mataron.",
+   "rows": [
+    "y luego las mataron."
+   ],
+   "rows_plain": [
+    "y luego las mataron."
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B200_m_05b_es1",
    "reel": 166,
    "sdaif": "SDAIF_G6.AIF",
    "rate": 30000,
    "frames": 2987843,
    "b0": 3824274,
+   "b1": 4414636,
+   "size": 11951426,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Después de tomar sus lugares, ocultaron los cuerpos de los originales",
+   "rows": [
+    "Después de tomar sus",
+    "lugares, ocultaron los",
+    "cuerpos de los originales"
+   ],
+   "rows_plain": [
+    "Después de tomar sus lugares,",
+    "ocultaron los cuerpos de los",
+    "originales"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B200_m_05b_es2",
+   "reel": 166,
+   "sdaif": "SDAIF_G6.AIF",
+   "rate": 30000,
+   "frames": 2987843,
+   "b0": 4414636,
    "b1": 4458046,
    "size": 11951426,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "After taking their places, they hid the originals' bodies here?",
+   "en": "aquí.",
    "rows": [
-    "After taking their places,",
-    "they hid the originals'",
-    "bodies here?"
+    "aquí."
    ],
    "rows_plain": [
-    "After taking their places, they hid",
-    "the originals' bodies here?"
+    "aquí."
    ],
    "enabled": true,
    "face_char": 5
@@ -981,14 +1116,14 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They chose Outer Heaven to find targets",
+   "en": "Elegieron el Outer Heaven para encontrar objetivos.",
    "rows": [
-    "They chose Outer Heaven to",
-    "find targets"
+    "Elegieron el Outer Heaven",
+    "para encontrar objetivos."
    ],
    "rows_plain": [
-    "They chose Outer Heaven to find",
-    "targets"
+    "Elegieron el Outer Heaven para",
+    "encontrar objetivos."
    ],
    "enabled": true,
    "face_char": 1
@@ -1004,14 +1139,14 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "because VIPs from all walks of life gather there.",
+   "en": "Porque allí se reúnen VIP de todos los sectores.",
    "rows": [
-    "because VIPs from all walks",
-    "of life gather there."
+    "Porque allí se reúnen VIP de",
+    "todos los sectores."
    ],
    "rows_plain": [
-    "because VIPs from all walks of life",
-    "gather there."
+    "Porque allí se reúnen VIP de todos",
+    "los sectores."
    ],
    "enabled": true,
    "face_char": 1
@@ -1027,14 +1162,15 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "And costume time lets them hide their faces.",
+   "en": "Y el tiempo de disfraces les permite ocultar sus caras.",
    "rows": [
-    "And costume time lets them",
-    "hide their faces."
+    "Y el tiempo de disfraces",
+    "les permite ocultar sus",
+    "caras."
    ],
    "rows_plain": [
-    "And costume time lets them hide",
-    "their faces."
+    "Y el tiempo de disfraces les",
+    "permite ocultar sus caras."
    ],
    "enabled": true,
    "face_char": 1
@@ -1050,14 +1186,15 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Their link to Outer Heaven was Freddy, the taxi driver.",
+   "en": "Su vínculo con el Outer Heaven era Freddy, el taxista.",
    "rows": [
-    "Their link to Outer Heaven",
-    "was Freddy, the taxi driver."
+    "Su vínculo con el Outer",
+    "Heaven era Freddy, el",
+    "taxista."
    ],
    "rows_plain": [
-    "Their link to Outer Heaven was",
-    "Freddy, the taxi driver."
+    "Su vínculo con el Outer Heaven era",
+    "Freddy, el taxista."
    ],
    "enabled": true,
    "face_char": 7
@@ -1073,15 +1210,15 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "They didn't snatch him for who he was. They wanted to use his taxi.",
+   "en": "No lo secuestraron por lo que era; querían usar su taxi.",
    "rows": [
-    "They didn't snatch him for",
-    "who he was. They wanted to",
-    "use his taxi."
+    "No lo secuestraron por lo",
+    "que era; querían usar su",
+    "taxi."
    ],
    "rows_plain": [
-    "They didn't snatch him for who he",
-    "was. They wanted to use his taxi."
+    "No lo secuestraron por lo que era;",
+    "querían usar su taxi."
    ],
    "enabled": true,
    "face_char": 7
@@ -1097,14 +1234,14 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "It brought them into contact with plenty of customers.",
+   "en": "Él los puso en contacto con muchos clientes.",
    "rows": [
-    "It brought them into contact",
-    "with plenty of customers."
+    "Él los puso en contacto con",
+    "muchos clientes."
    ],
    "rows_plain": [
-    "It brought them into contact with",
-    "plenty of customers."
+    "Él los puso en contacto con muchos",
+    "clientes."
    ],
    "enabled": true,
    "face_char": 7
@@ -1120,15 +1257,15 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "That's how they learned about Outer Heaven and Joy Division.",
+   "en": "Así es como descubrieron el Outer Heaven y la Joy Division.",
    "rows": [
-    "That's how they learned",
-    "about Outer Heaven and Joy",
+    "Así es como descubrieron el",
+    "Outer Heaven y la Joy",
     "Division."
    ],
    "rows_plain": [
-    "That's how they learned about Outer",
-    "Heaven and Joy Division."
+    "Así es como descubrieron el Outer",
+    "Heaven y la Joy Division."
    ],
    "enabled": true,
    "face_char": 7
@@ -1144,15 +1281,16 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Until now, we didn't know how they disposed of their victims' bodies.",
+   "en": "Hasta ahora, no sabíamos cómo eliminaban los cuerpos de sus víctimas.",
    "rows": [
-    "Until now, we didn't know",
-    "how they disposed of their",
-    "victims' bodies."
+    "Hasta ahora, no sabíamos",
+    "cómo eliminaban los",
+    "cuerpos de sus víctimas."
    ],
    "rows_plain": [
-    "Until now, we didn't know how they",
-    "disposed of their victims' bodies."
+    "Hasta ahora, no sabíamos cómo",
+    "eliminaban los cuerpos de sus",
+    "víctimas."
    ],
    "enabled": true,
    "face_char": 1
@@ -1168,15 +1306,15 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hide a needle in a pincushion, and a body in a morgue.",
+   "en": "Esconda una aguja en un almohadeo y un cuerpo en una morgue.",
    "rows": [
-    "Hide a needle in a",
-    "pincushion, and a body in a",
-    "morgue."
+    "Esconda una aguja en un",
+    "almohadeo y un cuerpo en",
+    "una morgue."
    ],
    "rows_plain": [
-    "Hide a needle in a pincushion, and a",
-    "body in a morgue."
+    "Esconda una aguja en un almohadeo",
+    "y un cuerpo en una morgue."
    ],
    "enabled": true,
    "face_char": 7
@@ -1192,39 +1330,60 @@
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Finding the bodies would expose them.",
+   "en": "Encontrar los cuerpos los expondría.",
    "rows": [
-    "Finding the bodies would",
-    "expose them."
+    "Encontrar los cuerpos los",
+    "expondría."
    ],
    "rows_plain": [
-    "Finding the bodies would expose",
-    "them."
+    "Encontrar los cuerpos los",
+    "expondría."
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B200_m_16b",
+   "id": "B200_m_16b_es1",
    "reel": 166,
    "sdaif": "SDAIF_G6.AIF",
    "rate": 30000,
    "frames": 2987843,
    "b0": 10420442,
+   "b1": 10910374,
+   "size": 11951426,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Si alguien que se sabe que está muerto camina por ahí, cualquiera podría ver",
+   "rows": [
+    "Si alguien que se sabe que",
+    "está muerto camina por",
+    "ahí, cualquiera podría ver"
+   ],
+   "rows_plain": [
+    "Si alguien que se sabe que está",
+    "muerto camina por ahí, cualquiera",
+    "podría ver"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B200_m_16b_es2",
+   "reel": 166,
+   "sdaif": "SDAIF_G6.AIF",
+   "rate": 30000,
+   "frames": 2987843,
+   "b0": 10910374,
    "b1": 11049410,
    "size": 11951426,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "If someone known to be dead walks around, anyone could see what they really are.",
+   "en": "lo que realmente son.",
    "rows": [
-    "If someone known to be dead",
-    "walks around, anyone could",
-    "see what they really are."
+    "lo que realmente son."
    ],
    "rows_plain": [
-    "If someone known to be dead walks",
-    "around, anyone could see what they",
-    "really are."
+    "lo que realmente son."
    ],
    "enabled": true,
    "face_char": 1
@@ -1240,13 +1399,14 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "So if we identify these four bodies,",
+   "en": "Así que si identificamos estos cuatro cuerpos,",
    "rows": [
-    "So if we identify these four",
-    "bodies,"
+    "Así que si identificamos",
+    "estos cuatro cuerpos,"
    ],
    "rows_plain": [
-    "So if we identify these four bodies,"
+    "Así que si identificamos estos",
+    "cuatro cuerpos,"
    ],
    "enabled": true,
    "face_char": 7
@@ -1262,14 +1422,15 @@
    "size": 11951426,
    "speaker": "Randam",
    "colour": 3,
-   "en": "we'll know which four people the Snatchers have replaced.",
+   "en": "sabremos qué cuatro personas han sido sustituidas por los Snatchers.",
    "rows": [
-    "we'll know which four people",
-    "the Snatchers have replaced."
+    "sabremos qué cuatro personas",
+    "han sido sustituidas por los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "we'll know which four people the",
-    "Snatchers have replaced."
+    "sabremos qué cuatro personas han",
+    "sido sustituidas por los Snatchers."
    ],
    "enabled": true,
    "face_char": 7

@@ -44,11 +44,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "June 6th, 1991. Moscow, the Chernoton Research Institute. A mysterious explosion.",
+   "en": "6 de junio de 1991. Una misteriosa explosión sacude el Instituto Chernoton de Moscú.",
    "rows": [
-    "June 6th, 1991. Moscow, the Chernoton",
-    "Research Institute. A mysterious",
-    "explosion."
+    "6 de junio de 1991. Una misteriosa",
+    "explosión sacude el Instituto Chernoton",
+    "de Moscú."
    ],
    "enabled": true,
    "pic_bottom": 177,
@@ -68,11 +68,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "The germ weapon under secret development there, Lucifer Alpha, leaked into the atmosphere. A biohazard.",
+   "en": "Lucifer Alfa, un arma biológica que allí se desarrollaba en secreto, escapó a la atmósfera.",
    "rows": [
-    "The germ weapon under secret development",
-    "there, Lucifer Alpha, leaked into the",
-    "atmosphere. A biohazard."
+    "Lucifer Alfa, un arma biológica que allí",
+    "se desarrollaba en secreto, escapó a la",
+    "atmósfera."
    ],
    "enabled": true,
    "pic_bottom": 177,
@@ -80,23 +80,45 @@
    "over": false
   },
   {
-   "id": "INTRO_news_03",
+   "id": "INTRO_news_03_es1",
    "reel": 140,
    "sdaif": "SDAIF_E0.AIF",
    "rate": 30000,
    "frames": 4538578,
    "t0": 51.7,
-   "t1": 59.3,
+   "t1": 57.6452,
    "b0": 6223606,
+   "b1": 6937244,
+   "size": 18154366,
+   "speaker": "",
+   "colour": 7,
+   "en": "Las corrientes ascendentes arrastraron el agente. Devastó Europa oriental y cerca",
+   "rows": [
+    "Las corrientes ascendentes arrastraron",
+    "el agente. Devastó Europa oriental y",
+    "cerca"
+   ],
+   "enabled": true,
+   "pic_bottom": 225,
+   "y": 52,
+   "over": true
+  },
+  {
+   "id": "INTRO_news_03_es2",
+   "reel": 140,
+   "sdaif": "SDAIF_E0.AIF",
+   "rate": 30000,
+   "frames": 4538578,
+   "t0": 57.6452,
+   "t1": 59.3,
+   "b0": 6937244,
    "b1": 7135886,
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Riding the updrafts, Lucifer Alpha wiped out Eastern Europe and some 80% of the Eurasian continent.",
+   "en": "del 80 % de Eurasia.",
    "rows": [
-    "Riding the updrafts, Lucifer Alpha wiped",
-    "out Eastern Europe and some 80% of the",
-    "Eurasian continent."
+    "del 80 % de Eurasia."
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -116,9 +138,9 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Half the world died.",
+   "en": "Murió la mitad de la población mundial.",
    "rows": [
-    "Half the world died."
+    "Murió la mitad de la población mundial."
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -138,10 +160,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "The greatest biohazard in history would later be called the Catastrophe.",
+   "en": "El mayor desastre biológico de la historia acabaría llamándose la Catástrofe.",
    "rows": [
-    "The greatest biohazard in history would",
-    "later be called the Catastrophe."
+    "El mayor desastre biológico de la",
+    "historia acabaría llamándose la",
+    "Catástrofe."
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -149,23 +172,45 @@
    "over": true
   },
   {
-   "id": "INTRO_news_07",
+   "id": "INTRO_news_07_es1",
    "reel": 140,
    "sdaif": "SDAIF_E0.AIF",
    "rate": 30000,
    "frames": 4538578,
    "t0": 70.7,
-   "t1": 78.8,
+   "t1": 78.1605,
    "b0": 8503510,
+   "b1": 9399049,
+   "size": 18154366,
+   "speaker": "",
+   "colour": 7,
+   "en": "¿Quién iba a imaginar que, medio siglo después, llegaría una amenaza biológica aún",
+   "rows": [
+    "¿Quién iba a imaginar que, medio siglo",
+    "después, llegaría una amenaza biológica",
+    "aún"
+   ],
+   "enabled": true,
+   "pic_bottom": 225,
+   "y": 38,
+   "over": true
+  },
+  {
+   "id": "INTRO_news_07_es2",
+   "reel": 140,
+   "sdaif": "SDAIF_E0.AIF",
+   "rate": 30000,
+   "frames": 4538578,
+   "t0": 78.1605,
+   "t1": 78.8,
+   "b0": 9399049,
    "b1": 9475810,
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "But who could have imagined that half a century later a true biohazard, more terrible still, would come?",
+   "en": "peor?",
    "rows": [
-    "But who could have imagined that half a",
-    "century later a true biohazard, more",
-    "terrible still, would come?"
+    "peor?"
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -185,10 +230,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Fifty years later. Humanity faced an unprecedented crisis:",
+   "en": "Cincuenta años después, la humanidad se enfrentó a una crisis sin precedentes.",
    "rows": [
-    "Fifty years later. Humanity faced an",
-    "unprecedented crisis:"
+    "Cincuenta años después, la humanidad",
+    "se enfrentó a una crisis sin",
+    "precedentes."
    ],
    "enabled": true,
    "pic_bottom": 151,
@@ -208,10 +254,10 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "the appearance of a mysterious life form, the bioroids.",
+   "en": "Apareció una forma de vida misteriosa: los bioroides.",
    "rows": [
-    "the appearance of a mysterious life",
-    "form, the bioroids."
+    "Apareció una forma de vida misteriosa:",
+    "los bioroides."
    ],
    "enabled": true,
    "pic_bottom": 191,
@@ -231,11 +277,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Nationality, purpose, identity, all unknown. A nation's new weapon? Invaders from beyond?",
+   "en": "Se ignoran su origen y su propósito. ¿Un arma de otra nación? ¿Invasores de fuera?",
    "rows": [
-    "Nationality, purpose, identity, all",
-    "unknown. A nation's new weapon? Invaders",
-    "from beyond?"
+    "Se ignoran su origen y su propósito. ¿Un",
+    "arma de otra nación? ¿Invasores de",
+    "fuera?"
    ],
    "enabled": true,
    "pic_bottom": 226,
@@ -255,11 +301,11 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "They appear in winter, kill, secretly take their victims' places and infiltrate society.",
+   "en": "Aparecen en invierno. Matan, suplantan a sus víctimas y se infiltran en la sociedad.",
    "rows": [
-    "They appear in winter, kill, secretly",
-    "take their victims' places and",
-    "infiltrate society."
+    "Aparecen en invierno. Matan, suplantan a",
+    "sus víctimas y se infiltran en la",
+    "sociedad."
    ],
    "enabled": true,
    "pic_bottom": 226,
@@ -279,10 +325,10 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "They wear artificial skin. They sweat. They can even bleed.",
+   "en": "Tienen piel artificial. Sudan. Hasta pueden sangrar.",
    "rows": [
-    "They wear artificial skin. They sweat.",
-    "They can even bleed."
+    "Tienen piel artificial. Sudan. Hasta",
+    "pueden sangrar."
    ],
    "enabled": true,
    "pic_bottom": 226,
@@ -302,10 +348,10 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Extremely intelligent, and utterly ruthless.",
+   "en": "Son muy inteligentes y carecen de escrúpulos.",
    "rows": [
-    "Extremely intelligent, and utterly",
-    "ruthless."
+    "Son muy inteligentes y carecen de",
+    "escrúpulos."
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -325,10 +371,10 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "They are almost impossible to tell from the originals.",
+   "en": "Es casi imposible distinguirlos de las personas a las que suplantan.",
    "rows": [
-    "They are almost impossible to tell from",
-    "the originals."
+    "Es casi imposible distinguirlos de las",
+    "personas a las que suplantan."
    ],
    "enabled": true,
    "pic_bottom": 225,
@@ -348,11 +394,10 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Because they take people's bodies and replace them, they came to be called... Snatchers.",
+   "en": "Roban la identidad de sus víctimas y ocupan su lugar.",
    "rows": [
-    "Because they take people's bodies and",
-    "replace them, they came to be called...",
-    "Snatchers."
+    "Roban la identidad de sus víctimas y",
+    "ocupan su lugar."
    ],
    "enabled": true,
    "pic_bottom": 239,
@@ -372,11 +417,9 @@
    "size": 18154366,
    "speaker": "",
    "colour": 7,
-   "en": "Because they take people's bodies and replace them, they came to be called... Snatchers.",
+   "en": "Por eso se les conoce como... Snatchers.",
    "rows": [
-    "Because they take people's bodies and",
-    "replace them, they came to be called...",
-    "Snatchers."
+    "Por eso se les conoce como... Snatchers."
    ],
    "enabled": true,
    "pic_bottom": 239,
@@ -396,9 +439,9 @@
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "Gillian Seed. He's estimated to be 31.",
+   "en": "Gillian Seed. Edad estimada: 31 años.",
    "rows": [
-    "Gillian Seed. He's estimated to be 31."
+    "Gillian Seed. Edad estimada: 31 años."
    ],
    "enabled": true,
    "pic_bottom": 143,
@@ -418,10 +461,10 @@
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "Three years ago, together with his wife Jamie Seed,",
+   "en": "Hace tres años, él y su mujer, Jamie Seed,",
    "rows": [
-    "Three years ago, together with his wife",
-    "Jamie Seed,"
+    "Hace tres años, él y su mujer, Jamie",
+    "Seed,"
    ],
    "enabled": true,
    "pic_bottom": 143,
@@ -441,11 +484,11 @@
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "he was found in the Siberian neutral zone by the 17th Siberian survey team. He suffers from amnesia to this day.",
+   "en": "fueron hallados por el equipo 17 de reconocimiento en la zona neutral de Siberia. Sigue sin recordar su pasado.",
    "rows": [
-    "he was found in the Siberian neutral",
-    "zone by the 17th Siberian survey team.",
-    "He suffers from amnesia to this day."
+    "fueron hallados por el equipo 17 de",
+    "reconocimiento en la zona neutral de",
+    "Siberia. Sigue sin recordar su pasado."
    ],
    "enabled": true,
    "pic_bottom": 143,
@@ -465,9 +508,9 @@
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "His past is a deep mystery.",
+   "en": "Su pasado sigue siendo un misterio.",
    "rows": [
-    "His past is a deep mystery."
+    "Su pasado sigue siendo un misterio."
    ],
    "enabled": true,
    "pic_bottom": 143,
@@ -487,9 +530,9 @@
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "Separated from Jamie for two years.",
+   "en": "Lleva dos años separado de Jamie.",
    "rows": [
-    "Separated from Jamie for two years."
+    "Lleva dos años separado de Jamie."
    ],
    "enabled": true,
    "pic_bottom": 143,
@@ -497,23 +540,44 @@
    "over": false
   },
   {
-   "id": "INTRO_gillian_05",
+   "id": "INTRO_gillian_05_es1",
    "reel": 141,
    "sdaif": "SDAIF_E1.AIF",
    "rate": 30000,
    "frames": 6369983,
    "t0": 178.94,
-   "t1": 186.24,
+   "t1": 185.7796,
    "b0": 21492470,
+   "b1": 22313148,
+   "size": 25479986,
+   "speaker": "",
+   "colour": 7,
+   "en": "Tras un largo adiestramiento militar, hoy se incorpora a JUNKER en Neo",
+   "rows": [
+    "Tras un largo adiestramiento militar,",
+    "hoy se incorpora a JUNKER en Neo"
+   ],
+   "enabled": true,
+   "pic_bottom": 143,
+   "y": 0,
+   "over": false
+  },
+  {
+   "id": "INTRO_gillian_05_es2",
+   "reel": 141,
+   "sdaif": "SDAIF_E1.AIF",
+   "rate": 30000,
+   "frames": 6369983,
+   "t0": 185.7796,
+   "t1": 186.24,
+   "b0": 22313148,
    "b1": 22368386,
    "size": 25479986,
    "speaker": "",
    "colour": 7,
-   "en": "After long special training in the army, as of today he is posted to Neo Kobe City as a JUNKER.",
+   "en": "Kobe.",
    "rows": [
-    "After long special training in the army,",
-    "as of today he is posted to Neo Kobe",
-    "City as a JUNKER."
+    "Kobe."
    ],
    "enabled": true,
    "pic_bottom": 143,

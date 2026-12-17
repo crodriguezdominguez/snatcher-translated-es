@@ -2308,9 +2308,11 @@ WIDE_COLS = 20                      # no portrait (plain-in-band, the plain box)
 def wide_cells(row):
     """Cells a row takes, the pair font's way: ASCII runs in pairs (an odd run padded),
     anything else one cell (satglyphs.pairs_of)."""
+    from satglyphs import is_pair_char
+
     n, run = 0, 0
     for ch in row + "\0":
-        if ch != "\0" and ord(ch) < 0x80:
+        if ch != "\0" and is_pair_char(ch):
             run += 1
         else:
             n += (run + 1) // 2 + (ch != "\0")
@@ -2393,6 +2395,8 @@ def pairs_used():
         for c in spec["cues"]:
             if not c.get("enabled", True):
                 continue
+            if c.get("label"):
+                out += satglyphs.pairs_of(c["label"])
             for r in c.get("rows", []) + (wide_rows(c) or []):
                 out += satglyphs.pairs_of(r)
     return out
@@ -2442,7 +2446,8 @@ def build_blob(spec, exe, BLOB):
         # The pair interned is band + wide, so the face layout reads the band text alone.
         wide = wide_rows(c) if opts.get("layout") != "plain" else None
         band += encode_text(pf, wide, cols=WIDE_COLS, nrows=ROWS) if wide else b"\0\0"
-        name = encode_text(pf, [], c.get("speaker") or None, c.get("colour", 7), 20, 1) if c.get("speaker") else None
+        speaker_label = c.get("label", c.get("speaker"))
+        name = encode_text(pf, [], speaker_label, c.get("colour", 7), 20, 1) if speaker_label else None
         return band, name
     for c in cues:
         for t in two(c):

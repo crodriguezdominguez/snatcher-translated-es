@@ -11,25 +11,45 @@
  },
  "cues": [
   {
-   "id": "B1B0_f8_0",
+   "id": "B1B0_f8_0_es1",
    "line": 319,
    "act": 2,
    "sector": 1161,
    "offset": 581,
    "size": 75137,
    "b0": 0,
+   "b1": 61650,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Los Snatchers odian a los perros. Esto no puede ser su hospital de",
+   "rows": [
+    "Los Snatchers odian a los",
+    "perros. Esto no puede ser su",
+    "hospital de"
+   ],
+   "rows_plain": [
+    "Los Snatchers odian a los perros.",
+    "Esto no puede ser su hospital de"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1B0_f8_0_es2",
+   "line": 319,
+   "act": 2,
+   "sector": 1161,
+   "offset": 581,
+   "size": 75137,
+   "b0": 61650,
    "b1": 75137,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Snatchers hate dogs. This can't be their maintenance hospital.",
+   "en": "mantenimiento.",
    "rows": [
-    "Snatchers hate dogs. This",
-    "can't be their maintenance",
-    "hospital."
+    "mantenimiento."
    ],
    "rows_plain": [
-    "Snatchers hate dogs. This can't be",
-    "their maintenance hospital."
+    "mantenimiento."
    ],
    "enabled": true
   },
@@ -44,15 +64,15 @@
    "b1": 51162,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Looks like we got the wrong place. So we're back to square one.",
+   "en": "Parece que nos equivocamos de lugar. Así que volvemos al principio.",
    "rows": [
-    "Looks like we got the wrong",
-    "place. So we're back to",
-    "square one."
+    "Parece que nos equivocamos",
+    "de lugar. Así que volvemos",
+    "al principio."
    ],
    "rows_plain": [
-    "Looks like we got the wrong place.",
-    "So we're back to square one."
+    "Parece que nos equivocamos de lugar.",
+    "Así que volvemos al principio."
    ],
    "enabled": true
   },
@@ -67,16 +87,15 @@
    "b1": 58573,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Don't lose hope. We're just getting started. Let's return to the Tricycle.",
+   "en": "No pierdas la esperanza. Estamos empezando. Regresemos al triciclo.",
    "rows": [
-    "Don't lose hope. We're just",
-    "getting started. Let's",
-    "return to the Tricycle."
+    "No pierdas la esperanza.",
+    "Estamos empezando.",
+    "Regresemos al triciclo."
    ],
    "rows_plain": [
-    "Don't lose hope. We're just getting",
-    "started. Let's return to the",
-    "Tricycle."
+    "No pierdas la esperanza. Estamos",
+    "empezando. Regresemos al triciclo."
    ],
    "enabled": true
   },
@@ -91,12 +110,12 @@
    "b1": 18682,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Oleen Hospital, huh?",
+   "en": "¿El Hospital Oleen, eh?",
    "rows": [
-    "Oleen Hospital, huh?"
+    "¿El Hospital Oleen, eh?"
    ],
    "rows_plain": [
-    "Oleen Hospital, huh?"
+    "¿El Hospital Oleen, eh?"
    ],
    "enabled": true,
    "face": [
@@ -117,14 +136,15 @@
    "b1": 25533,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Unfortunately, it seems we were on the wrong track.",
+   "en": "Desafortunadamente, parece que estábamos en el camino equivocado.",
    "rows": [
-    "Unfortunately, it seems we",
-    "were on the wrong track."
+    "Desafortunadamente, parece",
+    "que estábamos en el camino",
+    "equivocado."
    ],
    "rows_plain": [
-    "Unfortunately, it seems we were on",
-    "the wrong track."
+    "Desafortunadamente, parece que",
+    "estábamos en el camino equivocado."
    ],
    "enabled": true
   },
@@ -139,12 +159,12 @@
    "b1": 21967,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Yeah. Let's go, Metal.",
+   "en": "Sí. Vamos, Metal.",
    "rows": [
-    "Yeah. Let's go, Metal."
+    "Sí. Vamos, Metal."
    ],
    "rows_plain": [
-    "Yeah. Let's go, Metal."
+    "Sí. Vamos, Metal."
    ],
    "enabled": true
   }

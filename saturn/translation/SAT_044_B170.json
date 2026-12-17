@@ -16,42 +16,43 @@
   {
    "off": 1804,
    "budget": 51,
-   "en": "We are aboard the Tricycle. Where￥shall we go?",
+   "en": "Estamos a bordo del triciclo. ¿A dónde￥vamos?",
    "src": "B170:1734",
    "carry": "exact"
   },
   {
    "off": 1855,
    "budget": 63,
-   "en": "Gillian! Videophone from Jamie.￥...Putting it through!",
+   "en": "¡Gillian, el videofón de Jamie, está￥pasando!",
    "src": "B170:1785",
    "carry": "candidate_ok",
    "en_candidate": "Gillian! Videophone from Jamie.￥...Putting it through!",
    "sim": 0.95,
-   "long": "Gillian! Jamie is calling on the￥videophone. I'll put her through!"
+   "long": "¡Gillian! Jamie está llamando al￥videoteléfono. ¡Te la paso!"
   },
   {
    "off": 1918,
    "budget": 17,
-   "en": "JUNKER HQ",
+   "en": "Sede de JUNKER",
    "src": "B170:1848",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuartel de JUNKER"
   },
   {
    "off": 1935,
    "budget": 11,
-   "en": "Gillian's",
+   "en": "La de Gill",
    "src": "B170:1865",
    "carry": "exact",
-   "long": "Gillian's home"
+   "long": "Casa de Gillian"
   },
   {
    "off": 1946,
    "budget": 11,
-   "en": "Gibson's",
+   "en": "El de Gibs",
    "src": "B170:1876",
    "carry": "exact",
-   "long": "Gibson's home"
+   "long": "Casa de Gibson"
   },
   {
    "off": 1957,
@@ -66,15 +67,15 @@
    "en": "Oleen Hosp.",
    "src": "B170:1900",
    "carry": "exact",
-   "long": "Oleen Hospital"
+   "long": "Hospital Oleen"
   },
   {
    "off": 1983,
    "budget": 13,
-   "en": "Queen Hosp",
+   "en": "Reina Hosp",
    "src": "B170:1913",
    "carry": "exact",
-   "long": "Queen Hospital"
+   "long": "Hospital Queen"
   },
   {
    "off": 1996,
@@ -86,59 +87,61 @@
   {
    "off": 2011,
    "budget": 11,
-   "en": "Get out",
+   "en": "Bajar",
    "src": "B170:1941",
    "carry": "exact",
-   "long": "Exit Tricycle"
+   "long": "Salir del triciclo"
   },
   {
    "off": 2022,
    "budget": 41,
-   "en": "No use going back to the flats.",
+   "en": "No sirve de nada volver a los pisos.",
    "src": "B170:1952",
    "carry": "exact",
-   "long": "There's no point going back to the￥apartment."
+   "long": "No tiene sentido volver al apartamento."
   },
   {
    "off": 2063,
    "budget": 59,
-   "en": "I've already asked the Kobe Police￥to protect Catherine.",
+   "en": "Ya he pedido a la policía de Kobe que proteja a Catherine.",
    "src": "B170:1993",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ya he pedido a la policía de Kobe que￥proteja a Catherine."
   },
   {
    "off": 2122,
    "budget": 29,
-   "en": "Hurry to Queen Hospital.",
+   "en": "Rápido al hospital Queen.",
    "src": "B170:2052",
    "carry": "exact",
-   "long": "Let's hurry to Queen Hospital."
+   "long": "Vamos a dar prisa al hospital Queen."
   },
   {
    "off": 2151,
    "budget": 31,
-   "en": "Let's go to Queen Hospital.",
+   "en": "Vamos al hospital Queen.",
    "src": "B170:2081",
    "carry": "exact"
   },
   {
    "off": 2182,
    "budget": 57,
-   "en": "What's wrong? Aren't we going to see￥Catherine?",
+   "en": "¿No vamos a ver a Catherine?",
    "src": "B170:2112",
    "carry": "exact"
   },
   {
    "off": 2239,
    "budget": 51,
-   "en": "Catherine isn't here. Let's look￥elsewhere!",
+   "en": "Catherine no está aquí. ¡Vamos a buscar en otro",
    "src": "B170:2169",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Catherine no está aquí. ¡Vamos a buscar￥en otro lugar!"
   },
   {
    "off": 2290,
    "budget": 67,
-   "en": "The Snatchers will get there first￥if we waste time. Hurry!",
+   "en": "Los Snatchers llegarán primero si￥perdemos el tiempo. ¡Rápido!",
    "src": "B170:2220",
    "carry": "candidate_ok",
    "en_candidate": "The Snatchers will get there first￥if we waste time. Hurry!",
@@ -148,46 +151,47 @@
   {
    "off": 2357,
    "budget": 49,
-   "en": "We're finished here. Let's get￥going!",
+   "en": "Hemos terminado aquí. ¡Vamos!",
    "src": "B170:2285",
    "carry": "exact"
   },
   {
    "off": 2406,
    "budget": 79,
-   "en": "What are you doing!￥Let's learn whose chart that is,￥and quickly!!",
+   "en": "¡Vamos a saber de quién es ese gráfico,￥y rápido!!",
    "src": "B170:2334",
    "carry": "rebroken",
-   "long": "What are you doing? We need to find￥out whose medical record that is,￥right away!",
+   "long": "¡Debemos averiguar de quién es ese￥historial médico, ahora mismo!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 2485,
    "budget": 47,
-   "en": "Gillian, hurry to JUNKER￥headquarters!",
+   "en": "¡Gillian, déjese al cuartel general de JUNKER!",
    "src": "B170:2411",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Gillian, apresúrate hacia la sede de￥JUNKER!"
   },
   {
    "off": 2532,
    "budget": 45,
-   "en": "You arrive at JUNKER HQ.￥What will you do?",
+   "en": "Llegas a la sede de JUNKER. ¿Qué vas a",
    "src": "B170:2458",
    "carry": "exact",
-   "long": "We've arrived at JUNKER￥headquarters. What will you do?"
+   "long": "Hemos llegado a la sede de JUNKER. ¿Qué￥vas a hacer?"
   },
   {
    "off": 2577,
    "budget": 41,
-   "en": "You arrive at Gillian's.￥What now?",
+   "en": "Llegas a casa de Gillian. ¿Qué pasa",
    "src": "B170:2503",
    "carry": "exact",
-   "long": "We've arrived at your home. What￥will you do?"
+   "long": "Hemos llegado a tu casa. ¿Qué vas a￥hacer?"
   },
   {
    "off": 2618,
    "budget": 61,
-   "en": "We're at Jean Jack Gibson's house.￥What now?",
+   "en": "Estamos en la casa de Jean Jack Gibson.￥¿Y ahora?",
    "src": "B0A0:1487",
    "carry": "rebroken",
    "note": "from B0A0; Saturn jp has 2 more breaks"
@@ -195,68 +199,68 @@
   {
    "off": 2679,
    "budget": 41,
-   "en": "You arrive outside Altamira.￥What now?",
+   "en": "Llegas fuera de Altamira. ¿Y ahora?",
    "src": "B170:2603",
    "carry": "exact",
-   "long": "We've arrived outside Altamira. What￥will you do?"
+   "long": "Hemos llegado fuera de Altamira. ¿Qué￥vas a hacer?"
   },
   {
    "off": 2720,
    "budget": 45,
-   "en": "You reach 'Oleen' Hospital.￥What now?",
+   "en": "Llame al hospital 'Oleen'. ¿Qué pasa￥ahora?",
    "src": "B170:2644",
    "carry": "exact",
-   "long": "We've arrived at Oleen Hospital.￥What will you do?"
+   "long": "Hemos llegado al Hospital Oleen. ¿Qué￥vas a hacer?"
   },
   {
    "off": 2765,
    "budget": 41,
-   "en": "You reach Queen Hospital.￥What now?",
+   "en": "Llega al hospital Queen. ¿Qué pasa",
    "src": "B170:2689",
    "carry": "candidate_ok",
    "en_candidate": "You reach Queen Hospital.￥What now?",
    "sim": 0.95,
-   "long": "We've arrived at Queen Hospital.￥What will you do?"
+   "long": "Hemos llegado al Hospital Queen. ¿Qué￥vas a hacer?"
   },
   {
    "off": 2806,
    "budget": 49,
-   "en": "You reach 'Outer Heaven'.￥What will you do?",
+   "en": "Llegas al Outer Heaven. ¿Qué vas a￥hacer?",
    "src": "B170:2730",
    "carry": "candidate_ok",
    "en_candidate": "You reach 'Outer Heaven'.￥What will you do?",
    "sim": 0.94,
-   "long": "We've arrived at Outer Heaven. What￥will you do?"
+   "long": "Hemos llegado al Outer Heaven. ¿Qué vas￥a hacer?"
   },
   {
    "off": 2855,
    "budget": 41,
-   "en": "Then we're heading for JUNKER HQ.",
+   "en": "Entonces nos dirigimos a la sede de",
    "src": "B170:2779",
    "carry": "exact",
-   "long": "Setting course for JUNKER￥headquarters."
+   "long": "Estableciendo rumbo hacia la sede de￥JUNKER."
   },
   {
    "off": 2896,
    "budget": 25,
-   "en": "Let's head home once.",
+   "en": "Vamos a ir a casa una",
    "src": "B170:2820",
    "carry": "exact",
-   "long": "Let's head home for a while."
+   "long": "Vamos a casa por un tiempo."
   },
   {
    "off": 2921,
    "budget": 61,
-   "en": "Yes, that reader's words nag at￥me too...",
+   "en": "Sí, las palabras de ese lector también￥me molestan...",
    "src": "B170:2845",
    "carry": "rebroken",
-   "long": "Yes, I'm concerned about what that￥fortune teller said, too.",
+   "long": "Sí, también me preocupa lo que dijo esa￥adivina.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 2982,
    "budget": 55,
-   "en": "Yes, it might be worth searching the￥neighborhood.",
+   "en": "Sí, podría valer la pena buscar en el￥vecindario.",
    "src": "B170:2904",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -264,30 +268,31 @@
   {
    "off": 3037,
    "budget": 21,
-   "en": "Off we go, Metal!",
+   "en": "¡Vamos, Metal!",
    "src": "B170:2957",
    "carry": "exact",
-   "long": "All right, let's go, Metal!"
+   "long": "¡Muy bien, vamos, Metal!"
   },
   {
    "off": 3058,
    "budget": 33,
-   "en": "Understood, to your home.",
+   "en": "Entendido, a su casa.",
    "src": "B170:2978",
    "carry": "exact",
-   "long": "Understood. Setting course for your￥home."
+   "long": "Comprendido. Estableciendo rumbo a tu￥casa."
   },
   {
    "off": 3091,
    "budget": 35,
-   "en": "Setting course for your home.",
+   "en": "Estableciendo el rumbo para tu",
    "src": "B170:3011",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estableciendo rumbo hacia tu casa."
   },
   {
    "off": 3126,
    "budget": 81,
-   "en": "Why would you go home at a time like￥this? We need to find Catherine!",
+   "en": "¿Por qué irías a casa en un momento como￥este?",
    "src": "B170:3046",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -295,7 +300,7 @@
   {
    "off": 3207,
    "budget": 73,
-   "en": "Gillian! Find Catherine first. You￥can go home afterward!",
+   "en": "¡Gillian, primero encuentra a Catherine￥y luego puedes irte a casa!",
    "src": "B170:3125",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -303,31 +308,32 @@
   {
    "off": 3280,
    "budget": 81,
-   "en": "Hurry to Gibson's house!￥Set the traffic system to top￥priority for it!!",
+   "en": "Rápido a la casa de Gibson! ¡Ponga el sistema de tráfico a la máxima prioridad",
    "src": "B170:3194",
    "carry": "rebroken",
-   "long": "Hurry to Gibson's house! Get us top￥priority in the automatic traffic￥system all the way there!",
+   "long": "¡Ve a casa de Gibson con prisa!￥¡Consigue prioridad en el sistema de￥tráfico automático hasta allí!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3361,
    "budget": 7,
-   "en": "Roger!",
+   "en": "¿Qué",
    "src": "B170:3273",
    "carry": "exact",
-   "long": "Understood!"
+   "long": "Entendido"
   },
   {
    "off": 3368,
    "budget": 29,
-   "en": "Catherine, please be safe!",
+   "en": "¡Catherine, por favor, sé",
    "src": "B170:3280",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Catherine, por favor, que no te haya￥pasado nada!"
   },
   {
    "off": 3397,
    "budget": 55,
-   "en": "Setting course for Jean Jack￥Gibson's home.",
+   "en": "Estableciendo rumbo a la casa de Jean￥Jack Gibson.",
    "src": "B170:3309",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -335,36 +341,37 @@
   {
    "off": 3452,
    "budget": 35,
-   "en": "Setting course for Altamira.",
+   "en": "Estableciendo rumbo a Altamira.",
    "src": "B170:3362",
    "carry": "exact"
   },
   {
    "off": 3487,
    "budget": 41,
-   "en": "Setting course for Oleen Hospital.",
+   "en": "Estableciendo el curso para el Hospital",
    "src": "B170:3397",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estableciendo rumbo al Hospital Oleen."
   },
   {
    "off": 3528,
    "budget": 33,
-   "en": "Right, to Queen Hospital!",
+   "en": "¡De acuerdo, al hospital Queen!",
    "src": "B170:3438",
    "carry": "exact",
-   "long": "All right, let's go to Queen￥Hospital!"
+   "long": "¡Muy bien, vamos al hospital Queen!"
   },
   {
    "off": 3561,
    "budget": 23,
-   "en": "At last, then...",
+   "en": "Por fin, entonces...",
    "src": "B170:3471",
    "carry": "exact"
   },
   {
    "off": 3584,
    "budget": 35,
-   "en": "Heading to Queen Hospital.",
+   "en": "Me dirijo al hospital Queen.",
    "src": "B1F0:2331",
    "carry": "exact",
    "note": "from B1F0"
@@ -372,7 +379,7 @@
   {
    "off": 3619,
    "budget": 45,
-   "en": "Setting course for Outer Heaven.",
+   "en": "Estableciendo rumbo al Outer Heaven.",
    "src": "B170:3529",
    "carry": "candidate_ok",
    "en_candidate": "Setting course for Outer Heaven.",
@@ -381,7 +388,7 @@
   {
    "off": 3664,
    "budget": 65,
-   "en": "Where are you going, Gillian?￥Catherine is in danger!",
+   "en": "¿Adónde vas, Gillian? ¡Catherine está en￥peligro!",
    "src": "B170:3574",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -389,40 +396,42 @@
   {
    "off": 3729,
    "budget": 39,
-   "en": "Gillian! Hurry to Gibson's house!",
+   "en": "¡Gillian, rápido a la casa de Gibson!",
    "src": "B170:3637",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Gillian, date prisa y ve a la casa de￥Gibson!"
   },
   {
    "off": 3768,
    "budget": 51,
-   "en": "Where are you going?￥Hurry to Queen Hospital.",
+   "en": "Apresúrate al Hospital Queen.",
    "src": "B170:3674",
    "carry": "exact",
-   "long": "Where are you going? We need to￥hurry to Queen Hospital."
+   "long": "¿Adónde vas? ¡Tenemos que ir al hospital￥Queen!"
   },
   {
    "off": 3819,
    "budget": 47,
-   "en": "Let's go to Queen Hospital first.",
+   "en": "Vamos al hospital Queen primero.",
    "src": "B170:3725",
    "carry": "exact"
   },
   {
    "off": 3866,
    "budget": 45,
-   "en": "Hurry to JUNKER headquarters,￥Gillian!",
+   "en": "¡Date prisa a la sede de JUNKER,￥Gillian!",
    "src": "B170:3772",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Date prisa y ve a la sede de JUNKER,￥Gillian!"
   },
   {
    "off": 3911,
    "budget": 27,
-   "en": "Running away, Gillian!",
+   "en": "¡Me estoy escapando,",
    "src": "B170:3817",
    "carry": "exact",
-   "long": "Are you running away, Gillian?"
+   "long": "¿Te estás largando, Gillian?"
   },
   {
    "off": 3940,

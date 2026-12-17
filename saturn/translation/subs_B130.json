@@ -21,14 +21,12 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "That was close. You were nearly a dead man.",
+   "en": "Estuvo cerca, casi muerto.",
    "rows": [
-    "That was close. You were",
-    "nearly a dead man."
+    "Estuvo cerca, casi muerto."
    ],
    "rows_plain": [
-    "That was close. You were nearly a",
-    "dead man."
+    "Estuvo cerca, casi muerto."
    ],
    "enabled": true,
    "face_char": 7
@@ -44,12 +42,12 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who are you?",
+   "en": "¿Quién es usted?",
    "rows": [
-    "Who are you?"
+    "¿Quién es usted?"
    ],
    "rows_plain": [
-    "Who are you?"
+    "¿Quién es usted?"
    ],
    "enabled": true,
    "face_char": 1
@@ -65,13 +63,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Me? Randam Hajile. Bounty hunter.",
+   "en": "Randam Hajile, cazador de recompensas.",
    "rows": [
-    "Me? Randam Hajile. Bounty",
-    "hunter."
+    "Randam Hajile, cazador de",
+    "recompensas."
    ],
    "rows_plain": [
-    "Me? Randam Hajile. Bounty hunter."
+    "Randam Hajile, cazador de",
+    "recompensas."
    ],
    "enabled": true,
    "face_char": 7
@@ -87,12 +86,12 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Bounty hunter?",
+   "en": "¿Cazador de recompensas?",
    "rows": [
-    "Bounty hunter?"
+    "¿Cazador de recompensas?"
    ],
    "rows_plain": [
-    "Bounty hunter?"
+    "¿Cazador de recompensas?"
    ],
    "enabled": true,
    "face_char": 1
@@ -108,15 +107,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "A civilian who hunts for rewards. JUNKER work is dangerous.",
+   "en": "Un ciudadano que busca recompensas. El trabajo de JUNKER es peligroso.",
    "rows": [
-    "A civilian who hunts for",
-    "rewards. JUNKER work is",
-    "dangerous."
+    "Un ciudadano que busca",
+    "recompensas. El trabajo de",
+    "JUNKER es peligroso."
    ],
    "rows_plain": [
-    "A civilian who hunts for rewards.",
-    "JUNKER work is dangerous."
+    "Un ciudadano que busca recompensas.",
+    "El trabajo de JUNKER es peligroso."
    ],
    "enabled": true,
    "face_char": 5
@@ -132,37 +131,59 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Their numbers fall every year.",
+   "en": "Su número disminuye cada año.",
    "rows": [
-    "Their numbers fall every",
-    "year."
+    "Su número disminuye cada",
+    "año."
    ],
    "rows_plain": [
-    "Their numbers fall every year."
+    "Su número disminuye cada año."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B130_r_04c",
+   "id": "B130_r_04c_es1",
    "reel": 145,
    "sdaif": "SDAIF_E5.AIF",
    "rate": 30000,
    "frames": 4294701,
    "b0": 2424154,
+   "b1": 2713739,
+   "size": 17178858,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Así que el gobierno puso recompensas a los Snatchers para reclutar",
+   "rows": [
+    "Así que el gobierno puso",
+    "recompensas a los",
+    "Snatchers para reclutar"
+   ],
+   "rows_plain": [
+    "Así que el gobierno puso",
+    "recompensas a los Snatchers para",
+    "reclutar"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B130_r_04c_es2",
+   "reel": 145,
+   "sdaif": "SDAIF_E5.AIF",
+   "rate": 30000,
+   "frames": 4294701,
+   "b0": 2713739,
    "b1": 2777086,
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "So the government put bounties on Snatchers to enlist public help.",
+   "en": "ayuda pública.",
    "rows": [
-    "So the government put",
-    "bounties on Snatchers to",
-    "enlist public help."
+    "ayuda pública."
    ],
    "rows_plain": [
-    "So the government put bounties on",
-    "Snatchers to enlist public help."
+    "ayuda pública."
    ],
    "enabled": true,
    "face_char": 5
@@ -178,14 +199,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Of course, hunters must register first.",
+   "en": "Por supuesto, los cazadores deben registrarse primero.",
    "rows": [
-    "Of course, hunters must",
-    "register first."
+    "Por supuesto, los",
+    "cazadores deben",
+    "registrarse primero."
    ],
    "rows_plain": [
-    "Of course, hunters must register",
-    "first."
+    "Por supuesto, los cazadores deben",
+    "registrarse primero."
    ],
    "enabled": true,
    "face_char": 5
@@ -201,14 +223,12 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam, was it? Were you following me?",
+   "en": "¿Me estabas siguiendo?",
    "rows": [
-    "Randam, was it? Were you",
-    "following me?"
+    "¿Me estabas siguiendo?"
    ],
    "rows_plain": [
-    "Randam, was it? Were you following",
-    "me?"
+    "¿Me estabas siguiendo?"
    ],
    "enabled": true,
    "face_char": 1
@@ -224,15 +244,16 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Detective work isn't my style. You find them. I take them out.",
+   "en": "El trabajo de detective no es mi estilo. Ustedes investigan, yo los elimino.",
    "rows": [
-    "Detective work isn't my",
-    "style. You find them. I take",
-    "them out."
+    "El trabajo de detective no",
+    "es mi estilo. Ustedes",
+    "investigan, yo los elimino."
    ],
    "rows_plain": [
-    "Detective work isn't my style. You",
-    "find them. I take them out."
+    "El trabajo de detective no es mi",
+    "estilo. Ustedes investigan, yo los",
+    "elimino."
    ],
    "enabled": true,
    "face_char": 7
@@ -248,16 +269,16 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Regulations require your bounty hunter registration number. I'll verify it.",
+   "en": "Las regulaciones requieren su número de registro de cazador de recompensas.",
    "rows": [
-    "Regulations require your",
-    "bounty hunter registration",
-    "number. I'll verify it."
+    "Las regulaciones requieren",
+    "su número de registro de",
+    "cazador de recompensas."
    ],
    "rows_plain": [
-    "Regulations require your bounty",
-    "hunter registration number. I'll",
-    "verify it."
+    "Las regulaciones requieren su",
+    "número de registro de cazador de",
+    "recompensas."
    ],
    "enabled": true,
    "face_char": 5
@@ -273,14 +294,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "BH-75001. Randam Hajile. R-A-N-D-A-M H-A-J-I-L-E.",
+   "en": "BH-75001, Randam Hajile. R-A-N-D-A-M H-A-J-I-L-E.",
    "rows": [
-    "BH-75001. Randam Hajile.",
+    "BH-75001, Randam Hajile.",
     "R-A-N-D-A-M H-A-J-I-L-E."
    ],
    "rows_plain": [
-    "BH-75001. Randam Hajile.",
-    "R-A-N-D-A-M H-A-J-I-L-E."
+    "BH-75001, Randam Hajile. R-A-N-D-A-M",
+    "H-A-J-I-L-E."
    ],
    "enabled": true,
    "face_char": 7
@@ -296,15 +317,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "BH-75001, Randam Hajile. Confirmed. You are a bounty hunter.",
+   "en": "BH-75001, Randam Hajile, confirmado. Usted es un cazador de recompensas.",
    "rows": [
-    "BH-75001, Randam Hajile.",
-    "Confirmed. You are a bounty",
-    "hunter."
+    "BH-75001, Randam Hajile,",
+    "confirmado. Usted es un",
+    "cazador de recompensas."
    ],
    "rows_plain": [
-    "BH-75001, Randam Hajile. Confirmed.",
-    "You are a bounty hunter."
+    "BH-75001, Randam Hajile, confirmado.",
+    "Usted es un cazador de recompensas."
    ],
    "enabled": true,
    "face_char": 5
@@ -320,15 +341,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, he's already disposed of three Snatchers. Freddy makes four.",
+   "en": "Gillian, ya se deshizo de tres Snatchers. Freddy hace cuatro.",
    "rows": [
-    "Gillian, he's already",
-    "disposed of three Snatchers.",
-    "Freddy makes four."
+    "Gillian, ya se deshizo de",
+    "tres Snatchers. Freddy hace",
+    "cuatro."
    ],
    "rows_plain": [
-    "Gillian, he's already disposed of",
-    "three Snatchers. Freddy makes four."
+    "Gillian, ya se deshizo de tres",
+    "Snatchers. Freddy hace cuatro."
    ],
    "enabled": true,
    "face_char": 5
@@ -344,12 +365,12 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Four?",
+   "en": "¿Cuatro?",
    "rows": [
-    "Four?"
+    "¿Cuatro?"
    ],
    "rows_plain": [
-    "Four?"
+    "¿Cuatro?"
    ],
    "enabled": true,
    "face_char": 1
@@ -365,15 +386,15 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "I've been at this longer than you. Don't rush it, rookie.",
+   "en": "He estado en esto más tiempo que tú. No te apresures, novato.",
    "rows": [
-    "I've been at this longer",
-    "than you. Don't rush it,",
-    "rookie."
+    "He estado en esto más tiempo",
+    "que tú. No te apresures,",
+    "novato."
    ],
    "rows_plain": [
-    "I've been at this longer than you.",
-    "Don't rush it, rookie."
+    "He estado en esto más tiempo que tú.",
+    "No te apresures, novato."
    ],
    "enabled": true,
    "face_char": 7
@@ -389,13 +410,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Here's a tip for you, Mr. JUNKER.",
+   "en": "Aquí hay un consejo para usted, Sr. JUNKER.",
    "rows": [
-    "Here's a tip for you, Mr.",
-    "JUNKER."
+    "Aquí hay un consejo para",
+    "usted, Sr. JUNKER."
    ],
    "rows_plain": [
-    "Here's a tip for you, Mr. JUNKER."
+    "Aquí hay un consejo para usted,",
+    "Sr. JUNKER."
    ],
    "enabled": true,
    "face_char": 7
@@ -411,16 +433,15 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You might already know this, but their artificial skin is their weak point.",
+   "en": "Puede que ya lo sepas, pero su piel artificial es su punto débil.",
    "rows": [
-    "You might already know this,",
-    "but their artificial skin is",
-    "their weak point."
+    "Puede que ya lo sepas,",
+    "pero su piel artificial es",
+    "su punto débil."
    ],
    "rows_plain": [
-    "You might already know this, but",
-    "their artificial skin is their weak",
-    "point."
+    "Puede que ya lo sepas, pero su",
+    "piel artificial es su punto débil."
    ],
    "enabled": true,
    "face_char": 7
@@ -436,14 +457,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Ultraviolet light apparently makes their skin cancerous.",
+   "en": "La luz ultravioleta provoca cáncer en su piel.",
    "rows": [
-    "Ultraviolet light apparently",
-    "makes their skin cancerous."
+    "La luz ultravioleta provoca",
+    "cáncer en su piel."
    ],
    "rows_plain": [
-    "Ultraviolet light apparently makes",
-    "their skin cancerous."
+    "La luz ultravioleta provoca cáncer",
+    "en su piel."
    ],
    "enabled": true,
    "face_char": 7
@@ -459,14 +480,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "So they've secured a hospital to maintain it.",
+   "en": "Así que han asegurado un hospital para mantenerla.",
    "rows": [
-    "So they've secured a",
-    "hospital to maintain it."
+    "Así que han asegurado un",
+    "hospital para mantenerla."
    ],
    "rows_plain": [
-    "So they've secured a hospital to",
-    "maintain it."
+    "Así que han asegurado un hospital",
+    "para mantenerla."
    ],
    "enabled": true,
    "face_char": 7
@@ -482,14 +503,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Hit that hospital and you can wipe them all out.",
+   "en": "Ataca ese hospital y podrás eliminarlos a todos.",
    "rows": [
-    "Hit that hospital and you",
-    "can wipe them all out."
+    "Ataca ese hospital y podrás",
+    "eliminarlos a todos."
    ],
    "rows_plain": [
-    "Hit that hospital and you can wipe",
-    "them all out."
+    "Ataca ese hospital y podrás",
+    "eliminarlos a todos."
    ],
    "enabled": true,
    "face_char": 7
@@ -505,15 +526,14 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "How do you know? I get it. You stole Gibson's information.",
+   "en": "Lo entiendo, le robaste la información a Gibson.",
    "rows": [
-    "How do you know? I get it.",
-    "You stole Gibson's",
-    "information."
+    "Lo entiendo, le robaste la",
+    "información a Gibson."
    ],
    "rows_plain": [
-    "How do you know? I get it. You stole",
-    "Gibson's information."
+    "Lo entiendo, le robaste la",
+    "información a Gibson."
    ],
    "enabled": true,
    "face_char": 1
@@ -529,16 +549,16 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Never mind that. With Gibson gone, I'll need you to do the work. That's how it is.",
+   "en": "Ahora que Gibson se ha ido, necesitaré que hagas el trabajo. Así son las cosas.",
    "rows": [
-    "Never mind that. With Gibson",
-    "gone, I'll need you to do",
-    "the work. That's how it is."
+    "Ahora que Gibson se ha ido,",
+    "necesitaré que hagas el",
+    "trabajo. Así son las cosas."
    ],
    "rows_plain": [
-    "Never mind that. With Gibson gone,",
-    "I'll need you to do the work. That's",
-    "how it is."
+    "Ahora que Gibson se ha ido,",
+    "necesitaré que hagas el trabajo. Así",
+    "son las cosas."
    ],
    "enabled": true,
    "face_char": 7
@@ -554,15 +574,15 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You're the JUNKER. Anyway, Gibson seems to have found that hospital.",
+   "en": "De todos modos, Gibson parece haber encontrado ese hospital.",
    "rows": [
-    "You're the JUNKER. Anyway,",
-    "Gibson seems to have found",
-    "that hospital."
+    "De todos modos, Gibson",
+    "parece haber encontrado",
+    "ese hospital."
    ],
    "rows_plain": [
-    "You're the JUNKER. Anyway, Gibson",
-    "seems to have found that hospital."
+    "De todos modos, Gibson parece",
+    "haber encontrado ese hospital."
    ],
    "enabled": true,
    "face_char": 7
@@ -578,13 +598,13 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "He must have left some kind of clue.",
+   "en": "Debe haber dejado alguna pista.",
    "rows": [
-    "He must have left some kind",
-    "of clue."
+    "Debe haber dejado alguna",
+    "pista."
    ],
    "rows_plain": [
-    "He must have left some kind of clue."
+    "Debe haber dejado alguna pista."
    ],
    "enabled": true,
    "face_char": 7
@@ -600,14 +620,14 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Seems to? You don't know a thing, do you, Randam?",
+   "en": "¿Parece que no sabes nada, verdad, Randam?",
    "rows": [
-    "Seems to? You don't know a",
-    "thing, do you, Randam?"
+    "¿Parece que no sabes nada,",
+    "verdad, Randam?"
    ],
    "rows_plain": [
-    "Seems to? You don't know a thing, do",
-    "you, Randam?"
+    "¿Parece que no sabes nada, verdad,",
+    "Randam?"
    ],
    "enabled": true,
    "face_char": 1
@@ -623,12 +643,12 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Finding out is your job.",
+   "en": "Averiguar es tu trabajo.",
    "rows": [
-    "Finding out is your job."
+    "Averiguar es tu trabajo."
    ],
    "rows_plain": [
-    "Finding out is your job."
+    "Averiguar es tu trabajo."
    ],
    "enabled": true,
    "face_char": 7
@@ -644,12 +664,12 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I owe you one, Randam.",
+   "en": "Te debo una, Randam.",
    "rows": [
-    "I owe you one, Randam."
+    "Te debo una, Randam."
    ],
    "rows_plain": [
-    "I owe you one, Randam."
+    "Te debo una, Randam."
    ],
    "enabled": true,
    "face_char": 1
@@ -665,14 +685,14 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You can pay me back someday. See you, JUNKER.",
+   "en": "Puedes devolvérmelo algún día. Adiós, JUNKER.",
    "rows": [
-    "You can pay me back someday.",
-    "See you, JUNKER."
+    "Puedes devolvérmelo algún",
+    "día. Adiós, JUNKER."
    ],
    "rows_plain": [
-    "You can pay me back someday. See",
-    "you, JUNKER."
+    "Puedes devolvérmelo algún día.",
+    "Adiós, JUNKER."
    ],
    "enabled": true,
    "face_char": 7
@@ -688,15 +708,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He's a Snatcher hunter, all right. There's a Snatcher in him.",
+   "en": "Es un cazador de Snatcher, sin duda. Hay un Snatcher en él.",
    "rows": [
-    "He's a Snatcher hunter, all",
-    "right. There's a Snatcher in",
-    "him."
+    "Es un cazador de Snatcher,",
+    "sin duda. Hay un Snatcher en",
+    "él."
    ],
    "rows_plain": [
-    "He's a Snatcher hunter, all right.",
-    "There's a Snatcher in him."
+    "Es un cazador de Snatcher, sin duda.",
+    "Hay un Snatcher en él."
    ],
    "enabled": true,
    "face_char": 5

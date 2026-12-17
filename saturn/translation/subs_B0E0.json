@@ -21,18 +21,19 @@
    "b1": 103234,
    "speaker": "Clerk",
    "colour": 7,
-   "en": "Thank you for shopping with us. Joy Division, the store that has everything.",
+   "en": "Gracias por comprar con nosotros. Joy Division, la tienda que tiene todo.",
    "rows": [
-    "Thank you for shopping with",
-    "us. Joy Division, the store",
-    "that has everything."
+    "Gracias por comprar con",
+    "nosotros. Joy Division, la",
+    "tienda que tiene todo."
    ],
    "rows_plain": [
-    "Thank you for shopping with us. Joy",
-    "Division, the store that has",
-    "everything."
+    "Gracias por comprar con nosotros.",
+    "Joy Division, la tienda que tiene",
+    "todo."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Dependiente"
   },
   {
    "id": "B0E0_001",
@@ -45,13 +46,12 @@
    "b1": 36420,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right, I'll take this video.",
+   "en": "Vale, me llevaré este video.",
    "rows": [
-    "All right, I'll take this",
-    "video."
+    "Vale, me llevaré este video."
    ],
    "rows_plain": [
-    "All right, I'll take this video."
+    "Vale, me llevaré este video."
    ],
    "enabled": true,
    "face": [
@@ -72,17 +72,18 @@
    "b1": 32944,
    "speaker": "Clerk",
    "colour": 7,
-   "en": "You certainly like your entertainment, sir. Thank you!",
+   "en": "¡Claro que le gusta su entretenimiento, señor! Gracias.",
    "rows": [
-    "You certainly like your",
-    "entertainment, sir. Thank",
-    "you!"
+    "¡Claro que le gusta su",
+    "entretenimiento, señor!",
+    "Gracias."
    ],
    "rows_plain": [
-    "You certainly like your",
-    "entertainment, sir. Thank you!"
+    "¡Claro que le gusta su",
+    "entretenimiento, señor! Gracias."
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Dependiente"
   },
   {
    "id": "B0E0_003",
@@ -95,16 +96,16 @@
    "b1": 51373,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I bought it, Metal! Now what? Is there a machine that can play this tape?",
+   "en": "Lo compré, Metal. ¿Y ahora qué? ¿Hay alguna máquina que pueda reproducir esta cinta?",
    "rows": [
-    "I bought it, Metal! Now",
-    "what? Is there a machine",
-    "that can play this tape?"
+    "Lo compré, Metal. ¿Y ahora",
+    "qué? ¿Hay alguna máquina que",
+    "pueda reproducir esta cinta?"
    ],
    "rows_plain": [
-    "I bought it, Metal! Now what? Is",
-    "there a machine that can play this",
-    "tape?"
+    "Lo compré, Metal. ¿Y ahora qué? ¿Hay",
+    "alguna máquina que pueda reproducir",
+    "esta cinta?"
    ],
    "enabled": true
   },
@@ -119,14 +120,14 @@
    "b1": 36747,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That could be difficult. There may be none left.",
+   "en": "Podría ser complicado. Quizás no quede ninguna.",
    "rows": [
-    "That could be difficult.",
-    "There may be none left."
+    "Podría ser complicado.",
+    "Quizás no quede ninguna."
    ],
    "rows_plain": [
-    "That could be difficult. There may",
-    "be none left."
+    "Podría ser complicado. Quizás no",
+    "quede ninguna."
    ],
    "enabled": true,
    "face": [
@@ -147,12 +148,12 @@
    "b1": 35264,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wh-what? Then it's useless!",
+   "en": "¿Qué? ¡Entonces es inútil!",
    "rows": [
-    "Wh-what? Then it's useless!"
+    "¿Qué? ¡Entonces es inútil!"
    ],
    "rows_plain": [
-    "Wh-what? Then it's useless!"
+    "¿Qué? ¡Entonces es inútil!"
    ],
    "enabled": true,
    "face": [
@@ -173,14 +174,14 @@
    "b1": 40878,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Wait, there's a way. I'll play it myself.",
+   "en": "Espera, hay una manera. Yo lo reproduciré.",
    "rows": [
-    "Wait, there's a way. I'll",
-    "play it myself."
+    "Espera, hay una manera. Yo",
+    "lo reproduciré."
    ],
    "rows_plain": [
-    "Wait, there's a way. I'll play it",
-    "myself."
+    "Espera, hay una manera. Yo lo",
+    "reproduciré."
    ],
    "enabled": true,
    "face": [
@@ -201,12 +202,12 @@
    "b1": 7169,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Can you do that?",
+   "en": "¿Puedes hacer eso?",
    "rows": [
-    "Can you do that?"
+    "¿Puedes hacer eso?"
    ],
    "rows_plain": [
-    "Can you do that?"
+    "¿Puedes hacer eso?"
    ],
    "enabled": true
   },
@@ -221,12 +222,12 @@
    "b1": 15672,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll try to make it work.",
+   "en": "Intentaré que funcione.",
    "rows": [
-    "I'll try to make it work."
+    "Intentaré que funcione."
    ],
    "rows_plain": [
-    "I'll try to make it work."
+    "Intentaré que funcione."
    ],
    "enabled": true,
    "face": [
@@ -247,14 +248,14 @@
    "b1": 29341,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm counting on you. You know what to do. Here.",
+   "en": "Contaré contigo. Ya sabes qué hacer. Aquí.",
    "rows": [
-    "I'm counting on you. You",
-    "know what to do. Here."
+    "Contaré contigo. Ya sabes",
+    "qué hacer. Aquí."
    ],
    "rows_plain": [
-    "I'm counting on you. You know what",
-    "to do. Here."
+    "Contaré contigo. Ya sabes qué hacer.",
+    "Aquí."
    ],
    "enabled": true,
    "face": [
@@ -265,25 +266,51 @@
    "face_src": "own"
   },
   {
-   "id": "B0E0_010",
+   "id": "B0E0_010_es1",
    "line": 121,
    "act": 1,
    "sector": 2310,
    "offset": 1526,
    "size": 84741,
    "b0": 0,
+   "b1": 60069,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Lo reproduciré internamente primero y luego almacenaré las",
+   "rows": [
+    "Lo reproduciré",
+    "internamente primero y",
+    "luego almacenaré las"
+   ],
+   "rows_plain": [
+    "Lo reproduciré internamente",
+    "primero y luego almacenaré las"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B0E0_010_es2",
+   "line": 121,
+   "act": 1,
+   "sector": 2310,
+   "offset": 1526,
+   "size": 84741,
+   "b0": 60069,
    "b1": 84741,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll play it internally first. Then I'll store the images in my memory.",
+   "en": "imágenes en mi memoria.",
    "rows": [
-    "I'll play it internally",
-    "first. Then I'll store the",
-    "images in my memory."
+    "imágenes en mi memoria."
    ],
    "rows_plain": [
-    "I'll play it internally first. Then",
-    "I'll store the images in my memory."
+    "imágenes en mi memoria."
    ],
    "enabled": true,
    "face": [
@@ -304,12 +331,12 @@
    "b1": 56483,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's wrong, Metal?",
+   "en": "¿Qué pasa, Metal?",
    "rows": [
-    "What's wrong, Metal?"
+    "¿Qué pasa, Metal?"
    ],
    "rows_plain": [
-    "What's wrong, Metal?"
+    "¿Qué pasa, Metal?"
    ],
    "enabled": true,
    "face": [
@@ -330,12 +357,12 @@
    "b1": 20118,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal!",
+   "en": "¡Metal!",
    "rows": [
-    "Metal!"
+    "¡Metal!"
    ],
    "rows_plain": [
-    "Metal!"
+    "¡Metal!"
    ],
    "enabled": true
   },
@@ -350,12 +377,12 @@
    "b1": 26181,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hey, Metal! What's wrong?",
+   "en": "Hey, Metal, ¿qué pasa?",
    "rows": [
-    "Hey, Metal! What's wrong?"
+    "Hey, Metal, ¿qué pasa?"
    ],
    "rows_plain": [
-    "Hey, Metal! What's wrong?"
+    "Hey, Metal, ¿qué pasa?"
    ],
    "enabled": true
   },
@@ -370,12 +397,13 @@
    "b1": 24667,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let me see too, Metal!",
+   "en": "¡Déjame ver también, Metal!",
    "rows": [
-    "Let me see too, Metal!"
+    "¡Déjame ver también,",
+    "Metal!"
    ],
    "rows_plain": [
-    "Let me see too, Metal!"
+    "¡Déjame ver también, Metal!"
    ],
    "enabled": true,
    "face": [
@@ -396,14 +424,14 @@
    "b1": 67452,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Well, it was so intense that it wiped out the data.",
+   "en": "Fue tan intenso que borró los datos.",
    "rows": [
-    "Well, it was so intense that",
-    "it wiped out the data."
+    "Fue tan intenso que borró",
+    "los datos."
    ],
    "rows_plain": [
-    "Well, it was so intense that it",
-    "wiped out the data."
+    "Fue tan intenso que borró los",
+    "datos."
    ],
    "enabled": true,
    "face": [
@@ -424,12 +452,12 @@
    "b1": 9254,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wiped it out?",
+   "en": "¿Lo borró?",
    "rows": [
-    "Wiped it out?"
+    "¿Lo borró?"
    ],
    "rows_plain": [
-    "Wiped it out?"
+    "¿Lo borró?"
    ],
    "enabled": true
   },
@@ -444,12 +472,13 @@
    "b1": 30046,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. The images are gone.",
+   "en": "Sí. Las imágenes se han borrado.",
    "rows": [
-    "Yes. The images are gone."
+    "Sí. Las imágenes se han",
+    "borrado."
    ],
    "rows_plain": [
-    "Yes. The images are gone."
+    "Sí. Las imágenes se han borrado."
    ],
    "enabled": true,
    "face": [
@@ -470,12 +499,13 @@
    "b1": 39634,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gone? Just my luck.",
+   "en": "¿Se han borrado? Qué mala suerte.",
    "rows": [
-    "Gone? Just my luck."
+    "¿Se han borrado? Qué mala",
+    "suerte."
    ],
    "rows_plain": [
-    "Gone? Just my luck."
+    "¿Se han borrado? Qué mala suerte."
    ],
    "enabled": true,
    "face": [
@@ -496,13 +526,12 @@
    "b1": 21400,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Would you like me to describe it?",
+   "en": "¿Quieres que te lo describa?",
    "rows": [
-    "Would you like me to",
-    "describe it?"
+    "¿Quieres que te lo describa?"
    ],
    "rows_plain": [
-    "Would you like me to describe it?"
+    "¿Quieres que te lo describa?"
    ],
    "enabled": true,
    "face": [
@@ -523,14 +552,14 @@
    "b1": 30617,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Forget it. No dirty stories from you.",
+   "en": "Olvida eso. No quiero historias sucias de ti.",
    "rows": [
-    "Forget it. No dirty stories",
-    "from you."
+    "Olvida eso. No quiero",
+    "historias sucias de ti."
    ],
    "rows_plain": [
-    "Forget it. No dirty stories from",
-    "you."
+    "Olvida eso. No quiero historias",
+    "sucias de ti."
    ],
    "enabled": true,
    "face": [
@@ -551,14 +580,14 @@
    "b1": 27099,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right, let's try some. For research.",
+   "en": "Vale, probemos un poco. Para investigar.",
    "rows": [
-    "All right, let's try some.",
-    "For research."
+    "Vale, probemos un poco. Para",
+    "investigar."
    ],
    "rows_plain": [
-    "All right, let's try some. For",
-    "research."
+    "Vale, probemos un poco. Para",
+    "investigar."
    ],
    "enabled": true,
    "face": [
@@ -579,12 +608,12 @@
    "b1": 13332,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's!",
+   "en": "¡Vamos!",
    "rows": [
-    "Let's!"
+    "¡Vamos!"
    ],
    "rows_plain": [
-    "Let's!"
+    "¡Vamos!"
    ],
    "enabled": true,
    "face": [
@@ -605,12 +634,13 @@
    "b1": 23440,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Two Neo Kobe-yaki, please.",
+   "en": "Dos Neo Kobe-yaki, por favor.",
    "rows": [
-    "Two Neo Kobe-yaki, please."
+    "Dos Neo Kobe-yaki, por",
+    "favor."
    ],
    "rows_plain": [
-    "Two Neo Kobe-yaki, please."
+    "Dos Neo Kobe-yaki, por favor."
    ],
    "enabled": true
   },
@@ -625,14 +655,14 @@
    "b1": 56220,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Here are the ingredients. Make it yourself.",
+   "en": "Aquí están los ingredientes. Hazlo tú mismo.",
    "rows": [
-    "Here are the ingredients.",
-    "Make it yourself."
+    "Aquí están los ingredientes.",
+    "Hazlo tú mismo."
    ],
    "rows_plain": [
-    "Here are the ingredients. Make it",
-    "yourself."
+    "Aquí están los ingredientes. Hazlo",
+    "tú mismo."
    ],
    "enabled": true,
    "face": [
@@ -640,7 +670,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Cocinero"
   },
   {
    "id": "B0E0_108",
@@ -653,13 +684,13 @@
    "b1": 31678,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Here, Metal. This one's yours.",
+   "en": "Aquí tienes, Metal. Éste es tuyo.",
    "rows": [
-    "Here, Metal. This one's",
-    "yours."
+    "Aquí tienes, Metal. Éste es",
+    "tuyo."
    ],
    "rows_plain": [
-    "Here, Metal. This one's yours."
+    "Aquí tienes, Metal. Éste es tuyo."
    ],
    "enabled": true
   },
@@ -674,16 +705,15 @@
    "b1": 46901,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We'll drop them in the broth together. Do it right or they won't set.",
+   "en": "Los echaremos en el caldo juntos. Hazlo bien o no se activarán.",
    "rows": [
-    "We'll drop them in the broth",
-    "together. Do it right or",
-    "they won't set."
+    "Los echaremos en el caldo",
+    "juntos. Hazlo bien o no se",
+    "activarán."
    ],
    "rows_plain": [
-    "We'll drop them in the broth",
-    "together. Do it right or they won't",
-    "set."
+    "Los echaremos en el caldo juntos.",
+    "Hazlo bien o no se activarán."
    ],
    "enabled": true,
    "face": [
@@ -704,12 +734,12 @@
    "b1": 26867,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Got it. Ready, go!",
+   "en": "Ya lo tengo. ¡Listo, vete!",
    "rows": [
-    "Got it. Ready, go!"
+    "Ya lo tengo. ¡Listo, vete!"
    ],
    "rows_plain": [
-    "Got it. Ready, go!"
+    "Ya lo tengo. ¡Listo, vete!"
    ],
    "enabled": true,
    "face": [
@@ -730,16 +760,15 @@
    "b1": 72544,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They're in. They'll float up soon. When they do, scoop them onto a plate.",
+   "en": "Ya están. Pronto flotarán. Entonces sácalos y ponlos en un plato.",
    "rows": [
-    "They're in. They'll float up",
-    "soon. When they do, scoop",
-    "them onto a plate."
+    "Ya están. Pronto flotarán.",
+    "Entonces sácalos y ponlos en",
+    "un plato."
    ],
    "rows_plain": [
-    "They're in. They'll float up soon.",
-    "When they do, scoop them onto a",
-    "plate."
+    "Ya están. Pronto flotarán. Entonces",
+    "sácalos y ponlos en un plato."
    ],
    "enabled": true,
    "face": [
@@ -760,12 +789,12 @@
    "b1": 80649,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Be careful.",
+   "en": "¡Ten cuidado!",
    "rows": [
-    "Be careful."
+    "¡Ten cuidado!"
    ],
    "rows_plain": [
-    "Be careful."
+    "¡Ten cuidado!"
    ],
    "enabled": true,
    "face": [
@@ -786,12 +815,12 @@
    "b1": 25296,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right, I'm ready!",
+   "en": "Está bien, estoy listo.",
    "rows": [
-    "All right, I'm ready!"
+    "Está bien, estoy listo."
    ],
    "rows_plain": [
-    "All right, I'm ready!"
+    "Está bien, estoy listo."
    ],
    "enabled": true,
    "face": [
@@ -812,12 +841,12 @@
    "b1": 82443,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Here it comes. That's mine.",
+   "en": "Aquí viene. Es mío.",
    "rows": [
-    "Here it comes. That's mine."
+    "Aquí viene. Es mío."
    ],
    "rows_plain": [
-    "Here it comes. That's mine."
+    "Aquí viene. Es mío."
    ],
    "enabled": true,
    "face": [
@@ -838,12 +867,12 @@
    "b1": 36038,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Nice catch! Where's mine?",
+   "en": "¡Buena captura! ¿Y el mío?",
    "rows": [
-    "Nice catch! Where's mine?"
+    "¡Buena captura! ¿Y el mío?"
    ],
    "rows_plain": [
-    "Nice catch! Where's mine?"
+    "¡Buena captura! ¿Y el mío?"
    ],
    "enabled": true,
    "face": [
@@ -864,12 +893,12 @@
    "b1": 21994,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Huh? Huh? Huh?",
+   "en": "¿Eh? ¿Eh? ¿Eh?",
    "rows": [
-    "Huh? Huh? Huh?"
+    "¿Eh? ¿Eh? ¿Eh?"
    ],
    "rows_plain": [
-    "Huh? Huh? Huh?"
+    "¿Eh? ¿Eh? ¿Eh?"
    ],
    "enabled": true
   },
@@ -884,12 +913,12 @@
    "b1": 11150,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What's happened to it?",
+   "en": "¿Qué le ha pasado?",
    "rows": [
-    "What's happened to it?"
+    "¿Qué le ha pasado?"
    ],
    "rows_plain": [
-    "What's happened to it?"
+    "¿Qué le ha pasado?"
    ],
    "enabled": true,
    "face": [
@@ -910,12 +939,12 @@
    "b1": 10971,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh?",
+   "en": "¿Eh?",
    "rows": [
-    "Huh?"
+    "¿Eh?"
    ],
    "rows_plain": [
-    "Huh?"
+    "¿Eh?"
    ],
    "enabled": true
   },
@@ -930,12 +959,12 @@
    "b1": 45689,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Where's mine?",
+   "en": "¿Dónde está el mío?",
    "rows": [
-    "Where's mine?"
+    "¿Dónde está el mío?"
    ],
    "rows_plain": [
-    "Where's mine?"
+    "¿Dónde está el mío?"
    ],
    "enabled": true
   },
@@ -950,12 +979,12 @@
    "b1": 23744,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Oh, yours isn't floating up?",
+   "en": "¿El tuyo no está flotando?",
    "rows": [
-    "Oh, yours isn't floating up?"
+    "¿El tuyo no está flotando?"
    ],
    "rows_plain": [
-    "Oh, yours isn't floating up?"
+    "¿El tuyo no está flotando?"
    ],
    "enabled": true,
    "face": [
@@ -963,7 +992,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Cocinero"
   },
   {
    "id": "B0E0_116g",
@@ -1002,15 +1032,15 @@
    "b1": 82612,
    "speaker": "Cook",
    "colour": 7,
-   "en": "Sorry about that. It happens sometimes. Hope you don't mind, pal.",
+   "en": "Lo siento, a veces pasa. Espero que no te importe, amigo.",
    "rows": [
-    "Sorry about that. It happens",
-    "sometimes. Hope you don't",
-    "mind, pal."
+    "Lo siento, a veces pasa.",
+    "Espero que no te importe,",
+    "amigo."
    ],
    "rows_plain": [
-    "Sorry about that. It happens",
-    "sometimes. Hope you don't mind, pal."
+    "Lo siento, a veces pasa. Espero que",
+    "no te importe, amigo."
    ],
    "enabled": true,
    "face": [
@@ -1018,7 +1048,8 @@
     6,
     12
    ],
-   "face_src": "own"
+   "face_src": "own",
+   "label": "Cocinero"
   },
   {
    "id": "B0E0_118",
@@ -1031,12 +1062,12 @@
    "b1": 9172,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What?",
+   "en": "¿Qué?",
    "rows": [
-    "What?"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?"
+    "¿Qué?"
    ],
    "enabled": true,
    "face": [
@@ -1057,12 +1088,12 @@
    "b1": 14403,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's go, Gillian!",
+   "en": "¡Vamos, Gillian!",
    "rows": [
-    "Let's go, Gillian!"
+    "¡Vamos, Gillian!"
    ],
    "rows_plain": [
-    "Let's go, Gillian!"
+    "¡Vamos, Gillian!"
    ],
    "enabled": true,
    "face": [
@@ -1083,14 +1114,14 @@
    "b1": 48615,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "But my Kobe-yaki! Neo Kobe is sinking!",
+   "en": "Pero mi Kobe-yaki, Neo Kobe se está hundiendo.",
    "rows": [
-    "But my Kobe-yaki! Neo Kobe",
-    "is sinking!"
+    "Pero mi Kobe-yaki, Neo",
+    "Kobe se está hundiendo."
    ],
    "rows_plain": [
-    "But my Kobe-yaki! Neo Kobe is",
-    "sinking!"
+    "Pero mi Kobe-yaki, Neo Kobe se",
+    "está hundiendo."
    ],
    "enabled": true,
    "face": [
@@ -1111,12 +1142,12 @@
    "b1": 14653,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Come on, let's go!",
+   "en": "¡Vamos, vamos!",
    "rows": [
-    "Come on, let's go!"
+    "¡Vamos, vamos!"
    ],
    "rows_plain": [
-    "Come on, let's go!"
+    "¡Vamos, vamos!"
    ],
    "enabled": true,
    "face": [
@@ -1137,14 +1168,14 @@
    "b1": 34682,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ugh, I'm never eating there again. What a letdown.",
+   "en": "Nunca voy a comer allí otra vez. Qué desastre.",
    "rows": [
-    "Ugh, I'm never eating there",
-    "again. What a letdown."
+    "Nunca voy a comer allí otra",
+    "vez. Qué desastre."
    ],
    "rows_plain": [
-    "Ugh, I'm never eating there again.",
-    "What a letdown."
+    "Nunca voy a comer allí otra vez. Qué",
+    "desastre."
    ],
    "enabled": true,
    "face": [
@@ -1165,13 +1196,14 @@
    "b1": 33169,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Don't send this record to HQ, Metal.",
+   "en": "No envíes este disco a la sede, Metal.",
    "rows": [
-    "Don't send this record to",
-    "HQ, Metal."
+    "No envíes este disco a la",
+    "sede, Metal."
    ],
    "rows_plain": [
-    "Don't send this record to HQ, Metal."
+    "No envíes este disco a la sede,",
+    "Metal."
    ],
    "enabled": true,
    "face": [
@@ -1192,13 +1224,13 @@
    "b1": 25866,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I know. We're in this together.",
+   "en": "Lo sé, estamos juntos en esto.",
    "rows": [
-    "I know. We're in this",
-    "together."
+    "Lo sé, estamos juntos en",
+    "esto."
    ],
    "rows_plain": [
-    "I know. We're in this together."
+    "Lo sé, estamos juntos en esto."
    ],
    "enabled": true,
    "face": [

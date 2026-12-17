@@ -15,85 +15,87 @@
   {
    "off": 594,
    "budget": 57,
-   "en": "Gillian! Use the mirror's reflection￥to shoot Freddy!＠Ｃ",
+   "en": "Gillian, usa el reflejo del espejo para disparar a",
    "src": "B130:577",
    "carry": "candidate_edit",
    "en_candidate": "Gillian! Use the mirror's reflection￥to shoot Freddy!＠Ｃ",
    "sim": 0.67,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Gillian, usa el reflejo del espejo para￥disparar a Freddy.＠Ｃ"
   },
   {
    "off": 651,
    "budget": 21,
-   "en": "I'm done for...＠Ｃ",
+   "en": "He terminado de...",
    "src": "B130:686",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "He terminado...＠Ｃ"
   },
   {
    "off": 672,
    "budget": 23,
-   "en": "Gillian!＠Ｃ",
+   "en": "¡Gillian!＠Ｃ",
    "src": "B130:707",
    "carry": "exact"
   },
   {
    "off": 695,
    "budget": 35,
-   "en": "Record the case so far?",
+   "en": "¿Registrar el caso hasta ahora?",
    "src": "B130:730",
    "carry": "exact",
-   "long": "Would you like to save your￥progress?"
+   "long": "¿Te gustaría guardar tu progreso?"
   },
   {
    "off": 730,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B130:765",
    "carry": "exact"
   },
   {
    "off": 741,
    "budget": 41,
-   "en": "I'll save your progress now.",
+   "en": "Guardo tu progreso ahora.",
    "src": "B130:776",
    "carry": "exact"
   },
   {
    "off": 782,
    "budget": 13,
-   "en": "Don't save",
+   "en": "No guardar",
    "src": "B130:817",
    "carry": "exact"
   },
   {
    "off": 795,
    "budget": 13,
-   "en": "Continue",
+   "en": "Continuar",
    "src": "B130:830",
    "carry": "exact"
   },
   {
    "off": 808,
    "budget": 31,
-   "en": "Then... we continue the case.",
+   "en": "Entonces... continuamos el",
    "src": "B130:843",
    "carry": "exact",
-   "long": "Let's continue the investigation."
+   "long": "Vamos a continuar con la investigación."
   },
   {
    "off": 839,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "src": "B130:874",
    "carry": "exact"
   },
   {
    "off": 852,
    "budget": 33,
-   "en": "Then... we end the case here.",
+   "en": "Entonces... terminamos el caso",
    "src": "B130:887",
    "carry": "exact",
-   "long": "We'll end the investigation here."
+   "long": "Terminaremos la investigación aquí."
   },
   {
    "off": 887,

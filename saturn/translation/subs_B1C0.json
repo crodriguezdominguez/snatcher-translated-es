@@ -21,15 +21,15 @@
    "b1": 49844,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, I'm detecting movement! Be careful! It's outside the window!",
+   "en": "Gillian, detecto movimiento. ¡Cuidado! ¡Está fuera de la ventana!",
    "rows": [
-    "Gillian, I'm detecting",
-    "movement! Be careful! It's",
-    "outside the window!"
+    "Gillian, detecto movimiento.",
+    "¡Cuidado! ¡Está fuera de la",
+    "ventana!"
    ],
    "rows_plain": [
-    "Gillian, I'm detecting movement! Be",
-    "careful! It's outside the window!"
+    "Gillian, detecto movimiento.",
+    "¡Cuidado! ¡Está fuera de la ventana!"
    ],
    "enabled": true,
    "face": [
@@ -50,12 +50,12 @@
    "b1": 5482,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Alice!",
+   "en": "¡Alice!",
    "rows": [
-    "Alice!"
+    "¡Alice!"
    ],
    "rows_plain": [
-    "Alice!"
+    "¡Alice!"
    ],
    "enabled": true,
    "face": [
@@ -76,14 +76,15 @@
    "b1": 34725,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "She's been torn to pieces. We can't save her!",
+   "en": "La han desgarrado por completo. No podemos salvarla.",
    "rows": [
-    "She's been torn to pieces.",
-    "We can't save her!"
+    "La han desgarrado por",
+    "completo. No podemos",
+    "salvarla."
    ],
    "rows_plain": [
-    "She's been torn to pieces. We can't",
-    "save her!"
+    "La han desgarrado por completo. No",
+    "podemos salvarla."
    ],
    "enabled": true
   },
@@ -98,13 +99,13 @@
    "b1": 15746,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Could a Snatcher have done this?",
+   "en": "¿Podría haberlo hecho un Snatcher?",
    "rows": [
-    "Could a Snatcher have done",
-    "this?"
+    "¿Podría haberlo hecho un",
+    "Snatcher?"
    ],
    "rows_plain": [
-    "Could a Snatcher have done this?"
+    "¿Podría haberlo hecho un Snatcher?"
    ],
    "enabled": true
   },
@@ -119,14 +120,14 @@
    "b1": 52442,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What a horrible thing to do! Where's Catherine?",
+   "en": "¡Qué cosa horrible hacer! ¿Dónde está Catherine?",
    "rows": [
-    "What a horrible thing to do!",
-    "Where's Catherine?"
+    "¡Qué cosa horrible hacer!",
+    "¿Dónde está Catherine?"
    ],
    "rows_plain": [
-    "What a horrible thing to do! Where's",
-    "Catherine?"
+    "¡Qué cosa horrible hacer! ¿Dónde",
+    "está Catherine?"
    ],
    "enabled": true
   },
@@ -141,39 +142,60 @@
    "b1": 46177,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We'll leave the scene to the junk squad. Let's find Catherine.",
+   "en": "Dejaremos la escena al equipo de basura. Vamos a encontrar a Catherine.",
    "rows": [
-    "We'll leave the scene to the",
-    "junk squad. Let's find",
-    "Catherine."
+    "Dejaremos la escena al",
+    "equipo de basura. Vamos a",
+    "encontrar a Catherine."
    ],
    "rows_plain": [
-    "We'll leave the scene to the junk",
-    "squad. Let's find Catherine."
+    "Dejaremos la escena al equipo de",
+    "basura. Vamos a encontrar a",
+    "Catherine."
    ],
    "enabled": true
   },
   {
-   "id": "B1C0_f29_0",
+   "id": "B1C0_f29_0_es1",
    "line": 340,
    "act": 2,
    "sector": 1455,
    "offset": 1723,
    "size": 50018,
    "b0": 0,
+   "b1": 45077,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "A juzgar por el estado de esta sala, los Snatchers no han encontrado lo que",
+   "rows": [
+    "A juzgar por el estado de",
+    "esta sala, los Snatchers",
+    "no han encontrado lo que"
+   ],
+   "rows_plain": [
+    "A juzgar por el estado de esta",
+    "sala, los Snatchers no han",
+    "encontrado lo que"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1C0_f29_0_es2",
+   "line": 340,
+   "act": 2,
+   "sector": 1455,
+   "offset": 1723,
+   "size": 50018,
+   "b0": 45077,
    "b1": 50018,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Judging by the state of this room, the Snatchers haven't found what they want.",
+   "en": "quieren.",
    "rows": [
-    "Judging by the state of this",
-    "room, the Snatchers haven't",
-    "found what they want."
+    "quieren."
    ],
    "rows_plain": [
-    "Judging by the state of this room,",
-    "the Snatchers haven't found what",
-    "they want."
+    "quieren."
    ],
    "enabled": true
   },
@@ -188,12 +210,14 @@
    "b1": 37195,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "So Catherine is still safe?",
+   "en": "¿Entonces Catherine todavía está a salvo?",
    "rows": [
-    "So Catherine is still safe?"
+    "¿Entonces Catherine",
+    "todavía está a salvo?"
    ],
    "rows_plain": [
-    "So Catherine is still safe?"
+    "¿Entonces Catherine todavía está a",
+    "salvo?"
    ],
    "enabled": true
   },
@@ -208,15 +232,16 @@
    "b1": 29246,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Had they caught Catherine, they wouldn't have trashed the room.",
+   "en": "Si hubieran atrapado a Catherine, no habrían destrozado la habitación.",
    "rows": [
-    "Had they caught Catherine,",
-    "they wouldn't have trashed",
-    "the room."
+    "Si hubieran atrapado a",
+    "Catherine, no habrían",
+    "destrozado la habitación."
    ],
    "rows_plain": [
-    "Had they caught Catherine, they",
-    "wouldn't have trashed the room."
+    "Si hubieran atrapado a Catherine,",
+    "no habrían destrozado la",
+    "habitación."
    ],
    "enabled": true
   },
@@ -231,14 +256,14 @@
    "b1": 37528,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I see. Catherine escaped with what they want.",
+   "en": "Entiendo. Catherine se escapó con lo que quieren.",
    "rows": [
-    "I see. Catherine escaped",
-    "with what they want."
+    "Entiendo. Catherine se",
+    "escapó con lo que quieren."
    ],
    "rows_plain": [
-    "I see. Catherine escaped with what",
-    "they want."
+    "Entiendo. Catherine se escapó con lo",
+    "que quieren."
    ],
    "enabled": true,
    "face": [
@@ -259,16 +284,15 @@
    "b1": 65444,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Right. Metal, let's find Catherine before they do. Back to the Tricycle first.",
+   "en": "Metal, encontremos a Catherine antes que ellos. Volvamos al triciclo.",
    "rows": [
-    "Right. Metal, let's find",
-    "Catherine before they do.",
-    "Back to the Tricycle first."
+    "Metal, encontremos a",
+    "Catherine antes que ellos.",
+    "Volvamos al triciclo."
    ],
    "rows_plain": [
-    "Right. Metal, let's find Catherine",
-    "before they do. Back to the Tricycle",
-    "first."
+    "Metal, encontremos a Catherine antes",
+    "que ellos. Volvamos al triciclo."
    ],
    "enabled": true
   }

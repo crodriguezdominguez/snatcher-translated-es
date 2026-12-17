@@ -116,7 +116,7 @@ STR_MIRROR = 0x202E8000   # the string base as the game addresses it (cached mir
 # directory is region-relative. LONGS_IN_BANK=1 builds the old in-region way.
 LONGS_BASE = 0x20201000
 LONGS_MAX = 0x2F000       # up to 0x20230000
-LONGS_CAPACITY = 0x8000  # Build rejects any bank that exceeds this reusable allocation.
+LONGS_CAPACITY = 0x9000  # The Spanish Gaudi bank exceeds the original 32 KiB pool.
 XMALLOC = 0x060C4DA0
 XFREE = 0x060C4E38
 LNGS_MAGIC = 0x4C4E4753   # 'LNGS'
@@ -478,6 +478,7 @@ def grow_bank(bank, jobs, pf, log):
         region.append(0)
     pairs = []
     longs = bytearray()
+    long_offsets = {}
     for r in jobs:
         old = r["off"] - w0 - 4
         assert 0 <= old < w1, (r["off"], w0, w1)
@@ -491,8 +492,10 @@ def grow_bank(bank, jobs, pf, log):
             ptr = STR_MIRROR + new
             where = f"{new:#06x}"
         else:
-            ptr = LONGS_BASE + len(longs)
-            longs += enc
+            if enc not in long_offsets:
+                long_offsets[enc] = len(longs)
+                longs += enc
+            ptr = LONGS_BASE + long_offsets[enc]
             where = f"{ptr:#010x}"
         pairs.append((old, ptr))
         log(f"    off {r['off']:5d} (region {old:#06x}) -> {where}  {r['text']!r}"

@@ -68,7 +68,9 @@ save.log
 
 # Windows fonts a few pictures are rendered in (lib/sysfont.py): copies the
 # builder supplies, never redistributed
-fonts/
+/fonts/
+/.venv/
+/bios/
 
 # machine-specific dev paths (lib/devpaths.py); local_paths.example.json shows the keys
 local_paths.json

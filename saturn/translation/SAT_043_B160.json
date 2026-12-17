@@ -15,23 +15,23 @@
   {
    "off": 2788,
    "budget": 37,
-   "en": "The Chief's office.￥He is out.",
+   "en": "La oficina del Jefe, está fuera.",
    "src": "B160:2429",
    "carry": "exact",
-   "long": "This is the Chief's office. He seems￥to be out."
+   "long": "Esta es la oficina del jefe. Parece￥estar fuera."
   },
   {
    "off": 2825,
    "budget": 13,
-   "en": "Chief's rm.",
+   "en": "El jefe de",
    "src": "B160:2466",
    "carry": "exact",
-   "long": "This is the Chief's office."
+   "long": "Esta es la oficina del jefe."
   },
   {
    "off": 2838,
    "budget": 85,
-   "en": "Let's look for evidence of whether￥he's a Snatcher before he returns.",
+   "en": "Busquemos pruebas de si es un Snatcher￥antes de que regrese.",
    "src": "B160:2479",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -39,7 +39,7 @@
   {
    "off": 2923,
    "budget": 35,
-   "en": "Let's search for clues again.",
+   "en": "Volvamos a buscar pistas.",
    "src": "B160:2562",
    "carry": "exact"
   },
@@ -48,104 +48,109 @@
    "budget": 5,
    "en": "Move",
    "src": "B160:2597",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 2963,
    "budget": 49,
-   "en": "First, I'll put the Red Square photo￥back.",
+   "en": "Primero, pondré la foto de la Plaza Roja de",
    "src": "B160:2602",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Primero, pondré la foto de la Plaza Roja￥de nuevo."
   },
   {
    "off": 3012,
    "budget": 69,
-   "en": "Aye, best keep quiet that we've￥found this picture's secret...",
+   "en": "Sí, mejor que no digas que hemos encontrado el secreto de esta",
    "src": "B160:2649",
    "carry": "rebroken",
-   "long": "Right. We mustn't let him know we've￥discovered the painting's secret.",
+   "long": "No debemos dejarle saber que hemos￥descubierto el secreto de la pintura.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3081,
    "budget": 31,
-   "en": "Putting the photo back.",
+   "en": "Poniendo la foto de nuevo.",
    "src": "B160:2716",
    "carry": "exact",
-   "long": "I'll put the Red Square photo back."
+   "long": "Voy a poner la foto de la Plaza Roja de￥nuevo."
   },
   {
    "off": 3112,
    "budget": 37,
-   "en": "First, I'll put the photo back.",
+   "en": "Primero, pondré la foto de vuelta.",
    "src": "B160:2747",
    "carry": "exact"
   },
   {
    "off": 3149,
    "budget": 37,
-   "en": "Right. But what is it a photo of?",
+   "en": "Sí, pero ¿de qué es una foto?",
    "src": "B160:2784",
    "carry": "exact"
   },
   {
    "off": 3186,
    "budget": 21,
-   "en": "Restoring the photo.",
+   "en": "Restaurando la foto.",
    "src": "B160:2821",
    "carry": "exact",
-   "long": "I'll put the photo back."
+   "long": "Voy a poner la foto de vuelta."
   },
   {
    "off": 3207,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B160:2842",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 3212,
    "budget": 5,
-   "en": "Seat",
+   "en": "Asie",
    "src": "B160:2847",
    "carry": "exact",
-   "long": "Chair"
+   "long": "Silla"
   },
   {
    "off": 3217,
    "budget": 35,
-   "en": "The Chief's chair.￥He isn't here.",
+   "en": "La silla del Jefe, no está aquí.",
    "src": "B160:2852",
    "carry": "exact",
-   "long": "It's the Chief's chair. He isn't￥here."
+   "long": "Es la silla del jefe. No está aquí."
   },
   {
    "off": 3252,
    "budget": 33,
-   "en": "The Chief has stepped out.",
+   "en": "El Jefe se ha retirado.",
    "src": "B160:2887",
    "carry": "exact",
-   "long": "The Chief seems to have stepped out."
+   "long": "El jefe parece haber salido."
   },
   {
    "off": 3285,
    "budget": 9,
-   "en": "Monitor",
+   "en": "Monitore",
    "src": "B160:2920",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Monitor"
   },
   {
    "off": 3294,
    "budget": 25,
-   "en": "The monitors are off.",
+   "en": "Los monitores están",
    "src": "B160:2929",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Los monitores están apagados."
   },
   {
    "off": 3319,
    "budget": 53,
-   "en": "That's unusual. The monitors are￥switched off.",
+   "en": "Eso es inusual, los monitores están￥apagados.",
    "src": "B160:2954",
    "carry": "exact"
   },
@@ -155,27 +160,27 @@
    "en": "Ar",
    "src": "B160:3007",
    "carry": "exact",
-   "long": "Picture"
+   "long": "Cuadro"
   },
   {
    "off": 3375,
    "budget": 57,
-   "en": "Wait!￥Something odd about this￥vase picture!",
+   "en": "Espera, hay algo extraño en esta foto de￥jarrón.",
    "src": "B160:3010",
    "carry": "exact",
-   "long": "Wait! Isn't there something strange￥about this picture of a vase?"
+   "long": "Espera, ¿no hay algo raro en esta foto￥de un jarrón?"
   },
   {
    "off": 3432,
    "budget": 35,
-   "en": "Look! Doesn't it look like a face?",
+   "en": "Mira, ¿no se parece a una cara?",
    "src": "B160:3067",
    "carry": "exact"
   },
   {
    "off": 3467,
    "budget": 29,
-   "en": "A face? I don't see it.",
+   "en": "No lo veo.",
    "src": "B160:3102",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -183,101 +188,103 @@
   {
    "off": 3496,
    "budget": 27,
-   "en": "See, like faces, no?",
+   "en": "¿Ves, como caras, no?",
    "src": "B160:3129",
    "carry": "exact",
-   "long": "Look. Doesn't it look like a face?"
+   "long": "Mira, ¿no se parece a una cara?"
   },
   {
    "off": 3523,
    "budget": 49,
-   "en": "Can't tell. Looks like a￥plain vase picture.",
+   "en": "No puedo decirlo, parece una imagen de￥jarrón.",
    "src": "B160:3156",
    "carry": "rebroken",
-   "long": "I'm not sure, but it seems to be￥just a picture of a vase.",
+   "long": "No estoy seguro, pero parece ser solo￥una foto de un jarrón.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3572,
    "budget": 5,
-   "en": "Pic",
+   "en": "Foto",
    "src": "B160:3203",
    "carry": "exact",
-   "long": "Photo"
+   "long": "Foto"
   },
   {
    "off": 3577,
    "budget": 39,
-   "en": "Seems I've seen it...￥Can't recall.",
+   "en": "Parece que lo he visto... no puedo",
    "src": "B160:3208",
    "carry": "rebroken",
-   "long": "I feel like I've seen it before. I￥can't remember.",
+   "long": "Siento que lo he visto antes, no me￥acuerdo.",
    "note": "Saturn jp has 1 fewer break"
   },
   {
    "off": 3616,
    "budget": 37,
-   "en": "Why would a photo like this be here?",
+   "en": "¿Por qué una foto como esta estaría",
    "src": "B160:3249",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Por qué una foto como esta estaría￥aquí?"
   },
   {
    "off": 3653,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B160:3286",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 3660,
    "budget": 35,
-   "en": "The surface of the chair is cold.",
+   "en": "La superficie de la silla está",
    "src": "B160:3293",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La superficie de la silla está fría."
   },
   {
    "off": 3695,
    "budget": 37,
-   "en": "He left his seat a while ago.",
+   "en": "Se fue de su asiento hace un tiempo.",
    "src": "B160:3328",
    "carry": "exact",
-   "long": "He seems to have been gone quite a￥while."
+   "long": "Parece que se ha ido bastante tiempo."
   },
   {
    "off": 3732,
    "budget": 41,
-   "en": "Most of the monitors are cold.",
+   "en": "La mayoría de los monitores están fríos.",
    "src": "B160:3365",
    "carry": "exact"
   },
   {
    "off": 3773,
    "budget": 47,
-   "en": "Switched off a good while ago.",
+   "en": "Se apagó hace un tiempo.",
    "src": "B160:3406",
    "carry": "rebroken",
-   "long": "They seem to have been turned off￥quite a while ago.",
+   "long": "Parece que se han apagado hace bastante￥tiempo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 3820,
    "budget": 55,
-   "en": "Look. I thought it was just a￥picture of a vase.",
+   "en": "Mira, pensé que era solo una foto de un￥jarrón.",
    "src": "B160:3451",
    "carry": "exact"
   },
   {
    "off": 3875,
    "budget": 47,
-   "en": "But look at the white space. Face to￥face!",
+   "en": "Pero mira el espacio blanco cara a cara.",
    "src": "B160:3506",
    "carry": "exact"
   },
   {
    "off": 3922,
    "budget": 81,
-   "en": "Could this be the \"Face to Face\"￥from Harry's note?",
+   "en": "¿Podría ser la \"cara a cara\" de la nota￥de Harry?",
    "src": "B160:3553",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -285,39 +292,40 @@
   {
    "off": 4003,
    "budget": 29,
-   "en": "An optical illusion.",
+   "en": "Una ilusión óptica.",
    "src": "B160:3632",
    "carry": "exact",
-   "long": "It's an optical illusion designed to￥fool human eyes."
+   "long": "Es una ilusión óptica diseñada para￥engañar a los ojos humanos."
   },
   {
    "off": 4032,
    "budget": 51,
-   "en": "...Meaning something not human￥can see it?",
+   "en": "¿Significa que algo no humano puede￥verlo?",
    "src": "B160:3661",
    "carry": "rebroken",
-   "long": "Does that mean someone who isn't￥human could see it?",
+   "long": "¿Significa eso que alguien que no es￥humano podría verlo?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4083,
    "budget": 29,
-   "en": "Let's take a closer look.",
+   "en": "Veamos más de cerca.",
    "src": "B160:3710",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a echarle un vistazo más de cerca."
   },
   {
    "off": 4112,
    "budget": 31,
-   "en": "Check the face-to-face part.",
+   "en": "Compruebe la parte cara a",
    "src": "B160:3739",
    "carry": "exact",
-   "long": "Check the part with the two faces."
+   "long": "Revisa la parte con las dos caras."
   },
   {
    "off": 4143,
    "budget": 57,
-   "en": "There's a switch between the faces!￥I'll press it.",
+   "en": "¡Hay un interruptor entre las caras! Voy￥a pulsarlo.",
    "src": "B160:3770",
    "carry": "candidate_ok",
    "en_candidate": "There's a switch between the faces!￥I'll press it.",
@@ -327,54 +335,55 @@
   {
    "off": 4200,
    "budget": 35,
-   "en": "The picture flipped to a photo.",
+   "en": "La foto se convirtió en una foto.",
    "src": "B160:3829",
    "carry": "exact",
-   "long": "The picture turned over, revealing a￥photograph."
+   "long": "La imagen se volvió, revelando una￥fotografía."
   },
   {
    "off": 4235,
    "budget": 35,
-   "en": "I'll press the switch.",
+   "en": "Voy a pulsar el interruptor.",
    "src": "B160:3864",
    "carry": "exact"
   },
   {
    "off": 4270,
    "budget": 103,
-   "en": "＠黄I've wondered for a while. Doesn't￥this vase picture clash with the￥room's mood?＠白",
+   "en": "Me he preguntado por un tiempo. ¿No choca esta foto de jarrón con el estado de ánimo de la habitación?",
    "src": "B160:3899",
    "carry": "rebroken",
-   "long": "＠黄This has bothered me for a while.￥Doesn't that vase picture seem out￥of place in this room?＠白",
+   "long": "＠黄Esto me ha estado molestando desde hace￥tiempo. ¿No parece fuera de lugar esa￥foto de jarrón en esta habitación?＠白",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 4373,
    "budget": 31,
-   "en": "It's been bothering me too.",
+   "en": "También me ha estado",
    "src": "B160:3998",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "A mí también me ha estado preocupando."
   },
   {
    "off": 4404,
    "budget": 29,
-   "en": "Metal, doesn't it seem odd?",
+   "en": "Metal, ¿no te parece",
    "src": "B160:4029",
    "carry": "exact",
-   "long": "Doesn't something seem wrong, Metal?"
+   "long": "¿No te parece que algo no encaja, Metal?"
   },
   {
    "off": 4433,
    "budget": 11,
-   "en": "What is?",
+   "en": "¿Qué es",
    "src": "B160:4058",
    "carry": "exact",
-   "long": "What do you mean?"
+   "long": "¿A qué te refieres?"
   },
   {
    "off": 4444,
    "budget": 101,
-   "en": "If... I were a Snatcher, would I hide￥an incriminating photograph somewhere￥so obvious?",
+   "en": "Si yo fuera un Snatcher, ¿escondería una￥fotografía incriminatoria en un sitio￥tan evidente?",
    "src": "B160:4108",
    "carry": "candidate_edit",
    "en_candidate": "would I hide an incriminating￥photograph somewhere so obvious?",
@@ -384,95 +393,100 @@
   {
    "off": 4545,
    "budget": 19,
-   "en": "You have a point.",
+   "en": "Tienes razón.",
    "src": "B160:4173",
    "carry": "exact"
   },
   {
    "off": 4564,
    "budget": 59,
-   "en": "Some reason must keep it here￥despite the risk.",
+   "en": "Debe haber alguna razón para mantenerlo aquí a pesar del",
    "src": "B160:4192",
    "carry": "rebroken",
-   "long": "There must be a reason to keep it￥here, even at that risk.",
+   "long": "Debe haber una razón para mantenerlo￥aquí, incluso con ese riesgo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4623,
    "budget": 53,
-   "en": "Red Square...?￥Why is it in the Chief's room...",
+   "en": "¿Por qué está en la habitación del Jefe?",
    "src": "B160:4249",
    "carry": "exact",
-   "long": "Red Square? Why would the Chief have￥a photo of that?"
+   "long": "¿Red Square? ¿Por qué tendría el jefe￥una foto de eso?"
   },
   {
    "off": 4676,
    "budget": 67,
-   "en": "By the print's pixel state, this￥photo is half a century old.",
+   "en": "Según el estado de los píxeles de la impresión, esta foto tiene",
    "src": "B160:4302",
    "carry": "rebroken",
-   "long": "Judging by the condition of the￥printed image, this photograph is￥fifty years old.",
+   "long": "A juzgar por el estado de la imagen￥impresa, esta fotografía tiene cincuenta￥años.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4743,
    "budget": 5,
-   "en": "Item",
+   "en": "Obje",
    "src": "B160:4367",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Objeto"
   },
   {
    "off": 4748,
    "budget": 7,
-   "en": "Lookω",
+   "en": "Mirar",
    "src": "B160:2842",
    "carry": "candidate_edit",
    "en_candidate": "Look",
    "sim": 0.8,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label",
+   "long": "Mirarω"
   },
   {
    "off": 4755,
    "budget": 9,
-   "en": "Investigateω",
+   "en": "Investig",
    "src": "B160:3286",
    "carry": "candidate_edit",
    "en_candidate": "Check",
    "sim": 0.86,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it",
+   "long": "Investigarω"
   },
   {
    "off": 4764,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B160:4372",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 4779,
    "budget": 13,
-   "en": "Videophone",
+   "en": "Videoteléfon",
    "src": "B160:4387",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Videoteléfono"
   },
   {
    "off": 4792,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B160:4400",
    "carry": "exact"
   },
   {
    "off": 4803,
    "budget": 37,
-   "en": "I'll save your progress now.",
+   "en": "Guardo tu progreso ahora.",
    "src": "B160:4411",
    "carry": "exact"
   },
   {
    "off": 4840,
    "budget": 47,
-   "en": "Either the Chief or Harry is a￥Snatcher?",
+   "en": "¿O el Jefe o Harry es un Snatcher?",
    "src": "B160:4448",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -480,46 +494,46 @@
   {
    "off": 4887,
    "budget": 77,
-   "en": "...Let's find evidence.￥Go about it carelessly and￥we're in trouble.",
+   "en": "Encontremos pruebas, lo hacemos con￥descuido y estamos en problemas.",
    "src": "B160:4493",
    "carry": "rebroken",
-   "long": "Let's find evidence. If we don't￥proceed carefully, this could go￥terribly wrong.",
+   "long": "Encontremos pruebas. Si no procedemos￥con cuidado, esto podría salir muy mal.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 4964,
    "budget": 35,
-   "en": "Let's start with this room.",
+   "en": "Empecemos con esta habitación.",
    "src": "B160:4568",
    "carry": "exact"
   },
   {
    "off": 4999,
    "budget": 33,
-   "en": "They both seem to be out.",
+   "en": "Ambos parecen estar fuera.",
    "src": "B160:4603",
    "carry": "exact"
   },
   {
    "off": 5032,
    "budget": 25,
-   "en": "Let's search this room.",
+   "en": "Vamos a buscar en esta",
    "src": "B160:4636",
    "carry": "exact",
-   "long": "Let's search this room next."
+   "long": "Vamos a buscar en esta habitación￥después."
   },
   {
    "off": 5057,
    "budget": 33,
-   "en": "Metal, where is this photo of?",
+   "en": "Metal, ¿de dónde está esta foto?",
    "src": "B160:4661",
    "carry": "exact",
-   "long": "Where was this photo taken, Metal?"
+   "long": "¿Dónde fue tomada esta foto, Metal?"
   },
   {
    "off": 5090,
    "budget": 77,
-   "en": "I'll search Alphaville's records to￥identify the location.",
+   "en": "Buscaré en los registros de Alphaville￥para identificar la ubicación.",
    "src": "B160:4694",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -527,14 +541,14 @@
   {
    "off": 5167,
    "budget": 21,
-   "en": "I've found it.",
+   "en": "Ya lo he encontrado.",
    "src": "B160:4769",
    "carry": "exact"
   },
   {
    "off": 5188,
    "budget": 57,
-   "en": "It's Red Square in Moscow, before￥the Catastrophe.",
+   "en": "Es la Plaza Roja de Moscú, antes de la￥Catástrofe.",
    "src": "B160:4790",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -542,159 +556,162 @@
   {
    "off": 5245,
    "budget": 49,
-   "en": "Red Square...?￥Why such a photo in his room?",
+   "en": "¿Por qué una foto así en su habitación?",
    "src": "B160:4845",
    "carry": "exact",
-   "long": "Red Square? Why would the Chief have￥a photo of that?"
+   "long": "¿Por qué tendría el Jefe una foto de￥eso?"
   },
   {
    "off": 5294,
    "budget": 31,
-   "en": "Save the image.",
+   "en": "Guardar la imagen.",
    "src": "B160:4894",
    "carry": "exact"
   },
   {
    "off": 5325,
    "budget": 37,
-   "en": "I've saved the photograph in memory.",
+   "en": "He guardado la fotografía en la",
    "src": "B160:4925",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "He guardado la fotografía en la memoria."
   },
   {
    "off": 5362,
    "budget": 19,
-   "en": "The Chief's photo?",
+   "en": "¿La foto del Jefe?",
    "src": "B160:4962",
    "carry": "exact",
-   "long": "The Chief had this photo?"
+   "long": "¿El Jefe tenía esta foto?"
   },
   {
    "off": 5381,
    "budget": 45,
-   "en": "Or did someone plant it to frame￥him?",
+   "en": "¿O alguien lo plantó para inculparlo?",
    "src": "B160:4981",
    "carry": "exact"
   },
   {
    "off": 5426,
    "budget": 43,
-   "en": "And Harry's matches. Which one is￥it?",
+   "en": "Y los fósforos de Harry. ¿Cuál es?",
    "src": "B160:5026",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Y los fósforos de Harry. ¿Cuál es el￥suyo?"
   },
   {
    "off": 5469,
    "budget": 19,
-   "en": "Which one?",
+   "en": "¿Cuál de ellos?",
    "src": "B160:5069",
    "carry": "exact"
   },
   {
    "off": 5488,
    "budget": 55,
-   "en": "Nothing conclusive.￥Both are just circumstantial.",
+   "en": "No hay nada concluyente, ambas son￥circunstanciales.",
    "src": "B160:5088",
    "carry": "exact",
-   "long": "There's nothing conclusive. Both are￥only circumstantial evidence."
+   "long": "No hay nada concluyente; ambas son solo￥pruebas circunstanciales."
   },
   {
    "off": 5543,
    "budget": 29,
-   "en": "Or could it be someone else?",
+   "en": "¿O podría ser alguien más?",
    "src": "B160:5143",
    "carry": "exact"
   },
   {
    "off": 5572,
    "budget": 63,
-   "en": "At this rate that 'BENSON' chart￥looks suspect too?",
+   "en": "¿A este ritmo esa carta de BENSON parece￥sospechosa también?",
    "src": "B160:5172",
    "carry": "exact",
-   "long": "Even that medical record with BENSON￥on it seems suspicious now."
+   "long": "Incluso ese historial médico con BENSON￥parece sospechoso ahora."
   },
   {
    "off": 5635,
    "budget": 25,
-   "en": "Planted for us....?",
+   "en": "¿Plantado para",
    "src": "B160:5235",
    "carry": "exact",
-   "long": "Did they deliberately leave it for￥us?"
+   "long": "¿Lo dejaron a propósito para nosotros?"
   },
   {
    "off": 5660,
    "budget": 63,
-   "en": "To begin with,￥a Snatcher leaving a chart is￥itself odd.",
+   "en": "Para empezar, un Snatcher dejando una carta es en sí mismo",
    "src": "B160:5260",
    "carry": "rebroken",
-   "long": "It's strange that a Snatcher would￥leave a medical record behind at￥all.",
+   "long": "Es raro que un Snatcher deje un￥expediente médico atrás.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5723,
    "budget": 13,
-   "en": "A trap?",
+   "en": "¿Una trampa?",
    "src": "B160:5321",
    "carry": "exact",
-   "long": "Is it a trap?"
+   "long": "¿Será una trampa?"
   },
   {
    "off": 5736,
    "budget": 29,
-   "en": "We can't say yet.",
+   "en": "Aún no podemos decirlo.",
    "src": "B160:5334",
    "carry": "exact"
   },
   {
    "off": 5765,
    "budget": 27,
-   "en": "The Chief left his office?",
+   "en": "¿El Jefe salió de su",
    "src": "B160:5363",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿El Jefe salió de su oficina?"
   },
   {
    "off": 5792,
    "budget": 57,
-   "en": "As Mika said, busy with summit￥preparations?",
+   "en": "¿Como dijo Mika, ocupado con los preparativos de la",
    "src": "B160:5390",
    "carry": "exact",
-   "long": "Could he be busy preparing for the￥summit, as Mika said?"
+   "long": "¿Podría estar ocupado preparándose para￥la cumbre, como dijo Mika?"
   },
   {
    "off": 5849,
    "budget": 51,
-   "en": "If it were work he'd say￥where he was going?",
+   "en": "¿Si fuera trabajo diría a dónde iba?",
    "src": "B160:5447",
    "carry": "rebroken",
-   "long": "If he went out on business, he'd at￥least say where he was going.",
+   "long": "Si salía por negocios, al menos diría a￥dónde iba.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 5900,
    "budget": 37,
-   "en": "The Chief seems out for a while.",
+   "en": "El Jefe parece estar fuera por un",
    "src": "B160:5496",
    "carry": "exact",
-   "long": "It looks like the Chief's been out￥for a while."
+   "long": "Parece que el Jefe ha estado fuera por￥un tiempo."
   },
   {
    "off": 5937,
    "budget": 21,
-   "en": "It does.",
+   "en": "Sí, lo hace.",
    "src": "B160:5533",
    "carry": "exact"
   },
   {
    "off": 5958,
    "budget": 61,
-   "en": "This is the Mechanic room. Harry￥seems to be out.",
+   "en": "Esta es la sala del Mecánico. Harry￥parece estar fuera.",
    "src": "B160:5554",
    "carry": "exact"
   },
   {
    "off": 6019,
    "budget": 53,
-   "en": "Let's look for clues before Harry￥returns.",
+   "en": "Busquemos pistas antes de que Harry￥regrese.",
    "src": "B160:5615",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -702,84 +719,85 @@
   {
    "off": 6072,
    "budget": 35,
-   "en": "Let's find clues while he's out.",
+   "en": "Vamos a encontrar pistas mientras",
    "src": "B160:5666",
    "carry": "exact",
-   "long": "Let's look for clues while he's out."
+   "long": "Busquemos pistas mientras esté fuera."
   },
   {
    "off": 6107,
    "budget": 9,
-   "en": "Poster",
+   "en": "Cartel",
    "src": "B160:5701",
    "carry": "exact"
   },
   {
    "off": 6116,
    "budget": 31,
-   "en": "A last-century film starlet.",
+   "en": "Una estrella de cine del siglo",
    "src": "B160:5710",
    "carry": "exact",
-   "long": "She's a sexy movie star from the￥last century."
+   "long": "Es una estrella de cine sensual del￥siglo pasado."
   },
   {
    "off": 6147,
    "budget": 29,
-   "en": "A photo of Harry as a boy.",
+   "en": "Una foto de Harry cuando era",
    "src": "B160:5741",
    "carry": "exact",
-   "long": "It's a photograph of Harry as a boy."
+   "long": "Es una fotografía de Harry de niño."
   },
   {
    "off": 6176,
    "budget": 7,
-   "en": "Desk",
+   "en": "Escrit",
    "src": "B160:5770",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mesa"
   },
   {
    "off": 6183,
    "budget": 27,
-   "en": "Matches lie on the desk.",
+   "en": "Los fósforos están en el",
    "src": "B160:5777",
    "carry": "exact",
-   "long": "There are matches on the desk."
+   "long": "Hay fósforos en el escritorio."
   },
   {
    "off": 6210,
    "budget": 23,
-   "en": "Something on the desk.",
+   "en": "Hay algo en el",
    "src": "B160:5804",
    "carry": "exact",
-   "long": "There's something on the desk."
+   "long": "Hay algo en el escritorio."
   },
   {
    "off": 6233,
    "budget": 49,
-   "en": "＠赤Matches＠白 and a ＠赤note＠白.",
+   "en": "＠赤Fósforos＠白 y un ＠赤papel.＠白",
    "src": "B160:5827",
    "carry": "exact"
   },
   {
    "off": 6282,
    "budget": 33,
-   "en": "Matches and a memo on it.",
+   "en": "Correspondencias y un memorándum",
    "src": "B160:5876",
    "carry": "exact",
-   "long": "There are matches and a note on the￥desk."
+   "long": "Hay fósforos y una nota en el￥escritorio."
   },
   {
    "off": 6315,
    "budget": 7,
-   "en": "Match",
+   "en": "Cerill",
    "src": "B160:5909",
    "carry": "exact",
-   "long": "Matches"
+   "long": "Cerillas"
   },
   {
    "off": 6322,
    "budget": 67,
-   "en": "The box has the Outer Heaven logo￥printed on it.",
+   "en": "La caja tiene el logotipo de Outer￥Heaven impreso en ella.",
    "src": "B160:5916",
    "carry": "candidate_ok",
    "en_candidate": "The box has the Outer Heaven logo￥printed on it.",
@@ -789,63 +807,66 @@
   {
    "off": 6389,
    "budget": 9,
-   "en": "Memo",
+   "en": "Nota",
    "src": "B160:5983",
    "carry": "exact"
   },
   {
    "off": 6398,
    "budget": 57,
-   "en": "It says ＠赤\"Face to Face.\"＠白",
+   "en": "Dice ＠赤\"De cara a cara\"＠白.",
    "src": "B160:5992",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Dice＠赤 \"Face to Face\"＠白."
   },
   {
    "off": 6455,
    "budget": 17,
-   "en": "Face to face?",
+   "en": "¿Face to Face?",
    "src": "B160:6047",
    "carry": "exact"
   },
   {
    "off": 6472,
    "budget": 45,
-   "en": "Well worn, but the corners￥are reinforced.",
+   "en": "Bien usados, pero las esquinas están",
    "src": "B160:6064",
    "carry": "candidate_ok",
    "en_candidate": "Well worn, but the corners￥are reinforced.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "It's badly worn, but all four￥corners have been reinforced."
+   "long": "Está muy gastado, pero las cuatro￥esquinas están reforzadas."
   },
   {
    "off": 6517,
    "budget": 41,
-   "en": "Harry really seems to treasure it.",
+   "en": "Harry parece cuidarlo mucho.",
    "src": "B160:6109",
    "carry": "exact"
   },
   {
    "off": 6558,
    "budget": 53,
-   "en": "The original photo would show us￥Harry's parents.",
+   "en": "La foto original nos mostraría a los padres de",
    "src": "B160:6150",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La foto original nos mostraría a los￥padres de Harry."
   },
   {
    "off": 6611,
    "budget": 79,
-   "en": "These are definitely the matches￥given to regulars at Outer Heaven.",
+   "en": "Estos son definitivamente los partidos dados a los clientes regulares en el",
    "src": "B160:6201",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Estos son sin duda los fósforos que￥repartían en Outer Heaven a los￥habituales."
   },
   {
    "off": 6690,
    "budget": 57,
-   "en": "They're the matches given out at￥Outer Heaven.",
+   "en": "Son los fósforos que repartían en Outer￥Heaven.",
    "src": "B160:6278",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -853,25 +874,25 @@
   {
    "off": 6747,
    "budget": 37,
-   "en": "Harry's hand. A message?",
+   "en": "La mano de Harry. ¿Un mensaje?",
    "src": "B160:6333",
    "carry": "rebroken",
-   "long": "It's Harry's handwriting. Did he￥leave us a message?",
+   "long": "Es la letra de Harry. ¿Nos dejó un￥mensaje?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6784,
    "budget": 85,
-   "en": "'Face to face' is the key...￥All we can do is search where￥the phrase leads.",
+   "en": "\"Face to face\" es la clave... todo lo que podemos hacer es buscar hacia dónde",
    "src": "B160:6368",
    "carry": "rebroken",
-   "long": "\"Face to face\" is the key. We'll￥have to search wherever that phrase￥brings to mind.",
+   "long": "\"Cara a cara\" es la clave. Tendremos que￥buscar dondequiera que esa frase nos￥lleve.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6869,
    "budget": 97,
-   "en": "Perhaps it means \"Look for face to￥face,\" or \"Pay attention to face￥to face.\"",
+   "en": "Tal vez signifique \"Busca cara a cara\" o￥\"Presta atención a cara a cara\".",
    "src": "B160:6451",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -879,21 +900,21 @@
   {
    "off": 6966,
    "budget": 33,
-   "en": "Keep that note.",
+   "en": "Guárdala.",
    "src": "B160:6546",
    "carry": "exact"
   },
   {
    "off": 6999,
    "budget": 41,
-   "en": "I'll take the note.",
+   "en": "Yo me encargo de la nota.",
    "src": "B160:6579",
    "carry": "exact"
   },
   {
    "off": 7040,
    "budget": 53,
-   "en": "From Outer Heaven? Harry had these?",
+   "en": "¿Esto era de Outer Heaven? ¿Harry lo￥tenía?",
    "src": "B160:6620",
    "carry": "candidate_ok",
    "en_candidate": "From Outer Heaven? Harry had these?",
@@ -903,23 +924,24 @@
   {
    "off": 7093,
    "budget": 59,
-   "en": "Harry is the only person at JUNKER￥HQ who smokes.",
+   "en": "Harry es la única persona en el cuartel general de JUNKER",
    "src": "B160:6675",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Harry es la única persona en la base de￥JUNKER que fuma."
   },
   {
    "off": 7152,
    "budget": 17,
-   "en": "Not Harry?",
+   "en": "¿No es Harry?",
    "src": "B160:6732",
    "carry": "exact",
-   "long": "Could Harry be the one?"
+   "long": "¿Podría ser él?"
   },
   {
    "off": 7169,
    "budget": 51,
-   "en": "If he has matches from Outer￥Heaven...",
+   "en": "Si tiene fósforos de Outer Heaven...",
    "src": "B160:6749",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -927,173 +949,178 @@
   {
    "off": 7220,
    "budget": 37,
-   "en": "Harry, a Snatcher? It can't be.",
+   "en": "¿Harry, un Snatcher? No puede ser.",
    "src": "B160:6798",
    "carry": "exact"
   },
   {
    "off": 7257,
    "budget": 27,
-   "en": "Let's take these matches.",
+   "en": "Vamos a tomar estos",
    "src": "B160:6835",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a llevárnoslos."
   },
   {
    "off": 7284,
    "budget": 65,
-   "en": "There's no need. They're identical￥to the ones we have.",
+   "en": "No hace falta. Son idénticos a los que￥ya tenemos.",
    "src": "B160:6862",
    "carry": "exact"
   },
   {
    "off": 7349,
    "budget": 55,
-   "en": "I've recorded them.￥...They'd only weigh us down.",
+   "en": "Los he grabado....Sólo nos pondrían en￥el peso.",
    "src": "B160:6927",
    "carry": "exact",
-   "long": "I've recorded what we found.￥Carrying more would only weigh us￥down."
+   "long": "He registrado lo que hemos encontrado.￥Llevarnos más cosas solo añadiría peso."
   },
   {
    "off": 7404,
    "budget": 27,
-   "en": "Let's leave them here.",
+   "en": "Vamos a dejarlos aquí.",
    "src": "B160:6982",
    "carry": "exact"
   },
   {
    "off": 7431,
    "budget": 15,
-   "en": "JUNKER ID",
+   "en": "IDENTIFICACIÓN",
    "src": "B160:7009",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Carné de JUNKER"
   },
   {
    "off": 7446,
    "budget": 73,
-   "en": "The ID card proving all JUNKER￥authority. Keep it safe.",
+   "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B160:7024",
    "carry": "rebroken",
-   "long": "This ID card certifies all your￥authority as a JUNKER. Take good￥care of it.",
+   "long": "Esta tarjeta de identidad certifica toda￥su autoridad como JUNKER. Cuídala bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 7519,
    "budget": 7,
-   "en": "Funds",
+   "en": "Fondos",
    "src": "B160:7093",
    "carry": "exact"
   },
   {
    "off": 7526,
    "budget": 35,
-   "en": "It's the money JUNKER provided.",
+   "en": "Es el dinero que JUNKER",
    "src": "B160:7100",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es el dinero que JUNKER nos proporcionó."
   },
   {
    "off": 7561,
    "budget": 5,
-   "en": "Drop",
+   "en": "Deja",
    "src": "B160:7135",
    "carry": "exact",
-   "long": "Candy"
+   "long": "Caramelos"
   },
   {
    "off": 7566,
    "budget": 35,
-   "en": "It's the candy from Jean's pocket.",
+   "en": "Es el caramelo del bolsillo de",
    "src": "B160:7140",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es el caramelo del bolsillo de Jean."
   },
   {
    "off": 7601,
    "budget": 7,
-   "en": "Proof",
+   "en": "Prueba",
    "src": "B160:7175",
    "carry": "exact",
-   "long": "Evidence"
+   "long": "Pruebas"
   },
   {
    "off": 7608,
    "budget": 3,
-   "en": "Pc",
+   "en": "PC",
    "src": "B160:7182",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 7611,
    "budget": 63,
-   "en": "Gibson's chess piece, hinting￥at Queen Hospital.",
+   "en": "La pieza de ajedrez de Gibson, aludiendo￥al Hospital Queen.",
    "src": "B160:7185",
    "carry": "rebroken",
-   "long": "It's Gibson's chess piece, the clue￥to Queen Hospital's name.",
+   "long": "Es la pieza de ajedrez de Gibson, la￥pista del nombre del Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7674,
    "budget": 37,
-   "en": "A chess piece Gibson was carrying.",
+   "en": "Una pieza de ajedrez que llevaba",
    "src": "B160:7246",
    "carry": "exact",
-   "long": "It's the chess piece Gibson was￥carrying."
+   "long": "Es la pieza de ajedrez que llevaba￥Gibson."
   },
   {
    "off": 7711,
    "budget": 7,
-   "en": "Chart",
+   "en": "Histor",
    "src": "B160:7283",
    "carry": "exact",
-   "long": "Medical chart"
+   "long": "Historial médico"
   },
   {
    "off": 7718,
    "budget": 41,
-   "en": "A chart with a Snatcher's￥name on it.",
+   "en": "Una tabla con el nombre de un Snatcher.",
    "src": "B160:7290",
    "carry": "exact",
-   "long": "It's the medical record with a￥Snatcher's name on it."
+   "long": "Es el expediente médico con el nombre de￥un Snatcher."
   },
   {
    "off": 7759,
    "budget": 37,
-   "en": "Found on a desk at￥Queen Hospital.",
+   "en": "Encontrado en un escritorio del",
    "src": "B160:7331",
    "carry": "exact",
-   "long": "We found it in the desk at Queen￥Hospital."
+   "long": "Lo encontramos en el escritorio del￥Hospital Queen."
   },
   {
    "off": 7796,
    "budget": 45,
-   "en": "Old-fashioned matches from￥Queen Hosp.",
+   "en": "Esos partidos de la Reina Hosp.",
    "src": "B160:7368",
    "carry": "rebroken",
-   "long": "They're the old-fashioned matches￥from Queen Hospital.",
+   "long": "Son los fósforos de la vieja moda del￥Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7841,
    "budget": 31,
-   "en": "A memo in Harry's hand.",
+   "en": "Una nota en la mano de Harry.",
    "src": "B160:7411",
    "carry": "exact",
-   "long": "It's the note Harry apparently￥wrote."
+   "long": "Es la nota que Harry escribió."
   },
   {
    "off": 7872,
    "budget": 45,
-   "en": "A memo left in the mechanic room.",
+   "en": "Un memorándum dejado en la sala de",
    "src": "B160:7442",
    "carry": "rebroken",
-   "long": "It's the note we found in the￥Mechanic room.",
+   "long": "Es la nota que encontramos en la sala￥del Mecánico.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7917,
    "budget": 13,
-   "en": "Video memory",
+   "en": "Memoria de",
    "src": "B160:7485",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Memoria de vídeo"
   },
   {
    "off": 7930,
@@ -1105,121 +1132,123 @@
   {
    "off": 7943,
    "budget": 49,
-   "en": "Footage left in Little John's￥memory.",
+   "en": "Las imágenes quedaron en la memoria de Little",
    "src": "B160:7511",
    "carry": "rebroken",
-   "long": "It's the image recovered from Little￥John's memory.",
+   "long": "Es la imagen recuperada de la memoria de￥Little John.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7992,
    "budget": 9,
-   "en": "Red Sq.",
+   "en": "Plaza",
    "src": "B160:7558",
    "carry": "exact",
-   "long": "Red Square"
+   "long": "Plaza Roja"
   },
   {
    "off": 8001,
    "budget": 41,
-   "en": "A still photo hidden in￥the Chief's rm",
+   "en": "Una foto escondida en el cuartel del",
    "src": "B160:7567",
    "carry": "exact",
-   "long": "It's the photograph hidden in the￥Chief's office."
+   "long": "Es la fotografía escondida en la oficina￥del jefe."
   },
   {
    "off": 8042,
    "budget": 5,
-   "en": "Hall",
+   "en": "Vest",
    "src": "B160:7608",
    "carry": "exact",
-   "long": "Temple"
+   "long": "Templo"
   },
   {
    "off": 8047,
    "budget": 49,
-   "en": "Temple painting from a￥Queen Hospital room.",
+   "en": "Pintura del templo de una habitación del",
    "src": "B160:7613",
    "carry": "rebroken",
-   "long": "It's the picture of a temple that￥was hanging in Queen Hospital.",
+   "long": "Es la imagen de un templo que estaba￥colgado en el Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8096,
    "budget": 67,
-   "en": "It has a built-in chip containing￥all your records, Gillian.",
+   "en": "Tiene un chip incorporado que contiene todos tus registros,",
    "src": "B160:7660",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tiene un chip incorporado que contiene￥todos tus registros, Gillian."
   },
   {
    "off": 8163,
    "budget": 51,
-   "en": "Case expenses are covered￥as work requires.",
+   "en": "Los gastos del caso se cubren según lo requiera el",
    "src": "B160:7727",
    "carry": "rebroken",
-   "long": "In principle, there's no limit on￥reimbursement for necessary￥investigation expenses.",
+   "long": "En principio, no hay límite en el￥reembolso de los gastos de investigación￥necesarios.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8214,
    "budget": 47,
-   "en": "The candy Jean handed out￥to the orphans.",
+   "en": "Los dulces que Jean distribuyó a los",
    "src": "B160:7776",
    "carry": "rebroken",
-   "long": "It's the candy Jean used to give the￥children at the orphanage.",
+   "long": "Es el caramelo que Jean solía dar a los￥niños del orfanato.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8261,
    "budget": 59,
-   "en": "So the piece pointed to the name￥of Queen Hospital.",
+   "en": "Así que la pieza apuntaba al nombre del￥Hospital Queen.",
    "src": "B160:7821",
    "carry": "rebroken",
-   "long": "This piece was apparently meant to￥tell us the name Queen Hospital.",
+   "long": "Esta pieza aparentemente estaba￥destinada a revelarnos el nombre del￥Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8320,
    "budget": 57,
-   "en": "It's a wooden chess piece. The￥queen.",
+   "en": "Es una pieza de ajedrez de madera. La￥reina.",
    "src": "B160:7878",
    "carry": "exact"
   },
   {
    "off": 8377,
    "budget": 85,
-   "en": "It's a code using Chinese chemical￥element symbols. Decoded, it reads￥BENSON.",
+   "en": "Es un código que usa símbolos de￥elementos químicos chinos.",
    "src": "B160:7935",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Es un código con símbolos de elementos￥químicos chinos. Decodificado, dice￥BENSON."
   },
   {
    "off": 8462,
    "budget": 65,
-   "en": "It seems to be part of a medical￥record, but what does it say?",
+   "en": "Parece ser parte de un expediente￥médico, pero ¿qué dice?",
    "src": "B160:8018",
    "carry": "exact"
   },
   {
    "off": 8527,
    "budget": 73,
-   "en": "Matches from 'Outer Heaven'.￥A gift for the regulars,￥no doubt.",
+   "en": "Es un regalo para los clientes￥regulares.",
    "src": "B160:8083",
    "carry": "exact",
-   "long": "They're matches from Outer Heaven.￥Probably free gifts for regular￥customers."
+   "long": "Son fósforos del Outer Heaven.￥Probablemente regalos gratis para￥clientes habituales."
   },
   {
    "off": 8600,
    "budget": 63,
-   "en": "'Face to Face'.￥A memo on the illusion￥picture's secret.",
+   "en": "Una nota sobre el secreto de la imagen￥de la ilusión.",
    "src": "B160:8156",
    "carry": "exact",
-   "long": "\"Face to face.\" The note reveals￥the secret of the optical illusion."
+   "long": "\"Face to Face\". La nota revela el￥secreto de la ilusión óptica."
   },
   {
    "off": 8663,
    "budget": 77,
-   "en": "\"Face to face.\" It's Harry's￥handwriting, but what does it mean?",
+   "en": "\"Face to Face\". Es la letra de Harry,￥pero ¿qué significa?",
    "src": "B160:8219",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1227,15 +1256,16 @@
   {
    "off": 8740,
    "budget": 55,
-   "en": "It's an image of Queen Hospital's￥neon sign.",
+   "en": "Es una imagen del letrero de neón del Hospital Queen.",
    "src": "B160:8294",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Es una imagen del letrero de neón del￥Hospital Queen."
   },
   {
    "off": 8795,
    "budget": 69,
-   "en": "It reads \"Hospital OLEEN.\" It must￥be a hospital's neon sign.",
+   "en": "Dice \"Hospital OLEEN\". Debe ser el￥letrero de un hospital.",
    "src": "B160:8347",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1243,31 +1273,31 @@
   {
    "off": 8864,
    "budget": 65,
-   "en": "A still photo of Red Square￥in Moscow, before the Catastrophe.",
+   "en": "Una foto de la Plaza Roja en Moscú,￥antes de la Catástrofe.",
    "src": "B160:8414",
    "carry": "exact",
-   "long": "It's a photograph of Red Square in￥Moscow before the Catastrophe."
+   "long": "Es una fotografía de la Plaza Roja de￥Moscú antes de la Catástrofe."
   },
   {
    "off": 8929,
    "budget": 69,
-   "en": "Saint Basil's. A famous temple￥in Moscow before the￥Catastrophe.",
+   "en": "San Basilio, un famoso templo en Moscú￥antes de la Catástrofe.",
    "src": "B160:8479",
    "carry": "rebroken",
-   "long": "It's St. Basil's Cathedral, a famous￥church in Moscow before the￥Catastrophe.",
+   "long": "Es la Catedral de San Basilio, una￥iglesia famosa en Moscú antes de la￥Catástrofe.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8998,
    "budget": 37,
-   "en": "Who really wrote this?",
+   "en": "¿Quién realmente escribió esto?",
    "src": "B160:8546",
    "carry": "exact"
   },
   {
    "off": 9035,
    "budget": 57,
-   "en": "Anyone could imitate Harry's￥handwriting.",
+   "en": "Cualquiera podría imitar la letra de￥Harry.",
    "src": "B160:8583",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1275,16 +1305,16 @@
   {
    "off": 9092,
    "budget": 45,
-   "en": "Same as the mechanic room￥matches.",
+   "en": "Lo mismo que la habitación de mecánicos.",
    "src": "B160:8638",
    "carry": "rebroken",
-   "long": "They're the same matches as the ones￥in the Mechanic room.",
+   "long": "Son los mismos fósforos que los de la￥sala de mecánicos.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9137,
    "budget": 25,
-   "en": "That's what it means.",
+   "en": "Eso es lo que significa.",
    "src": "B160:8681",
    "carry": "exact"
   },

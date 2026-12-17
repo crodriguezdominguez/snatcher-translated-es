@@ -1,5 +1,7 @@
 # Snatcher: English Translation (Sega Saturn, PlayStation and PC Engine CD)
 
+**Sega Saturn en español.** Consulta las [notas del parche en español](saturn/RELEASE_NOTES.md). Para generar el ZIP con los dos xdelta y el CUE, ejecuta `python build.py saturn --release` después de importar los volcados japoneses de Saturn y PlayStation.
+
 **Version 1.5.1** (PC Engine 1.5.3), 2026, by pepa
 
 Snatcher is Hideo Kojima's cyberpunk adventure: in Neo Kobe City, Gillian

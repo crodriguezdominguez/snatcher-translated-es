@@ -21,12 +21,13 @@
    "b1": 13226,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's this medicine for?",
+   "en": "¿Para qué sirve esta medicina?",
    "rows": [
-    "What's this medicine for?"
+    "¿Para qué sirve esta",
+    "medicina?"
    ],
    "rows_plain": [
-    "What's this medicine for?"
+    "¿Para qué sirve esta medicina?"
    ],
    "enabled": true
   },
@@ -41,12 +42,12 @@
    "b1": 16683,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll analyze it.",
+   "en": "Lo analizaré.",
    "rows": [
-    "I'll analyze it."
+    "Lo analizaré."
    ],
    "rows_plain": [
-    "I'll analyze it."
+    "Lo analizaré."
    ],
    "enabled": true
   },
@@ -61,14 +62,14 @@
    "b1": 36554,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Antacids, a mucosal protectant, H2 blockers.",
+   "en": "Anácidos, protector mucoso, bloqueadores de H2.",
    "rows": [
-    "Antacids, a mucosal",
-    "protectant, H2 blockers."
+    "Anácidos, protector mucoso,",
+    "bloqueadores de H2."
    ],
    "rows_plain": [
-    "Antacids, a mucosal protectant, H2",
-    "blockers."
+    "Anácidos, protector mucoso,",
+    "bloqueadores de H2."
    ],
    "enabled": true
   },
@@ -83,13 +84,14 @@
    "b1": 73107,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Medicine for stomach trouble.",
+   "en": "Medicina para problemas de estómago.",
    "rows": [
-    "Medicine for stomach",
-    "trouble."
+    "Medicina para problemas de",
+    "estómago."
    ],
    "rows_plain": [
-    "Medicine for stomach trouble."
+    "Medicina para problemas de",
+    "estómago."
    ],
    "enabled": true
   },
@@ -104,15 +106,16 @@
    "b1": 74093,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gibson had stomach trouble, yet ate whale meat. Something's wrong.",
+   "en": "Gibson tenía problemas de estómago, pero comió carne de ballena. Algo no cuadra.",
    "rows": [
-    "Gibson had stomach trouble,",
-    "yet ate whale meat.",
-    "Something's wrong."
+    "Gibson tenía problemas de",
+    "estómago, pero comió carne",
+    "de ballena. Algo no cuadra."
    ],
    "rows_plain": [
-    "Gibson had stomach trouble, yet ate",
-    "whale meat. Something's wrong."
+    "Gibson tenía problemas de estómago,",
+    "pero comió carne de ballena. Algo no",
+    "cuadra."
    ],
    "enabled": true
   },
@@ -127,14 +130,14 @@
    "b1": 128703,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "There must have been a reason he had to eat it.",
+   "en": "Debe haber una razón por la que tuvo que comerla.",
    "rows": [
-    "There must have been a",
-    "reason he had to eat it."
+    "Debe haber una razón por",
+    "la que tuvo que comerla."
    ],
    "rows_plain": [
-    "There must have been a reason he had",
-    "to eat it."
+    "Debe haber una razón por la que",
+    "tuvo que comerla."
    ],
    "enabled": true
   },
@@ -149,13 +152,13 @@
    "b1": 62618,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I'm sorry. I'm Gibson's daughter, Catherine.",
+   "en": "Lo siento, soy la hija de Gibson, Catherine.",
    "rows": [
-    "I'm sorry. I'm Gibson's",
-    "daughter, Catherine."
+    "Lo siento, soy la hija de",
+    "Gibson, Catherine."
    ],
    "rows_plain": [
-    "I'm sorry. I'm Gibson's daughter,",
+    "Lo siento, soy la hija de Gibson,",
     "Catherine."
    ],
    "enabled": true,
@@ -177,12 +180,12 @@
    "b1": 28640,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "What's wrong, Gillian?",
+   "en": "¿Qué pasa, Gillian?",
    "rows": [
-    "What's wrong, Gillian?"
+    "¿Qué pasa, Gillian?"
    ],
    "rows_plain": [
-    "What's wrong, Gillian?"
+    "¿Qué pasa, Gillian?"
    ],
    "enabled": true
   },
@@ -197,14 +200,15 @@
    "b1": 58786,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm sorry, Catherine. Your father's death was my fault.",
+   "en": "Lo siento, Catherine, la muerte de tu padre fue mi culpa.",
    "rows": [
-    "I'm sorry, Catherine. Your",
-    "father's death was my fault."
+    "Lo siento, Catherine, la",
+    "muerte de tu padre fue mi",
+    "culpa."
    ],
    "rows_plain": [
-    "I'm sorry, Catherine. Your father's",
-    "death was my fault."
+    "Lo siento, Catherine, la muerte de",
+    "tu padre fue mi culpa."
    ],
    "enabled": true,
    "face": [
@@ -225,12 +229,12 @@
    "b1": 13160,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian!",
+   "en": "¡Gillian!",
    "rows": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "rows_plain": [
-    "Gillian!"
+    "¡Gillian!"
    ],
    "enabled": true,
    "face": [
@@ -251,15 +255,14 @@
    "b1": 50930,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "No. If I'd reached the scene a little sooner, your father...",
+   "en": "No, si hubiera llegado un poco antes, tu padre...",
    "rows": [
-    "No. If I'd reached the scene",
-    "a little sooner, your",
-    "father..."
+    "No, si hubiera llegado un",
+    "poco antes, tu padre..."
    ],
    "rows_plain": [
-    "No. If I'd reached the scene a",
-    "little sooner, your father..."
+    "No, si hubiera llegado un poco",
+    "antes, tu padre..."
    ],
    "enabled": true,
    "face": [
@@ -280,14 +283,14 @@
    "b1": 76791,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "No, I... I knew this could happen to my father.",
+   "en": "No, yo... sabía que esto podía pasarle a mi padre.",
    "rows": [
-    "No, I... I knew this could",
-    "happen to my father."
+    "No, yo... sabía que esto",
+    "podía pasarle a mi padre."
    ],
    "rows_plain": [
-    "No, I... I knew this could happen to",
-    "my father."
+    "No, yo... sabía que esto podía",
+    "pasarle a mi padre."
    ],
    "enabled": true,
    "face": [
@@ -308,16 +311,16 @@
    "b1": 176629,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Every day I saw him off, I knew this day might come. Would it be today? Tomorrow?",
+   "en": "Cada día que lo veía salir, sabía que este día podía llegar. ¿Sería hoy? ¿Mañana?",
    "rows": [
-    "Every day I saw him off, I",
-    "knew this day might come.",
-    "Would it be today? Tomorrow?"
+    "Cada día que lo veía salir,",
+    "sabía que este día podía",
+    "llegar. ¿Sería hoy? ¿Mañana?"
    ],
    "rows_plain": [
-    "Every day I saw him off, I knew this",
-    "day might come. Would it be today?",
-    "Tomorrow?"
+    "Cada día que lo veía salir, sabía",
+    "que este día podía llegar. ¿Sería",
+    "hoy? ¿Mañana?"
    ],
    "enabled": true,
    "face": [
@@ -338,12 +341,12 @@
    "b1": 203600,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "His work was dangerous.",
+   "en": "Su trabajo era peligroso.",
    "rows": [
-    "His work was dangerous."
+    "Su trabajo era peligroso."
    ],
    "rows_plain": [
-    "His work was dangerous."
+    "Su trabajo era peligroso."
    ],
    "enabled": true,
    "face": [
@@ -364,12 +367,12 @@
    "b1": 17469,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Catherine, are you...?",
+   "en": "Catherine, ¿estás...?",
    "rows": [
-    "Catherine, are you...?"
+    "Catherine, ¿estás...?"
    ],
    "rows_plain": [
-    "Catherine, are you...?"
+    "Catherine, ¿estás...?"
    ],
    "enabled": true,
    "face": [
@@ -390,14 +393,14 @@
    "b1": 51198,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I am a JUNKER's daughter, after all. So...",
+   "en": "Después de todo, soy hija de un JUNKER.",
    "rows": [
-    "I am a JUNKER's daughter,",
-    "after all. So..."
+    "Después de todo, soy hija de",
+    "un JUNKER."
    ],
    "rows_plain": [
-    "I am a JUNKER's daughter, after all.",
-    "So..."
+    "Después de todo, soy hija de un",
+    "JUNKER."
    ],
    "enabled": true,
    "face": [
@@ -418,13 +421,12 @@
    "b1": 19372,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Will you be all right on your own?",
+   "en": "¿Estarás bien por tu cuenta?",
    "rows": [
-    "Will you be all right on",
-    "your own?"
+    "¿Estarás bien por tu cuenta?"
    ],
    "rows_plain": [
-    "Will you be all right on your own?"
+    "¿Estarás bien por tu cuenta?"
    ],
    "enabled": true,
    "face": [
@@ -435,26 +437,52 @@
    "face_src": "own"
   },
   {
-   "id": "B0C0_013",
+   "id": "B0C0_013_es1",
    "line": 24,
    "act": 1,
    "sector": 466,
    "offset": 381,
    "size": 83263,
    "b0": 0,
+   "b1": 75693,
+   "speaker": "Catherine",
+   "colour": 3,
+   "en": "No te preocupes, puedo arreglármelas sola. Además, estoy demasiado cansada para",
+   "rows": [
+    "No te preocupes, puedo",
+    "arreglármelas sola. Además,",
+    "estoy demasiado cansada para"
+   ],
+   "rows_plain": [
+    "No te preocupes, puedo arreglármelas",
+    "sola. Además, estoy demasiado",
+    "cansada para"
+   ],
+   "enabled": true,
+   "face": [
+    5,
+    5,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B0C0_013_es2",
+   "line": 24,
+   "act": 1,
+   "sector": 466,
+   "offset": 381,
+   "size": 83263,
+   "b0": 75693,
    "b1": 83263,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Don't worry. I can manage on my own. Besides, I'm too tired to cry anymore.",
+   "en": "llorar.",
    "rows": [
-    "Don't worry. I can manage on",
-    "my own. Besides, I'm too",
-    "tired to cry anymore."
+    "llorar."
    ],
    "rows_plain": [
-    "Don't worry. I can manage on my own.",
-    "Besides, I'm too tired to cry",
-    "anymore."
+    "llorar."
    ],
    "enabled": true,
    "face": [
@@ -501,14 +529,14 @@
    "b1": 41882,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Come on, Mr. JUNKER. You have work to do.",
+   "en": "Vamos, Sr. JUNKER, tiene trabajo que hacer.",
    "rows": [
-    "Come on, Mr. JUNKER. You",
-    "have work to do."
+    "Vamos, Sr. JUNKER, tiene",
+    "trabajo que hacer."
    ],
    "rows_plain": [
-    "Come on, Mr. JUNKER. You have work",
-    "to do."
+    "Vamos, Sr. JUNKER, tiene trabajo",
+    "que hacer."
    ],
    "enabled": true
   },
@@ -523,14 +551,14 @@
    "b1": 83764,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Keeping busy helps take my mind off it. So...",
+   "en": "Mantenerme ocupado me ayuda a alejarme de eso.",
    "rows": [
-    "Keeping busy helps take my",
-    "mind off it. So..."
+    "Mantenerme ocupado me",
+    "ayuda a alejarme de eso."
    ],
    "rows_plain": [
-    "Keeping busy helps take my mind off",
-    "it. So..."
+    "Mantenerme ocupado me ayuda a",
+    "alejarme de eso."
    ],
    "enabled": true
   },
@@ -545,14 +573,14 @@
    "b1": 31527,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right, Catherine. Then I'll need your help.",
+   "en": "Bien, Catherine, entonces necesitaré tu ayuda.",
    "rows": [
-    "All right, Catherine. Then",
-    "I'll need your help."
+    "Bien, Catherine, entonces",
+    "necesitaré tu ayuda."
    ],
    "rows_plain": [
-    "All right, Catherine. Then I'll need",
-    "your help."
+    "Bien, Catherine, entonces",
+    "necesitaré tu ayuda."
    ],
    "enabled": true,
    "face": [
@@ -573,14 +601,14 @@
    "b1": 30659,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Alice is barking. Is something out there?",
+   "en": "Alice está ladrando. ¿Hay algo ahí fuera?",
    "rows": [
-    "Alice is barking. Is",
-    "something out there?"
+    "Alice está ladrando. ¿Hay",
+    "algo ahí fuera?"
    ],
    "rows_plain": [
-    "Alice is barking. Is something out",
-    "there?"
+    "Alice está ladrando. ¿Hay algo ahí",
+    "fuera?"
    ],
    "enabled": true,
    "face": [
@@ -601,12 +629,12 @@
    "b1": 9731,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A Snatcher?",
+   "en": "¡Vamos a ver!",
    "rows": [
-    "A Snatcher?"
+    "¡Vamos a ver!"
    ],
    "rows_plain": [
-    "A Snatcher?"
+    "¡Vamos a ver!"
    ],
    "enabled": true,
    "face": [
@@ -627,12 +655,12 @@
    "b1": 10652,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Wait here, Catherine!",
+   "en": "¡Espera aquí, Catherine!",
    "rows": [
-    "Wait here, Catherine!"
+    "¡Espera aquí, Catherine!"
    ],
    "rows_plain": [
-    "Wait here, Catherine!"
+    "¡Espera aquí, Catherine!"
    ],
    "enabled": true
   },
@@ -647,12 +675,13 @@
    "b1": 18819,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Observations on Snatchers.",
+   "en": "Observaciones sobre los Snatchers.",
    "rows": [
-    "Observations on Snatchers."
+    "Observaciones sobre los",
+    "Snatchers."
    ],
    "rows_plain": [
-    "Observations on Snatchers."
+    "Observaciones sobre los Snatchers."
    ],
    "enabled": true
   },
@@ -667,15 +696,15 @@
    "b1": 51177,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Why do Snatchers appear in winter? Why are they nocturnal?",
+   "en": "¿Por qué aparecen los Snatchers en invierno? ¿Por qué son nocturnos?",
    "rows": [
-    "Why do Snatchers appear in",
-    "winter? Why are they",
-    "nocturnal?"
+    "¿Por qué aparecen los",
+    "Snatchers en invierno? ¿Por",
+    "qué son nocturnos?"
    ],
    "rows_plain": [
-    "Why do Snatchers appear in winter?",
-    "Why are they nocturnal?"
+    "¿Por qué aparecen los Snatchers en",
+    "invierno? ¿Por qué son nocturnos?"
    ],
    "enabled": true
   },
@@ -690,38 +719,59 @@
    "b1": 87310,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "I have found the answers to these questions.",
+   "en": "He encontrado las respuestas a estas preguntas.",
    "rows": [
-    "I have found the answers to",
-    "these questions."
+    "He encontrado las",
+    "respuestas a estas",
+    "preguntas."
    ],
    "rows_plain": [
-    "I have found the answers to these",
-    "questions."
+    "He encontrado las respuestas a",
+    "estas preguntas."
    ],
    "enabled": true
   },
   {
-   "id": "B0C0_f34_0",
+   "id": "B0C0_f34_0_es1",
    "line": 33,
    "act": 1,
    "sector": 626,
    "offset": 396,
    "size": 138656,
    "b0": 0,
+   "b1": 66114,
+   "speaker": "Gibson",
+   "colour": 5,
+   "en": "Los hábitos de vampiro de los Snatchers tienen un propósito: evitar la luz",
+   "rows": [
+    "Los hábitos de vampiro de",
+    "los Snatchers tienen un",
+    "propósito: evitar la luz"
+   ],
+   "rows_plain": [
+    "Los hábitos de vampiro de los",
+    "Snatchers tienen un propósito:",
+    "evitar la luz"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B0C0_f34_0_es2",
+   "line": 33,
+   "act": 1,
+   "sector": 626,
+   "offset": 396,
+   "size": 138656,
+   "b0": 66114,
    "b1": 71624,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "The Snatchers' vampire-like habits all serve one purpose: avoiding sunlight.",
+   "en": "solar.",
    "rows": [
-    "The Snatchers' vampire-like",
-    "habits all serve one",
-    "purpose: avoiding sunlight."
+    "solar."
    ],
    "rows_plain": [
-    "The Snatchers' vampire-like habits",
-    "all serve one purpose: avoiding",
-    "sunlight."
+    "solar."
    ],
    "enabled": true
   },
@@ -736,15 +786,15 @@
    "b1": 138656,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "They avoid sunlight because their artificial skin is imperfect.",
+   "en": "Evitan la luz solar porque su piel artificial es imperfecta.",
    "rows": [
-    "They avoid sunlight because",
-    "their artificial skin is",
-    "imperfect."
+    "Evitan la luz solar porque",
+    "su piel artificial es",
+    "imperfecta."
    ],
    "rows_plain": [
-    "They avoid sunlight because their",
-    "artificial skin is imperfect."
+    "Evitan la luz solar porque su piel",
+    "artificial es imperfecta."
    ],
    "enabled": true
   },
@@ -759,15 +809,16 @@
    "b1": 61677,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Prolonged exposure to ultraviolet light causes abnormal growth",
+   "en": "La exposición prolongada a la luz ultravioleta causa un crecimiento anormal",
    "rows": [
-    "Prolonged exposure to",
-    "ultraviolet light causes",
-    "abnormal growth"
+    "La exposición prolongada a",
+    "la luz ultravioleta causa",
+    "un crecimiento anormal"
    ],
    "rows_plain": [
-    "Prolonged exposure to ultraviolet",
-    "light causes abnormal growth"
+    "La exposición prolongada a la luz",
+    "ultravioleta causa un crecimiento",
+    "anormal"
    ],
    "enabled": true
   },
@@ -782,14 +833,14 @@
    "b1": 91994,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "of melanocytes in the skin's basal layer,",
+   "en": "de melanocitos en la capa basal de la piel,",
    "rows": [
-    "of melanocytes in the skin's",
-    "basal layer,"
+    "de melanocitos en la capa",
+    "basal de la piel,"
    ],
    "rows_plain": [
-    "of melanocytes in the skin's basal",
-    "layer,"
+    "de melanocitos en la capa basal de",
+    "la piel,"
    ],
    "enabled": true
   },
@@ -804,15 +855,15 @@
    "b1": 132094,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "producing a skin cancer resembling malignant melanoma.",
+   "en": "produciendo un cáncer de piel que se asemeja al melanoma maligno.",
    "rows": [
-    "producing a skin cancer",
-    "resembling malignant",
-    "melanoma."
+    "produciendo un cáncer de",
+    "piel que se asemeja al",
+    "melanoma maligno."
    ],
    "rows_plain": [
-    "producing a skin cancer resembling",
-    "malignant melanoma."
+    "produciendo un cáncer de piel que se",
+    "asemeja al melanoma maligno."
    ],
    "enabled": true
   },
@@ -827,14 +878,16 @@
    "b1": 32808,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "What humans call sunburn can be fatal to them.",
+   "en": "Lo que los humanos llaman quemaduras solares puede ser fatal para ellos.",
    "rows": [
-    "What humans call sunburn can",
-    "be fatal to them."
+    "Lo que los humanos llaman",
+    "quemaduras solares puede",
+    "ser fatal para ellos."
    ],
    "rows_plain": [
-    "What humans call sunburn can be",
-    "fatal to them."
+    "Lo que los humanos llaman",
+    "quemaduras solares puede ser fatal",
+    "para ellos."
    ],
    "enabled": true
   },
@@ -849,13 +902,14 @@
    "b1": 16993,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "This link between ultraviolet light",
+   "en": "Este vínculo entre la luz ultravioleta",
    "rows": [
-    "This link between",
-    "ultraviolet light"
+    "Este vínculo entre la luz",
+    "ultravioleta"
    ],
    "rows_plain": [
-    "This link between ultraviolet light"
+    "Este vínculo entre la luz",
+    "ultravioleta"
    ],
    "enabled": true
   },
@@ -870,15 +924,16 @@
    "b1": 68787,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "and artificial skin should be the key to tracking down the Snatchers.",
+   "en": "y la piel artificial debería ser la clave para encontrar a los Snatchers.",
    "rows": [
-    "and artificial skin should",
-    "be the key to tracking down",
-    "the Snatchers."
+    "y la piel artificial",
+    "debería ser la clave para",
+    "encontrar a los Snatchers."
    ],
    "rows_plain": [
-    "and artificial skin should be the",
-    "key to tracking down the Snatchers."
+    "y la piel artificial debería ser",
+    "la clave para encontrar a los",
+    "Snatchers."
    ],
    "enabled": true
   },
@@ -893,15 +948,16 @@
    "b1": 126628,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Their artificial skin takes at least six months to fully settle.",
+   "en": "Su piel artificial tarda al menos seis meses en asentarse completamente.",
    "rows": [
-    "Their artificial skin takes",
-    "at least six months to fully",
-    "settle."
+    "Su piel artificial tarda al",
+    "menos seis meses en",
+    "asentarse completamente."
    ],
    "rows_plain": [
-    "Their artificial skin takes at least",
-    "six months to fully settle."
+    "Su piel artificial tarda al menos",
+    "seis meses en asentarse",
+    "completamente."
    ],
    "enabled": true
   },
@@ -916,15 +972,16 @@
    "b1": 44749,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "These findings suggest several ways to identify a Snatcher.",
+   "en": "Estos hallazgos sugieren varias maneras de identificar a un Snatcher.",
    "rows": [
-    "These findings suggest",
-    "several ways to identify a",
-    "Snatcher."
+    "Estos hallazgos sugieren",
+    "varias maneras de",
+    "identificar a un Snatcher."
    ],
    "rows_plain": [
-    "These findings suggest several ways",
-    "to identify a Snatcher."
+    "Estos hallazgos sugieren varias",
+    "maneras de identificar a un",
+    "Snatcher."
    ],
    "enabled": true
   },
@@ -939,15 +996,14 @@
    "b1": 68091,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "1. Examine the skin. Check for signs of malignant melanoma.",
+   "en": "1. Examinar la piel. Buscar signos de melanoma maligno.",
    "rows": [
-    "1. Examine the skin. Check",
-    "for signs of malignant",
-    "melanoma."
+    "1. Examinar la piel. Buscar",
+    "signos de melanoma maligno."
    ],
    "rows_plain": [
-    "1. Examine the skin. Check for signs",
-    "of malignant melanoma."
+    "1. Examinar la piel. Buscar signos",
+    "de melanoma maligno."
    ],
    "enabled": true
   },
@@ -962,35 +1018,55 @@
    "b1": 27517,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "2. Check for an odor.",
+   "en": "2. Comprobar si hay olor.",
    "rows": [
-    "2. Check for an odor."
+    "2. Comprobar si hay olor."
    ],
    "rows_plain": [
-    "2. Check for an odor."
+    "2. Comprobar si hay olor."
    ],
    "enabled": true
   },
   {
-   "id": "B0C0_f40_0b",
+   "id": "B0C0_f40_0b_es1",
    "line": 39,
    "act": 1,
    "sector": 859,
    "offset": 1930,
    "size": 82624,
    "b0": 27517,
+   "b1": 72810,
+   "speaker": "Gibson",
+   "colour": 5,
+   "en": "Si la piel es cancerosa, las células cancerosas emiten un olor",
+   "rows": [
+    "Si la piel es cancerosa,",
+    "las células cancerosas",
+    "emiten un olor"
+   ],
+   "rows_plain": [
+    "Si la piel es cancerosa, las",
+    "células cancerosas emiten un olor"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B0C0_f40_0b_es2",
+   "line": 39,
+   "act": 1,
+   "sector": 859,
+   "offset": 1930,
+   "size": 82624,
+   "b0": 72810,
    "b1": 82624,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "If the skin is cancerous, the cancer cells emit a distinctive foul smell.",
+   "en": "desagradable.",
    "rows": [
-    "If the skin is cancerous,",
-    "the cancer cells emit a",
-    "distinctive foul smell."
+    "desagradable."
    ],
    "rows_plain": [
-    "If the skin is cancerous, the cancer",
-    "cells emit a distinctive foul smell."
+    "desagradable."
    ],
    "enabled": true
   },
@@ -1005,12 +1081,12 @@
    "b1": 33032,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "3. Check for pollen.",
+   "en": "3. Comprobar si hay polen.",
    "rows": [
-    "3. Check for pollen."
+    "3. Comprobar si hay polen."
    ],
    "rows_plain": [
-    "3. Check for pollen."
+    "3. Comprobar si hay polen."
    ],
    "enabled": true
   },
@@ -1025,14 +1101,14 @@
    "b1": 66064,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Snatchers seem to be hiding in an area",
+   "en": "Los Snatchers parecen estar escondidos en un área",
    "rows": [
-    "Snatchers seem to be hiding",
-    "in an area"
+    "Los Snatchers parecen estar",
+    "escondidos en un área"
    ],
    "rows_plain": [
-    "Snatchers seem to be hiding in an",
-    "area"
+    "Los Snatchers parecen estar",
+    "escondidos en un área"
    ],
    "enabled": true
   },
@@ -1047,14 +1123,15 @@
    "b1": 110107,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "where a special cedar called Snow Cedar grows.",
+   "en": "donde crece un cedro especial llamado cedro de las nieves.",
    "rows": [
-    "where a special cedar called",
-    "Snow Cedar grows."
+    "donde crece un cedro",
+    "especial llamado cedro de",
+    "las nieves."
    ],
    "rows_plain": [
-    "where a special cedar called Snow",
-    "Cedar grows."
+    "donde crece un cedro especial",
+    "llamado cedro de las nieves."
    ],
    "enabled": true
   },
@@ -1069,38 +1146,58 @@
    "b1": 167895,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Its pollen is always found wherever they appear.",
+   "en": "Su polen siempre se encuentra dondequiera que aparezcan.",
    "rows": [
-    "Its pollen is always found",
-    "wherever they appear."
+    "Su polen siempre se",
+    "encuentra dondequiera que",
+    "aparezcan."
    ],
    "rows_plain": [
-    "Its pollen is always found wherever",
-    "they appear."
+    "Su polen siempre se encuentra",
+    "dondequiera que aparezcan."
    ],
    "enabled": true
   },
   {
-   "id": "B0C0_f42_0",
+   "id": "B0C0_f42_0_es1",
    "line": 41,
    "act": 1,
    "sector": 967,
    "offset": 1457,
    "size": 51070,
    "b0": 0,
+   "b1": 48451,
+   "speaker": "Gibson",
+   "colour": 5,
+   "en": "El polen del cedro de las nieves provoca alergia: dolor de garganta,",
+   "rows": [
+    "El polen del cedro de las",
+    "nieves provoca alergia:",
+    "dolor de garganta,"
+   ],
+   "rows_plain": [
+    "El polen del cedro de las nieves",
+    "provoca alergia: dolor de garganta,"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B0C0_f42_0_es2",
+   "line": 41,
+   "act": 1,
+   "sector": 967,
+   "offset": 1457,
+   "size": 51070,
+   "b0": 48451,
    "b1": 51070,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Snow Cedar is an allergen that causes sore throats, sneezing and more.",
+   "en": "estornudos y otros síntomas.",
    "rows": [
-    "Snow Cedar is an allergen",
-    "that causes sore throats,",
-    "sneezing and more."
+    "estornudos y otros síntomas."
    ],
    "rows_plain": [
-    "Snow Cedar is an allergen that",
-    "causes sore throats, sneezing and",
-    "more."
+    "estornudos y otros síntomas."
    ],
    "enabled": true
   },
@@ -1115,12 +1212,13 @@
    "b1": 12032,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "4. Check for sunscreen.",
+   "en": "4. Comprobar si hay protector solar.",
    "rows": [
-    "4. Check for sunscreen."
+    "4. Comprobar si hay",
+    "protector solar."
    ],
    "rows_plain": [
-    "4. Check for sunscreen."
+    "4. Comprobar si hay protector solar."
    ],
    "enabled": true
   },
@@ -1135,14 +1233,15 @@
    "b1": 54005,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Snatchers wear sunscreen even in midwinter",
+   "en": "Los Snatchers usan protector solar incluso en mitad de invierno",
    "rows": [
-    "Snatchers wear sunscreen",
-    "even in midwinter"
+    "Los Snatchers usan protector",
+    "solar incluso en mitad de",
+    "invierno"
    ],
    "rows_plain": [
-    "Snatchers wear sunscreen even in",
-    "midwinter"
+    "Los Snatchers usan protector solar",
+    "incluso en mitad de invierno"
    ],
    "enabled": true
   },
@@ -1157,14 +1256,14 @@
    "b1": 96255,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "to protect their skin from ultraviolet light.",
+   "en": "para proteger su piel de la luz ultravioleta.",
    "rows": [
-    "to protect their skin from",
-    "ultraviolet light."
+    "para proteger su piel de",
+    "la luz ultravioleta."
    ],
    "rows_plain": [
-    "to protect their skin from",
-    "ultraviolet light."
+    "para proteger su piel de la luz",
+    "ultravioleta."
    ],
    "enabled": true
   },
@@ -1179,14 +1278,16 @@
    "b1": 53039,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Sunscreen blocks medium-wave UV, which causes sunburn,",
+   "en": "El protector solar bloquea las ondas UV medias, que causan quemaduras solares,",
    "rows": [
-    "Sunscreen blocks medium-wave",
-    "UV, which causes sunburn,"
+    "El protector solar bloquea",
+    "las ondas UV medias, que",
+    "causan quemaduras solares,"
    ],
    "rows_plain": [
-    "Sunscreen blocks medium-wave UV,",
-    "which causes sunburn,"
+    "El protector solar bloquea las",
+    "ondas UV medias, que causan",
+    "quemaduras solares,"
    ],
    "enabled": true
   },
@@ -1201,14 +1302,14 @@
    "b1": 95339,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "and long-wave UV, which causes tanning.",
+   "en": "y las de onda larga, que causan bronceado.",
    "rows": [
-    "and long-wave UV, which",
-    "causes tanning."
+    "y las de onda larga, que",
+    "causan bronceado."
    ],
    "rows_plain": [
-    "and long-wave UV, which causes",
-    "tanning."
+    "y las de onda larga, que causan",
+    "bronceado."
    ],
    "enabled": true
   },
@@ -1223,14 +1324,15 @@
    "b1": 40912,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Of these clues, 1 and 4 should be especially useful.",
+   "en": "De estas pistas, 1 y 4 deberían ser especialmente útiles.",
    "rows": [
-    "Of these clues, 1 and 4",
-    "should be especially useful."
+    "De estas pistas, 1 y 4",
+    "deberían ser especialmente",
+    "útiles."
    ],
    "rows_plain": [
-    "Of these clues, 1 and 4 should be",
-    "especially useful."
+    "De estas pistas, 1 y 4 deberían",
+    "ser especialmente útiles."
    ],
    "enabled": true
   },
@@ -1245,16 +1347,16 @@
    "b1": 60900,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "They must also repair cancerous artificial skin, not just prevent it.",
+   "en": "También deben reparar la piel artificial cancerosa, no solo prevenirla.",
    "rows": [
-    "They must also repair",
-    "cancerous artificial skin,",
-    "not just prevent it."
+    "También deben reparar la",
+    "piel artificial cancerosa,",
+    "no solo prevenirla."
    ],
    "rows_plain": [
-    "They must also repair cancerous",
-    "artificial skin, not just prevent",
-    "it."
+    "También deben reparar la piel",
+    "artificial cancerosa, no solo",
+    "prevenirla."
    ],
    "enabled": true
   },
@@ -1269,14 +1371,13 @@
    "b1": 49115,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "At last, I have found their hospital. P.S.",
+   "en": "Por fin, encontré su hospital. P.S.",
    "rows": [
-    "At last, I have found their",
+    "Por fin, encontré su",
     "hospital. P.S."
    ],
    "rows_plain": [
-    "At last, I have found their",
-    "hospital. P.S."
+    "Por fin, encontré su hospital. P.S."
    ],
    "enabled": true
   },
@@ -1291,14 +1392,15 @@
    "b1": 86135,
    "speaker": "Gibson",
    "colour": 5,
-   "en": "Beware of a bounty hunter named Randam Hajile.",
+   "en": "Cuidado con un cazador de recompensas llamado Randam Hajile.",
    "rows": [
-    "Beware of a bounty hunter",
-    "named Randam Hajile."
+    "Cuidado con un cazador de",
+    "recompensas llamado Randam",
+    "Hajile."
    ],
    "rows_plain": [
-    "Beware of a bounty hunter named",
-    "Randam Hajile."
+    "Cuidado con un cazador de",
+    "recompensas llamado Randam Hajile."
    ],
    "enabled": true
   },
@@ -1313,12 +1415,12 @@
    "b1": 16324,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Oh, it's just a crow.",
+   "en": "Oh, es solo un cuervo.",
    "rows": [
-    "Oh, it's just a crow."
+    "Oh, es solo un cuervo."
    ],
    "rows_plain": [
-    "Oh, it's just a crow."
+    "Oh, es solo un cuervo."
    ],
    "enabled": true,
    "face": [
@@ -1339,12 +1441,12 @@
    "b1": 15929,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What a needless scare!",
+   "en": "¡Menudo susto para nada!",
    "rows": [
-    "What a needless scare!"
+    "¡Menudo susto para nada!"
    ],
    "rows_plain": [
-    "What a needless scare!"
+    "¡Menudo susto para nada!"
    ],
    "enabled": true,
    "face": [
@@ -1365,14 +1467,14 @@
    "b1": 41052,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "So that's what you're like? Get out! Don't come back!",
+   "en": "¿Así es como eres? ¡Fuera! ¡No vuelvas!",
    "rows": [
-    "So that's what you're like?",
-    "Get out! Don't come back!"
+    "¿Así es como eres? ¡Fuera!",
+    "¡No vuelvas!"
    ],
    "rows_plain": [
-    "So that's what you're like? Get out!",
-    "Don't come back!"
+    "¿Así es como eres? ¡Fuera! ¡No",
+    "vuelvas!"
    ],
    "enabled": true,
    "face": [
@@ -1393,15 +1495,15 @@
    "b1": 43473,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'll give you my address and videophone number, just in case.",
+   "en": "Te daré mi dirección y número de videoteléfono, por si acaso.",
    "rows": [
-    "I'll give you my address and",
-    "videophone number, just in",
-    "case."
+    "Te daré mi dirección y",
+    "número de videoteléfono, por",
+    "si acaso."
    ],
    "rows_plain": [
-    "I'll give you my address and",
-    "videophone number, just in case."
+    "Te daré mi dirección y número de",
+    "videoteléfono, por si acaso."
    ],
    "enabled": true,
    "face": [
@@ -1422,12 +1524,12 @@
    "b1": 57964,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Call me if anything happens.",
+   "en": "Llámame si pasa algo.",
    "rows": [
-    "Call me if anything happens."
+    "Llámame si pasa algo."
    ],
    "rows_plain": [
-    "Call me if anything happens."
+    "Llámame si pasa algo."
    ],
    "enabled": true,
    "face": [
@@ -1448,12 +1550,12 @@
    "b1": 14875,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Thank you. Goodbye.",
+   "en": "Gracias, adiós.",
    "rows": [
-    "Thank you. Goodbye."
+    "Gracias, adiós."
    ],
    "rows_plain": [
-    "Thank you. Goodbye."
+    "Gracias, adiós."
    ],
    "enabled": true,
    "face": [

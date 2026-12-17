@@ -15,56 +15,57 @@
   {
    "off": 5686,
    "budget": 13,
-   "en": "Look up.",
+   "en": "Mira.",
    "src": "B230:5630",
    "carry": "exact",
-   "long": "Look at the ceiling."
+   "long": "Mira el techo."
   },
   {
    "off": 5699,
    "budget": 65,
-   "en": "Arrived at JUNKER HQ.￥Are Mika and Harry safe?",
+   "en": "Llegados a la sede de JUNKER. ¿Están￥Mika y Harry a salvo?",
    "src": "B230:5643",
    "carry": "exact",
-   "long": "We've reached JUNKER headquarters. I￥hope Mika and Harry are safe."
+   "long": "Hemos llegado al cuartel general de￥JUNKER. Ojalá Mika y Harry estén a￥salvo."
   },
   {
    "off": 5764,
    "budget": 27,
-   "en": "Metal, now we face him!",
+   "en": "¡Metal, ahora lo",
    "src": "B230:5708",
    "carry": "exact",
-   "long": "Metal, it's time to face him!"
+   "long": "¡Metal, es hora de enfrentarlo!"
   },
   {
    "off": 5791,
    "budget": 31,
-   "en": "Gillian, how's your right arm?",
+   "en": "Gillian, ¿cómo está tu brazo",
    "src": "B230:5735",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gillian, ¿cómo te va con el brazo￥derecho?"
   },
   {
    "off": 5822,
    "budget": 45,
-   "en": "All right now!￥The nanomachines did well!",
+   "en": "¡Están bien las nanomachinas!",
    "src": "B230:5766",
    "carry": "exact",
-   "long": "Good as new! Those nanomachines did￥the trick!"
+   "long": "¡Como nuevo! Esas nanomáquinas lo￥arreglaron."
   },
   {
    "off": 5867,
    "budget": 65,
-   "en": "He's fooled us all this time.￥Not a moment's carelessness!",
+   "en": "Nos ha engañado todo este tiempo. ¡Ni un￥momento de descuido!",
    "src": "B230:5811",
    "carry": "candidate_ok",
    "en_candidate": "He's fooled us all this time.￥Not a moment's carelessness!",
    "sim": 0.86,
-   "long": "He's fooled us all this time. We￥can't let our guard down for a￥moment!"
+   "long": "Nos ha engañado todo este tiempo. ¡No￥podemos bajar la guardia ni un segundo!"
   },
   {
    "off": 5932,
    "budget": 61,
-   "en": "I know! I'll finish him with one￥shot! Ready? Let's go!",
+   "en": "Lo sé, lo acabaré con un solo disparo.￥¿Listo? ¡Vamos!",
    "src": "B230:5878",
    "carry": "candidate_ok",
    "en_candidate": "I know! I'll finish him with one￥shot! Ready? Let's go!",
@@ -74,15 +75,15 @@
   {
    "off": 5993,
    "budget": 15,
-   "en": "Front desk.",
+   "en": "En la recepció",
    "src": "B230:5939",
    "carry": "exact",
-   "long": "This is reception."
+   "long": "Esta es la recepción."
   },
   {
    "off": 6008,
    "budget": 55,
-   "en": "Oh! The reception booth's shutter is￥down.",
+   "en": "¡Anda! La persiana de recepción está￥bajada.",
    "src": "B230:5954",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -90,15 +91,15 @@
   {
    "off": 6063,
    "budget": 33,
-   "en": "Can't the booth be opened?",
+   "en": "¿No se puede abrir la cabina?",
    "src": "B230:6007",
    "carry": "exact",
-   "long": "Can't we open the booth from￥outside?"
+   "long": "¿No podemos abrir la cabina desde￥afuera?"
   },
   {
    "off": 6096,
    "budget": 71,
-   "en": "We can, if there's an ＠赤emergency￥external connector＠白.",
+   "en": "Podemos, si hay un ＠赤conector externo de￥emergencia＠白.",
    "src": "B230:6040",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -106,89 +107,94 @@
   {
    "off": 6167,
    "budget": 17,
-   "en": "Let's find it!",
+   "en": "¡Vamos a encontr",
    "src": "B230:6109",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Vamos a encontrarlo!"
   },
   {
    "off": 6184,
    "budget": 13,
-   "en": "Go inside",
+   "en": "Entrar",
    "src": "B230:6126",
    "carry": "exact"
   },
   {
    "off": 6197,
    "budget": 49,
-   "en": "To get inside HQ, we have to open￥the door.",
+   "en": "Para entrar en la sede, tenemos que abrir la",
    "src": "B230:6139",
    "carry": "rebroken",
-   "long": "We need to open the door to get￥inside headquarters.",
+   "long": "Tenemos que abrir la puerta para entrar￥en la sede.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6246,
    "budget": 45,
-   "en": "It opens only from the booth.",
+   "en": "Sólo se abre desde la cabina.",
    "src": "B230:6186",
    "carry": "rebroken",
-   "long": "The door can only be opened from the￥booth.",
+   "long": "La puerta solo se puede abrir desde la￥cabina.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6291,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B230:6229",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 6296,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B230:6234",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 6303,
    "budget": 71,
-   "en": "It looks like someone attacked it.￥The booth's shutter is down.",
+   "en": "Parece que lo han atacado. La persiana￥de la cabina está bajada.",
    "src": "B230:6241",
    "carry": "exact"
   },
   {
    "off": 6374,
    "budget": 31,
-   "en": "Several energy marks.",
+   "en": "Varias marcas de energía.",
    "src": "B230:6312",
    "carry": "exact",
-   "long": "There are several energy blast￥marks."
+   "long": "Hay varias marcas de explosión de￥energía."
   },
   {
    "off": 6405,
    "budget": 21,
-   "en": "Mika's in there!",
+   "en": "¡Mika está ahí",
    "src": "B230:6343",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Mika está ahí dentro!"
   },
   {
    "off": 6426,
    "budget": 21,
-   "en": "Where's Mika?",
+   "en": "¿Dónde está Mika?",
    "src": "B230:6364",
    "carry": "exact"
   },
   {
    "off": 6447,
    "budget": 11,
-   "en": "Shutter",
+   "en": "El obturad",
    "src": "B230:6385",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Persiana"
   },
   {
    "off": 6458,
    "budget": 51,
-   "en": "This shutter protects the reception￥booth.",
+   "en": "Este obturador protege la cabina de￥recepción.",
    "src": "B230:6396",
    "carry": "candidate_edit",
    "en_candidate": "This shutter protects the reception￥booth. It closes automatically in an￥emergency.",
@@ -198,7 +204,7 @@
   {
    "off": 6509,
    "budget": 59,
-   "en": "It closes automatically in an￥emergency.",
+   "en": "Se cierra automáticamente en caso de￥emergencia.",
    "src": "B230:6396",
    "carry": "candidate_edit",
    "en_candidate": "This shutter protects the reception￥booth. It closes automatically in an￥emergency.",
@@ -208,102 +214,105 @@
   {
    "off": 6568,
    "budget": 65,
-   "en": "It serves as a shield too, so we￥can't see in.",
+   "en": "También sirve como escudo, así que no￥podemos ver.",
    "src": "B230:6495",
    "carry": "rebroken",
-   "long": "It also acts as a protective shield,￥so we can't see inside while it's￥closed.",
+   "long": "También actúa como un escudo protector,￥por lo que no podemos ver adentro￥mientras está cerrado.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6633,
    "budget": 13,
-   "en": "HQ door",
+   "en": "Puertas de",
    "src": "B230:6558",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Puerta del cuartel"
   },
   {
    "off": 6646,
    "budget": 37,
-   "en": "The door checker is on emergency!",
+   "en": "¡El controlador de la puerta está en",
    "src": "B230:6571",
    "carry": "exact",
-   "long": "The door's security indicator is￥flashing an emergency warning!"
+   "long": "¡El indicador de seguridad de la puerta￥está mostrando una alerta de emergencia!"
   },
   {
    "off": 6683,
    "budget": 23,
-   "en": "An emergency alert?",
+   "en": "¿Una alerta de",
    "src": "B230:6608",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Una alerta de emergencia?"
   },
   {
    "off": 6706,
    "budget": 7,
-   "en": "Booth",
+   "en": "Cabina",
    "src": "B230:6631",
    "carry": "exact"
   },
   {
    "off": 6713,
    "budget": 51,
-   "en": "The protective shutter is down. We￥can't see inside.",
+   "en": "El obturador de protección está apagado, no",
    "src": "B230:6638",
    "carry": "candidate_edit",
    "en_candidate": "Guard shutter down; no seeing in.",
    "sim": 0.89,
-   "note": "re-adapted 2026-09-30: new PS1 long"
+   "note": "re-adapted 2026-09-30: new PS1 long",
+   "long": "El obturador de protección está bajado.￥No podemos ver adentro."
   },
   {
    "off": 6764,
    "budget": 21,
-   "en": "I fear for Mika...",
+   "en": "Me temo por Mika...",
    "src": "B230:6681",
    "carry": "exact"
   },
   {
    "off": 6785,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B230:6702",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 6792,
    "budget": 67,
-   "en": "Marks of a Blaster or Cannon on the￥entrance shield.",
+   "en": "Marcas de un blaster o cañón en el￥escudo de entrada.",
    "src": "B230:6709",
    "carry": "rebroken",
-   "long": "There are marks on the entrance￥shield from a Blaster or cannon.",
+   "long": "Hay marcas en el escudo de entrada de un￥bláster o un cañón.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6859,
    "budget": 57,
-   "en": "No movement detected. We're alone￥here.",
+   "en": "No se detecta ningún movimiento. Estamos￥solos.",
    "src": "B230:6774",
    "carry": "exact"
   },
   {
    "off": 6916,
    "budget": 71,
-   "en": "A hole blown in the entrance shield.￥A Blaster or Cannon.",
+   "en": "Un agujero en el escudo de entrada.",
    "src": "B230:6831",
    "carry": "rebroken",
-   "long": "There's a hole in the entrance￥shield, probably from a Blaster or￥cannon.",
+   "long": "Hay un agujero en el escudo de entrada,￥probablemente de un bláster o un cañón.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6987,
    "budget": 45,
-   "en": "A cannon? Then it was a Snatcher?",
+   "en": "¿Un cañón? Entonces fue un Snatcher.",
    "src": "B230:6900",
    "carry": "exact"
   },
   {
    "off": 7032,
    "budget": 67,
-   "en": "The shutter has been hit by a￥Blaster or cannon.",
+   "en": "El obturador ha sido alcanzado por un￥bláster o un cañón.",
    "src": "B230:6945",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -311,157 +320,166 @@
   {
    "off": 7099,
    "budget": 55,
-   "en": "The shots didn't penetrate, but I￥hope Mika's safe.",
+   "en": "Los disparos no penetraron, pero espero que Mika esté",
    "src": "B230:7010",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Los disparos no lo atravesaron, pero￥espero que Mika esté a salvo."
   },
   {
    "off": 7154,
    "budget": 85,
-   "en": "There are energy blast marks on the￥shutter, from a Blaster or cannon.",
+   "en": "Hay huellas de explosión de energía en￥el obturador, de un bláster o un cañón.",
    "src": "B230:7065",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hay marcas de impacto de energía en el￥obturador, procedentes de un bláster o￥un cañón."
   },
   {
    "off": 7239,
    "budget": 61,
-   "en": "Locked from within.￥It opens only from the booth.",
+   "en": "Está cerrado desde dentro, solo se abre￥desde la cabina.",
    "src": "B230:7150",
    "carry": "exact",
-   "long": "It's locked from inside. It can only￥be opened from the booth."
+   "long": "Está cerrado por dentro, solo se puede￥abrir desde la cabina."
   },
   {
    "off": 7300,
    "budget": 47,
-   "en": "To open the door,￥open the booth first...",
+   "en": "Para abrir la puerta, abrir la cabina",
    "src": "B230:7211",
    "carry": "exact",
-   "long": "We have to open the booth before we￥can open the door."
+   "long": "Tenemos que abrir la cabina antes de￥poder acceder a la puerta."
   },
   {
    "off": 7347,
    "budget": 39,
-   "en": "Metal, an external connector!?",
+   "en": "¿Metal, un conector externo!?",
    "src": "B230:7258",
    "carry": "exact",
-   "long": "Metal, is there an external￥connector?"
+   "long": "Metal, ¿hay un conector externo￥disponible?"
   },
   {
    "off": 7386,
    "budget": 11,
-   "en": "Ah...",
+   "en": "¿Qué es",
    "src": "B230:7297",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué es eso?"
   },
   {
    "off": 7397,
    "budget": 87,
-   "en": "An external connector on the booth￥side.￥It will open the shutter.",
+   "en": "Un conector externo en el lado de la￥cabina abrirá el obturador.",
    "src": "B230:7308",
    "carry": "exact",
-   "long": "There's an emergency external￥connector on the side of the booth.￥We can use it to open the shutter."
+   "long": "Hay un conector externo de emergencia en￥el lateral de la cabina. Podemos usarlo￥para abrir la persiana."
   },
   {
    "off": 7484,
    "budget": 67,
-   "en": "I found the emergency external￥connector. Let's open the shutter.",
+   "en": "Encontré el conector externo de￥emergencia. Abramos la persiana.",
    "src": "B230:7395",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "Encontré el conector externo de￥emergencia. Vamos a abrir la persiana."
   },
   {
    "off": 7551,
    "budget": 31,
-   "en": "The guard shutter is down.",
+   "en": "El obturador de la guardia",
    "src": "B230:7464",
    "carry": "exact",
-   "long": "The protective shutter is down."
+   "long": "El obturador de protección está bajado."
   },
   {
    "off": 7582,
    "budget": 37,
-   "en": "Movement detected! Someone's inside!",
+   "en": "Se detectó movimiento, alguien está",
    "src": "B230:7495",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Se ha detectado movimiento! ¡Alguien￥está dentro!"
   },
   {
    "off": 7619,
    "budget": 53,
-   "en": "Motion readings in the booth.￥Something is there.",
+   "en": "Lecturas de movimiento en la cabina.",
    "src": "B230:7532",
    "carry": "exact",
-   "long": "I'm detecting movement in the booth.￥Something is inside."
+   "long": "Detecto movimiento en la cabina. Algo￥hay dentro."
   },
   {
    "off": 7672,
    "budget": 17,
-   "en": "Open shutter",
+   "en": "Obturador",
    "src": "B230:7585",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Abrir persiana"
   },
   {
    "off": 7689,
    "budget": 51,
-   "en": "Connecting to the shutter's￥emergency unit.....",
+   "en": "Conectándose a la unidad de emergencia del",
    "src": "B230:7602",
    "carry": "exact",
-   "long": "Connecting to the shutter's￥emergency external connector."
+   "long": "Conectándose al conector externo de￥emergencia del obturador."
   },
   {
    "off": 7740,
    "budget": 21,
-   "en": "Lock forced...",
+   "en": "La cerradura",
    "src": "B230:7653",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cerradura forzada..."
   },
   {
    "off": 7761,
    "budget": 29,
-   "en": "Opening the shutter.",
+   "en": "Abriendo el obturador.",
    "src": "B230:7674",
    "carry": "exact"
   },
   {
    "off": 7790,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B230:7703",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 7805,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B230:7718",
    "carry": "exact"
   },
   {
    "off": 7816,
    "budget": 37,
-   "en": "I'll save our progress so far.",
+   "en": "Salvaré nuestro progreso hasta",
    "src": "B230:7729",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a guardar nuestro progreso hasta￥ahora."
   },
   {
    "off": 7853,
    "budget": 19,
-   "en": "The HQ corridor.",
+   "en": "El corredor de la",
    "src": "B230:7766",
    "carry": "exact",
-   "long": "We're in the hallway at￥headquarters."
+   "long": "Estamos en el pasillo de la sede."
   },
   {
    "off": 7872,
    "budget": 27,
-   "en": "Ah!￥Someone is down.",
+   "en": "Alguien está abatido.",
    "src": "B230:7785",
    "carry": "exact",
-   "long": "Oh! Someone's lying on the floor."
+   "long": "Alguien está acostado en el suelo."
   },
   {
    "off": 7899,
    "budget": 33,
-   "en": "That hat! Harry?＠Ｃ",
+   "en": "Ese sombrero. ¿Harry?＠Ｃ",
    "src": "B230:7812",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -469,82 +487,84 @@
   {
    "off": 7932,
    "budget": 19,
-   "en": "Where shall we go?",
+   "en": "¿A dónde vamos?",
    "src": "B230:7843",
    "carry": "exact"
   },
   {
    "off": 7951,
    "budget": 7,
-   "en": "Chief",
+   "en": "Jefe",
    "src": "B230:7862",
    "carry": "exact",
-   "long": "Chief's room"
+   "long": "Despacho del jefe"
   },
   {
    "off": 7958,
    "budget": 13,
-   "en": "Mechanic rm",
+   "en": "Rm mecánico",
    "src": "B230:7869",
    "carry": "exact",
-   "long": "Mechanic room"
+   "long": "Taller"
   },
   {
    "off": 7971,
    "budget": 9,
-   "en": "Squad rm",
+   "en": "Rm del",
    "src": "B230:7882",
    "carry": "exact",
-   "long": "Squad room"
+   "long": "Sala de agentes"
   },
   {
    "off": 7980,
    "budget": 7,
-   "en": "Range",
+   "en": "Rango",
    "src": "B230:7891",
    "carry": "exact",
-   "long": "Shooting range"
+   "long": "Galería de tiro"
   },
   {
    "off": 7987,
    "budget": 15,
-   "en": "Computer room",
+   "en": "Sala de comput",
    "src": "B230:7898",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sala informática"
   },
   {
    "off": 8002,
    "budget": 9,
-   "en": "Front",
+   "en": "Frente",
    "src": "B230:7913",
    "carry": "exact",
-   "long": "Front desk"
+   "long": "Recepción"
   },
   {
    "off": 8011,
    "budget": 33,
-   "en": "Should we check reception?",
+   "en": "¿Deberíamos revisar la",
    "src": "B230:7922",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Deberíamos revisar la recepción?"
   },
   {
    "off": 8044,
    "budget": 17,
-   "en": "Reception?",
+   "en": "¿La recepción?",
    "src": "B230:7955",
    "carry": "exact"
   },
   {
    "off": 8061,
    "budget": 23,
-   "en": "It's possible.",
+   "en": "Eso es posible.",
    "src": "B230:7972",
    "carry": "exact"
   },
   {
    "off": 8084,
    "budget": 43,
-   "en": "But we definitely closed the shield.",
+   "en": "Pero definitivamente cerramos el escudo.",
    "src": "B230:7995",
    "carry": "candidate_ok",
    "en_candidate": "But we definitely closed the shield.",
@@ -553,195 +573,200 @@
   {
    "off": 8127,
    "budget": 53,
-   "en": "We've searched the rest.￥To be sure... let's go!",
+   "en": "Hemos buscado el resto, para estar seguros...",
    "src": "B230:8038",
    "carry": "exact",
-   "long": "We've searched everywhere else.￥Let's go, just to be sure!"
+   "long": "Hemos buscado en todas partes. ¡Vamos,￥solo para estar seguros!"
   },
   {
    "off": 8180,
    "budget": 5,
-   "en": "Hall",
+   "en": "Vest",
    "src": "B230:8091",
    "carry": "exact",
-   "long": "Hallway"
+   "long": "Pasillo"
   },
   {
    "off": 8185,
    "budget": 17,
-   "en": "The HQ corridor.",
+   "en": "El corredor de",
    "src": "B230:8096",
    "carry": "exact",
-   "long": "This is the hallway at headquarters."
+   "long": "Este es el pasillo de la sede."
   },
   {
    "off": 8202,
    "budget": 25,
-   "en": "Damn!￥Where is he?",
+   "en": "¡Mierda! ¿Dónde está?",
    "src": "B230:8113",
    "carry": "exact",
-   "long": "Damn it! Where's he hiding?"
+   "long": "¡Maldita sea! ¿Dónde se esconde?"
   },
   {
    "off": 8227,
    "budget": 37,
-   "en": "He can't leave the HQ, but...",
+   "en": "No puede salir del cuartel general,",
    "src": "B230:8138",
    "carry": "exact",
-   "long": "He shouldn't be able to leave￥headquarters."
+   "long": "No debería poder salir de la sede."
   },
   {
    "off": 8264,
    "budget": 35,
-   "en": "There must be a room unsearched!",
+   "en": "¡Debe haber una habitación sin",
    "src": "B230:8175",
    "carry": "exact",
-   "long": "There must be a room we haven't￥searched!"
+   "long": "¡Debe haber una habitación que no￥hayamos buscado!"
   },
   {
    "off": 8299,
    "budget": 29,
-   "en": "Where? ...Where is he!",
+   "en": "¿Dónde está?",
    "src": "B230:8210",
    "carry": "rebroken",
-   "long": "Where is he? Where are you?",
+   "long": "¿Dónde está él?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8328,
    "budget": 41,
-   "en": "Isn't there a room we haven't￥searched?",
+   "en": "¿No hay una habitación que no hayamos",
    "src": "B230:8237",
    "carry": "candidate_ok",
    "en_candidate": "Isn't there a room we haven't￥searched?",
-   "sim": 0.98
+   "sim": 0.98,
+   "long": "¿No hay una habitación que no hayamos￥revisado?"
   },
   {
    "off": 8369,
    "budget": 35,
-   "en": "He wouldn't go outside the HQ?",
+   "en": "¿No iba fuera de la sede?",
    "src": "B230:8280",
    "carry": "exact",
-   "long": "He can't get out of headquarters,￥can he?"
+   "long": "No puede salir de la sede, ¿verdad?"
   },
   {
    "off": 8404,
    "budget": 55,
-   "en": "I've searched every room.￥Where has he hidden!?",
+   "en": "He buscado en todas las habitaciones. ¿Dónde se",
    "src": "B230:8315",
    "carry": "exact",
-   "long": "We've searched every room! Where the￥hell is he hiding?"
+   "long": "Hemos revisado todas las habitaciones.￥¿Dónde diablos se esconde?"
   },
   {
    "off": 8459,
    "budget": 37,
-   "en": "Let's search each room again.",
+   "en": "Vamos a buscar en cada habitación",
    "src": "B230:8370",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a revisar cada habitación otra￥vez."
   },
   {
    "off": 8496,
    "budget": 21,
-   "en": "Where did he go?",
+   "en": "¿A dónde se fue?",
    "src": "B230:8407",
    "carry": "exact"
   },
   {
    "off": 8517,
    "budget": 37,
-   "en": "Anyway, he's in this HQ.",
+   "en": "De todos modos, está en este cuartel",
    "src": "B230:8428",
    "carry": "exact",
-   "long": "He must still be somewhere in￥headquarters."
+   "long": "Debe estar en algún lugar de la sede."
   },
   {
    "off": 8554,
    "budget": 5,
    "en": "Move",
    "src": "B230:8465",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 8559,
    "budget": 29,
-   "en": "Harry is lying on the floor.",
+   "en": "Harry está acostado en el",
    "src": "B230:8470",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Harry está tendido en el suelo."
   },
   {
    "off": 8588,
    "budget": 29,
-   "en": "Only Harry's body is here.",
+   "en": "Sólo el cuerpo de Harry está",
    "src": "B230:8499",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Sólo el cuerpo de Harry está aquí."
   },
   {
    "off": 8617,
    "budget": 69,
-   "en": "Wait here a little longer, old man.￥I'll go finish him.",
+   "en": "Espera aquí un poco más, viejo, voy a￥acabar con él.",
    "src": "B230:8528",
    "carry": "exact"
   },
   {
    "off": 8686,
    "budget": 69,
-   "en": "Nothing amiss with Harry's body. No￥sign of anyone touching it.",
+   "en": "No hay nada de malo con el cuerpo de￥Harry.",
    "src": "B230:8597",
    "carry": "exact",
-   "long": "There's nothing unusual about￥Harry's body. No sign that anyone￥has touched it."
+   "long": "No hay nada raro en el cuerpo de Harry.￥No hay signos de que lo hayan tocado."
   },
   {
    "off": 8755,
    "budget": 29,
-   "en": "The scene is as before.",
+   "en": "La escena es como antes.",
    "src": "B230:8666",
    "carry": "exact",
-   "long": "The scene is just as we left it."
+   "long": "La escena es como la dejamos."
   },
   {
    "off": 8784,
    "budget": 5,
-   "en": "Find",
+   "en": "Encu",
    "src": "B230:8695",
    "carry": "exact",
-   "long": "Search"
+   "long": "Buscar"
   },
   {
    "off": 8789,
    "budget": 33,
-   "en": "Snatcher, where did he go!?",
+   "en": "¿A dónde se ha ido?",
    "src": "B230:8700",
    "carry": "exact",
-   "long": "Where did that Snatcher disappear￥to?"
+   "long": "¿A dónde se fue ese Snatcher?"
   },
   {
    "off": 8822,
    "budget": 35,
-   "en": "Odd. He must be in the HQ!",
+   "en": "Debe estar en el cuartel general.",
    "src": "B230:8733",
    "carry": "exact",
-   "long": "This doesn't make sense. He has to￥be in headquarters!"
+   "long": "¡No tiene sentido, tiene que estar en la￥sede!"
   },
   {
    "off": 8857,
    "budget": 9,
-   "en": "Motion",
+   "en": "Proposic",
    "src": "B230:8768",
    "carry": "exact",
-   "long": "Motion detector"
+   "long": "Sensor de movimiento"
   },
   {
    "off": 8866,
    "budget": 23,
-   "en": "Any readings here?",
+   "en": "¿Alguna lectura aquí?",
    "src": "B230:8777",
    "carry": "exact",
-   "long": "Any movement in this hallway?"
+   "long": "¿Hay algún movimiento en este pasillo?"
   },
   {
    "off": 8889,
    "budget": 83,
-   "en": "The Snatcher doesn't seem to be in￥here. Let's search another room.",
+   "en": "El Snatcher no parece estar aquí,￥busquemos otra habitación.",
    "src": "B230:8800",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -749,107 +774,110 @@
   {
    "off": 8972,
    "budget": 55,
-   "en": "This doesn't seem to be the room.￥Let's try another.",
+   "en": "Este no parece ser el cuarto, probemos￥otro.",
    "src": "B230:8881",
    "carry": "exact"
   },
   {
    "off": 9027,
    "budget": 51,
-   "en": "He knows every inch of headquarters.",
+   "en": "Conoce cada centímetro de la sede.",
    "src": "B230:8936",
    "carry": "exact"
   },
   {
    "off": 9078,
    "budget": 25,
-   "en": "It's the Mechanic room.",
+   "en": "Es la sala del Mecánico.",
    "src": "B230:8987",
    "carry": "exact",
-   "long": "This is the Mechanic room."
+   "long": "Esta es la sala del mecánico."
   },
   {
    "off": 9103,
    "budget": 13,
-   "en": "Behind it",
+   "en": "Detrás de",
    "src": "B230:9012",
    "carry": "exact",
-   "long": "Behind worktable"
+   "long": "Tras mesa de trabajo"
   },
   {
    "off": 9116,
    "budget": 49,
-   "en": "The only hiding place in this room?",
+   "en": "¿El único escondite de esta habitación?",
    "src": "B230:9025",
    "carry": "rebroken",
-   "long": "This is about the only hiding place￥in here, isn't it?",
+   "long": "Aquí solo hay un sitio para esconderse,￥¿no?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9165,
    "budget": 11,
-   "en": "Under it",
+   "en": "Debajo de",
    "src": "B230:9072",
    "carry": "exact",
-   "long": "Under worktable"
+   "long": "Bajo mesa de trabajo"
   },
   {
    "off": 9176,
    "budget": 7,
-   "en": "Desk",
+   "en": "Escrit",
    "src": "B230:9083",
    "carry": "exact",
-   "long": "Under desk"
+   "long": "Bajo el escritorio"
   },
   {
    "off": 9183,
    "budget": 5,
-   "en": "Bld.",
+   "en": "¿Qué",
    "src": "B230:9090",
    "carry": "exact",
-   "long": "Bloodstain"
+   "long": "Mancha de sangre"
   },
   {
    "off": 9188,
    "budget": 33,
-   "en": "Readings in the mechanic room?",
+   "en": "¿Lecturas en la sala de",
    "src": "B230:9095",
    "carry": "exact",
-   "long": "Any movement in the Mechanic room?"
+   "long": "¿Hay algún movimiento en la sala del￥Mecánico?"
   },
   {
    "off": 9221,
    "budget": 27,
-   "en": "This is the Computer room.",
+   "en": "Esta es la sala de",
    "src": "B230:9128",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Esta es la sala de computadoras."
   },
   {
    "off": 9248,
    "budget": 9,
-   "en": "Behind",
+   "en": "Por detr",
    "src": "B230:9155",
    "carry": "exact",
-   "long": "Behind terminal"
+   "long": "Detrás del terminal"
   },
   {
    "off": 9257,
    "budget": 35,
-   "en": "Any movement in the Computer room?",
+   "en": "¿Algún movimiento en la sala de",
    "src": "B230:9164",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Hay algún movimiento en la sala de￥computadoras?"
   },
   {
    "off": 9292,
    "budget": 13,
-   "en": "Use Gaudi",
+   "en": "Utilizar",
    "src": "B230:9199",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Gaudi"
   },
   {
    "off": 9305,
    "budget": 69,
-   "en": "Gillian, I'm removing the Use Gaudi￥command.",
+   "en": "Gillian, estoy eliminando el comando de￥Usar Gaudi.",
    "src": "B230:9212",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -857,30 +885,30 @@
   {
    "off": 9374,
    "budget": 15,
-   "en": "Squad room.",
+   "en": "Sala de escuad",
    "src": "B230:9279",
    "carry": "exact",
-   "long": "This is the Squad room."
+   "long": "Esta es la sala del Escuadrón."
   },
   {
    "off": 9389,
    "budget": 13,
-   "en": "In locker",
+   "en": "En el armari",
    "src": "B230:9294",
    "carry": "exact",
-   "long": "In the locker"
+   "long": "En el armario"
   },
   {
    "off": 9402,
    "budget": 29,
-   "en": "I'll check the lockers.",
+   "en": "Voy a revisar los armarios.",
    "src": "B230:9307",
    "carry": "exact"
   },
   {
    "off": 9431,
    "budget": 33,
-   "en": "No luck. Nobody inside.",
+   "en": "Sin suerte, nadie dentro.",
    "src": "B230:9336",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -888,196 +916,198 @@
   {
    "off": 9464,
    "budget": 17,
-   "en": "Again?",
+   "en": "¿Otra vez?",
    "src": "B230:9367",
    "carry": "exact"
   },
   {
    "off": 9481,
    "budget": 19,
-   "en": "To be sure.....",
+   "en": "Para estar",
    "src": "B230:9384",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Para estar seguro..."
   },
   {
    "off": 9500,
    "budget": 35,
-   "en": "The Snatcher isn't in here.",
+   "en": "El Snatcher no está aquí.",
    "src": "B230:9403",
    "carry": "exact"
   },
   {
    "off": 9535,
    "budget": 13,
-   "en": "Gibson's",
+   "en": "El de Gibson",
    "src": "B230:9438",
    "carry": "exact",
-   "long": "Under Gibson's desk"
+   "long": "Bajo mesa de Gibson"
   },
   {
    "off": 9548,
    "budget": 11,
-   "en": "Gillian's",
+   "en": "La de Gill",
    "src": "B230:9451",
    "carry": "exact",
-   "long": "Under Gillian's desk"
+   "long": "Bajo mesa de Gillian"
   },
   {
    "off": 9559,
    "budget": 23,
-   "en": "Squad room readings?",
+   "en": "¿Lecturas de la sala",
    "src": "B230:9462",
    "carry": "exact",
-   "long": "Any movement in the Squad room?"
+   "long": "¿Algún movimiento en la sala del￥Escuadrón?"
   },
   {
    "off": 9582,
    "budget": 17,
-   "en": "Shooting range.",
+   "en": "Rango de",
    "src": "B230:9485",
    "carry": "exact",
-   "long": "This is the shooting range."
+   "long": "Este es el campo de tiro."
   },
   {
    "off": 9599,
    "budget": 11,
-   "en": "Behind",
+   "en": "Por detrás",
    "src": "B230:9502",
    "carry": "exact",
-   "long": "Behind booth"
+   "long": "Detrás de la cabina"
   },
   {
    "off": 9610,
    "budget": 35,
-   "en": "A likely place to hide.",
+   "en": "Un lugar probable para esconderse.",
    "src": "B230:9513",
    "carry": "exact",
-   "long": "This looks like a likely hiding￥place."
+   "long": "Esto parece un escondite probable."
   },
   {
    "off": 9645,
    "budget": 11,
-   "en": "Inside",
+   "en": "Interior",
    "src": "B230:9548",
    "carry": "exact",
-   "long": "Inside booth"
+   "long": "Dentro de la cabina"
   },
   {
    "off": 9656,
    "budget": 11,
-   "en": "Booth top",
+   "en": "Alto de la",
    "src": "B230:9559",
    "carry": "exact",
-   "long": "Top of the booth"
+   "long": "Sobre la cabina"
   },
   {
    "off": 9667,
    "budget": 25,
-   "en": "Range readings?",
+   "en": "¿Lecturas de rango?",
    "src": "B230:9570",
    "carry": "exact",
-   "long": "Any movement in the shooting range?"
+   "long": "¿Algún movimiento en el campo de tiro?"
   },
   {
    "off": 9692,
    "budget": 9,
-   "en": "Train",
+   "en": "Entrenar",
    "src": "B230:9595",
    "carry": "exact"
   },
   {
    "off": 9701,
    "budget": 19,
-   "en": "Shooting drill?",
+   "en": "¿Ejercicio de",
    "src": "B230:9604",
    "carry": "exact",
-   "long": "How about some target practice?"
+   "long": "¿Qué tal un poco de tiro al blanco?"
   },
   {
    "off": 9720,
    "budget": 65,
-   "en": "Gillian, I'm removing the Train￥command.",
+   "en": "Gillian, estoy eliminando el comando de￥tren.",
    "src": "B230:9623",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Gillian, voy a quitar la opción￥Entrenar."
   },
   {
    "off": 9785,
    "budget": 13,
-   "en": "Chief's rm.",
+   "en": "El jefe de",
    "src": "B230:9686",
    "carry": "exact",
-   "long": "This is the chief's office."
+   "long": "Esta es la oficina del jefe."
   },
   {
    "off": 9798,
    "budget": 21,
-   "en": "In the Chief's room.",
+   "en": "En la habitación del",
    "src": "B230:9699",
    "carry": "exact",
-   "long": "We've entered the chief's office."
+   "long": "Hemos entrado en la oficina del jefe."
   },
   {
    "off": 9819,
    "budget": 35,
-   "en": "Hm? There's something on the desk.",
+   "en": "Hay algo en el escritorio.",
    "src": "B230:9720",
    "carry": "exact",
-   "long": "What's that? There's something on￥the desk."
+   "long": "¿Qué es eso? Hay algo en el escritorio."
   },
   {
    "off": 9854,
    "budget": 9,
-   "en": "Huh?",
+   "en": "¿Eh?",
    "src": "B230:9755",
    "carry": "exact"
   },
   {
    "off": 9863,
    "budget": 37,
-   "en": "Chief's room.￥Blood on the desk.",
+   "en": "El cuarto del jefe, sangre en el",
    "src": "B230:9764",
    "carry": "exact",
-   "long": "This is the chief's office. There's￥blood on the desk."
+   "long": "Esta es la oficina del jefe, hay sangre￥en el escritorio."
   },
   {
    "off": 9900,
    "budget": 45,
-   "en": "Chief's room.￥...Something on the desk.",
+   "en": "La habitación del jefe....Algo en el",
    "src": "B230:9801",
    "carry": "exact",
-   "long": "This is the chief's office. There's￥something on the desk."
+   "long": "Es la oficina del jefe, hay algo en el￥escritorio."
   },
   {
    "off": 9945,
    "budget": 25,
-   "en": "Check the ceiling?",
+   "en": "¿Verificar el techo?",
    "src": "B230:9846",
    "carry": "exact",
-   "long": "Aren't you going to check the￥ceiling?"
+   "long": "¿No vas a revisar el techo?"
   },
   {
    "off": 9970,
    "budget": 29,
-   "en": "Find the cause of it?",
+   "en": "¿Encuentra la causa?",
    "src": "B230:9871",
    "carry": "exact",
-   "long": "Let's find out where this blood came￥from."
+   "long": "Averigüemos de dónde vino esta sangre."
   },
   {
    "off": 9999,
    "budget": 59,
-   "en": "Gillian, something's wrong in here.￥Let's investigate.",
+   "en": "Gillian, algo no está bien aquí,￥investiguemos.",
    "src": "B230:9900",
    "carry": "exact"
   },
   {
    "off": 10058,
    "budget": 33,
-   "en": "Don't you find this room odd?",
+   "en": "¿No te parece extraño esta",
    "src": "B230:9959",
    "carry": "exact",
-   "long": "Don't you think there's something￥suspicious about this room?"
+   "long": "¿No crees que hay algo sospechoso en￥esta habitación?"
   },
   {
    "off": 10091,
@@ -1085,244 +1115,247 @@
    "en": "De",
    "src": "B230:9992",
    "carry": "exact",
-   "long": "Desk"
+   "long": "Mesa"
   },
   {
    "off": 10094,
    "budget": 35,
-   "en": "There's a stain on the desk.",
+   "en": "Hay una mancha en el escritorio.",
    "src": "B230:9995",
    "carry": "exact"
   },
   {
    "off": 10129,
    "budget": 31,
-   "en": "The stain keeps spreading.",
+   "en": "La mancha sigue extendiéndose.",
    "src": "B230:10030",
    "carry": "exact"
   },
   {
    "off": 10160,
    "budget": 11,
-   "en": "Desk stain",
+   "en": "Mancha de",
    "src": "B230:10061",
    "carry": "exact",
-   "long": "Stain on desk"
+   "long": "Mancha en la mesa"
   },
   {
    "off": 10171,
    "budget": 23,
-   "en": "It's blood!",
+   "en": "¡Es sangre!",
    "src": "B230:10072",
    "carry": "exact"
   },
   {
    "off": 10194,
    "budget": 31,
-   "en": "Blood is pooling on the desk.",
+   "en": "La sangre se acumula en el",
    "src": "B230:10095",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La sangre se acumula en el escritorio."
   },
   {
    "off": 10225,
    "budget": 5,
-   "en": "Roof",
+   "en": "Tech",
    "src": "B230:10126",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Techo"
   },
   {
    "off": 10230,
    "budget": 31,
-   "en": "Let's look at the ceiling.",
+   "en": "Veamos el techo.",
    "src": "B230:10131",
    "carry": "exact"
   },
   {
    "off": 10261,
    "budget": 19,
-   "en": "Cunningham!＠Ｃ",
+   "en": "¡Conningham!＠Ｃ",
    "src": "B230:10162",
    "carry": "exact"
   },
   {
    "off": 10280,
    "budget": 41,
-   "en": "That stain wasn't here a moment ago!",
+   "en": "¡Esa mancha no estaba aquí hace un",
    "src": "B230:10181",
    "carry": "candidate_ok",
    "en_candidate": "That stain wasn't here a moment ago!",
-   "sim": 0.98
+   "sim": 0.98,
+   "long": "¡Esa mancha no estaba aquí hace un￥momento!"
   },
   {
    "off": 10321,
    "budget": 41,
-   "en": "That stain wasn't here before.",
+   "en": "Esa mancha no estaba aquí antes.",
    "src": "B230:10224",
    "carry": "exact"
   },
   {
    "off": 10362,
    "budget": 37,
-   "en": "Blood drips from the ceiling.",
+   "en": "La sangre cae del techo.",
    "src": "B230:10265",
    "carry": "exact",
-   "long": "Blood seems to be dripping from the￥ceiling."
+   "long": "La sangre parece estar goteando del￥techo."
   },
   {
    "off": 10399,
    "budget": 45,
-   "en": "So...￥the blood drips from the ceiling.",
+   "en": "Así que... la sangre cae del techo.",
    "src": "B230:10302",
    "carry": "exact",
-   "long": "Yes, the blood seems to be dripping￥from the ceiling."
+   "long": "Sí, la sangre parece estar goteando del￥techo."
   },
   {
    "off": 10444,
    "budget": 33,
-   "en": "Let's examine the ceiling.",
+   "en": "Vamos a examinar el techo.",
    "src": "B230:10347",
    "carry": "exact"
   },
   {
    "off": 10477,
    "budget": 7,
-   "en": "Window",
+   "en": "Ventan",
    "src": "B230:10380",
    "carry": "exact",
-   "long": "Outside window"
+   "long": "Fuera de la ventana"
   },
   {
    "off": 10484,
    "budget": 23,
-   "en": "Surely not here?",
+   "en": "¿Seguramente no aquí?",
    "src": "B230:10387",
    "carry": "exact",
-   "long": "He couldn't be hiding here, could￥he?"
+   "long": "No podría estar escondido aquí, ¿verdad?"
   },
   {
    "off": 10507,
    "budget": 11,
-   "en": "Under sofa",
+   "en": "Bajo el",
    "src": "B230:10410",
    "carry": "exact",
-   "long": "Under the sofa"
+   "long": "Bajo el sofá"
   },
   {
    "off": 10518,
    "budget": 39,
-   "en": "The Snatcher's blood leads outside.",
+   "en": "La sangre del Snatcher conduce hacia",
    "src": "B230:10421",
    "carry": "exact",
-   "long": "The Snatcher's blood trail leads￥outside."
+   "long": "El rastro de sangre del Snatcher conduce￥al exterior."
   },
   {
    "off": 10557,
    "budget": 29,
-   "en": "No new bloodstains found.",
+   "en": "No se encontraron nuevas",
    "src": "B230:10460",
    "carry": "exact",
-   "long": "I can't find any new bloodstains."
+   "long": "No puedo encontrar nuevas manchas de￥sangre."
   },
   {
    "off": 10586,
    "budget": 33,
-   "en": "All right. I'll check.",
+   "en": "Está bien, lo comprobaré.",
    "src": "B230:10489",
    "carry": "exact"
   },
   {
    "off": 10619,
    "budget": 39,
-   "en": "I'll check now. Be careful.",
+   "en": "Lo comprobaré ahora, ten cuidado.",
    "src": "B230:10522",
    "carry": "exact"
   },
   {
    "off": 10658,
    "budget": 37,
-   "en": "I'll check it. Ready?",
+   "en": "Lo comprobaré. ¿Listo?",
    "src": "B230:10561",
    "carry": "exact"
   },
   {
    "off": 10695,
    "budget": 33,
-   "en": "No luck. Nothing there.",
+   "en": "No hay suerte.",
    "src": "B230:10598",
    "carry": "exact"
   },
   {
    "off": 10728,
    "budget": 25,
-   "en": "So... not there.",
+   "en": "Así que... no está ahí.",
    "src": "B230:10631",
    "carry": "exact",
-   "long": "As I thought. He's not here."
+   "long": "Como pensé, no está aquí."
   },
   {
    "off": 10753,
    "budget": 43,
-   "en": "Oh! No, there's nothing there.",
+   "en": "No, no hay nada ahí.",
    "src": "B230:10656",
    "carry": "exact"
   },
   {
    "off": 10796,
    "budget": 25,
-   "en": "He's not here.",
+   "en": "No está aquí.",
    "src": "B230:10699",
    "carry": "exact"
   },
   {
    "off": 10821,
    "budget": 31,
-   "en": "We already checked there.",
+   "en": "Ya hemos comprobado allí.",
    "src": "B230:10724",
    "carry": "exact"
   },
   {
    "off": 10852,
    "budget": 27,
-   "en": "He wasn't there.",
+   "en": "Él no estaba allí.",
    "src": "B230:10755",
    "carry": "exact"
   },
   {
    "off": 10879,
    "budget": 33,
-   "en": "I'll look, just to be sure.",
+   "en": "Miraré, solo para estar seguro.",
    "src": "B230:10782",
    "carry": "exact"
   },
   {
    "off": 10912,
    "budget": 27,
-   "en": "I'll take another look.",
+   "en": "Voy a echar otro vistazo.",
    "src": "B230:10815",
    "carry": "exact"
   },
   {
    "off": 10939,
    "budget": 37,
-   "en": "No sign of the Snatcher.",
+   "en": "No hay rastro del Snatcher.",
    "src": "B230:10842",
    "carry": "exact"
   },
   {
    "off": 10976,
    "budget": 41,
-   "en": "...No trace of the Snatcher either.",
+   "en": "Tampoco hay rastro del Snatcher.",
    "src": "B230:10879",
    "carry": "candidate_ok",
    "en_candidate": "...No trace of the Snatcher either.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "I can't find any trace of the￥Snatcher, either."
+   "long": "Tampoco encuentro ningún rastro del￥Snatcher."
   },
   {
    "off": 11017,
    "budget": 41,
-   "en": "There's no sign of the Snatcher￥here.",
+   "en": "No hay rastro del Snatcher aquí.",
    "src": "B230:10922",
    "carry": "candidate_ok",
    "en_candidate": "There's no sign of the Snatcher￥here.",
@@ -1332,177 +1365,183 @@
   {
    "off": 11058,
    "budget": 31,
-   "en": "No bloodstain anywhere.",
+   "en": "No hay manchas de sangre en",
    "src": "B230:10965",
    "carry": "exact",
-   "long": "I don't see any bloodstains￥anywhere."
+   "long": "No veo manchas de sangre en ninguna￥parte."
   },
   {
    "off": 11089,
    "budget": 33,
-   "en": "No bloodstain found.",
+   "en": "No encontramos manchas de",
    "src": "B230:10996",
    "carry": "candidate_ok",
    "en_candidate": "No bloodstain found.",
    "sim": 0.97,
-   "long": "I can't find anything that looks￥like blood."
+   "long": "No puedo encontrar nada que parezca￥sangre."
   },
   {
    "off": 11122,
    "budget": 43,
-   "en": "No. Nothing that looks like blood.",
+   "en": "No, nada que parezca sangre.",
    "src": "B230:11027",
    "carry": "exact"
   },
   {
    "off": 11165,
    "budget": 53,
-   "en": "He's wounded. There must be blood￥somewhere.",
+   "en": "Debe haber sangre en algún lugar.",
    "src": "B230:11070",
    "carry": "exact"
   },
   {
    "off": 11218,
    "budget": 45,
-   "en": "That's strange. I'm sure I hit him.",
+   "en": "Eso es extraño, estoy seguro de que lo",
    "src": "B230:11123",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso es extraño, estoy seguro de que lo￥golpeé."
   },
   {
    "off": 11263,
    "budget": 29,
-   "en": "He's not here anymore.",
+   "en": "Ya no está aquí.",
    "src": "B230:11168",
    "carry": "exact"
   },
   {
    "off": 11292,
    "budget": 29,
-   "en": "He's not in this room.",
+   "en": "No está en esta habitación.",
    "src": "B230:11197",
    "carry": "exact"
   },
   {
    "off": 11321,
    "budget": 29,
-   "en": "The Snatcher is elsewhere.",
+   "en": "El Snatcher está en otro",
    "src": "B230:11226",
    "carry": "exact",
-   "long": "The Snatcher is in another room."
+   "long": "El Snatcher está en otra habitación."
   },
   {
    "off": 11350,
    "budget": 29,
-   "en": "Same however often I look...",
+   "en": "Lo mismo a pesar de las",
    "src": "B230:11255",
    "carry": "exact",
-   "long": "Checking again won't change￥anything."
+   "long": "Revisar no cambiará nada."
   },
   {
    "off": 11379,
    "budget": 21,
-   "en": "Same result...",
+   "en": "El mismo resultado..",
    "src": "B230:11284",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El mismo resultado..."
   },
   {
    "off": 11400,
    "budget": 55,
-   "en": "No movement detected. We appear to￥be alone.",
+   "en": "No se detectó movimiento. Parecemos￥estar solos.",
    "src": "B230:11305",
    "carry": "exact"
   },
   {
    "off": 11455,
    "budget": 33,
-   "en": "No motion readings but ours.",
+   "en": "No hay lecturas de movimiento",
    "src": "B230:11360",
    "carry": "exact",
-   "long": "I detect no movement except our own."
+   "long": "No detecto ningún movimiento, excepto el￥nuestro."
   },
   {
    "off": 11488,
    "budget": 23,
-   "en": "No movement detected.",
+   "en": "No se detectó",
    "src": "B230:11393",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No se detectó movimiento."
   },
   {
    "off": 11511,
    "budget": 59,
-   "en": "Nothing is moving except the ceiling￥fan.",
+   "en": "Nada se mueve excepto el ventilador del￥techo.",
    "src": "B230:11416",
    "carry": "exact"
   },
   {
    "off": 11570,
    "budget": 61,
-   "en": "At a time like this? Let's find the￥chief! The Snatcher!",
+   "en": "En un momento como este, vamos a encontrar al jefe, el",
    "src": "B230:11475",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿En un momento como este? Vamos a￥encontrar al jefe, el Snatcher."
   },
   {
    "off": 11631,
    "budget": 63,
-   "en": "There's no time! We have to find the￥Snatcher, quickly!",
+   "en": "¡No hay tiempo! ¡Tenemos que encontrar￥al Snatcher, ya!",
    "src": "B230:11536",
    "carry": "exact"
   },
   {
    "off": 11694,
    "budget": 49,
-   "en": "Shouldn't finding the Snatcher come￥first?",
+   "en": "¿No debería encontrar al Snatcher ser lo",
    "src": "B230:11599",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿No debería encontrar al Snatcher ser lo￥primero?"
   },
   {
    "off": 11743,
    "budget": 35,
-   "en": "Record the case so far?",
+   "en": "¿Registrar el caso hasta ahora?",
    "src": "B230:11646",
    "carry": "exact",
-   "long": "Would you like to record our￥progress so far?"
+   "long": "¿Quiere registrar nuestro progreso hasta￥ahora?"
   },
   {
    "off": 11778,
    "budget": 41,
-   "en": "I'll save our progress so far.",
+   "en": "Salvaré nuestro progreso hasta ahora.",
    "src": "B230:11681",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a guardar nuestro progreso hasta￥ahora."
   },
   {
    "off": 11819,
    "budget": 13,
-   "en": "Don't save",
+   "en": "No guardar",
    "src": "B230:11722",
    "carry": "exact"
   },
   {
    "off": 11832,
    "budget": 13,
-   "en": "Continue",
+   "en": "Continuar",
    "src": "B230:11735",
    "carry": "exact"
   },
   {
    "off": 11845,
    "budget": 31,
-   "en": "Resuming the investigation.",
+   "en": "Reanudar la investigación.",
    "src": "B230:11748",
    "carry": "exact"
   },
   {
    "off": 11876,
    "budget": 13,
-   "en": "Quit game",
+   "en": "Salir",
    "src": "B230:11779",
    "carry": "exact"
   },
   {
    "off": 11889,
    "budget": 33,
-   "en": "Ending the investigation.",
+   "en": "Terminando la investigación.",
    "src": "B230:11792",
    "carry": "exact"
   },

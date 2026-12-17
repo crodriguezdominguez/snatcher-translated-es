@@ -52,8 +52,8 @@ if hasattr(sys.stdout, "reconfigure"):
 
 import satgfx
 
-PAGES_JSON = os.path.join(ROOT, "ps1", "translation", "gfx_pages.json")
-DISCLAIMER_JSON = os.path.join(ROOT, "ps1", "translation", "disclaimer.json")
+PAGES_JSON = os.path.join(ROOT, "saturn", "translation", "gfx_pages.json")
+DISCLAIMER_JSON = os.path.join(ROOT, "saturn", "translation", "disclaimer.json")
 PREVIEW_DIR = os.path.join(WORK, "saturn", "gfx", "pages")
 FONT = "msgothic.ttc"
 

@@ -23,15 +23,15 @@
   {
    "off": 6314,
    "budget": 37,
-   "en": "Gillian, your apartment block.",
+   "en": "Gillian, tu cuartel.",
    "src": "B1A0:6008",
    "carry": "exact",
-   "long": "We're outside your apartment￥building, Gillian."
+   "long": "Estamos afuera de tu edificio, Gillian."
   },
   {
    "off": 6351,
    "budget": 49,
-   "en": "Perhaps the fortune teller was￥right?",
+   "en": "¿Tal vez el adivino tenía razón?",
    "src": "B1A0:6045",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -39,7 +39,7 @@
   {
    "off": 6400,
    "budget": 21,
-   "en": "I hope so.",
+   "en": "Espero que así sea.",
    "src": "B1A0:6092",
    "carry": "exact"
   },
@@ -48,43 +48,45 @@
    "budget": 5,
    "en": "Move",
    "src": "B1A0:6113",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Moverse"
   },
   {
    "off": 6426,
    "budget": 9,
-   "en": "Get in",
+   "en": "Subir",
    "src": "B1A0:6118",
    "carry": "exact",
-   "long": "Board Tricycle"
+   "long": "Subir al triciclo"
   },
   {
    "off": 6435,
    "budget": 43,
-   "en": "Are you leaving already, Gillian?",
+   "en": "¿Ya te vas, Gillian?",
    "src": "B1A0:6127",
    "carry": "exact"
   },
   {
    "off": 6478,
    "budget": 51,
-   "en": "Let's catch whoever broke into your￥apartment.",
+   "en": "Vamos a atrapar a quien haya entrado en su",
    "src": "B1A0:6170",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Vamos a atrapar a quien haya entrado en￥tu apartamento."
   },
   {
    "off": 6529,
    "budget": 9,
-   "en": "Go in",
+   "en": "Entrar",
    "src": "B1A0:6219",
    "carry": "exact",
-   "long": "Go inside"
+   "long": "Entrar"
   },
   {
    "off": 6538,
    "budget": 31,
-   "en": "I'll open the door. Ready?",
+   "en": "Voy a abrir la puerta. ¿Listo?",
    "src": "B1A0:6228",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -92,52 +94,55 @@
   {
    "off": 6569,
    "budget": 29,
-   "en": "Ready! Open it!",
+   "en": "¡Está listo, abre!",
    "src": "B1A0:6257",
    "carry": "exact"
   },
   {
    "off": 6598,
    "budget": 5,
-   "en": "Look",
+   "en": "Mira",
    "src": "B1A0:6286",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Mirar"
   },
   {
    "off": 6603,
    "budget": 11,
-   "en": "Apartments",
+   "en": "Apartament",
    "src": "B1A0:6291",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Apartamentos"
   },
   {
    "off": 6614,
    "budget": 83,
-   "en": "Gillian's flats, no mistake.￥Your window shows from here.",
+   "en": "Los pisos de Gillian, sin equivocarse.",
    "src": "B1A0:6302",
    "carry": "rebroken",
-   "long": "This is definitely your building,￥Gillian. We can see your apartment￥window from here.",
+   "long": "Este es definitivamente tu edificio,￥podemos ver tu ventana desde aquí.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 6697,
    "budget": 41,
-   "en": "The flat the government gave you.",
+   "en": "El apartamento que el gobierno te dio.",
    "src": "B1A0:6381",
    "carry": "exact",
-   "long": "It's the apartment the government￥provided for you."
+   "long": "Es el apartamento que el gobierno te￥proporcionó."
   },
   {
    "off": 6738,
    "budget": 7,
-   "en": "Around",
+   "en": "Alrede",
    "src": "B1A0:6422",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Alrededores"
   },
   {
    "off": 6745,
    "budget": 47,
-   "en": "There aren't many people out at this￥hour.",
+   "en": "No hay mucha gente afuera a esta hora.",
    "src": "B1A0:6429",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -145,38 +150,39 @@
   {
    "off": 6792,
    "budget": 29,
-   "en": "No odd cars on the road.",
+   "en": "No hay coches extraños en la",
    "src": "B1A0:6474",
    "carry": "exact",
-   "long": "No suspicious vehicles on the￥street, either."
+   "long": "Tampoco hay vehículos sospechosos en la￥calle."
   },
   {
    "off": 6821,
    "budget": 15,
-   "en": "Gillian's room",
+   "en": "La habitación",
    "src": "B1A0:6503",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cuarto de Gillian"
   },
   {
    "off": 6836,
    "budget": 59,
-   "en": "Hard to see from here, but￥a light is certainly on.",
+   "en": "Es difícil de ver desde aquí, pero una luz está encendida.",
    "src": "B1A0:6518",
    "carry": "rebroken",
-   "long": "It's hard to see from here, but the￥light is definitely on.",
+   "long": "Es difícil ver desde aquí, pero la luz￥está encendida.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 6895,
    "budget": 27,
-   "en": "Could it be Catherine?",
+   "en": "¿Podría ser Catherine?",
    "src": "B1A0:6575",
    "carry": "exact"
   },
   {
    "off": 6922,
    "budget": 79,
-   "en": "Stay alert. The Snatchers may have￥followed us.",
+   "en": "Cuidado, los Snatchers pueden habernos￥seguido.",
    "src": "B1A0:6602",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -184,76 +190,78 @@
   {
    "off": 7001,
    "budget": 25,
-   "en": "Someone is in the room.",
+   "en": "Alguien está en la",
    "src": "B1A0:6679",
    "carry": "exact",
-   "long": "Someone seems to be in your￥apartment."
+   "long": "Parece que alguien está en tu￥apartamento."
   },
   {
    "off": 7026,
    "budget": 7,
-   "en": "Check",
+   "en": "Examin",
    "src": "B1A0:6704",
    "carry": "exact",
-   "long": "Investigate"
+   "long": "Investigar"
   },
   {
    "off": 7033,
    "budget": 59,
-   "en": "The security system is on. No sign￥of anything unusual.",
+   "en": "El sistema de seguridad está encendido, no hay señales de",
    "src": "B1A0:6711",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El sistema de seguridad está activo, no￥hay indicios de nada raro."
   },
   {
    "off": 7092,
    "budget": 35,
-   "en": "Nothing tripped the guard system?",
+   "en": "¿Nada hizo caer el sistema de",
    "src": "B1A0:6770",
    "carry": "exact",
-   "long": "How did they get past the security￥system?"
+   "long": "¿Cómo pasaron por el sistema de￥seguridad?"
   },
   {
    "off": 7127,
    "budget": 35,
-   "en": "I don't see any unusual traces.",
+   "en": "No veo rastros inusuales.",
    "src": "B1A0:6805",
    "carry": "exact"
   },
   {
    "off": 7162,
    "budget": 51,
-   "en": "No suspicious person or motion￥about.",
+   "en": "Ninguna persona sospechosa o movimiento alrededor.",
    "src": "B1A0:6840",
    "carry": "rebroken",
-   "long": "No suspicious people or movement￥detected nearby.",
+   "long": "No se detectan personas sospechosas ni￥movimientos cerca.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 7213,
    "budget": 67,
-   "en": "I can't limit the motion sensor's￥range to your apartment alone.",
+   "en": "No puedo limitar el alcance del sensor de movimiento a su",
    "src": "B1A0:6889",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No puedo ajustar el rango del sensor de￥movimiento solo al apartamento."
   },
   {
    "off": 7280,
    "budget": 27,
-   "en": "The infrared sensor, then?",
+   "en": "¿Entonces el sensor",
    "src": "B1A0:6956",
    "carry": "exact",
-   "long": "What about the infrared sensor?"
+   "long": "¿Y el sensor infrarrojo?"
   },
   {
    "off": 7307,
    "budget": 53,
-   "en": "Nothing. No one seems to be near the￥window.",
+   "en": "Nada. Nadie parece estar cerca de la￥ventana.",
    "src": "B1A0:6983",
    "carry": "exact"
   },
   {
    "off": 7360,
    "budget": 37,
-   "en": "I can't check from here.",
+   "en": "No puedo comprobarlo desde aquí.",
    "src": "B1A0:7036",
    "carry": "exact"
   },
@@ -263,127 +271,136 @@
    "en": "Dr",
    "src": "B1A0:7073",
    "carry": "exact",
-   "long": "Door"
+   "long": "Puerta"
   },
   {
    "off": 7400,
    "budget": 47,
-   "en": "Metal, check my apartment door from￥here.",
+   "en": "Metal, revisa la puerta de mi apartamento",
    "src": "B1A0:7076",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Metal, revisa la puerta de mi￥apartamento desde aquí."
   },
   {
    "off": 7447,
    "budget": 57,
-   "en": "Understood.￥Entering the block's security.",
+   "en": "Entendido, entrando a la seguridad del￥bloque.",
    "src": "B1A0:7123",
    "carry": "exact",
-   "long": "Understood. I'll access the￥building's security system."
+   "long": "Entendido. Accederé al sistema de￥seguridad del edificio."
   },
   {
    "off": 7504,
    "budget": 33,
-   "en": "The door isn't locked, Gillian.",
+   "en": "La puerta no está cerrada.",
    "src": "B1A0:7180",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La puerta no está cerrada, Gillian."
   },
   {
    "off": 7537,
    "budget": 29,
-   "en": "No sign of forcing either.",
+   "en": "Tampoco hay señales de",
    "src": "B1A0:7213",
    "carry": "exact",
-   "long": "There are no signs of forced entry."
+   "long": "No hay signos de entrada forzada."
   },
   {
    "off": 7566,
    "budget": 49,
-   "en": "What?! I'm sure I locked it!",
+   "en": "¡¿Qué?! ¡Seguro que lo cerré!",
    "src": "B1A0:7242",
    "carry": "exact"
   },
   {
    "off": 7615,
    "budget": 5,
-   "en": "Item",
+   "en": "Obje",
    "src": "B1A0:7291",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Objeto"
   },
   {
    "off": 7620,
    "budget": 7,
-   "en": "Lookω",
+   "en": "Mirar",
    "src": "B1A0:6286",
    "carry": "candidate_edit",
    "en_candidate": "Look",
    "sim": 0.8,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label",
+   "long": "Mirarω"
   },
   {
    "off": 7627,
    "budget": 9,
-   "en": "Investigateω",
+   "en": "Investig",
    "src": "B1A0:6704",
    "carry": "candidate_edit",
    "en_candidate": "Check",
    "sim": 0.86,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the label; re-adapted 2026-09-30: PS1 label (long 'Investigate') + ω kept after it",
+   "long": "Investigarω"
   },
   {
    "off": 7636,
    "budget": 15,
-   "en": "Use Metal Gear",
+   "en": "Usar Metal",
    "src": "B1A0:7296",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Usar Metal Gear"
   },
   {
    "off": 7651,
    "budget": 11,
-   "en": "Save",
+   "en": "Guardar",
    "src": "B1A0:7311",
    "carry": "exact"
   },
   {
    "off": 7662,
    "budget": 37,
-   "en": "I'll save our progress so far.",
+   "en": "Salvaré nuestro progreso hasta",
    "src": "B1A0:7322",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a guardar nuestro progreso hasta￥ahora."
   },
   {
    "off": 7699,
    "budget": 25,
-   "en": "Gillian's living room.",
+   "en": "En la sala de estar de",
    "src": "B1A0:7359",
    "carry": "exact",
-   "long": "Your living room, Gillian.＠Ｃ"
+   "long": "Tu sala de estar, Gillian.＠Ｃ"
   },
   {
    "off": 7724,
    "budget": 11,
-   "en": "Enter bath",
+   "en": "Entrar en",
    "src": "B1A0:7384",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entrar en el baño"
   },
   {
    "off": 7735,
    "budget": 33,
-   "en": "Let's search this room first.",
+   "en": "Vamos a buscar en esta",
    "src": "B1A0:7395",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Vamos a buscar en esta habitación￥primero."
   },
   {
    "off": 7768,
    "budget": 57,
-   "en": "Don't rush, Gillian.￥After we search this room.",
+   "en": "No te apresures, Gillian, después de que revisemos esta",
    "src": "B1A0:7428",
    "carry": "exact",
-   "long": "Don't rush, Gillian. We need to￥search this room first."
+   "long": "No te apresures, Gillian. Primero￥tenemos que buscar en esta habitación."
   },
   {
    "off": 7825,
    "budget": 93,
-   "en": "If an enemy broke in, they may have￥set a trap.",
+   "en": "Si un enemigo ha entrado, pueden haber￥puesto una trampa.",
    "src": "B1A0:7485",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -391,50 +408,51 @@
   {
    "off": 7918,
    "budget": 9,
-   "en": "Go out",
+   "en": "Salir",
    "src": "B1A0:7574",
    "carry": "exact"
   },
   {
    "off": 7927,
    "budget": 5,
-   "en": "Room",
+   "en": "Sala",
    "src": "B1A0:7583",
    "carry": "exact",
-   "long": "Inside"
+   "long": "Interior"
   },
   {
    "off": 7932,
    "budget": 33,
-   "en": "Nobody seems to be in this room.",
+   "en": "Nadie parece estar en esta",
    "src": "B1A0:7588",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Nadie parece estar en esta habitación."
   },
   {
    "off": 7965,
    "budget": 61,
-   "en": "There's no one here, and nowhere to￥hide.",
+   "en": "No hay nadie aquí, y no hay dónde￥esconderse.",
    "src": "B1A0:7621",
    "carry": "exact"
   },
   {
    "off": 8026,
    "budget": 51,
-   "en": "Odd...￥chairs and things sit a little￥off.",
+   "en": "Extraño... las sillas y las cosas se sientan un",
    "src": "B1A0:7682",
    "carry": "exact",
-   "long": "Strange. The chair and a few small￥things have been moved."
+   "long": "Extraño. La silla y algunas cosas￥pequeñas se han movido."
   },
   {
    "off": 8077,
    "budget": 41,
-   "en": "Traces of things being moved...",
+   "en": "Trazas de cosas que se mueven...",
    "src": "B1A0:7733",
    "carry": "candidate_ok",
    "en_candidate": "Traces of things being moved...",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "The chair and some small objects￥have clearly been moved."
+   "long": "La silla y algunos objetos pequeños han￥sido claramente movidos."
   },
   {
    "off": 8118,
@@ -442,76 +460,76 @@
    "en": "Fl",
    "src": "B1A0:7776",
    "carry": "exact",
-   "long": "Floor"
+   "long": "Suelo"
   },
   {
    "off": 8121,
    "budget": 41,
-   "en": "Faint footprints on the carpet.",
+   "en": "Huellas débiles en la alfombra.",
    "src": "B1A0:7779",
    "carry": "exact",
-   "long": "There are faint footprints in the￥carpet."
+   "long": "Hay huellas débiles en la alfombra."
   },
   {
    "off": 8162,
    "budget": 37,
-   "en": "Plainly not your shoe prints.",
+   "en": "Claramente no sus huellas de los",
    "src": "B1A0:7820",
    "carry": "exact",
-   "long": "They're clearly different from your￥shoe prints, Gillian."
+   "long": "Claramente son diferentes de tus huellas￥de zapatos, Gillian."
   },
   {
    "off": 8199,
    "budget": 35,
-   "en": "No sign the room was ransacked.",
+   "en": "No hay señales de que la habitació",
    "src": "B1A0:7857",
    "carry": "exact",
-   "long": "The room doesn't appear to have been￥ransacked."
+   "long": "La habitación no parece haber sido￥saqueada."
   },
   {
    "off": 8234,
    "budget": 71,
-   "en": "The sofa is still warm.￥Someone sat there moments ago.",
+   "en": "El sofá todavía está caliente. Alguien se sentó allí hace unos",
    "src": "B1A0:7892",
    "carry": "exact",
-   "long": "The sofa is still warm. Someone was￥sitting here until very recently."
+   "long": "El sofá todavía está caliente. Alguien￥estaba sentado aquí hasta hace poco."
   },
   {
    "off": 8305,
    "budget": 37,
-   "en": "Nothing taken, by the look?",
+   "en": "¿No se tomó nada, según parece?",
    "src": "B1A0:7963",
    "carry": "exact",
-   "long": "Nothing seems to be missing, at￥least."
+   "long": "Al menos no parece haber faltado nada."
   },
   {
    "off": 8342,
    "budget": 29,
-   "en": "No motion in the room.",
+   "en": "No hay movimiento en la",
    "src": "B1A0:8000",
    "carry": "exact",
-   "long": "No movement detected inside the￥room."
+   "long": "No se detectó movimiento dentro de la￥habitación."
   },
   {
    "off": 8371,
    "budget": 5,
-   "en": "Step",
+   "en": "Paso",
    "src": "B1A0:8029",
    "carry": "exact",
-   "long": "Footprints"
+   "long": "Huellas"
   },
   {
    "off": 8376,
    "budget": 53,
-   "en": "Quite a sharp mark.￥As if weight bore on a point.",
+   "en": "Es una marca muy fuerte, como si el peso se apertara",
    "src": "B1A0:8034",
    "carry": "exact",
-   "long": "The impressions are very sharp, as￥if the weight was concentrated at a￥single point."
+   "long": "Las impresiones son muy agudas, como si￥el peso estuviera concentrado en un solo￥punto."
   },
   {
    "off": 8429,
    "budget": 25,
-   "en": "Sharp? A Snatcher?",
+   "en": "¿Afilado? ¿Un Snatcher?",
    "src": "B1A0:8087",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -519,9 +537,10 @@
   {
    "off": 8454,
    "budget": 37,
-   "en": "So it wasn't Catherine after all?",
+   "en": "¿Entonces no fue Catherine después",
    "src": "B1A0:8110",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Entonces no fue Catherine después de￥todo?"
   },
   {
    "off": 8491,
@@ -533,193 +552,197 @@
   {
    "off": 8504,
    "budget": 19,
-   "en": "It's possible.",
+   "en": "Eso es posible.",
    "src": "B1A0:8160",
    "carry": "exact"
   },
   {
    "off": 8523,
    "budget": 29,
-   "en": "The prints lead to the bath.",
+   "en": "Las huellas llevan al baño.",
    "src": "B1A0:8179",
    "carry": "exact",
-   "long": "The footprints lead to the bathroom."
+   "long": "Las huellas conducen al baño."
   },
   {
    "off": 8552,
    "budget": 11,
-   "en": "Listen",
+   "en": "Escuchar",
    "src": "B1A0:8208",
    "carry": "exact"
   },
   {
    "off": 8563,
    "budget": 33,
-   "en": "The sound comes from the bath.",
+   "en": "El sonido proviene del baño.",
    "src": "B1A0:8219",
    "carry": "exact",
-   "long": "The sound is coming from the￥bathroom."
+   "long": "El sonido viene del baño."
   },
   {
    "off": 8596,
    "budget": 33,
-   "en": "The sound is from the bath...",
+   "en": "El sonido es del baño...",
    "src": "B1A0:8252",
    "carry": "exact",
-   "long": "The sound definitely comes from the￥bathroom."
+   "long": "El sonido definitivamente viene del￥baño."
   },
   {
    "off": 8629,
    "budget": 11,
-   "en": "Sniff",
+   "en": "Olfatear",
    "src": "B1A0:8285",
    "carry": "exact"
   },
   {
    "off": 8640,
    "budget": 23,
-   "en": "Hm? A smell...",
+   "en": "Un olor...",
    "src": "B1A0:8296",
    "carry": "rebroken",
-   "long": "Hmm? I smell something.",
+   "long": "Huelo algo.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8663,
    "budget": 19,
-   "en": "Snow Cedar?",
+   "en": "¿cedro de las",
    "src": "B1A0:8317",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cedro de las nieves?"
   },
   {
    "off": 8682,
    "budget": 37,
-   "en": "I can't tell... a smell I know.",
+   "en": "No puedo distinguir... un olor que",
    "src": "B1A0:8336",
    "carry": "exact",
-   "long": "I don't know. I've smelled it￥somewhere before."
+   "long": "No lo sé, ya lo he olido antes."
   },
   {
    "off": 8719,
    "budget": 51,
-   "en": "Sniff... something smells.￥Something's there?!",
+   "en": "Olor... algo huele. ¿Hay algo ahí?",
    "src": "B1A0:8373",
    "carry": "exact",
-   "long": "Sniff, sniff. Yes, there's a smell.￥Something's here!"
+   "long": "Sí, hay un olor. ¡Algo está aquí!"
   },
   {
    "off": 8770,
    "budget": 49,
-   "en": "Don't you want to know what￥that noise is!",
+   "en": "¿No quieres saber qué es ese ruido?",
    "src": "B1A0:8424",
    "carry": "rebroken",
-   "long": "Aren't you going to find out what's￥making that noise, Gillian?",
+   "long": "¿No vas a averiguar qué hace ese ruido,￥Gillian?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 8819,
    "budget": 47,
-   "en": "Gillian! You can't keep running￥away.",
+   "en": "Gillian, no puedes seguir huyendo.",
    "src": "B1A0:8471",
    "carry": "exact"
   },
   {
    "off": 8866,
    "budget": 47,
-   "en": "The enemy can't escape! Be brave!",
+   "en": "¡El enemigo no puede escapar!",
    "src": "B1A0:8518",
    "carry": "exact"
   },
   {
    "off": 8913,
    "budget": 21,
-   "en": "Gillian's bathroom.",
+   "en": "El baño de Gillian.",
    "src": "B1A0:8565",
    "carry": "exact",
-   "long": "Your bathroom, Gillian."
+   "long": "Tu baño, Gillian."
   },
   {
    "off": 8934,
    "budget": 51,
-   "en": "Whew, it's stuffy in here. The￥room's hot.",
+   "en": "Es muy entorpecido aquí, la habitación está",
    "src": "B1A0:8586",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Uf, hace calor aquí, el cuarto está muy￥cargado."
   },
   {
    "off": 8985,
    "budget": 31,
-   "en": "Something's in the shower!",
+   "en": "¡Hay algo en la ducha!",
    "src": "B1A0:8635",
    "carry": "exact",
-   "long": "There's something in the shower￥booth!"
+   "long": "¡Hay algo en la cabina de ducha!"
   },
   {
    "off": 9016,
    "budget": 59,
-   "en": "No one in sight. They must be in the￥shower booth.",
+   "en": "No hay nadie a la vista, deben estar en￥la ducha.",
    "src": "B1A0:8666",
    "carry": "exact"
   },
   {
    "off": 9075,
    "budget": 41,
-   "en": "Underwear on the floor.￥Whose is it?",
+   "en": "La ropa interior en el suelo. ¿De quién",
    "src": "B1A0:8725",
    "carry": "exact",
-   "long": "There's underwear on the floor.￥Whose could it be?"
+   "long": "Hay ropa interior en el suelo. ¿De quién￥podría ser?"
   },
   {
    "off": 9116,
    "budget": 23,
-   "en": "Your taste, Gillian?",
+   "en": "¿Tu gusto, Gillian?",
    "src": "B1A0:8766",
    "carry": "exact",
-   "long": "Is this your taste, Gillian?"
+   "long": "¿Este es tu gusto, Gillian?"
   },
   {
    "off": 9139,
    "budget": 25,
-   "en": "Daft! No idea!",
+   "en": "¡No tengo idea!",
    "src": "B1A0:8789",
    "carry": "rebroken",
-   "long": "Don't be ridiculous! I don't know￥anything about it!",
+   "long": "¡No seas ridículo, no sé nada de esto!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9164,
    "budget": 31,
-   "en": "Oh, something on the floor.",
+   "en": "Oh, algo en el suelo.",
    "src": "B1A0:8812",
    "carry": "exact",
-   "long": "Oh, there's something on the floor."
+   "long": "Ah, hay algo en el suelo."
   },
   {
    "off": 9195,
    "budget": 25,
-   "en": "Something on the floor.",
+   "en": "Hay algo en el suelo.",
    "src": "B1A0:8843",
    "carry": "exact",
-   "long": "Something is lying on the floor."
+   "long": "Algo está tirado en el suelo."
   },
   {
    "off": 9220,
    "budget": 15,
-   "en": "Shower booth",
+   "en": "Cabina de",
    "src": "B1A0:8868",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Cabina de ducha"
   },
   {
    "off": 9235,
    "budget": 59,
-   "en": "The privacy glass is down. I can't￥tell what's inside.",
+   "en": "El vidrio de privacidad está abajo, no sé qué hay adentro.",
    "src": "B1A0:8883",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "El cristal de privacidad está abajo, no￥veo qué hay dentro."
   },
   {
    "off": 9294,
    "budget": 49,
-   "en": "The window displays an Occupied￥sign.",
+   "en": "La ventana muestra un cartel de ocupado.",
    "src": "B1A0:8942",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -727,134 +750,136 @@
   {
    "off": 9343,
    "budget": 5,
-   "en": "Wear",
+   "en": "Desg",
    "src": "B1A0:8989",
    "carry": "exact",
-   "long": "Underwear"
+   "long": "Ropa interior"
   },
   {
    "off": 9348,
    "budget": 29,
-   "en": "Hmm... pretty underwear.",
+   "en": "Hmm... muy buena ropa",
    "src": "B1A0:8994",
    "carry": "exact",
-   "long": "Well now... that's cute underwear."
+   "long": "Bueno, ahora... eso es ropa interior￥mona."
   },
   {
    "off": 9377,
    "budget": 49,
-   "en": "Why is underwear like this in my￥apartment?",
+   "en": "¿Por qué hay ropa interior así en mi",
    "src": "B1A0:9023",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Por qué hay ropa interior así en mi￥apartamento?"
   },
   {
    "off": 9426,
    "budget": 37,
-   "en": "Playing innocent, are we, Gillian?",
+   "en": "¿Estamos jugando a ser inocentes,",
    "src": "B1A0:9070",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Jugando a ser inocente, eh, Gillian?"
   },
   {
    "off": 9463,
    "budget": 55,
-   "en": "There is a motion response.￥In this room, indeed.",
+   "en": "Hay una respuesta de movimiento en esta sala, de",
    "src": "B1A0:9107",
    "carry": "exact",
-   "long": "Motion detected. There's definitely￥something moving in this room."
+   "long": "Se detectó movimiento, definitivamente￥hay algo moviéndose en esta habitación."
   },
   {
    "off": 9518,
    "budget": 37,
-   "en": "Room heat and damp rising oddly.",
+   "en": "El calor y la humedad de la habitaci",
    "src": "B1A0:9162",
    "carry": "exact",
-   "long": "The temperature and humidity in here￥are rising abnormally."
+   "long": "La temperatura y la humedad aquí están￥subiendo anormalmente."
   },
   {
    "off": 9555,
    "budget": 37,
-   "en": "Nothing but that underwear.",
+   "en": "Sólo esa ropa interior.",
    "src": "B1A0:9199",
    "carry": "exact",
-   "long": "Nothing here except the underwear we￥saw."
+   "long": "No hay nada aquí excepto la ropa￥interior que vimos."
   },
   {
    "off": 9592,
    "budget": 55,
-   "en": "Are those ＠赤panties? A b-bra?＠白",
+   "en": "¿Son esos? ＠赤¿Pantalones, B-bra?＠白",
    "src": "B1A0:9236",
    "carry": "exact"
   },
   {
    "off": 9647,
    "budget": 7,
-   "en": "What?",
+   "en": "¿Qué?",
    "src": "B1A0:9291",
    "carry": "exact"
   },
   {
    "off": 9654,
    "budget": 41,
-   "en": "U-Underwear! Women's underwear!",
+   "en": "Ropa de interior femenina.",
    "src": "B1A0:9298",
    "carry": "exact"
   },
   {
    "off": 9695,
    "budget": 13,
-   "en": "Women's!",
+   "en": "¡Las mujeres",
    "src": "B1A0:9339",
    "carry": "exact",
-   "long": "Women's underwear!"
+   "long": "Ropa de interior femenina."
   },
   {
    "off": 9708,
    "budget": 27,
-   "en": "Women's underwear there.",
+   "en": "La ropa interior femenina",
    "src": "B1A0:9352",
    "carry": "exact",
-   "long": "Women's underwear is lying on the￥floor."
+   "long": "La ropa interior de las mujeres está￥tirada en el suelo."
   },
   {
    "off": 9735,
    "budget": 83,
-   "en": "By the thermo sensor it holds heat.￥Hot water is in use, it seems.",
+   "en": "Por el sensor del termo tiene calor. El￥agua caliente está en uso, parece.",
    "src": "B1A0:9379",
    "carry": "rebroken",
-   "long": "The thermal sensor shows a heat￥source. Someone appears to be using￥hot water.",
+   "long": "El sensor térmico muestra una fuente de￥calor. Alguien parece estar usando agua￥caliente.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9818,
    "budget": 35,
-   "en": "Motion response within! Moving.",
+   "en": "¡Respuesta de movimiento dentro!",
    "src": "B1A0:9460",
    "carry": "rebroken",
-   "long": "Motion detected inside! It's moving!",
+   "long": "¡Se detecta movimiento dentro! ¡Está￥moviéndose!",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9853,
    "budget": 19,
-   "en": "Silk underwear.",
+   "en": "Ropa de seda.",
    "src": "B1A0:9493",
    "carry": "exact",
-   "long": "It's silk underwear."
+   "long": "Es ropa interior de seda."
   },
   {
    "off": 9872,
    "budget": 85,
-   "en": "The owner clearly minds￥how she dresses.￥A woman's last weapon.",
+   "en": "La dueña claramente se preocupa por cómo￥se viste, el último arma de una mujer.",
    "src": "B1A0:9512",
    "carry": "rebroken",
-   "long": "I can predict the owner is someone￥who takes a good deal of care over￥how she dresses. Underwear is a￥woman's ultimate weapon, you see.",
+   "long": "Puedo deducir que su dueño es alguien￥que se preocupa mucho por cómo se viste.￥La ropa interior es el arma definitiva￥de una mujer, ya sabes.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9957,
    "budget": 93,
-   "en": "This kind is often worn by wealthy￥women or women in professions such￥as modeling.",
+   "en": "Este tipo suele usarse por mujeres￥adineradas o en profesiones como la￥modelaje.",
    "src": "B1A0:9595",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -862,7 +887,7 @@
   {
    "off": 10050,
    "budget": 29,
-   "en": "Modeling? Catherine?",
+   "en": "¿Modelaje, Catherine?",
    "src": "B1A0:9686",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -870,118 +895,121 @@
   {
    "off": 10079,
    "budget": 25,
-   "en": "Th-This is hers?",
+   "en": "¿Esto es suyo?",
    "src": "B1A0:9713",
    "carry": "exact"
   },
   {
    "off": 10104,
    "budget": 33,
-   "en": "Then... Catherine's naked?",
+   "en": "Entonces... ¿Catherine está",
    "src": "B1A0:9738",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entonces... ¿Catherine está desnuda?"
   },
   {
    "off": 10137,
    "budget": 33,
-   "en": "Stay alert, Gillian.",
+   "en": "Manténgase alerta, Gillian.",
    "src": "B1A0:9771",
    "carry": "exact"
   },
   {
    "off": 10170,
    "budget": 37,
-   "en": "What if it's a Snatcher?",
+   "en": "¿Y si es un Snatcher?",
    "src": "B1A0:9804",
    "carry": "exact"
   },
   {
    "off": 10207,
    "budget": 5,
-   "en": "Take",
+   "en": "Toma",
    "src": "B1A0:9841",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Coger"
   },
   {
    "off": 10212,
    "budget": 9,
-   "en": "My cloth",
+   "en": "Mi ropa",
    "src": "B1A0:9846",
    "carry": "exact",
-   "long": "My clothes"
+   "long": "Mi ropa"
   },
   {
    "off": 10221,
    "budget": 33,
-   "en": "Undressing? What for?",
+   "en": "Desvestirse? ¿Para qué?",
    "src": "B1A0:9855",
    "carry": "exact",
-   "long": "Why are you taking off your clothes?"
+   "long": "¿Por qué te quitas la ropa?"
   },
   {
    "off": 10254,
    "budget": 29,
-   "en": "I'll put this underwear on.",
+   "en": "Me pondré esta ropa",
    "src": "B1A0:9888",
    "carry": "exact",
-   "long": "I'm going to put this underwear on."
+   "long": "Voy a ponérmela."
   },
   {
    "off": 10283,
    "budget": 19,
-   "en": "I'm taking a bath.",
+   "en": "Estoy tomando un",
    "src": "B1A0:9917",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estoy tomando un baño."
   },
   {
    "off": 10302,
    "budget": 13,
-   "en": "Joking?",
+   "en": "¿Bromeando?",
    "src": "B1A0:9936",
    "carry": "exact",
-   "long": "You're joking, right?"
+   "long": "¿Estás bromeando, verdad?"
   },
   {
    "off": 10315,
    "budget": 11,
-   "en": "Aye...",
+   "en": "Sí...",
    "src": "B1A0:9949",
    "carry": "exact"
   },
   {
    "off": 10326,
    "budget": 25,
-   "en": "Perhaps I'll keep it...",
+   "en": "Tal vez me lo guarde...",
    "src": "B1A0:9960",
    "carry": "exact",
-   "long": "Think I'll hang on to it..."
+   "long": "Creo que me lo voy a quedar..."
   },
   {
    "off": 10351,
    "budget": 23,
-   "en": "I'll tell the Chief!",
+   "en": "¡Se lo diré al Jefe!",
    "src": "B1A0:9985",
    "carry": "exact"
   },
   {
    "off": 10374,
    "budget": 67,
-   "en": "Metal!￥For the case I must examine￥this underwear. Fetch it!!",
+   "en": "Para el caso, tengo que examinar esta￥ropa interior.",
    "src": "B1A0:10008",
    "carry": "exact",
-   "long": "Metal! We have to examine the￥underwear for the investigation.￥Pick it up!"
+   "long": "Tenemos que examinar la ropa interior￥para la investigación. ¡Recógela!"
   },
   {
    "off": 10441,
    "budget": 53,
-   "en": "If you insist. But you must return￥it.",
+   "en": "Si insistes. Pero tendrás que￥devolvérmela.",
    "src": "B1A0:10075",
    "carry": "exact"
   },
   {
    "off": 10494,
    "budget": 39,
-   "en": "You're already holding it, aren't￥you?",
+   "en": "Ya la estás sosteniendo, ¿no?",
    "src": "B1A0:10128",
    "carry": "candidate_ok",
    "en_candidate": "You're already holding it, aren't￥you?",
@@ -990,26 +1018,26 @@
   {
    "off": 10533,
    "budget": 11,
-   "en": "Taken wear",
+   "en": "Desgastado",
    "src": "B1A0:10171",
    "carry": "exact",
-   "long": "Taken underwear"
+   "long": "Ropa interior robada"
   },
   {
    "off": 10544,
    "budget": 65,
-   "en": "Right! Let's sniff.￥Sniff, sniff...￥Mmm! A fine scent.",
+   "en": "Vamos a oler, oler, oler, oler... un￥buen olor.",
    "src": "B1A0:10182",
    "carry": "candidate_ok",
    "en_candidate": "Right! Let's sniff.￥Sniff, sniff...￥Mmm! A fine scent.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "Right! Let's have a sniff. Sniff,￥sniff... Mmm! What a lovely scent."
+   "long": "¡Vamos a olerla! Oler, oler... ¡qué￥aroma tan delicioso!"
   },
   {
    "off": 10609,
    "budget": 23,
-   "en": "Wait. This scent?",
+   "en": "Espera. ¿Este olor?",
    "src": "B1A0:10243",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1017,55 +1045,56 @@
   {
    "off": 10632,
    "budget": 35,
-   "en": "So you had such tastes...",
+   "en": "Así que tenías tales gustos...",
    "src": "B1A0:10264",
    "carry": "exact",
-   "long": "So that's the kind of thing you're￥into..."
+   "long": "Así que ese es el tipo de cosas en las￥que estás..."
   },
   {
    "off": 10667,
    "budget": 73,
-   "en": "Tell nobody...￥Oi! That's not it......￥This scent, could it be?",
+   "en": "No le digas a nadie... no es eso... ese￥olor, ¿podría ser?",
    "src": "B1A0:10299",
    "carry": "candidate_ok",
    "en_candidate": "Tell nobody...￥Oi! That's not it......￥This scent, could it be?",
    "sim": 0.94,
    "note": "differs only in punctuation/spacing",
-   "long": "Don't tell anyone... Hey! It's not￥like that...... This scent, could it￥be?"
+   "long": "No se lo digas a nadie... no es así...￥este olor, ¿podría ser?"
   },
   {
    "off": 10740,
    "budget": 17,
-   "en": "What's wrong?",
+   "en": "¿Qué pasa? ¿Qué",
    "src": "B1A0:10376",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pasa?"
   },
   {
    "off": 10757,
    "budget": 21,
-   "en": "That's the scent!",
+   "en": "¡Ese es el olor!",
    "src": "B1A0:10393",
    "carry": "exact",
-   "long": "Yes, that's the scent!"
+   "long": "¡Sí, ese es el olor!"
   },
   {
    "off": 10778,
    "budget": 19,
-   "en": "Catherine?",
+   "en": "¿Catherine?",
    "src": "B1A0:10414",
    "carry": "exact"
   },
   {
    "off": 10797,
    "budget": 21,
-   "en": "I hope so.",
+   "en": "Espero que así sea.",
    "src": "B1A0:10433",
    "carry": "exact"
   },
   {
    "off": 10818,
    "budget": 47,
-   "en": "That's it! I've got it, Metal! That￥scent!",
+   "en": "¡Ya lo tengo, Metal! Ese olor.",
    "src": "B1A0:10454",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1073,82 +1102,83 @@
   {
    "off": 10865,
    "budget": 5,
-   "en": "Self",
+   "en": "El",
    "src": "B1A0:10499",
    "carry": "exact",
-   "long": "Myself"
+   "long": "Yo mismo"
   },
   {
    "off": 10870,
    "budget": 31,
-   "en": "Sniff, sniff. I smell sweaty.",
+   "en": "Huele a sudor, huele a sudor.",
    "src": "B1A0:10504",
    "carry": "exact"
   },
   {
    "off": 10901,
    "budget": 51,
-   "en": "Buried in the case, no baths?",
+   "en": "¿Encierrado en el estuche, sin baños?",
    "src": "B1A0:10535",
    "carry": "rebroken",
-   "long": "You've been so busy investigating￥that you haven't bathed, have you?",
+   "long": "Has estado tan ocupado investigando que￥no te has bañado, ¿verdad?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 10952,
    "budget": 33,
-   "en": "Come to think of it, I haven't.",
+   "en": "Si lo pienso, no lo he hecho.",
    "src": "B1A0:10584",
    "carry": "exact"
   },
   {
    "off": 10985,
    "budget": 11,
-   "en": "I smell?",
+   "en": "¿Me huele?",
    "src": "B1A0:10617",
    "carry": "exact",
-   "long": "Do I smell?"
+   "long": "¿Puedo oler?"
   },
   {
    "off": 10996,
    "budget": 23,
-   "en": "I don't mind, but...",
+   "en": "No me importa, pero...",
    "src": "B1A0:10628",
    "carry": "exact"
   },
   {
    "off": 11019,
    "budget": 59,
-   "en": "No washing either.￥Girls will loathe me for this.",
+   "en": "Las chicas me odiarán por esto.",
    "src": "B1A0:10651",
    "carry": "exact",
-   "long": "I haven't done the laundry, either.￥No woman will like me like this."
+   "long": "Ni yo he lavado la ropa, ninguna mujer￥me quiere así."
   },
   {
    "off": 11078,
    "budget": 13,
-   "en": "Open booth",
+   "en": "Cabina abier",
    "src": "B1A0:10710",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Abrir cabina"
   },
   {
    "off": 11091,
    "budget": 15,
-   "en": "Her face",
+   "en": "Su cara",
    "src": "B1A0:10723",
    "carry": "exact",
-   "long": "Catherine's face"
+   "long": "Rostro de Catherine"
   },
   {
    "off": 11106,
    "budget": 57,
-   "en": "(Looking at her now,￥she's quite coquettish...)",
+   "en": "(Mirándola ahora, es bastante￥coqueteante...)",
    "src": "B1A0:10738",
    "carry": "candidate_ok",
    "en_candidate": "(Looking at her now,￥she's quite coquettish...)",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "(Looking at her like this, she's￥pretty coquettish...)"
+   "long": "(Mirándola así, es bastante coqueta...)"
   },
   {
    "off": 11163,
@@ -1160,25 +1190,25 @@
   {
    "off": 11180,
    "budget": 29,
-   "en": "(Somehow... a strange air..)",
+   "en": "(De alguna manera... un aire",
    "src": "B1A0:10810",
    "carry": "exact",
-   "long": "(This feels... kinda weird...)"
+   "long": "Esto se siente... un poco raro..."
   },
   {
    "off": 11209,
    "budget": 23,
-   "en": "Something on my face?",
+   "en": "¿Hay algo en mi cara?",
    "src": "B1A0:10839",
    "carry": "candidate_ok",
    "en_candidate": "Something on my face?",
    "sim": 0.96,
-   "long": "Is there something on my face?"
+   "long": "¿Hay algo en mi cara?"
   },
   {
    "off": 11232,
    "budget": 35,
-   "en": "Oh! Are you angry, Gillian?",
+   "en": "¿Estás enojada, Gillian?",
    "src": "B1A0:10864",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1186,24 +1216,24 @@
   {
    "off": 11267,
    "budget": 15,
-   "en": "Her chest",
+   "en": "Su pecho",
    "src": "B1A0:10897",
    "carry": "exact"
   },
   {
    "off": 11282,
    "budget": 33,
-   "en": "(Hmm. Pretty glamorous!)",
+   "en": "¡Muy glamoroso!",
    "src": "B1A0:10912",
    "carry": "exact"
   },
   {
    "off": 11315,
    "budget": 31,
-   "en": "(Poison to a single man....)",
+   "en": "(Veno para un hombre",
    "src": "B1A0:10945",
    "carry": "exact",
-   "long": "(Too much for a single man's￥eyes....)"
+   "long": "Demasiado para los ojos de un hombre￥solo..."
   },
   {
    "off": 11346,
@@ -1211,72 +1241,74 @@
    "en": "Nape",
    "src": "B1A0:10976",
    "carry": "exact",
-   "long": "Her neck"
+   "long": "Su cuello"
   },
   {
    "off": 11353,
    "budget": 23,
-   "en": "(How alluring...)",
+   "en": "(Qué atractivo...)",
    "src": "B1A0:10983",
    "carry": "exact"
   },
   {
    "off": 11376,
    "budget": 23,
-   "en": "(...Women are demons.)",
+   "en": "(...Las mujeres son",
    "src": "B1A0:11006",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Las mujeres son demonios."
   },
   {
    "off": 11399,
    "budget": 11,
-   "en": "Bath towel",
+   "en": "Toallas de",
    "src": "B1A0:11029",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Toalla de baño"
   },
   {
    "off": 11410,
    "budget": 41,
-   "en": "Might I examine that towel?",
+   "en": "¿Puedo examinar esa toalla?",
    "src": "B1A0:11040",
    "carry": "exact",
-   "long": "Could you let me examine that towel￥for a moment?"
+   "long": "¿Podrías dejarme examinar esa toalla por￥un momento?"
   },
   {
    "off": 11451,
    "budget": 65,
-   "en": "Really!!￥Always saying such things!￥You want to see me bare!",
+   "en": "¡Realmente! ¡Siempre dices esas cosas!￥¡Quiere verme desnudo!",
    "src": "B1A0:11081",
    "carry": "exact",
-   "long": "Oh, come on!! You keep saying things￥like that! You want to see me naked,￥don't you!"
+   "long": "¡Ya está bien! ¡Siempre dices lo mismo!￥¡Lo que quieres es verme desnuda!"
   },
   {
    "off": 11516,
    "budget": 35,
-   "en": "Gillian... you're... so... mean.",
+   "en": "Gillian... eres... tan... mala.",
    "src": "B1A0:11146",
    "carry": "exact"
   },
   {
    "off": 11551,
    "budget": 11,
-   "en": "Hosp. list",
+   "en": "Lista de",
    "src": "B1A0:11181",
    "carry": "exact",
-   "long": "Hospital list"
+   "long": "Lista de hospitales"
   },
   {
    "off": 11562,
    "budget": 27,
-   "en": "That hospital list, may I?",
+   "en": "¿Puedo hacer esa lista de",
    "src": "B1A0:11192",
    "carry": "exact",
-   "long": "May I see that hospital list?"
+   "long": "¿Puedo ver esa lista de hospitales?"
   },
   {
    "off": 11589,
    "budget": 31,
-   "en": "Sure. Take a look.",
+   "en": "Claro, echa un vistazo.",
    "src": "B1A0:11219",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -1284,29 +1316,30 @@
   {
    "off": 11620,
    "budget": 37,
-   "en": "Well then, should I take a bath too?",
+   "en": "Bueno, entonces, ¿debo tomar un baño",
    "src": "B1A0:11252",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Entonces, ¿debo darme un baño también?"
   },
   {
    "off": 11657,
    "budget": 37,
-   "en": "Gillian! This isn't the time!",
+   "en": "¡Gillian, no es el momento!",
    "src": "B1A0:11289",
    "carry": "exact"
   },
   {
    "off": 11694,
    "budget": 59,
-   "en": "MetalGear mk_2, a favour.￥Fetch the bath towel!",
+   "en": "MetalGear mk_2, un favor, trae la toalla￥de baño.",
    "src": "B1A0:11389",
    "carry": "exact",
-   "long": "Metal Gear Mk. II, I've got a favor￥to ask. Get me a bath towel!"
+   "long": "Metal Gear Mk. II, tengo que pedirte un￥favor. ¡Tráeme una toalla de baño!"
   },
   {
    "off": 11753,
    "budget": 87,
-   "en": "Using my full name won't help. Why￥should I do that?",
+   "en": "Usar mi nombre completo no servirá de￥nada. ¿Por qué haría eso?",
    "src": "B1A0:11448",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1314,15 +1347,15 @@
   {
    "off": 11840,
    "budget": 29,
-   "en": "What are you two saying?",
+   "en": "¿Qué están diciendo?",
    "src": "B1A0:11533",
    "carry": "exact",
-   "long": "What are you two talking about?"
+   "long": "¿De qué están hablando los dos?"
   },
   {
    "off": 11869,
    "budget": 35,
-   "en": "Gillian! That's enough!",
+   "en": "¡Gillian, basta ya!",
    "src": "B1A0:11562",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1330,22 +1363,23 @@
   {
    "off": 11904,
    "budget": 11,
-   "en": "Give candy",
+   "en": "Dame dulce",
    "src": "B1A0:11595",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Dar caramelos"
   },
   {
    "off": 11915,
    "budget": 73,
-   "en": "Catherine. It must have been a￥shock... Have this candy and cheer￥up.",
+   "en": "Catherine, debe haber sido un choque...￥toma este caramelo y alivia.",
    "src": "B1A0:11606",
    "carry": "exact",
-   "long": "This must have been a terrible￥shock, Catherine. Have some candy.￥It might cheer you up."
+   "long": "Esto debe haber sido un terrible choque,￥Catherine. Toma unos dulces, te puede￥animar."
   },
   {
    "off": 11988,
    "budget": 67,
-   "en": "Thank you. Oh, I loved this candy￥when I was little!",
+   "en": "¡Me encantaba este caramelo cuando era￥pequeña!",
    "src": "B1A0:11679",
    "carry": "candidate_ok",
    "en_candidate": "Thank you. Oh, I loved this candy￥when I was little!",
@@ -1354,67 +1388,67 @@
   {
    "off": 12055,
    "budget": 21,
-   "en": "How did you know?",
+   "en": "¿Cómo lo sabías?",
    "src": "B1A0:11744",
    "carry": "exact"
   },
   {
    "off": 12076,
    "budget": 45,
-   "en": "I didn't. So this was your favorite?",
+   "en": "No lo hice. ¿Así que esto era tu￥favorito?",
    "src": "B1A0:11765",
    "carry": "exact"
   },
   {
    "off": 12121,
    "budget": 45,
-   "en": "Catherine. Have this candy and cheer￥up.",
+   "en": "Catherine, toma este caramelo y alienta.",
    "src": "B1A0:11810",
    "carry": "exact",
-   "long": "Catherine, have some candy. It might￥cheer you up."
+   "long": "Catherine, toma unos dulces, te￥animarán."
   },
   {
    "off": 12166,
    "budget": 79,
-   "en": "Dad's candy. I couldn't eat it. I￥want to keep it with me always.",
+   "en": "El caramelo de papá. No podía comerlo.￥Quiero guardarlo siempre conmigo.",
    "src": "B1A0:11855",
    "carry": "exact"
   },
   {
    "off": 12245,
    "budget": 23,
-   "en": "I see. That's best.",
+   "en": "Ya veo, es lo mejor.",
    "src": "B1A0:11934",
    "carry": "exact",
-   "long": "Yes, that's a good idea."
+   "long": "Sí, es una buena idea."
   },
   {
    "off": 12268,
    "budget": 35,
-   "en": "That candy.￥I love these.",
+   "en": "Me encantan estos dulces.",
    "src": "B1A0:11957",
    "carry": "exact",
-   "long": "The candy from before! I love this￥kind."
+   "long": "¡Los dulces de antes! Me encantan este￥tipo."
   },
   {
    "off": 12303,
    "budget": 31,
-   "en": "Right, it's your favorite.",
+   "en": "Claro, es tu favorito.",
    "src": "B1A0:11992",
    "carry": "exact"
   },
   {
    "off": 12334,
    "budget": 21,
-   "en": "Still want candy?",
+   "en": "¿Todavía quieres",
    "src": "B1A0:12023",
    "carry": "exact",
-   "long": "Would you like some more?"
+   "long": "¿Quieres más?"
   },
   {
    "off": 12355,
    "budget": 81,
-   "en": "Yes, thank you. It's strange. Just￥holding it makes me feel better.",
+   "en": "Sí, gracias. Es raro, solo con￥sostenerlo ya me siento mejor.",
    "src": "B1A0:12044",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1422,32 +1456,32 @@
   {
    "off": 12436,
    "budget": 57,
-   "en": "I can understand that. You can have￥it all, Catherine.",
+   "en": "Puedo entender eso. Puedes tenerlo todo,￥Catherine.",
    "src": "B1A0:12123",
    "carry": "exact"
   },
   {
    "off": 12493,
    "budget": 55,
-   "en": "When the loneliness gets too much,￥have one of these.",
+   "en": "Cuando la soledad se vuelve demasiado, toma uno de",
    "src": "B1A0:12180",
    "carry": "candidate_ok",
    "en_candidate": "When the loneliness gets too much,￥have one of these.",
    "sim": 0.94,
-   "long": "Have some whenever the loneliness￥gets too much for you."
+   "long": "Tómalos cuando la soledad se vuelva￥demasiado pesada."
   },
   {
    "off": 12548,
    "budget": 13,
-   "en": "Candy talk",
+   "en": "La charla de",
    "src": "B1A0:12235",
    "carry": "exact",
-   "long": "Talk about candy"
+   "long": "Sobre los caramelos"
   },
   {
    "off": 12561,
    "budget": 51,
-   "en": "Actually, your father had this candy￥with him.",
+   "en": "De hecho, tu padre tenía este caramelo￥con él.",
    "src": "B1A0:12248",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1455,31 +1489,31 @@
   {
    "off": 12612,
    "budget": 7,
-   "en": "Father",
+   "en": "Padre",
    "src": "B1A0:12297",
    "carry": "exact",
-   "long": "Dad did?"
+   "long": "¿Lo tenía papá?"
   },
   {
    "off": 12619,
    "budget": 61,
-   "en": "He gave this candy to the￥children at the orphanage.",
+   "en": "Él dio este caramelo a los niños del￥orfanato.",
    "src": "B1A0:12304",
    "carry": "rebroken",
-   "long": "He apparently used to give it to the￥children at the orphanage.",
+   "long": "Aparentemente solía dárselo a los niños￥del orfanato.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 12680,
    "budget": 23,
-   "en": "Father did that...",
+   "en": "El padre lo hizo...",
    "src": "B1A0:12363",
    "carry": "exact"
   },
   {
    "off": 12703,
    "budget": 73,
-   "en": "It was in his coat when he died.",
+   "en": "Estaba en su abrigo cuando murió.",
    "src": "B1A0:12386",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1487,16 +1521,17 @@
   {
    "off": 12776,
    "budget": 11,
-   "en": "Papa...",
+   "en": "Papá...",
    "src": "B1A0:12457",
    "carry": "exact"
   },
   {
    "off": 12787,
    "budget": 5,
-   "en": "Talk",
+   "en": "Habl",
    "src": "B1A0:12468",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Hablar"
   },
   {
    "off": 12792,
@@ -1508,15 +1543,15 @@
   {
    "off": 12803,
    "budget": 25,
-   "en": "Put something on?",
+   "en": "¿Ponerse algo?",
    "src": "B1A0:12484",
    "carry": "exact",
-   "long": "Could you put something on?"
+   "long": "¿Podrías ponerte algo?"
   },
   {
    "off": 12828,
    "budget": 71,
-   "en": "What? I'm hot from the shower. Can't￥I stay like this?",
+   "en": "Estoy caliente de la ducha. ¿No puedo￥quedarme así?",
    "src": "B1A0:12509",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1524,129 +1559,129 @@
   {
    "off": 12899,
    "budget": 37,
-   "en": "Catherine, I've clothes if...",
+   "en": "Catherine, tengo ropa si...",
    "src": "B1A0:12578",
    "carry": "exact",
-   "long": "You can borrow my clothes,￥Catherine."
+   "long": "Puedes pedir prestada mi ropa,￥Catherine."
   },
   {
    "off": 12936,
    "budget": 27,
-   "en": "Okay, in a little while.",
+   "en": "Está bien, en un momento.",
    "src": "B1A0:12615",
    "carry": "exact"
   },
   {
    "off": 12963,
    "budget": 37,
-   "en": "(No... just as you are.)",
+   "en": "(No... tal y como eres.)",
    "src": "B1A0:12642",
    "carry": "exact",
-   "long": "(No... you're fine just the way you￥are.)"
+   "long": "(No... estás bien tal y como eres.)"
   },
   {
    "off": 13000,
    "budget": 25,
-   "en": "You'll catch cold.",
+   "en": "Te enfriarás.",
    "src": "B1A0:12679",
    "carry": "exact",
-   "long": "You'll catch a cold, Catherine."
+   "long": "Te enfriarás, Catherine."
   },
   {
    "off": 13025,
    "budget": 35,
-   "en": "Then, Gillian... may I borrow?",
+   "en": "Entonces, Gillian... ¿puedo pedir",
    "src": "B1A0:12704",
    "carry": "exact",
-   "long": "Then can I borrow your clothes,￥Gillian?"
+   "long": "Entonces, ¿puedo pedir prestada tu ropa,￥Gillian?"
   },
   {
    "off": 13060,
    "budget": 51,
-   "en": "No, wait a moment.￥Let's talk first.",
+   "en": "No, esperemos un momento, hablemos￥primero.",
    "src": "B1A0:12739",
    "carry": "exact",
-   "long": "No, hang on... wait. Before that,￥let's hear what you've got to say."
+   "long": "No, espera... Antes de eso, quiero oír￥lo que tienes que decir."
   },
   {
    "off": 13111,
    "budget": 11,
-   "en": "On Alice",
+   "en": "En Alice",
    "src": "B1A0:12790",
    "carry": "exact",
-   "long": "About Alice"
+   "long": "Sobre Alice"
   },
   {
    "off": 13122,
    "budget": 29,
-   "en": "It's about Alice.",
+   "en": "Se trata de Alice.",
    "src": "B1A0:12801",
    "carry": "exact"
   },
   {
    "off": 13151,
    "budget": 21,
-   "en": "What about Alice?",
+   "en": "¿Qué hay de Alice?",
    "src": "B1A0:12830",
    "carry": "exact",
-   "long": "Is something wrong with Alice?"
+   "long": "¿Hay algo malo con Alice?"
   },
   {
    "off": 13172,
    "budget": 15,
-   "en": "Alice is...",
+   "en": "Alice es...",
    "src": "B1A0:12851",
    "carry": "exact"
   },
   {
    "off": 13187,
    "budget": 13,
-   "en": "Gillian?!",
+   "en": "¿Gillian?",
    "src": "B1A0:12866",
    "carry": "exact"
   },
   {
    "off": 13200,
    "budget": 13,
-   "en": "What is it?",
+   "en": "- ¿Qué es",
    "src": "B1A0:12879",
    "carry": "exact",
-   "long": "What's wrong?"
+   "long": "¿Qué pasa?"
   },
   {
    "off": 13213,
    "budget": 27,
-   "en": "No... I'll tell you later.",
+   "en": "No... te lo diré más",
    "src": "B1A0:12892",
    "carry": "exact",
-   "long": "Nothing. I'll tell you later."
+   "long": "Nada, te lo diré después."
   },
   {
    "off": 13240,
    "budget": 13,
-   "en": "How odd...",
+   "en": "Qué raro...",
    "src": "B1A0:12919",
    "carry": "exact"
   },
   {
    "off": 13253,
    "budget": 41,
-   "en": "Alice is a very good dog.",
+   "en": "Alice es una perra muy buena.",
    "src": "B1A0:12932",
    "carry": "exact"
   },
   {
    "off": 13294,
    "budget": 57,
-   "en": "Yes, clever...￥and now my only family.",
+   "en": "Sí, inteligente... y ahora mi única￥familia.",
    "src": "B1A0:12973",
    "carry": "exact",
-   "long": "Yes, she's so clever. She's the only￥family I have left now."
+   "long": "Sí, es tan inteligente, es la única￥familia que me queda ahora."
   },
   {
    "off": 13351,
    "budget": 51,
-   "en": "(I can't tell her Alice is dead.)",
+   "en": "No puedo decirle que Alice está muerta.",
    "src": "B1A0:13030",
    "carry": "candidate_ok",
    "en_candidate": "(I can't tell her Alice is dead.)",
@@ -1659,50 +1694,50 @@
    "en": "Retina",
    "src": "B1A0:13077",
    "carry": "exact",
-   "long": "Retina Reading"
+   "long": "Escáner de retina"
   },
   {
    "off": 13411,
    "budget": 41,
-   "en": "A fortune teller￥led me here.",
+   "en": "Un adivino me llevó aquí.",
    "src": "B1A0:13086",
    "carry": "exact",
-   "long": "Actually, a fortune teller helped us￥find you."
+   "long": "En realidad, una adivina nos ayudó a￥encontrarte."
   },
   {
    "off": 13452,
    "budget": 7,
-   "en": "Fate?",
+   "en": "¿Fate?",
    "src": "B1A0:13127",
    "carry": "exact",
-   "long": "A fortune teller?"
+   "long": "¿Una adivina?"
   },
   {
    "off": 13459,
    "budget": 35,
-   "en": "The retina reading... by Altamira.",
+   "en": "La lectura de la retina... por",
    "src": "B1A0:13134",
    "carry": "exact",
-   "long": "The retinal fortune teller outside￥Altamira."
+   "long": "La adivina retinal fuera de Altamira."
   },
   {
    "off": 13494,
    "budget": 27,
-   "en": "Oh, that fake.",
+   "en": "Eso es falso.",
    "src": "B1A0:13169",
    "carry": "exact"
   },
   {
    "off": 13521,
    "budget": 23,
-   "en": "You knew?",
+   "en": "¿Lo sabías?",
    "src": "B1A0:13196",
    "carry": "exact"
   },
   {
    "off": 13544,
    "budget": 95,
-   "en": "She's famous. Nobody goes to her￥since the news exposed her as a￥fraud.",
+   "en": "Es famosa, nadie se acerca a ella desde￥que la noticia la expuso como una￥estafa.",
    "src": "B1A0:13219",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1710,17 +1745,17 @@
   {
    "off": 13639,
    "budget": 21,
-   "en": "What?!",
+   "en": "¿Qué es eso?",
    "src": "B1A0:13312",
    "carry": "exact"
   },
   {
    "off": 13660,
    "budget": 59,
-   "en": "You're behind the times.￥Paying for such a thing...",
+   "en": "Estás detrás de los tiempos, pagando por￥algo así...",
    "src": "B1A0:13333",
    "carry": "exact",
-   "long": "You're behind the times, Gillian.￥Paying for something like that!"
+   "long": "Estás fuera de onda, Gillian, pagando￥por algo así."
   },
   {
    "off": 13719,
@@ -1732,73 +1767,75 @@
   {
    "off": 13730,
    "budget": 5,
-   "en": "Ask",
+   "en": "Preg",
    "src": "B1A0:13403",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Preguntar"
   },
   {
    "off": 13735,
    "budget": 11,
-   "en": "The call",
+   "en": "La llamada",
    "src": "B1A0:13408",
    "carry": "exact",
-   "long": "About the call"
+   "long": "Sobre la llamada"
   },
   {
    "off": 13746,
    "budget": 41,
-   "en": "About that call, tell me the￥details?",
+   "en": "Sobre esa llamada, ¿me dices los",
    "src": "B1A0:13419",
    "carry": "exact",
-   "long": "Can you tell me more about why you￥called?"
+   "long": "¿Puedes contarme más sobre por qué￥llamaste?"
   },
   {
    "off": 13787,
    "budget": 77,
-   "en": "That's it!￥Tidying the living room, this￥came out of the house model.",
+   "en": "Limpiando la sala de estar, esto salió￥del modelo de la casa.",
    "src": "B1A0:13460",
    "carry": "rebroken",
-   "long": "Oh, right! I was tidying the living￥room and found this inside the model￥of our house.",
+   "long": "Estaba limpiando la sala de estar y￥encontré esto dentro del modelo de￥nuestra casa.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13864,
    "budget": 71,
-   "en": "Come to think, a miniature of the￥Gibson house sat on the shelf.",
+   "en": "Una miniatura de la casa Gibson estaba￥en el estante.",
    "src": "B1A0:13535",
    "carry": "rebroken",
-   "long": "There was a miniature of the Gibson￥house on the living room shelf.",
+   "long": "Había una miniatura de la casa Gibson en￥el estante de la sala de estar.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 13935,
    "budget": 25,
-   "en": "This is a hospital list!",
+   "en": "¡Esta es una lista de",
    "src": "B1A0:13604",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Esta es una lista de hospitales!"
   },
   {
    "off": 13960,
    "budget": 47,
-   "en": "And a black-route one at that,￥by the look.",
+   "en": "Y una ruta negra en eso, por la mirada.",
    "src": "B1A0:13629",
    "carry": "rebroken",
-   "long": "A list of underground hospitals, by￥the looks of it.",
+   "long": "Una lista de hospitales subterráneos,￥por lo que parece.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14007,
    "budget": 47,
-   "en": "Name, director, address, field￥are written.",
+   "en": "El nombre, el director, la dirección, el campo",
    "src": "B1A0:13674",
    "carry": "rebroken",
-   "long": "It lists the hospital names,￥directors, addresses, and￥specialties.",
+   "long": "En ella figuran los nombres de los￥hospitales, los directores, las￥direcciones y las especialidades.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 14054,
    "budget": 91,
-   "en": "Then the Snatchers' hospital is on￥this list. The one Gibson found.",
+   "en": "Entonces el hospital de los Snatchers￥está en esta lista, el que Gibson￥encontró.",
    "src": "B1A0:13719",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1806,7 +1843,7 @@
   {
    "off": 14145,
    "budget": 81,
-   "en": "So this is another thing Gibson￥meant by 'Search the house!'",
+   "en": "Así que esto es otra cosa que Gibson￥quería decir con \"Busca la casa\".",
    "src": "B1A0:13808",
    "carry": "candidate_ok",
    "en_candidate": "So this is another thing Gibson￥meant by 'Search the house!'",
@@ -1815,21 +1852,22 @@
   {
    "off": 14226,
    "budget": 19,
-   "en": "Too neat...",
+   "en": "Demasiado ordenado",
    "src": "B1A0:13891",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Demasiado limpio..."
   },
   {
    "off": 14245,
    "budget": 31,
-   "en": "Will this list help?",
+   "en": "¿Te ayudará esta lista?",
    "src": "B1A0:13910",
    "carry": "exact"
   },
   {
    "off": 14276,
    "budget": 95,
-   "en": "There are over three thousand￥entries. We can't search every one.￥We need a clue.",
+   "en": "Hay más de tres mil entradas, no podemos￥revisarlas todas, necesitamos una pista.",
    "src": "B1A0:13941",
    "carry": "candidate_ok",
    "en_candidate": "There are over three thousand￥entries. We can't search every one.￥We need a clue.",
@@ -1838,14 +1876,14 @@
   {
    "off": 14371,
    "budget": 69,
-   "en": "I think the image in Little John's￥memory is the key.",
+   "en": "Creo que la imagen en la memoria de￥Little John es la clave.",
    "src": "B1A0:14032",
    "carry": "exact"
   },
   {
    "off": 14440,
    "budget": 71,
-   "en": "If you enter a hospital name,￥Gillian, I'll search the list.",
+   "en": "Si introduces un nombre de hospital,￥Gillian, buscaré en la lista.",
    "src": "B1A0:14101",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1853,7 +1891,7 @@
   {
    "off": 14511,
    "budget": 39,
-   "en": "Someone was following me.",
+   "en": "Alguien me estaba siguiendo.",
    "src": "B1A0:14170",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -1861,15 +1899,16 @@
   {
    "off": 14550,
    "budget": 87,
-   "en": "I'm sure they wanted Dad's hospital￥list. And I couldn't reach you,￥Gillian.",
+   "en": "Estoy segura de que querían la lista del hospital de papá y no pude llegar a ti,",
    "src": "B1A0:14211",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Seguro que buscaban la lista de￥hospitales de papá. Y no conseguía￥localizarte, Gillian."
   },
   {
    "off": 14637,
    "budget": 61,
-   "en": "I'm sorry. I should have given you￥Metal Gear's number.",
+   "en": "Lo siento, debería haberte dado el￥número de Metal Gear.",
    "src": "B1A0:14296",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1877,7 +1916,7 @@
   {
    "off": 14698,
    "budget": 63,
-   "en": "I called before coming inside, but I￥couldn't reach you.",
+   "en": "Llamé antes de entrar, pero no pude￥llegar a ti.",
    "src": "B1A0:14355",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1885,15 +1924,15 @@
   {
    "off": 14761,
    "budget": 29,
-   "en": "Any idea about this list?",
+   "en": "¿Alguna idea de esta lista?",
    "src": "B1A0:14416",
    "carry": "exact",
-   "long": "Have you seen this hospital list￥before?"
+   "long": "¿Has visto esta lista de hospitales￥antes?"
   },
   {
    "off": 14790,
    "budget": 83,
-   "en": "No. But Dad must have treasured it￥if he kept it in that model.",
+   "en": "No, pero papá debe haberla atesorado si￥la guardaba en ese modelo.",
    "src": "B1A0:14445",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1901,17 +1940,17 @@
   {
    "off": 14873,
    "budget": 47,
-   "en": "The hospital father found is in￥here.",
+   "en": "El padre del hospital encontrado está￥aquí.",
    "src": "B1A0:14526",
    "carry": "candidate_ok",
    "en_candidate": "The hospital father found is in￥here.",
    "sim": 0.88,
-   "long": "I'm sure the hospital he found is on￥here."
+   "long": "Estoy seguro de que el hospital que￥encontró está aquí."
   },
   {
    "off": 14920,
    "budget": 67,
-   "en": "Since he didn't mark it, he must￥have left some other clue.",
+   "en": "Dado que no lo marcó, debe haber dejado￥alguna otra pista.",
    "src": "B1A0:14569",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1919,45 +1958,46 @@
   {
    "off": 14987,
    "budget": 5,
-   "en": "Age",
+   "en": "Edad",
    "src": "B1A0:14634",
    "carry": "exact"
   },
   {
    "off": 14992,
    "budget": 31,
-   "en": "How old were you, Catherine?",
+   "en": "¿Cuántos años tenías,",
    "src": "B1A0:14639",
    "carry": "exact",
-   "long": "How old are you again, Catherine?"
+   "long": "¿Cuántos años tienes, Catherine?"
   },
   {
    "off": 15023,
    "budget": 15,
-   "en": "Fourteen now.",
+   "en": "Catorce ahora.",
    "src": "B1A0:14670",
    "carry": "exact",
-   "long": "I'm fourteen now."
+   "long": "Tengo catorce años ahora."
   },
   {
    "off": 15038,
    "budget": 41,
-   "en": "Really?￥(Girls this age are quite...)",
+   "en": "¿De verdad? (Las niñas de esta edad son",
    "src": "B1A0:14685",
    "carry": "exact",
-   "long": "Really? (Girls this age are￥something else...)"
+   "long": "¿De verdad? (Las niñas de esta edad son￥otra cosa...)"
   },
   {
    "off": 15079,
    "budget": 35,
-   "en": "That's considered old in modeling.",
+   "en": "Eso se considera viejo en",
    "src": "B1A0:14726",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eso se considera viejo en modelaje."
   },
   {
    "off": 15114,
    "budget": 53,
-   "en": "(Good grief. Then what does that￥make Jamie?)",
+   "en": "(Bueno dolor. ¿Entonces qué hace que￥Jamie?)",
    "src": "B1A0:14761",
    "carry": "candidate_ok",
    "en_candidate": "(Good grief. Then what does that￥make Jamie?)",
@@ -1967,61 +2007,62 @@
   {
    "off": 15167,
    "budget": 65,
-   "en": "Gillian!￥There are things to ask before her￥age, surely?",
+   "en": "¿Hay cosas que preguntar antes de su￥edad, seguro?",
    "src": "B1A0:14810",
    "carry": "rebroken",
-   "long": "Gillian! There are more important￥things to ask than her age!",
+   "long": "Hay cosas más importantes que pedir que￥su edad.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15232,
    "budget": 63,
-   "en": "Be careful, Gillian, or you'll upset￥Catherine again.",
+   "en": "Ten cuidado, Gillian, o volverás a￥molestar a Catherine.",
    "src": "B1A0:14873",
    "carry": "exact"
   },
   {
    "off": 15295,
    "budget": 21,
-   "en": "Right. Of course.",
+   "en": "Sí, por supuesto.",
    "src": "B1A0:14936",
    "carry": "exact"
   },
   {
    "off": 15316,
    "budget": 27,
-   "en": "Gillian has a record.",
+   "en": "Gillian tiene",
    "src": "B1A0:14957",
    "carry": "exact",
-   "long": "Gillian's got a record, after all."
+   "long": "Gillian tiene un historial, después de￥todo."
   },
   {
    "off": 15343,
    "budget": 27,
-   "en": "Don't call me a criminal.",
+   "en": "No me llames criminal.",
    "src": "B1A0:14984",
    "carry": "exact",
-   "long": "Don't talk about me like I'm a￥criminal."
+   "long": "No hables de mí como si fuera un￥criminal."
   },
   {
    "off": 15370,
    "budget": 15,
-   "en": "Check the list",
+   "en": "Compruebe la",
    "src": "B1A0:15011",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Consultar la lista"
   },
   {
    "off": 15385,
    "budget": 11,
-   "en": "Address",
+   "en": "Dirección",
    "src": "B1A0:15026",
    "carry": "exact",
-   "long": "Its address"
+   "long": "Su dirección"
   },
   {
    "off": 15396,
    "budget": 73,
-   "en": "All right, Gillian. Let's find the￥Snatchers' hospital on this list.",
+   "en": "Bien, Gillian, encontremos el hospital￥de los Snatchers en esta lista.",
    "src": "B1A0:15037",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2029,43 +2070,44 @@
   {
    "off": 15469,
    "budget": 53,
-   "en": "Is the hospital from Little￥John's memory here?",
+   "en": "¿El hospital de la memoria de Little John está aquí?",
    "src": "B1A0:15108",
    "carry": "rebroken",
-   "long": "Is the hospital from Little John's￥memory somewhere in here?",
+   "long": "¿El hospital de la memoria de Little￥John está aquí?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15522,
    "budget": 49,
-   "en": "Gillian, try saying a likely￥hospital name.",
+   "en": "Gillian, trata de decir un nombre probable del",
    "src": "B1A0:15159",
    "carry": "rebroken",
-   "long": "Gillian, try giving me a hospital￥name that seems likely.",
+   "long": "Gillian, intenta darme un nombre de￥hospital que parezca probable.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 15571,
    "budget": 51,
-   "en": "A name that neon sign might bring to￥mind...",
+   "en": "Un nombre que el signo de neón podría traer a la",
    "src": "B1A0:15206",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Un nombre que el letrero de neón podría￥recordarnos..."
   },
   {
    "off": 15622,
    "budget": 45,
-   "en": "The sign said ＠赤'OLEEN'＠白...",
+   "en": "El letrero decía ＠赤\"OLEEN\"＠白...",
    "src": "B1A0:15255",
    "carry": "exact"
   },
   {
    "off": 15667,
    "budget": 47,
-   "en": "Then type the hospital name.",
+   "en": "Entonces escriba el nombre del hospital.",
    "src": "B1A0:15300",
    "carry": "rebroken",
-   "long": "Then type in the name of the￥hospital you want me to look up.",
+   "long": "Entonces escribe el nombre del hospital￥que quieres que busque.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2095,38 +2137,39 @@
   {
    "off": 15741,
    "budget": 45,
-   "en": "＠赤'QUEEN'＠白? Understood.",
+   "en": "＠赤\"QUEEN\"＠白¿Entendido?",
    "src": "B1A0:15372",
    "carry": "exact"
   },
   {
    "off": 15786,
    "budget": 39,
-   "en": "Tried nearly every piece?",
+   "en": "¿Has probado casi todas las piezas?",
    "src": "B1A0:15417",
    "carry": "exact",
-   "long": "You've tried almost every kind of￥chess piece, haven't you?"
+   "long": "Has probado casi todas las piezas de￥ajedrez, ¿no?"
   },
   {
    "off": 15825,
    "budget": 25,
-   "en": "Then I'll search.",
+   "en": "Entonces buscaré.",
    "src": "B1A0:15456",
    "carry": "exact",
-   "long": "All right, I'll search for it."
+   "long": "Está bien, lo buscaré."
   },
   {
    "off": 15850,
    "budget": 39,
-   "en": "Found it! ＠赤QUEEN Hospital!＠白",
+   "en": "¡Lo encontré! ¡El Hospital Queen!",
    "src": "B1A0:15481",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Lo encontré! ＠赤¡El Hospital Queen!＠白"
   },
   {
    "off": 15889,
    "budget": 23,
-   "en": "You did it, Gillian!",
+   "en": "¡Lo hiciste, Gillian!",
    "src": "B1A0:15518",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2134,30 +2177,31 @@
   {
    "off": 15912,
    "budget": 31,
-   "en": "Just as Catherine said.",
+   "en": "Como dijo Catherine.",
    "src": "B1A0:15539",
    "carry": "exact",
-   "long": "It was exactly as Catherine said."
+   "long": "Fue exactamente como dijo Catherine."
   },
   {
    "off": 15943,
    "budget": 15,
-   "en": "I'm glad...",
+   "en": "Me alegro de",
    "src": "B1A0:15570",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Me alegro de que..."
   },
   {
    "off": 15958,
    "budget": 47,
-   "en": "I see...￥the neon was broken after all.",
+   "en": "Veo... el neón estaba roto después de￥todo.",
    "src": "B1A0:15585",
    "carry": "exact",
-   "long": "I see... So the neon sign was broken￥after all."
+   "long": "Entiendo... así que la señal de neón se￥rompió después de todo."
   },
   {
    "off": 16005,
    "budget": 63,
-   "en": "＠黄'QUEEN'＠白 looked like ＠黄'OLEEN'＠白.",
+   "en": "＠黄\"QUEEN\"＠白 parecía ＠黄\"OLEEN\"＠白.",
    "src": "B1A0:15632",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2165,10 +2209,10 @@
   {
    "off": 16068,
    "budget": 37,
-   "en": "That's what the chess piece meant.",
+   "en": "Eso es lo que significaba la pieza",
    "src": "B1A0:15693",
    "carry": "exact",
-   "long": "That's what the chess piece was￥trying to tell us."
+   "long": "Eso es lo que la pieza de ajedrez estaba￥tratando de decirnos."
   },
   {
    "off": 16105,
@@ -2181,14 +2225,14 @@
   {
    "off": 16114,
    "budget": 45,
-   "en": "＠赤'CRANE'＠白, right? I'll look it up.",
+   "en": "＠赤\"CRANE\"＠白, lo buscaré.",
    "src": "B1A0:15739",
    "carry": "exact"
   },
   {
    "off": 16159,
    "budget": 49,
-   "en": "Hmm, I think you're getting close,￥but...",
+   "en": "Hmm, creo que te estás acercando,￥pero...",
    "src": "B1A0:15784",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2196,17 +2240,18 @@
   {
    "off": 16208,
    "budget": 37,
-   "en": "I do like crane games, but...",
+   "en": "Me gustan los juegos de grúas,",
    "src": "B1A0:15831",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Me gustan los juegos de grúas, pero..."
   },
   {
    "off": 16245,
    "budget": 37,
-   "en": "Then next time... win me one?",
+   "en": "Entonces, la próxima vez... ¿ganarme",
    "src": "B1A0:15868",
    "carry": "exact",
-   "long": "Oh, really? Then next time... win￥one for me too?"
+   "long": "¿Entonces la próxima vez... ganas uno￥para mí también?"
   },
   {
    "off": 16282,
@@ -2218,7 +2263,7 @@
   {
    "off": 16301,
    "budget": 21,
-   "en": "Oh, I'm sorry.",
+   "en": "Lo siento mucho.",
    "src": "B1A0:15924",
    "carry": "exact"
   },
@@ -2232,7 +2277,7 @@
   {
    "off": 16331,
    "budget": 45,
-   "en": "＠赤'OWEN'＠白, right? I'll look it up.",
+   "en": "＠赤\"OWEN\"＠白, lo buscaré.",
    "src": "B1A0:15954",
    "carry": "exact"
   },
@@ -2247,7 +2292,7 @@
   {
    "off": 16385,
    "budget": 45,
-   "en": "＠赤'ORLIN'＠白, right? I'll look it up.",
+   "en": "＠赤\"ORLIN\"＠白, lo buscaré.",
    "src": "B1A0:16008",
    "carry": "exact"
   },
@@ -2262,17 +2307,17 @@
   {
    "off": 16439,
    "budget": 45,
-   "en": "＠赤'OLEEN'＠白, right? I'll look it up.",
+   "en": "＠赤\"OLEEN\"＠白, lo buscaré.",
    "src": "B1A0:16062",
    "carry": "exact"
   },
   {
    "off": 16484,
    "budget": 35,
-   "en": "The animal hospital, of course.",
+   "en": "El hospital de animales, por",
    "src": "B1A0:16107",
    "carry": "exact",
-   "long": "Needless to say, that's the animal￥hospital."
+   "long": "No hace falta decir que es el hospital￥de animales."
   },
   {
    "off": 16519,
@@ -2285,7 +2330,7 @@
   {
    "off": 16528,
    "budget": 45,
-   "en": "＠赤'OLEAN'＠白, right? I'll look it up.",
+   "en": "＠赤\"OLEAN\"＠白, lo buscaré.",
    "src": "B1A0:16151",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2293,23 +2338,23 @@
   {
    "off": 16573,
    "budget": 37,
-   "en": "Read straight, it does say that...",
+   "en": "Leer bien, dice que...",
    "src": "B1A0:16194",
    "carry": "exact",
-   "long": "If you read it straight, that's what￥it says, but..."
+   "long": "Si lo lees bien, eso dice, pero..."
   },
   {
    "off": 16610,
    "budget": 41,
-   "en": "Was there once￥a song like that?",
+   "en": "¿Hubo alguna vez una canción como esa?",
    "src": "B1A0:16231",
    "carry": "exact",
-   "long": "...Come to think of it, wasn't there￥a song like that, way back when?"
+   "long": "...Ven a pensar en ello, ¿no había una￥canción como esa, hace mucho tiempo?"
   },
   {
    "off": 16651,
    "budget": 53,
-   "en": "Olean, Olean, Oleee... Oleeeean...?",
+   "en": "Olean, Olean, Oleee... ¿Oleeean...?",
    "src": "B1A0:16272",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2317,15 +2362,15 @@
   {
    "off": 16704,
    "budget": 25,
-   "en": "That's Jolene, surely?",
+   "en": "¿Ese es Jolene, seguro?",
    "src": "B1A0:16323",
    "carry": "exact",
-   "long": "That's Jolene you're thinking of."
+   "long": "Es Jolene en la que estás pensando."
   },
   {
    "off": 16729,
    "budget": 19,
-   "en": "Was it now...",
+   "en": "¿Fue ahora...",
    "src": "B1A0:16348",
    "carry": "exact"
   },
@@ -2340,12 +2385,12 @@
   {
    "off": 16757,
    "budget": 47,
-   "en": "In kana it nearly is, but...",
+   "en": "En kana casi lo es, pero...",
    "src": "B1A0:16376",
    "carry": "candidate_ok",
    "en_candidate": "In kana it nearly is, but...",
    "sim": 0.95,
-   "long": "Spelled out phonetically, it might￥come to that, but..."
+   "long": "Escrito fonéticamente, podría llegar a￥eso, pero..."
   },
   {
    "off": 16804,
@@ -2358,7 +2403,7 @@
   {
    "off": 16813,
    "budget": 59,
-   "en": "All right, as Catherine says...￥Olina, then...",
+   "en": "Muy bien, como dice Catherine...￥entonces Olina...",
    "src": "B1A0:16430",
    "carry": "exact"
   },
@@ -2373,7 +2418,7 @@
   {
    "off": 16881,
    "budget": 59,
-   "en": "All right, as Catherine says...￥Olino, then...",
+   "en": "Muy bien, como dice Catherine...￥entonces Olino...",
    "src": "B1A0:16498",
    "carry": "exact"
   },
@@ -2388,40 +2433,40 @@
   {
    "off": 16949,
    "budget": 19,
-   "en": "Oline, huh...?",
+   "en": "Oline, ¿eh...?",
    "src": "B1A0:16566",
    "carry": "exact"
   },
   {
    "off": 16968,
    "budget": 33,
-   "en": "Rather like Catherine, somehow?",
+   "en": "¿Al igual que Catherine, de",
    "src": "B1A0:16585",
    "carry": "exact",
-   "long": "Somehow that sounds a lot like￥Catherine."
+   "long": "De alguna manera suena mucho como￥Catherine."
   },
   {
    "off": 17001,
    "budget": 19,
-   "en": "Not alike...",
+   "en": "No es igual...",
    "src": "B1A0:16618",
    "carry": "exact"
   },
   {
    "off": 17020,
    "budget": 19,
-   "en": "I see, Oline?",
+   "en": "¿Veo, Oline?",
    "src": "B1A0:16637",
    "carry": "exact",
-   "long": "Is that right, Oline?"
+   "long": "¿Es cierto, Oline?"
   },
   {
    "off": 17039,
    "budget": 15,
-   "en": "Catherine!",
+   "en": "¡Caterina!",
    "src": "B1A0:16656",
    "carry": "exact",
-   "long": "It's Catherine!"
+   "long": "¡Es Catherine!"
   },
   {
    "off": 17054,
@@ -2434,40 +2479,40 @@
   {
    "off": 17061,
    "budget": 31,
-   "en": "...Orin? ...O-rin?",
+   "en": "¿Orin? ¿Orin?",
    "src": "B1A0:16678",
    "carry": "exact"
   },
   {
    "off": 17092,
    "budget": 25,
-   "en": "What is it, Gillian?",
+   "en": "¿Qué ocurre, Gillian?",
    "src": "B1A0:16709",
    "carry": "exact"
   },
   {
    "off": 17117,
    "budget": 49,
-   "en": "I've heard such a name.￥Kito, was it...",
+   "en": "He oído ese nombre.",
    "src": "B1A0:16734",
    "carry": "exact",
-   "long": "I've heard a name like that before.￥Kito, I think it was..."
+   "long": "He oído un nombre como ese antes. Kito,￥creo que fue..."
   },
   {
    "off": 17166,
    "budget": 25,
-   "en": "...From some novel?",
+   "en": "¿De alguna novela?",
    "src": "B1A0:16783",
    "carry": "exact",
-   "long": "...That's from some novel, isn't it?"
+   "long": "...Eso es de alguna novela, ¿verdad?"
   },
   {
    "off": 17191,
    "budget": 25,
-   "en": "Do be serious, please.",
+   "en": "Sé serio, por favor.",
    "src": "B1A0:16808",
    "carry": "exact",
-   "long": "Come on, take this seriously."
+   "long": "Vamos, toma esto en serio."
   },
   {
    "off": 17216,
@@ -2480,7 +2525,7 @@
   {
    "off": 17223,
    "budget": 19,
-   "en": "King, is it...",
+   "en": "Rey, ¿es que es...",
    "src": "B1A0:16840",
    "carry": "exact"
   },
@@ -2495,12 +2540,13 @@
   {
    "off": 17249,
    "budget": 19,
-   "en": "Rook, is it...",
+   "en": "Rook, ¿es que",
    "src": "B1A0:16870",
    "carry": "candidate_edit",
    "en_candidate": "Bishop, is it...",
    "sim": 0.6,
-   "note": "the Saturn's quiz option is the rook where the PS1 has the bishop"
+   "note": "the Saturn's quiz option is the rook where the PS1 has the bishop",
+   "long": "Rook, ¿es que es..."
   },
   {
    "off": 17268,
@@ -2513,48 +2559,49 @@
   {
    "off": 17275,
    "budget": 19,
-   "en": "Knight, is it...",
+   "en": "Caballero, ¿es",
    "src": "B1A0:16900",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Caballero, ¿es que..."
   },
   {
    "off": 17294,
    "budget": 13,
-   "en": "Ask a clue",
+   "en": "Pregúntale",
    "src": "B1A0:16919",
    "carry": "exact",
-   "long": "Ask for a clue"
+   "long": "Pedir una pista"
   },
   {
    "off": 17307,
    "budget": 17,
-   "en": "L.J. memory",
+   "en": "Memoria de L.J",
    "src": "B1A0:16932",
    "carry": "exact",
-   "long": "Little John's memory"
+   "long": "Chip de Little John"
   },
   {
    "off": 17324,
    "budget": 49,
-   "en": "A name suggested by the neon￥'OLEEN'?",
+   "en": "¿Un nombre sugerido por el neón 'OLEEN'?",
    "src": "B1A0:16949",
    "carry": "rebroken",
-   "long": "A name that could come out of the￥neon sign 'OLEEN'?",
+   "long": "¿Un nombre que podría salir del letrero￥de neón 'OLEEN'?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17373,
    "budget": 55,
-   "en": "That sign is surely the￥hospital's own?",
+   "en": "¿Ese cartel es seguro que es del￥hospital?",
    "src": "B1A0:16996",
    "carry": "rebroken",
-   "long": "That sign has to belong to the￥hospital itself, doesn't it?",
+   "long": "Ese letrero debe pertenecer al propio￥hospital, ¿verdad?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17428,
    "budget": 49,
-   "en": "What we saw, 'OLEEN', is all but￥certain.",
+   "en": "Lo que vimos, \"OLEEN\", es casi seguro.",
    "src": "B1A0:17049",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2562,67 +2609,67 @@
   {
    "off": 17477,
    "budget": 59,
-   "en": "...'OLEEN' is the base.￥A matter of reading, perhaps?",
+   "en": "... 'OLEEN' es la base. ¿Una cuestión de￥lectura, quizás?",
    "src": "B1A0:17096",
    "carry": "exact",
-   "long": "...'OLEEN' is the starting point.￥Could it be a matter of how it's￥read?"
+   "long": "... 'OLEEN' es el punto de partida.￥¿Podría ser una cuestión de cómo se lee?"
   },
   {
    "off": 17536,
    "budget": 65,
-   "en": "If a neon tube is out...￥the letters change too?",
+   "en": "Si se ha roto un tubo de neón...￥¿también cambian las letras?",
    "src": "B1A0:17155",
    "carry": "rebroken",
-   "long": "If one of the neon tubes is burnt￥out... that changes the letters too.",
+   "long": "Si uno de los tubos de neón se quema...￥eso también cambia las letras.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17601,
    "budget": 47,
-   "en": "Then 'OLEEN' itself is in doubt.",
+   "en": "Entonces el propio OLEEN está en duda.",
    "src": "B1A0:17218",
    "carry": "rebroken",
-   "long": "That would make the 'OLEEN' reading￥suspect as well.",
+   "long": "Eso haría que la lectura de \"OLEEN\"￥fuera sospechosa también.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17648,
    "budget": 47,
-   "en": "A broken neon may read￥other letters...",
+   "en": "Un neón roto puede leer otras letras...",
    "src": "B1A0:17263",
    "carry": "rebroken",
-   "long": "Maybe the neon's broken and it's￥showing different letters...",
+   "long": "Tal vez el neón está roto y muestra￥letras diferentes...",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17695,
    "budget": 49,
-   "en": "Try adding a stroke or two to￥'OLEEN'?",
+   "en": "¿Intentar añadir un golpe o dos a￥'OLEEN'?",
    "src": "B1A0:17308",
    "carry": "rebroken",
-   "long": "What if you tried adding a few￥strokes to 'OLEEN'?",
+   "long": "¿Y si intentas añadir algunos trazos a￥\"OLEEN\"?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 17744,
    "budget": 43,
-   "en": "And...￥a name meaning the queen piece?",
+   "en": "¿Y... un nombre que significa la pieza de",
    "src": "B1A0:17355",
    "carry": "exact",
-   "long": "And on top of that... a name that￥means the queen piece?"
+   "long": "Y además de eso... ¿un nombre que￥significa la pieza reina?"
   },
   {
    "off": 17787,
    "budget": 41,
-   "en": "And...￥a name meaning a chess piece?",
+   "en": "¿Y... un nombre que significa una pieza",
    "src": "B1A0:17398",
    "carry": "exact",
-   "long": "And on top of that... a name that￥means a chess piece?"
+   "long": "Y además de eso... ¿un nombre que￥significa una pieza de ajedrez?"
   },
   {
    "off": 17828,
    "budget": 51,
-   "en": "...The question's how we read￥'OLEEN'.",
+   "en": "La pregunta es cómo se lee \"OLEEN\".",
    "src": "B1A0:17439",
    "carry": "candidate_ok",
    "en_candidate": "...The question's how we read￥'OLEEN'.",
@@ -2631,234 +2678,240 @@
   {
    "off": 17879,
    "budget": 75,
-   "en": "It's not a glitch in the image... so￥the neon really does say 'OLEEN'?",
+   "en": "No es un fallo en la imagen... ¿así que￥el neón realmente dice \"OLEEN\"?",
    "src": "B1A0:17482",
    "carry": "exact"
   },
   {
    "off": 17954,
    "budget": 11,
-   "en": "Chess man",
+   "en": "Hombre de",
    "src": "B1A0:17557",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 17965,
    "budget": 57,
-   "en": "A wooden chess piece.￥This one is the queen.",
+   "en": "Una pieza de ajedrez de madera.",
    "src": "B1A0:17568",
    "carry": "exact",
-   "long": "It's a wooden chess piece. This is￥the queen from the set."
+   "long": "Es una pieza de ajedrez de madera. Esta￥es la reina del juego."
   },
   {
    "off": 18022,
    "budget": 25,
-   "en": "...It's a queen piece.",
+   "en": "Es una pieza de la",
    "src": "B1A0:17625",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una pieza de la reina."
   },
   {
    "off": 18047,
    "budget": 27,
-   "en": "What does this piece mean?",
+   "en": "¿Qué significa esta pieza?",
    "src": "B1A0:17650",
    "carry": "exact",
-   "long": "Any idea what this piece means?"
+   "long": "¿Alguna idea de lo que significa esta￥pieza?"
   },
   {
    "off": 18074,
    "budget": 97,
-   "en": "A clue to the hospital, surely?￥Why else would Father carry￥a chess piece?",
+   "en": "Una pista para el hospital, ¿por qué￥otro padre llevaría una pieza de￥ajedrez?",
    "src": "B1A0:17677",
    "carry": "rebroken",
-   "long": "Maybe it's a clue to that hospital.￥It's odd that Father would go around￥carrying a chess piece he treasured.",
+   "long": "Es extraño que papá llevara por ahí una￥pieza de ajedrez que apreciaba.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18171,
    "budget": 41,
-   "en": "Maybe the kind of piece has a￥meaning.",
+   "en": "Tal vez ese tipo de pieza tiene un",
    "src": "B1A0:17772",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Tal vez el tipo de pieza tenga un￥significado."
   },
   {
    "off": 18212,
    "budget": 57,
-   "en": "He left the hospital clue with this￥piece, surely?",
+   "en": "¿Dejó la pista del hospital con esta￥pieza, seguro?",
    "src": "B1A0:17813",
    "carry": "rebroken",
-   "long": "Maybe he left us a clue to the￥hospital in this piece.",
+   "long": "Tal vez nos dejó una pista del hospital￥en esta pieza.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18269,
    "budget": 35,
-   "en": "The piece is a 'queen', isn't it?",
+   "en": "La pieza es una \"reina\", ¿no es",
    "src": "B1A0:17868",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pieza es una \"reina\", ¿no?"
   },
   {
    "off": 18304,
    "budget": 17,
-   "en": "Catherine's view",
+   "en": "La vista de",
    "src": "B1A0:17903",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Opinión de Catherine"
   },
   {
    "off": 18321,
    "budget": 27,
-   "en": "Catherine, your view?",
+   "en": "Catherine, ¿cuál es su",
    "src": "B1A0:17920",
    "carry": "exact",
-   "long": "Catherine, what do you think?"
+   "long": "Catherine, ¿qué opinas?"
   },
   {
    "off": 18348,
    "budget": 65,
-   "en": "Isn't it 'Queen'? I think it's a￥hospital called Queen.",
+   "en": "Creo que es un hospital llamado Queen.",
    "src": "B1A0:17947",
    "carry": "exact"
   },
   {
    "off": 18413,
    "budget": 53,
-   "en": "Gillian, look for a hospital called￥'Queen'?",
+   "en": "Gillian, ¿buscas un hospital llamado￥'Queen'?",
    "src": "B1A0:18012",
    "carry": "exact",
-   "long": "Gillian, why not look for a hospital￥called 'Queen'?"
+   "long": "Gillian, ¿por qué no buscas un hospital￥llamado 'Queen'?"
   },
   {
    "off": 18466,
    "budget": 35,
-   "en": "Gillian?! Where are you looking?",
+   "en": "¿Dónde estás mirando?",
    "src": "B1A0:18065",
    "carry": "rebroken",
-   "long": "Gillian?! Where are you looking?!",
+   "long": "Gillian, ¿a dónde estás mirando?",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18501,
    "budget": 57,
-   "en": "Looking there again!!￥You're thinking dirty thoughts!!",
+   "en": "¡Mirando allí de nuevo!! Estás pensando pensamientos",
    "src": "B1A0:18098",
    "carry": "exact",
-   "long": "You're looking at that weird spot￥again!! I bet you're thinking dirty￥thoughts!!"
+   "long": "¡Estás mirando de nuevo a ese sitio￥raro!! Apuesto a que estás pensando￥cosas feas!!"
   },
   {
    "off": 18558,
    "budget": 37,
-   "en": "Gillian... don't stare so.",
+   "en": "Gillian... no me mires así.",
    "src": "B1A0:18155",
    "carry": "exact",
-   "long": "Honestly, Gillian... don't stare at￥me like that."
+   "long": "Honestamente, Gillian... no me mires￥así."
   },
   {
    "off": 18595,
    "budget": 27,
-   "en": "Please enter something!?",
+   "en": "¿Por favor, introduzca",
    "src": "B1A0:18192",
    "carry": "exact",
-   "long": "Type something in, will you?!"
+   "long": "¡Escriba algo, por favor!"
   },
   {
    "off": 18622,
    "budget": 37,
-   "en": "You haven't typed anything!",
+   "en": "¡No has escrito nada!",
    "src": "B1A0:18219",
    "carry": "exact"
   },
   {
    "off": 18659,
    "budget": 21,
-   "en": "...There isn't one.",
+   "en": "...No hay ninguno.",
    "src": "B1A0:18256",
    "carry": "exact"
   },
   {
    "off": 18680,
    "budget": 23,
-   "en": "...Not it, it seems.",
+   "en": "...no lo parece.",
    "src": "B1A0:18277",
    "carry": "exact",
-   "long": "...That doesn't seem to be it."
+   "long": "...No parece que sea eso."
   },
   {
    "off": 18703,
    "budget": 25,
-   "en": "A different name.",
+   "en": "Un nombre diferente.",
    "src": "B1A0:18300",
    "carry": "exact",
-   "long": "It must be a different name after￥all."
+   "long": "Al final, debe ser otro nombre."
   },
   {
    "off": 18728,
    "budget": 45,
-   "en": "Think back to that image￥in the memory.",
+   "en": "Piensa en esa imagen en la memoria.",
    "src": "B1A0:18325",
    "carry": "rebroken",
-   "long": "Think back carefully to that memory￥footage.",
+   "long": "Piensa bien en esas imágenes de memoria.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 18773,
    "budget": 65,
-   "en": "I'll play back Little John's memory.￥Think it over carefully.",
+   "en": "Volveré a tocar la memoria de Little￥John.",
    "src": "B1A0:18368",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Voy a reproducir de nuevo la memoria de￥Little John. Piénsalo bien."
   },
   {
    "off": 18838,
    "budget": 53,
-   "en": "Maybe there's more after the 'N'.",
+   "en": "Quizá haya más después de la \"N\".",
    "src": "B1A0:18431",
    "carry": "exact"
   },
   {
    "off": 18891,
    "budget": 51,
-   "en": "OLEEN-something... Oleena? Oleeno?",
+   "en": "OLEEN-algo... ¿Oleena?",
    "src": "B1A0:18484",
    "carry": "exact"
   },
   {
    "off": 18942,
    "budget": 87,
-   "en": "Come to think, the pachinko neon￥in Altamira was broken, reading￥a risky word.",
+   "en": "Si lo pienso, el neón del pachinko en Altamira se rompió, leyendo una palabra",
    "src": "B1A0:18535",
    "carry": "rebroken",
-   "long": "Come to think of it, the neon at￥that pachinko parlor in Altamira was￥broken and spelled out something￥naughty, didn't it?",
+   "long": "Ven a pensar en ello, el neón en ese￥salón de pachinko en Altamira se rompió￥y deletreó algo travieso, ¿no?",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 19029,
    "budget": 69,
-   "en": "Might the broken pachinko neon in￥Altamira be a hint?",
+   "en": "¿Podría el neón de pachinko roto en￥Altamira ser una pista?",
    "src": "B1A0:18618",
    "carry": "exact",
-   "long": "Couldn't the broken neon at the￥Altamira pachinko parlor be a hint?"
+   "long": "¿No podría ser el neón roto del salón de￥pachinko Altamira una pista?"
   },
   {
    "off": 19098,
    "budget": 67,
-   "en": "That's it! The neon's broken. Part￥of it must have gone out.",
+   "en": "El neón está roto, parte de él debe￥haberse apagado.",
    "src": "B1A0:18687",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Ya lo tengo! El neón está roto, parte￥de él debe haberse apagado."
   },
   {
    "off": 19165,
    "budget": 37,
-   "en": "A broken neon makes other letters.",
+   "en": "Un neón roto hace otras letras.",
    "src": "B1A0:18752",
    "carry": "exact",
-   "long": "When neon breaks, it spells￥different letters."
+   "long": "Cuando se rompe el neón, se forman￥letras distintas."
   },
   {
    "off": 19202,
    "budget": 59,
-   "en": "Of course! The neon's broken... Now￥I'm getting it!",
+   "en": "¡Claro! El neón está roto. Ahora lo￥entiendo.",
    "src": "B1A0:18789",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2866,7 +2919,7 @@
   {
    "off": 19261,
    "budget": 85,
-   "en": "Oh yes, Jean had a chess piece. It￥has to mean something.",
+   "en": "Sí, Jean tenía una pieza de ajedrez.￥Tiene que significar algo.",
    "src": "B1A0:18846",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2874,130 +2927,133 @@
   {
    "off": 19346,
    "budget": 33,
-   "en": "What was that chess piece again?",
+   "en": "¿Qué fue esa pieza de ajedrez?",
    "src": "B1A0:18929",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pieza de ajedrez era, de nuevo?"
   },
   {
    "off": 19379,
    "budget": 25,
-   "en": "Now, think carefully.",
+   "en": "Ahora, piense bien.",
    "src": "B1A0:18962",
    "carry": "exact",
-   "long": "Now, think it over carefully."
+   "long": "Ahora, piénsalo bien."
   },
   {
    "off": 19404,
    "budget": 49,
-   "en": "That no hospital called 'OLEEN'￥exists...",
+   "en": "Que no existe ningún hospital llamado \"OLEEN\"...",
    "src": "B1A0:18987",
    "carry": "rebroken",
-   "long": "That there's no real hospital called￥'OLEEN'...",
+   "long": "Que no hay un hospital real llamado￥\"OLEEN\"...",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 19453,
    "budget": 65,
-   "en": "...that the neon sign might be￥partly broken...",
+   "en": "...que el cartel de neón podría estar￥parcialmente roto...",
    "src": "B1A0:19034",
    "carry": "exact"
   },
   {
    "off": 19518,
    "budget": 53,
-   "en": "...and what that chess piece￥means...",
+   "en": "...y lo que significa esa pieza de￥ajedrez...",
    "src": "B1A0:19099",
    "carry": "exact"
   },
   {
    "off": 19571,
    "budget": 21,
-   "en": "Oh! Could it be...?",
+   "en": "¿Podría ser...?",
    "src": "B1A0:19152",
    "carry": "exact"
   },
   {
    "off": 19592,
    "budget": 11,
-   "en": "What's up?",
+   "en": "¿Qué pasa?",
    "src": "B1A0:19173",
    "carry": "exact",
-   "long": "What is it?"
+   "long": "- ¿Qué es eso?"
   },
   {
    "off": 19603,
    "budget": 41,
-   "en": "Well, something just came to me...",
+   "en": "Bueno, algo me vino a la mente...",
    "src": "B1A0:19184",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Bueno, algo me acaba de venir a la￥mente..."
   },
   {
    "off": 19644,
    "budget": 41,
-   "en": "Why not try Catherine's idea too?",
+   "en": "¿Por qué no probar la idea de Catherine",
    "src": "B1A0:19225",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Por qué no probar también la idea de￥Catherine?"
   },
   {
    "off": 19685,
    "budget": 49,
-   "en": "I see, the name of a chess piece?￥...Gillian.",
+   "en": "¿Veo, el nombre de una pieza de ajedrez?",
    "src": "B1A0:19266",
    "carry": "exact",
-   "long": "I see, so it's the name of a chess￥piece? ...Gillian."
+   "long": "¿Entonces es el nombre de una pieza de￥ajedrez?... Gillian."
   },
   {
    "off": 19734,
    "budget": 47,
-   "en": "That's all the pieces￥I can think of.",
+   "en": "Es todo lo que me viene a la mente.",
    "src": "B1A0:19315",
    "carry": "rebroken",
-   "long": "Yeah, that's about all a chess piece￥brings to mind.",
+   "long": "Sí, eso es todo lo que una pieza de￥ajedrez me evoca.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 19781,
    "budget": 51,
-   "en": "A bit different from the￥memory image.",
+   "en": "Un poco diferente de la imagen de￥memoria.",
    "src": "B1A0:19360",
    "carry": "rebroken",
-   "long": "That seems a little different from￥the memory footage.",
+   "long": "Eso parece un poco distinto de las￥imágenes de memoria.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 19832,
    "budget": 39,
-   "en": "It seems unlike Gibson's piece.",
+   "en": "Parece diferente a la pieza de Gibson.",
    "src": "B1A0:19409",
    "carry": "exact",
-   "long": "I don't think that's the same as￥Gibson's piece, though."
+   "long": "No creo que sea lo mismo que la pieza de￥Gibson."
   },
   {
    "off": 19871,
    "budget": 29,
-   "en": "We already checked that one.",
+   "en": "Eso ya lo hemos comprobado.",
    "src": "B1A0:19448",
    "carry": "exact"
   },
   {
    "off": 19900,
    "budget": 15,
-   "en": "To be sure.",
+   "en": "Para estar",
    "src": "B1A0:19477",
    "carry": "exact",
-   "long": "Just to be sure."
+   "long": "Sólo para estar seguro."
   },
   {
    "off": 19915,
    "budget": 29,
-   "en": "Check this one again.",
+   "en": "Compruébelo de nuevo.",
    "src": "B1A0:19492",
    "carry": "exact"
   },
   {
    "off": 19944,
    "budget": 47,
-   "en": "Again? I don't think you'll find￥anything...",
+   "en": "No creo que encuentres nada...",
    "src": "B1A0:19521",
    "carry": "candidate_ok",
    "en_candidate": "Again? I don't think you'll find￥anything...",
@@ -3007,151 +3063,155 @@
   {
    "off": 19991,
    "budget": 15,
-   "en": "JUNKER ID",
+   "en": "IDENTIFICACIÓN",
    "src": "B1A0:19568",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Carné de JUNKER"
   },
   {
    "off": 20006,
    "budget": 73,
-   "en": "The ID card proving all JUNKER￥authority. Keep it safe.",
+   "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B1A0:19583",
    "carry": "rebroken",
-   "long": "An ID card proving your full JUNKER￥authority. Take good care of it.",
+   "long": "Una tarjeta de identificación que￥acredita su autoridad JUNKER completa.￥Cuídela bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
    "off": 20079,
    "budget": 7,
-   "en": "Funds",
+   "en": "Fondos",
    "src": "B1A0:19652",
    "carry": "exact"
   },
   {
    "off": 20086,
    "budget": 35,
-   "en": "Money issued to you by JUNKER.",
+   "en": "Dinero emitido por JUNKER.",
    "src": "B1A0:19659",
    "carry": "exact"
   },
   {
    "off": 20121,
    "budget": 5,
-   "en": "Drop",
+   "en": "Deja",
    "src": "B1A0:19694",
    "carry": "exact",
-   "long": "Candy"
+   "long": "Caramelos"
   },
   {
    "off": 20126,
    "budget": 35,
-   "en": "The candy from Jean's pocket.",
+   "en": "Los dulces del bolsillo de Jean.",
    "src": "B1A0:19699",
    "carry": "exact",
-   "long": "The candy that was in Jean's pocket."
+   "long": "Los caramelos que había en el bolsillo￥de Jean."
   },
   {
    "off": 20161,
    "budget": 7,
-   "en": "Proof",
+   "en": "Prueba",
    "src": "B1A0:19734",
    "carry": "exact",
-   "long": "Evidence"
+   "long": "Pruebas"
   },
   {
    "off": 20168,
    "budget": 3,
-   "en": "Pc",
+   "en": "PC",
    "src": "B1A0:19741",
    "carry": "exact",
-   "long": "Chess piece"
+   "long": "Pieza de ajedrez"
   },
   {
    "off": 20171,
    "budget": 63,
-   "en": "Gibson's chess piece, hinting at￥Queen Hospital.",
+   "en": "La pieza de ajedrez de Gibson, aludiendo￥al Hospital Queen.",
    "src": "B1A0:19744",
    "carry": "rebroken",
-   "long": "The chess piece Gibson carried. It￥points to Queen Hospital.",
+   "long": "La pieza de ajedrez que llevaba Gibson.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20234,
    "budget": 37,
-   "en": "The chess piece Gibson carried.",
+   "en": "La pieza de ajedrez que llevaba",
    "src": "B1A0:19805",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "La pieza de ajedrez que llevaba Gibson."
   },
   {
    "off": 20271,
    "budget": 7,
-   "en": "Chart",
+   "en": "Histor",
    "src": "B1A0:19842",
    "carry": "exact",
-   "long": "Medical chart"
+   "long": "Historial médico"
   },
   {
    "off": 20278,
    "budget": 41,
-   "en": "A chart with a Snatcher's￥name on it.",
+   "en": "Una tabla con el nombre de un Snatcher.",
    "src": "B1A0:19849",
    "carry": "exact",
-   "long": "A medical chart with a Snatcher's￥name on it."
+   "long": "Una hoja médica con el nombre de un￥Snatcher."
   },
   {
    "off": 20319,
    "budget": 37,
-   "en": "Found on a desk at￥Queen Hospital.",
+   "en": "Encontrado en un escritorio del",
    "src": "B1A0:19890",
    "carry": "exact",
-   "long": "Something we found in a desk at￥Queen Hospital."
+   "long": "Algo que encontramos en un escritorio￥del hospital Queen."
   },
   {
    "off": 20356,
    "budget": 7,
-   "en": "Match",
+   "en": "Cerill",
    "src": "B1A0:19927",
    "carry": "exact",
-   "long": "Matches"
+   "long": "Cerillas"
   },
   {
    "off": 20363,
    "budget": 45,
-   "en": "Old-fashioned matches from Queen￥Hosp.",
+   "en": "Esos partidos de la Reina Hosp.",
    "src": "B1A0:19934",
    "carry": "rebroken",
-   "long": "Old-fashioned matches from Queen￥Hospital.",
+   "long": "Esos fósforos de la vieja escuela del￥hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20408,
    "budget": 9,
-   "en": "Memo",
+   "en": "Nota",
    "src": "B1A0:19977",
    "carry": "exact"
   },
   {
    "off": 20417,
    "budget": 31,
-   "en": "A memo in Harry's hand.",
+   "en": "Una nota en la mano de Harry.",
    "src": "B1A0:19986",
    "carry": "exact",
-   "long": "A memo Harry seems to have written."
+   "long": "Un memo que parece haber escrito Harry."
   },
   {
    "off": 20448,
    "budget": 45,
-   "en": "A memo left in the Mechanic room.",
+   "en": "Un memorándum dejado en la sala de",
    "src": "B1A0:20017",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Un memorándum dejado en la sala de￥mecánicos."
   },
   {
    "off": 20493,
    "budget": 13,
-   "en": "Video memory",
+   "en": "Memoria de",
    "src": "B1A0:20060",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Memoria de vídeo"
   },
   {
    "off": 20506,
@@ -3163,82 +3223,83 @@
   {
    "off": 20519,
    "budget": 49,
-   "en": "Footage left in Little John's￥memory.",
+   "en": "Las imágenes quedaron en la memoria de Little",
    "src": "B1A0:20086",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Las imágenes quedaron en la memoria de￥Little John."
   },
   {
    "off": 20568,
    "budget": 9,
-   "en": "Red Sq.",
+   "en": "Plaza",
    "src": "B1A0:20133",
    "carry": "exact",
-   "long": "Red Square"
+   "long": "Plaza Roja"
   },
   {
    "off": 20577,
    "budget": 39,
-   "en": "A photo hidden in the￥Chief's room.",
+   "en": "Una foto escondida en la habitación",
    "src": "B1A0:20142",
    "carry": "exact",
-   "long": "A still photo hidden in the Chief's￥room."
+   "long": "Una foto escondida en la habitación del￥Jefe."
   },
   {
    "off": 20616,
    "budget": 5,
-   "en": "Hall",
+   "en": "Vest",
    "src": "B1A0:20181",
    "carry": "exact",
-   "long": "Temple"
+   "long": "Templo"
   },
   {
    "off": 20621,
    "budget": 49,
-   "en": "Temple painting from a￥Queen Hospital room.",
+   "en": "Pintura del templo de una habitación del",
    "src": "B1A0:20186",
    "carry": "rebroken",
-   "long": "A painting of a cathedral that hung￥in a room at Queen Hospital.",
+   "long": "Un cuadro de una catedral que colgaba en￥una habitación del Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20670,
    "budget": 67,
-   "en": "It has an IC chip with all of your￥data on it, Gillian.",
+   "en": "Tiene un chip IC con todos tus datos,￥Gillian.",
    "src": "B1A0:20233",
    "carry": "exact"
   },
   {
    "off": 20737,
    "budget": 51,
-   "en": "Case expenses are covered￥as work requires.",
+   "en": "Los gastos del caso se cubren según lo requiera el",
    "src": "B1A0:20300",
    "carry": "rebroken",
-   "long": "As a rule, any investigation expense￥can be charged, however much it￥comes to.",
+   "long": "Por regla general, cualquier gasto de￥investigación puede ser cobrado, por￥mucho que sea.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20788,
    "budget": 47,
-   "en": "The candy Jean handed out￥to the orphans.",
+   "en": "Los dulces que Jean distribuyó a los",
    "src": "B1A0:20349",
    "carry": "rebroken",
-   "long": "Candy Jean handed out to the￥children at the orphanage.",
+   "long": "Candy Jean distribuyó a los niños en el￥orfanato.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20835,
    "budget": 59,
-   "en": "So the piece pointed to the name￥of Queen Hospital.",
+   "en": "Así que la pieza apuntaba al nombre del￥Hospital Queen.",
    "src": "B1A0:20394",
    "carry": "rebroken",
-   "long": "It looks like this piece was telling￥us the name Queen Hospital.",
+   "long": "Parece que esta pieza nos estaba￥indicando el nombre Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 20894,
    "budget": 85,
-   "en": "A code written in Chinese element￥symbols. Decoded, it reads BENSON.",
+   "en": "Un código escrito en símbolos de￥elementos chinos. Decodificado, dice￥BENSON.",
    "src": "B1A0:20451",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3246,32 +3307,32 @@
   {
    "off": 20979,
    "budget": 65,
-   "en": "Part of a hospital medical chart, it￥seems. What does it say?",
+   "en": "Parte de una ficha médica del hospital,￥parece. ¿Qué dice?",
    "src": "B1A0:20534",
    "carry": "exact"
   },
   {
    "off": 21044,
    "budget": 73,
-   "en": "Matches from 'Outer Heaven'.￥A trifle given to regulars,￥surely.",
+   "en": "Es un juego de 'Outer Heaven', un poco￥dado a los clientes regulares.",
    "src": "B1A0:20599",
    "carry": "rebroken",
-   "long": "Matches from 'Outer Heaven'.￥Probably a freebie they give their￥regulars.",
+   "long": "Los partidos de \"Outer Heaven\".￥Probablemente un regalo gratis que dan a￥sus clientes habituales.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 21117,
    "budget": 63,
-   "en": "'Face to Face'.￥A memo on the illusion￥picture's secret.",
+   "en": "Una nota sobre el secreto de la imagen￥de la ilusión.",
    "src": "B160:8156",
    "carry": "exact",
-   "long": "\"Face to face.\" The note reveals￥the secret of the optical illusion.",
+   "long": "\"Face to Face\". La nota revela el￥secreto de la ilusión óptica.",
    "note": "from B160"
   },
   {
    "off": 21180,
    "budget": 77,
-   "en": "\"Face to face.\" It's Harry's￥handwriting, but what does it mean?",
+   "en": "\"Face to Face\". Es la letra de Harry,￥pero ¿qué significa?",
    "src": "B160:8219",
    "carry": "rebroken",
    "note": "from B160; Saturn jp has 1 more break"
@@ -3279,7 +3340,7 @@
   {
    "off": 21257,
    "budget": 55,
-   "en": "Footage of the 'QUEEN' Hospital neon￥sign.",
+   "en": "Imágenes del letrero de neón del￥hospital \"QUEEN\".",
    "src": "B1A0:20808",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3287,7 +3348,7 @@
   {
    "off": 21312,
    "budget": 69,
-   "en": "It reads Hospital 'OLEEN'. Must be a￥hospital's neon sign.",
+   "en": "Dice hospital \"OLEEN\". Debe ser la señal￥de neón de un hospital.",
    "src": "B1A0:20861",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -3295,17 +3356,17 @@
   {
    "off": 21381,
    "budget": 65,
-   "en": "A still photo of Red Square in￥Moscow, before the Catastrophe.",
+   "en": "Una foto de la Plaza Roja en Moscú,￥antes de la Catástrofe.",
    "src": "B1A0:20928",
    "carry": "exact"
   },
   {
    "off": 21446,
    "budget": 69,
-   "en": "Saint Basil's. A famous temple￥in Moscow before the￥Catastrophe.",
+   "en": "San Basilio, un famoso templo en Moscú￥antes de la Catástrofe.",
    "src": "B1A0:20993",
    "carry": "rebroken",
-   "long": "St. Basil's Cathedral. A famous￥cathedral in Moscow before the￥Catastrophe.",
+   "long": "La Catedral de San Basilio, una famosa￥catedral de Moscú antes de la￥Catástrofe.",
    "note": "Saturn jp has 1 more break"
   },
   {

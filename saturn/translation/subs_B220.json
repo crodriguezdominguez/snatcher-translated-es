@@ -21,12 +21,12 @@
    "size": 218534,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A time bomb!",
+   "en": "¡Una bomba de tiempo!",
    "rows": [
-    "A time bomb!"
+    "¡Una bomba de tiempo!"
    ],
    "rows_plain": [
-    "A time bomb!"
+    "¡Una bomba de tiempo!"
    ],
    "enabled": true,
    "face_char": 1
@@ -42,12 +42,12 @@
    "size": 253834,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Are you all right, Metal?",
+   "en": "¿Estás bien, Metal?",
    "rows": [
-    "Are you all right, Metal?"
+    "¿Estás bien, Metal?"
    ],
    "rows_plain": [
-    "Are you all right, Metal?"
+    "¿Estás bien, Metal?"
    ],
    "enabled": true,
    "face_char": 1
@@ -63,13 +63,14 @@
    "size": 464666,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "D-d-dap, wha-doo-heddle, d-d-d-doo!",
+   "en": "¡D-d-dap, qué-doo-heddle, D-d-d-doo!",
    "rows": [
-    "D-d-dap, wha-doo-heddle,",
-    "d-d-d-doo!"
+    "¡D-d-dap, qué-doo-heddle,",
+    "D-d-d-doo!"
    ],
    "rows_plain": [
-    "D-d-dap, wha-doo-heddle, d-d-d-doo!"
+    "¡D-d-dap, qué-doo-heddle,",
+    "D-d-d-doo!"
    ],
    "enabled": true,
    "face_char": 5
@@ -85,12 +86,12 @@
    "size": 300366,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal! Is something broken?",
+   "en": "¿Se ha roto algo?",
    "rows": [
-    "Metal! Is something broken?"
+    "¿Se ha roto algo?"
    ],
    "rows_plain": [
-    "Metal! Is something broken?"
+    "¿Se ha roto algo?"
    ],
    "enabled": true,
    "face_char": 1
@@ -106,16 +107,15 @@
    "size": 903986,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I-I-I'm all right. I think. My speech circuits seem a little scrambled.",
+   "en": "E-es-estoy bien. Creo. Tengo algo trastocados los circuitos del habla.",
    "rows": [
-    "I-I-I'm all right. I think.",
-    "My speech circuits seem a",
-    "little scrambled."
+    "E-es-estoy bien. Creo. Tengo",
+    "algo trastocados los",
+    "circuitos del habla."
    ],
    "rows_plain": [
-    "I-I-I'm all right. I think. My",
-    "speech circuits seem a little",
-    "scrambled."
+    "E-es-estoy bien. Creo. Tengo algo",
+    "trastocados los circuitos del habla."
    ],
    "enabled": true,
    "face_char": 5
@@ -131,12 +131,12 @@
    "size": 135238,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What happened?",
+   "en": "¿Qué pasó?",
    "rows": [
-    "What happened?"
+    "¿Qué pasó?"
    ],
    "rows_plain": [
-    "What happened?"
+    "¿Qué pasó?"
    ],
    "enabled": true,
    "face_char": 1
@@ -152,14 +152,15 @@
    "size": 451106,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Randam pushed us into the vent and blew himself up.",
+   "en": "Randam nos empujó al conducto y se voló por los aires.",
    "rows": [
-    "Randam pushed us into the",
-    "vent and blew himself up."
+    "Randam nos empujó al",
+    "conducto y se voló por los",
+    "aires."
    ],
    "rows_plain": [
-    "Randam pushed us into the vent and",
-    "blew himself up."
+    "Randam nos empujó al conducto y se",
+    "voló por los aires."
    ],
    "enabled": true,
    "face_char": 5
@@ -175,12 +176,12 @@
    "size": 133618,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Randam!",
+   "en": "¡Randam!",
    "rows": [
-    "Randam!"
+    "¡Randam!"
    ],
    "rows_plain": [
-    "Randam!"
+    "¡Randam!"
    ],
    "enabled": true,
    "face_char": 1
@@ -196,15 +197,15 @@
    "size": 428634,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, that blast must have destroyed Queen Hospital.",
+   "en": "Gillian, esa explosión debe haber destruido el Hospital Queen.",
    "rows": [
-    "Gillian, that blast must",
-    "have destroyed Queen",
-    "Hospital."
+    "Gillian, esa explosión",
+    "debe haber destruido el",
+    "Hospital Queen."
    ],
    "rows_plain": [
-    "Gillian, that blast must have",
-    "destroyed Queen Hospital."
+    "Gillian, esa explosión debe haber",
+    "destruido el Hospital Queen."
    ],
    "enabled": true,
    "face_char": 5
@@ -220,16 +221,16 @@
    "size": 764114,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The solid duct absorbed the blast. Without Randam, we'd be dead. Randam!",
+   "en": "El conducto sólido absorbió la explosión. Sin Randam, estaríamos muertos. Randam.",
    "rows": [
-    "The solid duct absorbed the",
-    "blast. Without Randam, we'd",
-    "be dead. Randam!"
+    "El conducto sólido absorbió",
+    "la explosión. Sin Randam,",
+    "estaríamos muertos. Randam."
    ],
    "rows_plain": [
-    "The solid duct absorbed the blast.",
-    "Without Randam, we'd be dead.",
-    "Randam!"
+    "El conducto sólido absorbió la",
+    "explosión. Sin Randam, estaríamos",
+    "muertos. Randam."
    ],
    "enabled": true,
    "face_char": 1
@@ -245,38 +246,59 @@
    "size": 966546,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, there's no time to grieve.",
+   "en": "Gillian, no hay tiempo para llorar.",
    "rows": [
-    "Gillian, there's no time to",
-    "grieve."
+    "Gillian, no hay tiempo",
+    "para llorar."
    ],
    "rows_plain": [
-    "Gillian, there's no time to grieve."
+    "Gillian, no hay tiempo para",
+    "llorar."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B220_f63_0b",
+   "id": "B220_f63_0b_es1",
    "reel": 75,
    "sdaif": "SDAIF_75.AIF",
    "rate": 24000,
    "frames": 241623,
    "b0": 299414,
+   "b1": 812381,
+   "size": 966546,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Debemos regresar y deshacernos de Cunningham, o Harry y Mika también",
+   "rows": [
+    "Debemos regresar y",
+    "deshacernos de Cunningham,",
+    "o Harry y Mika también"
+   ],
+   "rows_plain": [
+    "Debemos regresar y deshacernos de",
+    "Cunningham, o Harry y Mika también"
+   ],
+   "enabled": true,
+   "face_char": 5
+  },
+  {
+   "id": "B220_f63_0b_es2",
+   "reel": 75,
+   "sdaif": "SDAIF_75.AIF",
+   "rate": 24000,
+   "frames": 241623,
+   "b0": 812381,
    "b1": 960054,
    "size": 966546,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We must get back and junk Cunningham, or Harry and Mika will be in danger, too.",
+   "en": "estarán en peligro.",
    "rows": [
-    "We must get back and junk",
-    "Cunningham, or Harry and",
-    "Mika will be in danger, too."
+    "estarán en peligro."
    ],
    "rows_plain": [
-    "We must get back and junk",
-    "Cunningham, or Harry and Mika will",
-    "be in danger, too."
+    "estarán en peligro."
    ],
    "enabled": true,
    "face_char": 5
@@ -292,14 +314,14 @@
    "size": 366354,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We have to keep our promise to Randam.",
+   "en": "Tenemos que cumplir nuestra promesa a Randam.",
    "rows": [
-    "We have to keep our promise",
-    "to Randam."
+    "Tenemos que cumplir",
+    "nuestra promesa a Randam."
    ],
    "rows_plain": [
-    "We have to keep our promise to",
-    "Randam."
+    "Tenemos que cumplir nuestra",
+    "promesa a Randam."
    ],
    "enabled": true,
    "face_char": 1
@@ -315,13 +337,14 @@
    "size": 243430,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "First, we need a way out of here!",
+   "en": "¡Primero, necesitamos una salida de aquí!",
    "rows": [
-    "First, we need a way out of",
-    "here!"
+    "¡Primero, necesitamos una",
+    "salida de aquí!"
    ],
    "rows_plain": [
-    "First, we need a way out of here!"
+    "¡Primero, necesitamos una salida",
+    "de aquí!"
    ],
    "enabled": true,
    "face_char": 1
@@ -337,13 +360,13 @@
    "size": 308442,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "But I can't see anything. What now?",
+   "en": "Pero no puedo ver nada. ¿Y ahora?",
    "rows": [
-    "But I can't see anything.",
-    "What now?"
+    "Pero no puedo ver nada. ¿Y",
+    "ahora?"
    ],
    "rows_plain": [
-    "But I can't see anything. What now?"
+    "Pero no puedo ver nada. ¿Y ahora?"
    ],
    "enabled": true,
    "face_char": 5
@@ -359,12 +382,12 @@
    "size": 313182,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's this?",
+   "en": "¿Qué es esto?",
    "rows": [
-    "What's this?"
+    "¿Qué es esto?"
    ],
    "rows_plain": [
-    "What's this?"
+    "¿Qué es esto?"
    ],
    "enabled": true,
    "face_char": 1
@@ -380,12 +403,13 @@
    "size": 350658,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It's a Tube Liner tunnel!",
+   "en": "¡Es un túnel del tren tubular!",
    "rows": [
-    "It's a Tube Liner tunnel!"
+    "¡Es un túnel del tren",
+    "tubular!"
    ],
    "rows_plain": [
-    "It's a Tube Liner tunnel!"
+    "¡Es un túnel del tren tubular!"
    ],
    "enabled": true,
    "face_char": 5
@@ -401,14 +425,15 @@
    "size": 426914,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So Queen Hospital was connected to the Tube Liner.",
+   "en": "Así que el Hospital Queen estaba conectado a la línea de metro.",
    "rows": [
-    "So Queen Hospital was",
-    "connected to the Tube Liner."
+    "Así que el Hospital Queen",
+    "estaba conectado a la",
+    "línea de metro."
    ],
    "rows_plain": [
-    "So Queen Hospital was connected to",
-    "the Tube Liner."
+    "Así que el Hospital Queen estaba",
+    "conectado a la línea de metro."
    ],
    "enabled": true,
    "face_char": 1
@@ -424,15 +449,15 @@
    "size": 654838,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. The Snatchers used these tunnels to move around underground.",
+   "en": "Sí. Los Snatchers usaron estos túneles para moverse bajo tierra.",
    "rows": [
-    "Yes. The Snatchers used",
-    "these tunnels to move around",
-    "underground."
+    "Sí. Los Snatchers usaron",
+    "estos túneles para moverse",
+    "bajo tierra."
    ],
    "rows_plain": [
-    "Yes. The Snatchers used these",
-    "tunnels to move around underground."
+    "Sí. Los Snatchers usaron estos",
+    "túneles para moverse bajo tierra."
    ],
    "enabled": true,
    "face_char": 5
@@ -448,13 +473,13 @@
    "size": 807534,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They can't stand ultraviolet light.",
+   "en": "No soportan la luz ultravioleta.",
    "rows": [
-    "They can't stand ultraviolet",
-    "light."
+    "No soportan la luz",
+    "ultravioleta."
    ],
    "rows_plain": [
-    "They can't stand ultraviolet light."
+    "No soportan la luz ultravioleta."
    ],
    "enabled": true,
    "face_char": 5
@@ -470,15 +495,15 @@
    "size": 807534,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "They must have used these tunnels to stay out of the sun.",
+   "en": "Deben haber usado estos túneles para mantenerse fuera del sol.",
    "rows": [
-    "They must have used these",
-    "tunnels to stay out of the",
-    "sun."
+    "Deben haber usado estos",
+    "túneles para mantenerse",
+    "fuera del sol."
    ],
    "rows_plain": [
-    "They must have used these tunnels to",
-    "stay out of the sun."
+    "Deben haber usado estos túneles",
+    "para mantenerse fuera del sol."
    ],
    "enabled": true,
    "face_char": 5
@@ -494,15 +519,16 @@
    "size": 1200370,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Why didn't we realize it? Subway lines run all over the city.",
+   "en": "¿Por qué no lo entendimos antes? Las líneas de metro recorren toda la ciudad.",
    "rows": [
-    "Why didn't we realize it?",
-    "Subway lines run all over",
-    "the city."
+    "¿Por qué no lo entendimos",
+    "antes? Las líneas de metro",
+    "recorren toda la ciudad."
    ],
    "rows_plain": [
-    "Why didn't we realize it? Subway",
-    "lines run all over the city."
+    "¿Por qué no lo entendimos antes? Las",
+    "líneas de metro recorren toda la",
+    "ciudad."
    ],
    "enabled": true,
    "face_char": 5
@@ -518,14 +544,15 @@
    "size": 1200370,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now that they're abandoned, they can move around unseen.",
+   "en": "Ahora que están abandonadas, pueden moverse sin ser vistos.",
    "rows": [
-    "Now that they're abandoned,",
-    "they can move around unseen."
+    "Ahora que están abandonadas,",
+    "pueden moverse sin ser",
+    "vistos."
    ],
    "rows_plain": [
-    "Now that they're abandoned, they can",
-    "move around unseen."
+    "Ahora que están abandonadas, pueden",
+    "moverse sin ser vistos."
    ],
    "enabled": true,
    "face_char": 5
@@ -541,37 +568,57 @@
    "size": 736066,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Of course!",
+   "en": "¡Por supuesto!",
    "rows": [
-    "Of course!"
+    "¡Por supuesto!"
    ],
    "rows_plain": [
-    "Of course!"
+    "¡Por supuesto!"
    ],
    "enabled": true,
    "face_char": 1
   },
   {
-   "id": "B220_f73_0b",
+   "id": "B220_f73_0b_es1",
    "reel": 85,
    "sdaif": "SDAIF_85.AIF",
    "rate": 24000,
    "frames": 184003,
    "b0": 79134,
+   "b1": 656355,
+   "size": 736066,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "¡Esa figura de la fábrica donde murió Gibson desapareció en estos",
+   "rows": [
+    "¡Esa figura de la fábrica",
+    "donde murió Gibson",
+    "desapareció en estos"
+   ],
+   "rows_plain": [
+    "¡Esa figura de la fábrica donde",
+    "murió Gibson desapareció en estos"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B220_f73_0b_es2",
+   "reel": 85,
+   "sdaif": "SDAIF_85.AIF",
+   "rate": 24000,
+   "frames": 184003,
+   "b0": 656355,
    "b1": 729654,
    "size": 736066,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That figure at the factory where Gibson died vanished into these tunnels!",
+   "en": "túneles!",
    "rows": [
-    "That figure at the factory",
-    "where Gibson died vanished",
-    "into these tunnels!"
+    "túneles!"
    ],
    "rows_plain": [
-    "That figure at the factory where",
-    "Gibson died vanished into these",
-    "tunnels!"
+    "túneles!"
    ],
    "enabled": true,
    "face_char": 1
@@ -587,14 +634,14 @@
    "size": 975650,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. The Tube Liner also runs under that factory.",
+   "en": "Sí. El metro también pasa por debajo de esa fábrica.",
    "rows": [
-    "Yes. The Tube Liner also",
-    "runs under that factory."
+    "Sí. El metro también pasa",
+    "por debajo de esa fábrica."
    ],
    "rows_plain": [
-    "Yes. The Tube Liner also runs under",
-    "that factory."
+    "Sí. El metro también pasa por debajo",
+    "de esa fábrica."
    ],
    "enabled": true,
    "face_char": 5
@@ -610,15 +657,15 @@
    "size": 975650,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That explains the sand from the factory that fell into the air vent.",
+   "en": "Eso explica la arena de la fábrica que cayó en la ventilación.",
    "rows": [
-    "That explains the sand from",
-    "the factory that fell into",
-    "the air vent."
+    "Eso explica la arena de la",
+    "fábrica que cayó en la",
+    "ventilación."
    ],
    "rows_plain": [
-    "That explains the sand from the",
-    "factory that fell into the air vent."
+    "Eso explica la arena de la fábrica",
+    "que cayó en la ventilación."
    ],
    "enabled": true,
    "face_char": 5
@@ -634,13 +681,13 @@
    "size": 753434,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I see. So that's how they did it.",
+   "en": "Entiendo. Así es como lo hicieron.",
    "rows": [
-    "I see. So that's how they",
-    "did it."
+    "Entiendo. Así es como lo",
+    "hicieron."
    ],
    "rows_plain": [
-    "I see. So that's how they did it."
+    "Entiendo. Así es como lo hicieron."
    ],
    "enabled": true,
    "face_char": 1
@@ -656,15 +703,15 @@
    "size": 753434,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They moved around without being seen and stayed out of the sunlight!",
+   "en": "Se movían sin ser vistos y se mantenían fuera de la luz solar.",
    "rows": [
-    "They moved around without",
-    "being seen and stayed out of",
-    "the sunlight!"
+    "Se movían sin ser vistos y",
+    "se mantenían fuera de la luz",
+    "solar."
    ],
    "rows_plain": [
-    "They moved around without being seen",
-    "and stayed out of the sunlight!"
+    "Se movían sin ser vistos y se",
+    "mantenían fuera de la luz solar."
    ],
    "enabled": true,
    "face_char": 1
@@ -680,39 +727,62 @@
    "size": 457886,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No wonder it took so long to find the Snatchers.",
+   "en": "No es de extrañar que haya tardado tanto en encontrar a los Snatchers.",
    "rows": [
-    "No wonder it took so long to",
-    "find the Snatchers."
+    "No es de extrañar que haya",
+    "tardado tanto en encontrar",
+    "a los Snatchers."
    ],
    "rows_plain": [
-    "No wonder it took so long to find",
-    "the Snatchers."
+    "No es de extrañar que haya tardado",
+    "tanto en encontrar a los",
+    "Snatchers."
    ],
    "enabled": true,
    "face_char": 5
   },
   {
-   "id": "B220_f77_0",
+   "id": "B220_f77_0_es1",
    "reel": 89,
    "sdaif": "SDAIF_89.AIF",
    "rate": 24000,
    "frames": 155511,
    "b0": 54,
+   "b1": 557470,
+   "size": 622098,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Sigamos las vías del metro, tal vez encontremos una salida en la estación más",
+   "rows": [
+    "Sigamos las vías del metro,",
+    "tal vez encontremos una",
+    "salida en la estación más"
+   ],
+   "rows_plain": [
+    "Sigamos las vías del metro, tal vez",
+    "encontremos una salida en la",
+    "estación más"
+   ],
+   "enabled": true,
+   "face_char": 1
+  },
+  {
+   "id": "B220_f77_0_es2",
+   "reel": 89,
+   "sdaif": "SDAIF_89.AIF",
+   "rate": 24000,
+   "frames": 155511,
+   "b0": 557470,
    "b1": 622098,
    "size": 622098,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's follow the Tube Liner tracks! We might find a way out at the nearest station.",
+   "en": "cercana.",
    "rows": [
-    "Let's follow the Tube Liner",
-    "tracks! We might find a way",
-    "out at the nearest station."
+    "cercana."
    ],
    "rows_plain": [
-    "Let's follow the Tube Liner tracks!",
-    "We might find a way out at the",
-    "nearest station."
+    "cercana."
    ],
    "enabled": true,
    "face_char": 1
@@ -728,12 +798,12 @@
    "size": 301198,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Look! Light!",
+   "en": "¡Mira, la luz!",
    "rows": [
-    "Look! Light!"
+    "¡Mira, la luz!"
    ],
    "rows_plain": [
-    "Look! Light!"
+    "¡Mira, la luz!"
    ],
    "enabled": true,
    "face_char": 1
@@ -749,13 +819,13 @@
    "size": 371558,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "But it doesn't look like a station.",
+   "en": "Pero no parece una estación.",
    "rows": [
-    "But it doesn't look like a",
-    "station."
+    "Pero no parece una",
+    "estación."
    ],
    "rows_plain": [
-    "But it doesn't look like a station."
+    "Pero no parece una estación."
    ],
    "enabled": true,
    "face_char": 5
@@ -771,12 +841,12 @@
    "size": 197330,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A ladder!",
+   "en": "¡Una escalera!",
    "rows": [
-    "A ladder!"
+    "¡Una escalera!"
    ],
    "rows_plain": [
-    "A ladder!"
+    "¡Una escalera!"
    ],
    "enabled": true,
    "face_char": 1
@@ -792,12 +862,12 @@
    "size": 330734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Where does it lead, Gillian?",
+   "en": "¿A dónde conduce, Gillian?",
    "rows": [
-    "Where does it lead, Gillian?"
+    "¿A dónde conduce, Gillian?"
    ],
    "rows_plain": [
-    "Where does it lead, Gillian?"
+    "¿A dónde conduce, Gillian?"
    ],
    "enabled": true,
    "face_char": 5
@@ -813,14 +883,12 @@
    "size": 478138,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I don't know. Well, let's climb up and see.",
+   "en": "No lo sé. Subamos a ver.",
    "rows": [
-    "I don't know. Well, let's",
-    "climb up and see."
+    "No lo sé. Subamos a ver."
    ],
    "rows_plain": [
-    "I don't know. Well, let's climb up",
-    "and see."
+    "No lo sé. Subamos a ver."
    ],
    "enabled": true,
    "face_char": 1
@@ -836,13 +904,12 @@
    "size": 381726,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Right. Let's climb the ladder.",
+   "en": "Vamos a subir la escalera.",
    "rows": [
-    "Right. Let's climb the",
-    "ladder."
+    "Vamos a subir la escalera."
    ],
    "rows_plain": [
-    "Right. Let's climb the ladder."
+    "Vamos a subir la escalera."
    ],
    "enabled": true,
    "face_char": 5
@@ -858,12 +925,12 @@
    "b1": 8846,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's them!",
+   "en": "¡Son ellos!",
    "rows": [
-    "It's them!"
+    "¡Son ellos!"
    ],
    "rows_plain": [
-    "It's them!"
+    "¡Son ellos!"
    ],
    "enabled": true
   },
@@ -878,12 +945,12 @@
    "b1": 11484,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Snatchers!",
+   "en": "¡Snatchers!",
    "rows": [
-    "Snatchers!"
+    "¡Snatchers!"
    ],
    "rows_plain": [
-    "Snatchers!"
+    "¡Snatchers!"
    ],
    "enabled": true
   },
@@ -898,12 +965,12 @@
    "b1": 7348,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Get them!",
+   "en": "¡Cogélos!",
    "rows": [
-    "Get them!"
+    "¡Cogélos!"
    ],
    "rows_plain": [
-    "Get them!"
+    "¡Cogélos!"
    ],
    "enabled": true
   },
@@ -918,12 +985,12 @@
    "b1": 4732,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Huh?",
+   "en": "¿Eh?",
    "rows": [
-    "Huh?"
+    "¿Eh?"
    ],
    "rows_plain": [
-    "Huh?"
+    "¿Eh?"
    ],
    "enabled": true
   },
@@ -938,14 +1005,14 @@
    "b1": 45499,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What a strange place to end up. Oh! This is...",
+   "en": "Qué lugar extraño para terminar. Oh, este es...",
    "rows": [
-    "What a strange place to end",
-    "up. Oh! This is..."
+    "Qué lugar extraño para",
+    "terminar. Oh, este es..."
    ],
    "rows_plain": [
-    "What a strange place to end up. Oh!",
-    "This is..."
+    "Qué lugar extraño para terminar. Oh,",
+    "este es..."
    ],
    "enabled": true
   },
@@ -960,12 +1027,13 @@
    "b1": 20201,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Freddy Nielsen's bathroom!",
+   "en": "¡El baño de Freddy Nielsen!",
    "rows": [
-    "Freddy Nielsen's bathroom!"
+    "¡El baño de Freddy",
+    "Nielsen!"
    ],
    "rows_plain": [
-    "Freddy Nielsen's bathroom!"
+    "¡El baño de Freddy Nielsen!"
    ],
    "enabled": true,
    "face": [
@@ -986,14 +1054,14 @@
    "b1": 43899,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Freddy used this bathtub to reach the tunnels.",
+   "en": "Freddy usó esta bañera para acceder a los túneles.",
    "rows": [
-    "Freddy used this bathtub to",
-    "reach the tunnels."
+    "Freddy usó esta bañera para",
+    "acceder a los túneles."
    ],
    "rows_plain": [
-    "Freddy used this bathtub to reach",
-    "the tunnels."
+    "Freddy usó esta bañera para acceder",
+    "a los túneles."
    ],
    "enabled": true
   },
@@ -1008,37 +1076,63 @@
    "b1": 73313,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That explains what happened before!",
+   "en": "Eso explica lo que pasó antes.",
    "rows": [
-    "That explains what happened",
-    "before!"
+    "Eso explica lo que pasó",
+    "antes."
    ],
    "rows_plain": [
-    "That explains what happened before!"
+    "Eso explica lo que pasó antes."
    ],
    "enabled": true
   },
   {
-   "id": "B220_c8f8",
+   "id": "B220_c8f8_es1",
    "line": 562,
    "act": 2,
    "sector": 7480,
    "offset": 2195,
    "size": 54713,
    "b0": 0,
+   "b1": 44262,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "¿Después de deshacernos de Lisa, Freddy entró en la habitación sin usar la",
+   "rows": [
+    "¿Después de deshacernos de",
+    "Lisa, Freddy entró en la",
+    "habitación sin usar la"
+   ],
+   "rows_plain": [
+    "¿Después de deshacernos de Lisa,",
+    "Freddy entró en la habitación sin",
+    "usar la"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    4
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B220_c8f8_es2",
+   "line": 562,
+   "act": 2,
+   "sector": 7480,
+   "offset": 2195,
+   "size": 54713,
+   "b0": 44262,
    "b1": 54713,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "After we junked Lisa, Freddy entered the room without using the front door?",
+   "en": "puerta principal?",
    "rows": [
-    "After we junked Lisa, Freddy",
-    "entered the room without",
-    "using the front door?"
+    "puerta principal?"
    ],
    "rows_plain": [
-    "After we junked Lisa, Freddy entered",
-    "the room without using the front",
-    "door?"
+    "puerta principal?"
    ],
    "enabled": true,
    "face": [
@@ -1059,14 +1153,12 @@
    "b1": 28216,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "He was coming and going through here.",
+   "en": "Él venía y se iba por aquí.",
    "rows": [
-    "He was coming and going",
-    "through here."
+    "Él venía y se iba por aquí."
    ],
    "rows_plain": [
-    "He was coming and going through",
-    "here."
+    "Él venía y se iba por aquí."
    ],
    "enabled": true
   },
@@ -1081,15 +1173,14 @@
    "b1": 63554,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The bathtub has a double bottom. The bottom is actually a lid.",
+   "en": "La bañera tiene doble fondo. En realidad es una tapa.",
    "rows": [
-    "The bathtub has a double",
-    "bottom. The bottom is",
-    "actually a lid."
+    "La bañera tiene doble fondo.",
+    "En realidad es una tapa."
    ],
    "rows_plain": [
-    "The bathtub has a double bottom. The",
-    "bottom is actually a lid."
+    "La bañera tiene doble fondo. En",
+    "realidad es una tapa."
    ],
    "enabled": true
   },
@@ -1104,12 +1195,13 @@
    "b1": 101216,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Water conceals it from view.",
+   "en": "El agua lo oculta de la vista.",
    "rows": [
-    "Water conceals it from view."
+    "El agua lo oculta de la",
+    "vista."
    ],
    "rows_plain": [
-    "Water conceals it from view."
+    "El agua lo oculta de la vista."
    ],
    "enabled": true
   },
@@ -1124,15 +1216,15 @@
    "b1": 156532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "To enter or leave, he'd drain all the water into a separate tank.",
+   "en": "Para entrar o salir, drenaba todo el agua a un tanque separado.",
    "rows": [
-    "To enter or leave, he'd",
-    "drain all the water into a",
-    "separate tank."
+    "Para entrar o salir, drenaba",
+    "todo el agua a un tanque",
+    "separado."
    ],
    "rows_plain": [
-    "To enter or leave, he'd drain all",
-    "the water into a separate tank."
+    "Para entrar o salir, drenaba todo el",
+    "agua a un tanque separado."
    ],
    "enabled": true
   },
@@ -1147,14 +1239,15 @@
    "b1": 35632,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's how much Snatchers hate ultraviolet light.",
+   "en": "Los Snatchers no soportan la luz ultravioleta. Hasta ese punto.",
    "rows": [
-    "That's how much Snatchers",
-    "hate ultraviolet light."
+    "Los Snatchers no soportan la",
+    "luz ultravioleta. Hasta ese",
+    "punto."
    ],
    "rows_plain": [
-    "That's how much Snatchers hate",
-    "ultraviolet light."
+    "Los Snatchers no soportan la luz",
+    "ultravioleta. Hasta ese punto."
    ],
    "enabled": true
   },
@@ -1169,15 +1262,15 @@
    "b1": 73947,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's why they use the abandoned Tube Liner tunnels.",
+   "en": "Es por eso que usan los túneles abandonados del metro.",
    "rows": [
-    "That's why they use the",
-    "abandoned Tube Liner",
-    "tunnels."
+    "Es por eso que usan los",
+    "túneles abandonados del",
+    "metro."
    ],
    "rows_plain": [
-    "That's why they use the abandoned",
-    "Tube Liner tunnels."
+    "Es por eso que usan los túneles",
+    "abandonados del metro."
    ],
    "enabled": true
   },
@@ -1192,13 +1285,13 @@
    "b1": 27930,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Come on, Gillian. Let's get outside.",
+   "en": "Vamos, Gillian, vámonos afuera.",
    "rows": [
-    "Come on, Gillian. Let's get",
-    "outside."
+    "Vamos, Gillian, vámonos",
+    "afuera."
    ],
    "rows_plain": [
-    "Come on, Gillian. Let's get outside."
+    "Vamos, Gillian, vámonos afuera."
    ],
    "enabled": true
   },
@@ -1213,12 +1306,12 @@
    "b1": 8048,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Did we get him?",
+   "en": "¿Lo tenemos?",
    "rows": [
-    "Did we get him?"
+    "¿Lo tenemos?"
    ],
    "rows_plain": [
-    "Did we get him?"
+    "¿Lo tenemos?"
    ],
    "enabled": true
   },
@@ -1233,14 +1326,15 @@
    "b1": 41173,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "He's completely junked. A stubborn one, wasn't he?",
+   "en": "Está completamente descompuesto. Un testarudo, ¿no?",
    "rows": [
-    "He's completely junked. A",
-    "stubborn one, wasn't he?"
+    "Está completamente",
+    "descompuesto. Un testarudo,",
+    "¿no?"
    ],
    "rows_plain": [
-    "He's completely junked. A stubborn",
-    "one, wasn't he?"
+    "Está completamente descompuesto. Un",
+    "testarudo, ¿no?"
    ],
    "enabled": true
   },
@@ -1255,14 +1349,15 @@
    "b1": 61115,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "He survived that explosion? And got here ahead of us!",
+   "en": "¿Sobrevivió a la explosión y llegó antes que nosotros?",
    "rows": [
-    "He survived that explosion?",
-    "And got here ahead of us!"
+    "¿Sobrevivió a la explosión",
+    "y llegó antes que",
+    "nosotros?"
    ],
    "rows_plain": [
-    "He survived that explosion? And got",
-    "here ahead of us!"
+    "¿Sobrevivió a la explosión y llegó",
+    "antes que nosotros?"
    ],
    "enabled": true
   },
@@ -1277,15 +1372,15 @@
    "b1": 99357,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "If they take over the city, there'll be nothing we can do.",
+   "en": "Si toman la ciudad, no habrá nada que podamos hacer.",
    "rows": [
-    "If they take over the city,",
-    "there'll be nothing we can",
-    "do."
+    "Si toman la ciudad, no",
+    "habrá nada que podamos",
+    "hacer."
    ],
    "rows_plain": [
-    "If they take over the city, there'll",
-    "be nothing we can do."
+    "Si toman la ciudad, no habrá nada",
+    "que podamos hacer."
    ],
    "enabled": true
   },
@@ -1300,12 +1395,13 @@
    "b1": 112963,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "We have to stop them first.",
+   "en": "Tenemos que detenerlos primero.",
    "rows": [
-    "We have to stop them first."
+    "Tenemos que detenerlos",
+    "primero."
    ],
    "rows_plain": [
-    "We have to stop them first."
+    "Tenemos que detenerlos primero."
    ],
    "enabled": true
   },
@@ -1320,14 +1416,15 @@
    "b1": 36950,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Then we must keep the chief away from the summit.",
+   "en": "Entonces debemos mantener al jefe lejos de la cumbre.",
    "rows": [
-    "Then we must keep the chief",
-    "away from the summit."
+    "Entonces debemos mantener",
+    "al jefe lejos de la",
+    "cumbre."
    ],
    "rows_plain": [
-    "Then we must keep the chief away",
-    "from the summit."
+    "Entonces debemos mantener al jefe",
+    "lejos de la cumbre."
    ],
    "enabled": true
   },
@@ -1342,12 +1439,13 @@
    "b1": 29525,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I know! We owe Randam!",
+   "en": "¡Lo sé, le debemos a Randam!",
    "rows": [
-    "I know! We owe Randam!"
+    "¡Lo sé, le debemos a",
+    "Randam!"
    ],
    "rows_plain": [
-    "I know! We owe Randam!"
+    "¡Lo sé, le debemos a Randam!"
    ],
    "enabled": true
   },
@@ -1362,14 +1460,14 @@
    "b1": 22561,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's borrow this taxi and hurry to headquarters.",
+   "en": "Tomemos este taxi y vayamos rápido a la sede.",
    "rows": [
-    "Let's borrow this taxi and",
-    "hurry to headquarters."
+    "Tomemos este taxi y vayamos",
+    "rápido a la sede."
    ],
    "rows_plain": [
-    "Let's borrow this taxi and hurry to",
-    "headquarters."
+    "Tomemos este taxi y vayamos rápido a",
+    "la sede."
    ],
    "enabled": true
   },
@@ -1384,14 +1482,14 @@
    "b1": 34647,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's the plan. Mika, old man, please be safe.",
+   "en": "Esa es la estrategia. Mika, viejo, por favor, sé seguro.",
    "rows": [
-    "That's the plan. Mika, old",
-    "man, please be safe."
+    "Esa es la estrategia. Mika,",
+    "viejo, por favor, sé seguro."
    ],
    "rows_plain": [
-    "That's the plan. Mika, old man,",
-    "please be safe."
+    "Esa es la estrategia. Mika, viejo,",
+    "por favor, sé seguro."
    ],
    "enabled": true
   }

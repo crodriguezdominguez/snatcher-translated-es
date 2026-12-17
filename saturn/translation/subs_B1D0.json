@@ -21,14 +21,14 @@
    "b1": 51280,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Sit down, Gillian. It's safer in a crowd.",
+   "en": "Siéntate, Gillian. Es más seguro en la multitud.",
    "rows": [
-    "Sit down, Gillian. It's",
-    "safer in a crowd."
+    "Siéntate, Gillian. Es más",
+    "seguro en la multitud."
    ],
    "rows_plain": [
-    "Sit down, Gillian. It's safer in a",
-    "crowd."
+    "Siéntate, Gillian. Es más seguro en",
+    "la multitud."
    ],
    "enabled": true,
    "face": [
@@ -49,14 +49,14 @@
    "b1": 39663,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You really fooled me, playing two parts like that.",
+   "en": "Realmente me engañaste, jugando dos papeles así.",
    "rows": [
-    "You really fooled me,",
-    "playing two parts like that."
+    "Realmente me engañaste,",
+    "jugando dos papeles así."
    ],
    "rows_plain": [
-    "You really fooled me, playing two",
-    "parts like that."
+    "Realmente me engañaste, jugando dos",
+    "papeles así."
    ],
    "enabled": true
   },
@@ -71,12 +71,12 @@
    "b1": 8820,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Bless you.",
+   "en": "Dios te bendiga.",
    "rows": [
-    "Bless you."
+    "Dios te bendiga."
    ],
    "rows_plain": [
-    "Bless you."
+    "Dios te bendiga."
    ],
    "enabled": true,
    "face": [
@@ -97,16 +97,15 @@
    "b1": 83990,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I wasn't trying to fool you. Being an informant is a dangerous business.",
+   "en": "No quería engañarte. Ser informador es un negocio peligroso.",
    "rows": [
-    "I wasn't trying to fool you.",
-    "Being an informant is a",
-    "dangerous business."
+    "No quería engañarte. Ser",
+    "informador es un negocio",
+    "peligroso."
    ],
    "rows_plain": [
-    "I wasn't trying to fool you. Being",
-    "an informant is a dangerous",
-    "business."
+    "No quería engañarte. Ser informador",
+    "es un negocio peligroso."
    ],
    "enabled": true
   },
@@ -121,13 +120,13 @@
    "b1": 127199,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "You never reveal your identity.",
+   "en": "Nunca revelas tu identidad.",
    "rows": [
-    "You never reveal your",
-    "identity."
+    "Nunca revelas tu",
+    "identidad."
    ],
    "rows_plain": [
-    "You never reveal your identity."
+    "Nunca revelas tu identidad."
    ],
    "enabled": true
   },
@@ -142,58 +141,98 @@
    "b1": 14406,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Still, I feel cheated.",
+   "en": "Aún así, me siento engañado.",
    "rows": [
-    "Still, I feel cheated."
+    "Aún así, me siento",
+    "engañado."
    ],
    "rows_plain": [
-    "Still, I feel cheated."
+    "Aún así, me siento engañado."
    ],
    "enabled": true
   },
   {
-   "id": "B1D0_c5f83_0b",
+   "id": "B1D0_c5f83_0b_es1",
    "line": 394,
    "act": 2,
    "sector": 2280,
    "offset": 1293,
    "size": 72658,
    "b0": 14406,
-   "b1": 72658,
+   "b1": 66994,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I asked you where Outer Heaven was, and you worked there all along.",
+   "en": "Te pregunté dónde estaba el Outer Heaven, y trabajaste allí todo el",
    "rows": [
-    "I asked you where Outer",
-    "Heaven was, and you worked",
-    "there all along."
+    "Te pregunté dónde estaba",
+    "el Outer Heaven, y",
+    "trabajaste allí todo el"
    ],
    "rows_plain": [
-    "I asked you where Outer Heaven was,",
-    "and you worked there all along."
+    "Te pregunté dónde estaba el Outer",
+    "Heaven, y trabajaste allí todo el"
    ],
    "enabled": true
   },
   {
-   "id": "B1D0_c5f84_0",
+   "id": "B1D0_c5f83_0b_es2",
+   "line": 394,
+   "act": 2,
+   "sector": 2280,
+   "offset": 1293,
+   "size": 72658,
+   "b0": 66994,
+   "b1": 72658,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "tiempo.",
+   "rows": [
+    "tiempo."
+   ],
+   "rows_plain": [
+    "tiempo."
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1D0_c5f84_0_es1",
    "line": 395,
    "act": 2,
    "sector": 2311,
    "offset": 1907,
    "size": 119256,
    "b0": 0,
+   "b1": 91619,
+   "speaker": "Napoleon",
+   "colour": 6,
+   "en": "Yo fui el que se sorprendió. No sabía que Gibson había estado en el",
+   "rows": [
+    "Yo fui el que se sorprendió.",
+    "No sabía que Gibson había",
+    "estado en el"
+   ],
+   "rows_plain": [
+    "Yo fui el que se sorprendió. No",
+    "sabía que Gibson había estado en el"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1D0_c5f84_0_es2",
+   "line": 395,
+   "act": 2,
+   "sector": 2311,
+   "offset": 1907,
+   "size": 119256,
+   "b0": 91619,
    "b1": 98667,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I was the one who was surprised. I didn't know Gibson had been to the club.",
+   "en": "club.",
    "rows": [
-    "I was the one who was",
-    "surprised. I didn't know",
-    "Gibson had been to the club."
+    "club."
    ],
    "rows_plain": [
-    "I was the one who was surprised. I",
-    "didn't know Gibson had been to the",
     "club."
    ],
    "enabled": true
@@ -209,12 +248,12 @@
    "b1": 119256,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I was off that day.",
+   "en": "Estaba libre ese día.",
    "rows": [
-    "I was off that day."
+    "Estaba libre ese día."
    ],
    "rows_plain": [
-    "I was off that day."
+    "Estaba libre ese día."
    ],
    "enabled": true
   },
@@ -229,15 +268,15 @@
    "b1": 43398,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's not costume time tonight. Take off the mask, Napoleon.",
+   "en": "No es hora de disfrazarse esta noche. Quita la máscara, Napoleón.",
    "rows": [
-    "It's not costume time",
-    "tonight. Take off the mask,",
-    "Napoleon."
+    "No es hora de disfrazarse",
+    "esta noche. Quita la",
+    "máscara, Napoleón."
    ],
    "rows_plain": [
-    "It's not costume time tonight. Take",
-    "off the mask, Napoleon."
+    "No es hora de disfrazarse esta",
+    "noche. Quita la máscara, Napoleón."
    ],
    "enabled": true
   },
@@ -252,14 +291,14 @@
    "b1": 70614,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Talking to a werewolf makes me nervous.",
+   "en": "Hablar con un hombre lobo me pone nervioso.",
    "rows": [
-    "Talking to a werewolf makes",
-    "me nervous."
+    "Hablar con un hombre lobo",
+    "me pone nervioso."
    ],
    "rows_plain": [
-    "Talking to a werewolf makes me",
-    "nervous."
+    "Hablar con un hombre lobo me pone",
+    "nervioso."
    ],
    "enabled": true
   },
@@ -274,12 +313,12 @@
    "b1": 38697,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Well, if you don't mind.",
+   "en": "Bueno, si no te importa.",
    "rows": [
-    "Well, if you don't mind."
+    "Bueno, si no te importa."
    ],
    "rows_plain": [
-    "Well, if you don't mind."
+    "Bueno, si no te importa."
    ],
    "enabled": true
   },
@@ -294,14 +333,15 @@
    "b1": 68875,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Whew! This full-face mask gets pretty stuffy.",
+   "en": "¡Uf! Esta máscara de cara completa se vuelve bastante asfixiante.",
    "rows": [
-    "Whew! This full-face mask",
-    "gets pretty stuffy."
+    "¡Uf! Esta máscara de cara",
+    "completa se vuelve bastante",
+    "asfixiante."
    ],
    "rows_plain": [
-    "Whew! This full-face mask gets",
-    "pretty stuffy."
+    "¡Uf! Esta máscara de cara completa",
+    "se vuelve bastante asfixiante."
    ],
    "enabled": true
   },
@@ -316,13 +356,14 @@
    "b1": 23979,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Maybe you should've left it on.",
+   "en": "Tal vez deberías haberla dejado puesta.",
    "rows": [
-    "Maybe you should've left it",
-    "on."
+    "Tal vez deberías haberla",
+    "dejado puesta."
    ],
    "rows_plain": [
-    "Maybe you should've left it on."
+    "Tal vez deberías haberla dejado",
+    "puesta."
    ],
    "enabled": true
   },
@@ -337,12 +378,12 @@
    "b1": 10930,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "What?",
+   "en": "¿Qué?",
    "rows": [
-    "What?"
+    "¿Qué?"
    ],
    "rows_plain": [
-    "What?"
+    "¿Qué?"
    ],
    "enabled": true
   },
@@ -357,12 +398,12 @@
    "b1": 85074,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "How did you figure it out?",
+   "en": "¿Cómo lo has descubierto?",
    "rows": [
-    "How did you figure it out?"
+    "¿Cómo lo has descubierto?"
    ],
    "rows_plain": [
-    "How did you figure it out?"
+    "¿Cómo lo has descubierto?"
    ],
    "enabled": true
   },
@@ -377,16 +418,16 @@
    "b1": 70302,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That werewolf in the message. KTT would never use a picture that tasteless.",
+   "en": "Ese hombre lobo en el mensaje. KTT nunca usaría una imagen de ese gusto.",
    "rows": [
-    "That werewolf in the",
-    "message. KTT would never use",
-    "a picture that tasteless."
+    "Ese hombre lobo en el",
+    "mensaje. KTT nunca usaría",
+    "una imagen de ese gusto."
    ],
    "rows_plain": [
-    "That werewolf in the message. KTT",
-    "would never use a picture that",
-    "tasteless."
+    "Ese hombre lobo en el mensaje. KTT",
+    "nunca usaría una imagen de ese",
+    "gusto."
    ],
    "enabled": true
   },
@@ -401,12 +442,12 @@
    "b1": 108931,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "And your sneeze clinched it.",
+   "en": "Y tu estornudo lo confirmó.",
    "rows": [
-    "And your sneeze clinched it."
+    "Y tu estornudo lo confirmó."
    ],
    "rows_plain": [
-    "And your sneeze clinched it."
+    "Y tu estornudo lo confirmó."
    ],
    "enabled": true
   },
@@ -421,14 +462,14 @@
    "b1": 71062,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "My sneeze, huh? Want to know why they call me Napoleon?",
+   "en": "¿Quieres saber por qué me llaman Napoleón?",
    "rows": [
-    "My sneeze, huh? Want to know",
-    "why they call me Napoleon?"
+    "¿Quieres saber por qué me",
+    "llaman Napoleón?"
    ],
    "rows_plain": [
-    "My sneeze, huh? Want to know why",
-    "they call me Napoleon?"
+    "¿Quieres saber por qué me llaman",
+    "Napoleón?"
    ],
    "enabled": true
   },
@@ -443,12 +484,13 @@
    "b1": 31985,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I can't handle winter.",
+   "en": "No puedo soportar el invierno.",
    "rows": [
-    "I can't handle winter."
+    "No puedo soportar el",
+    "invierno."
    ],
    "rows_plain": [
-    "I can't handle winter."
+    "No puedo soportar el invierno."
    ],
    "enabled": true
   },
@@ -463,15 +505,15 @@
    "b1": 63971,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Napoleon Bonaparte sent his Grand Army into Russia in 1812.",
+   "en": "Napoleón Bonaparte envió su Gran Ejército a Rusia en 1812.",
    "rows": [
-    "Napoleon Bonaparte sent his",
-    "Grand Army into Russia in",
-    "1812."
+    "Napoleón Bonaparte envió",
+    "su Gran Ejército a Rusia",
+    "en 1812."
    ],
    "rows_plain": [
-    "Napoleon Bonaparte sent his Grand",
-    "Army into Russia in 1812."
+    "Napoleón Bonaparte envió su Gran",
+    "Ejército a Rusia en 1812."
    ],
    "enabled": true
   },
@@ -486,14 +528,14 @@
    "b1": 95956,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "The snow forced him into a disastrous retreat.",
+   "en": "La nieve lo obligó a un retiro desastroso.",
    "rows": [
-    "The snow forced him into a",
-    "disastrous retreat."
+    "La nieve lo obligó a un",
+    "retiro desastroso."
    ],
    "rows_plain": [
-    "The snow forced him into a",
-    "disastrous retreat."
+    "La nieve lo obligó a un retiro",
+    "desastroso."
    ],
    "enabled": true
   },
@@ -508,12 +550,12 @@
    "b1": 14411,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I see.",
+   "en": "Ya lo veo.",
    "rows": [
-    "I see."
+    "Ya lo veo."
    ],
    "rows_plain": [
-    "I see."
+    "Ya lo veo."
    ],
    "enabled": true
   },
@@ -528,14 +570,15 @@
    "b1": 54241,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "But my sneezing is caused by Snow Cedar pollen.",
+   "en": "Pero mi estornudo lo provoca el polen de cedro de las nieves.",
    "rows": [
-    "But my sneezing is caused by",
-    "Snow Cedar pollen."
+    "Pero mi estornudo lo provoca",
+    "el polen de cedro de las",
+    "nieves."
    ],
    "rows_plain": [
-    "But my sneezing is caused by Snow",
-    "Cedar pollen."
+    "Pero mi estornudo lo provoca el",
+    "polen de cedro de las nieves."
    ],
    "enabled": true
   },
@@ -550,12 +593,12 @@
    "b1": 21453,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "So, what do you want?",
+   "en": "Entonces, ¿qué quieres?",
    "rows": [
-    "So, what do you want?"
+    "Entonces, ¿qué quieres?"
    ],
    "rows_plain": [
-    "So, what do you want?"
+    "Entonces, ¿qué quieres?"
    ],
    "enabled": true
   },
@@ -570,12 +613,12 @@
    "b1": 13460,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I have a question.",
+   "en": "Tengo una pregunta.",
    "rows": [
-    "I have a question."
+    "Tengo una pregunta."
    ],
    "rows_plain": [
-    "I have a question."
+    "Tengo una pregunta."
    ],
    "enabled": true
   },
@@ -590,12 +633,12 @@
    "b1": 9783,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Go ahead.",
+   "en": "Vamos, por favor.",
    "rows": [
-    "Go ahead."
+    "Vamos, por favor."
    ],
    "rows_plain": [
-    "Go ahead."
+    "Vamos, por favor."
    ],
    "enabled": true
   },
@@ -610,12 +653,12 @@
    "b1": 31472,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That's it! Benson!",
+   "en": "Eso es todo, Benson.",
    "rows": [
-    "That's it! Benson!"
+    "Eso es todo, Benson."
    ],
    "rows_plain": [
-    "That's it! Benson!"
+    "Eso es todo, Benson."
    ],
    "enabled": true
   },
@@ -630,13 +673,13 @@
    "b1": 42897,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Benson? Could it be Chief Benson Cunningham?",
+   "en": "¿Podría ser el jefe Benson Cunningham?",
    "rows": [
-    "Benson? Could it be Chief",
-    "Benson Cunningham?"
+    "¿Podría ser el jefe Benson",
+    "Cunningham?"
    ],
    "rows_plain": [
-    "Benson? Could it be Chief Benson",
+    "¿Podría ser el jefe Benson",
     "Cunningham?"
    ],
    "enabled": true
@@ -652,14 +695,14 @@
    "b1": 38914,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Or our mechanic. His full name is Harry Benson.",
+   "en": "Su nombre completo es Harry Benson.",
    "rows": [
-    "Or our mechanic. His full",
-    "name is Harry Benson."
+    "Su nombre completo es",
+    "Harry Benson."
    ],
    "rows_plain": [
-    "Or our mechanic. His full name is",
-    "Harry Benson."
+    "Su nombre completo es Harry",
+    "Benson."
    ],
    "enabled": true
   },
@@ -674,13 +717,13 @@
    "b1": 31659,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "One of those two is a Snatcher.",
+   "en": "Uno de esos dos es un Snatcher.",
    "rows": [
-    "One of those two is a",
+    "Uno de esos dos es un",
     "Snatcher."
    ],
    "rows_plain": [
-    "One of those two is a Snatcher."
+    "Uno de esos dos es un Snatcher."
    ],
    "enabled": true
   },
@@ -695,14 +738,14 @@
    "b1": 57075,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "They've even infiltrated JUNKER headquarters.",
+   "en": "Incluso se han infiltrado en la sede de JUNKER.",
    "rows": [
-    "They've even infiltrated",
-    "JUNKER headquarters."
+    "Incluso se han infiltrado",
+    "en la sede de JUNKER."
    ],
    "rows_plain": [
-    "They've even infiltrated JUNKER",
-    "headquarters."
+    "Incluso se han infiltrado en la",
+    "sede de JUNKER."
    ],
    "enabled": true
   },
@@ -717,14 +760,15 @@
    "b1": 52844,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Now we know how they anticipated our every move.",
+   "en": "Ahora sabemos cómo anticiparon nuestros movimientos.",
    "rows": [
-    "Now we know how they",
-    "anticipated our every move."
+    "Ahora sabemos cómo",
+    "anticiparon nuestros",
+    "movimientos."
    ],
    "rows_plain": [
-    "Now we know how they anticipated our",
-    "every move."
+    "Ahora sabemos cómo anticiparon",
+    "nuestros movimientos."
    ],
    "enabled": true
   },
@@ -739,15 +783,15 @@
    "b1": 86204,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We send all our investigation data to headquarters.",
+   "en": "Enviamos todos nuestros datos de investigación a la sede.",
    "rows": [
-    "We send all our",
-    "investigation data to",
-    "headquarters."
+    "Enviamos todos nuestros",
+    "datos de investigación a",
+    "la sede."
    ],
    "rows_plain": [
-    "We send all our investigation data",
-    "to headquarters."
+    "Enviamos todos nuestros datos de",
+    "investigación a la sede."
    ],
    "enabled": true
   },
@@ -762,37 +806,58 @@
    "b1": 32367,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, stop sending data to headquarters. Now!",
+   "en": "Metal, deja de enviar datos a la sede. ¡Ahora!",
    "rows": [
-    "Metal, stop sending data to",
-    "headquarters. Now!"
+    "Metal, deja de enviar",
+    "datos a la sede. ¡Ahora!"
    ],
    "rows_plain": [
-    "Metal, stop sending data to",
-    "headquarters. Now!"
+    "Metal, deja de enviar datos a la",
+    "sede. ¡Ahora!"
    ],
    "enabled": true
   },
   {
-   "id": "B1D0_f15_0",
+   "id": "B1D0_f15_0_es1",
    "line": 415,
    "act": 2,
    "sector": 2778,
    "offset": 1320,
    "size": 86842,
    "b0": 0,
+   "b1": 51762,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Lo estoy haciendo ahora, he desconectado la rutina de transferencia",
+   "rows": [
+    "Lo estoy haciendo ahora,",
+    "he desconectado la rutina",
+    "de transferencia"
+   ],
+   "rows_plain": [
+    "Lo estoy haciendo ahora, he",
+    "desconectado la rutina de",
+    "transferencia"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1D0_f15_0_es2",
+   "line": 415,
+   "act": 2,
+   "sector": 2778,
+   "offset": 1320,
+   "size": 86842,
+   "b0": 51762,
    "b1": 60522,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'm doing it now. I've disconnected the automatic transfer routine.",
+   "en": "automática.",
    "rows": [
-    "I'm doing it now. I've",
-    "disconnected the automatic",
-    "transfer routine."
+    "automática."
    ],
    "rows_plain": [
-    "I'm doing it now. I've disconnected",
-    "the automatic transfer routine."
+    "automática."
    ],
    "enabled": true
   },
@@ -807,12 +872,12 @@
    "b1": 86842,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No more data will be sent.",
+   "en": "No se enviarán más datos.",
    "rows": [
-    "No more data will be sent."
+    "No se enviarán más datos."
    ],
    "rows_plain": [
-    "No more data will be sent."
+    "No se enviarán más datos."
    ],
    "enabled": true
   },
@@ -827,14 +892,14 @@
    "b1": 28889,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A Snatcher at JUNKER headquarters. Damn it!",
+   "en": "Un Snatcher en la sede de JUNKER. Maldición.",
    "rows": [
-    "A Snatcher at JUNKER",
-    "headquarters. Damn it!"
+    "Un Snatcher en la sede de",
+    "JUNKER. Maldición."
    ],
    "rows_plain": [
-    "A Snatcher at JUNKER headquarters.",
-    "Damn it!"
+    "Un Snatcher en la sede de JUNKER.",
+    "Maldición."
    ],
    "enabled": true
   },
@@ -849,15 +914,15 @@
    "b1": 42812,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We need proof of which one is a Snatcher, as soon as possible.",
+   "en": "Necesitamos pruebas de quién es un Snatcher, lo antes posible.",
    "rows": [
-    "We need proof of which one",
-    "is a Snatcher, as soon as",
-    "possible."
+    "Necesitamos pruebas de",
+    "quién es un Snatcher, lo",
+    "antes posible."
    ],
    "rows_plain": [
-    "We need proof of which one is a",
-    "Snatcher, as soon as possible."
+    "Necesitamos pruebas de quién es un",
+    "Snatcher, lo antes posible."
    ],
    "enabled": true
   },
@@ -872,12 +937,14 @@
    "b1": 18350,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, hurry to JUNKER HQ!",
+   "en": "¡Metal, apresúrate a la sede de JUNKER!",
    "rows": [
-    "Metal, hurry to JUNKER HQ!"
+    "¡Metal, apresúrate a la sede",
+    "de JUNKER!"
    ],
    "rows_plain": [
-    "Metal, hurry to JUNKER HQ!"
+    "¡Metal, apresúrate a la sede de",
+    "JUNKER!"
    ],
    "enabled": true
   },
@@ -892,15 +959,16 @@
    "b1": 85335,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "See you, JUNKER. Today's information is on me. Take care, Gillian.",
+   "en": "Hasta luego, JUNKER. La información de hoy es mía. Tenga cuidado, Gillian.",
    "rows": [
-    "See you, JUNKER. Today's",
-    "information is on me. Take",
-    "care, Gillian."
+    "Hasta luego, JUNKER. La",
+    "información de hoy es mía.",
+    "Tenga cuidado, Gillian."
    ],
    "rows_plain": [
-    "See you, JUNKER. Today's information",
-    "is on me. Take care, Gillian."
+    "Hasta luego, JUNKER. La información",
+    "de hoy es mía. Tenga cuidado,",
+    "Gillian."
    ],
    "enabled": true
   },
@@ -915,13 +983,14 @@
    "b1": 114369,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Don't let those Snatchers get you.",
+   "en": "No dejes que esos Snatchers te atrapen.",
    "rows": [
-    "Don't let those Snatchers",
-    "get you."
+    "No dejes que esos",
+    "Snatchers te atrapen."
    ],
    "rows_plain": [
-    "Don't let those Snatchers get you."
+    "No dejes que esos Snatchers te",
+    "atrapen."
    ],
    "enabled": true
   },
@@ -936,15 +1005,15 @@
    "b1": 73400,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "I'll lie low for a while. You're my best source of income.",
+   "en": "Me quedaré un rato al margen. Eres mi mejor fuente de ingresos.",
    "rows": [
-    "I'll lie low for a while.",
-    "You're my best source of",
-    "income."
+    "Me quedaré un rato al",
+    "margen. Eres mi mejor fuente",
+    "de ingresos."
    ],
    "rows_plain": [
-    "I'll lie low for a while. You're my",
-    "best source of income."
+    "Me quedaré un rato al margen. Eres",
+    "mi mejor fuente de ingresos."
    ],
    "enabled": true
   },
@@ -959,14 +1028,14 @@
    "b1": 48537,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You take care too, Napoleon. Dead men don't sneeze.",
+   "en": "Tenga cuidado, Napoleón. Los muertos no estornudan.",
    "rows": [
-    "You take care too, Napoleon.",
-    "Dead men don't sneeze."
+    "Tenga cuidado, Napoleón. Los",
+    "muertos no estornudan."
    ],
    "rows_plain": [
-    "You take care too, Napoleon. Dead",
-    "men don't sneeze."
+    "Tenga cuidado, Napoleón. Los muertos",
+    "no estornudan."
    ],
    "enabled": true
   },
@@ -981,12 +1050,12 @@
    "b1": 16995,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "What are you talking about?",
+   "en": "¿De qué hablas?",
    "rows": [
-    "What are you talking about?"
+    "¿De qué hablas?"
    ],
    "rows_plain": [
-    "What are you talking about?"
+    "¿De qué hablas?"
    ],
    "enabled": true
   },
@@ -1001,13 +1070,13 @@
    "b1": 29038,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "See you, Napoleon. Let's go, Metal.",
+   "en": "Hasta luego, Napoleón. Vamos, Metal.",
    "rows": [
-    "See you, Napoleon. Let's go,",
-    "Metal."
+    "Hasta luego, Napoleón.",
+    "Vamos, Metal."
    ],
    "rows_plain": [
-    "See you, Napoleon. Let's go, Metal."
+    "Hasta luego, Napoleón. Vamos, Metal."
    ],
    "enabled": true
   },
@@ -1022,12 +1091,12 @@
    "b1": 12654,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Beryllium is Be.",
+   "en": "El berilio es Be.",
    "rows": [
-    "Beryllium is Be."
+    "El berilio es Be."
    ],
    "rows_plain": [
-    "Beryllium is Be."
+    "El berilio es Be."
    ],
    "enabled": true
   },
@@ -1042,12 +1111,12 @@
    "b1": 7685,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Nitrogen is N.",
+   "en": "El nitrógeno es N.",
    "rows": [
-    "Nitrogen is N."
+    "El nitrógeno es N."
    ],
    "rows_plain": [
-    "Nitrogen is N."
+    "El nitrógeno es N."
    ],
    "enabled": true
   },
@@ -1062,12 +1131,12 @@
    "b1": 7751,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Sulfur is S.",
+   "en": "El azufre es S.",
    "rows": [
-    "Sulfur is S."
+    "El azufre es S."
    ],
    "rows_plain": [
-    "Sulfur is S."
+    "El azufre es S."
    ],
    "enabled": true
   },
@@ -1082,12 +1151,12 @@
    "b1": 7729,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Oxygen is O.",
+   "en": "El oxígeno es O.",
    "rows": [
-    "Oxygen is O."
+    "El oxígeno es O."
    ],
    "rows_plain": [
-    "Oxygen is O."
+    "El oxígeno es O."
    ],
    "enabled": true
   },
@@ -1102,15 +1171,16 @@
    "b1": 60779,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So it's Benson. The name Benson was hidden in this record.",
+   "en": "Entonces es Benson. El nombre de Benson estaba escondido en este registro.",
    "rows": [
-    "So it's Benson. The name",
-    "Benson was hidden in this",
-    "record."
+    "Entonces es Benson. El",
+    "nombre de Benson estaba",
+    "escondido en este registro."
    ],
    "rows_plain": [
-    "So it's Benson. The name Benson was",
-    "hidden in this record."
+    "Entonces es Benson. El nombre de",
+    "Benson estaba escondido en este",
+    "registro."
    ],
    "enabled": true
   }

@@ -21,13 +21,13 @@
    "b1": 18617,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We've arrived at Queen Hospital.",
+   "en": "Hemos llegado al Hospital Queen.",
    "rows": [
-    "We've arrived at Queen",
-    "Hospital."
+    "Hemos llegado al Hospital",
+    "Queen."
    ],
    "rows_plain": [
-    "We've arrived at Queen Hospital."
+    "Hemos llegado al Hospital Queen."
    ],
    "enabled": true,
    "face": [
@@ -48,12 +48,13 @@
    "b1": 23788,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So this is Queen Hospital.",
+   "en": "Así que este es el Hospital Queen.",
    "rows": [
-    "So this is Queen Hospital."
+    "Así que este es el",
+    "Hospital Queen."
    ],
    "rows_plain": [
-    "So this is Queen Hospital."
+    "Así que este es el Hospital Queen."
    ],
    "enabled": true
   },
@@ -68,14 +69,14 @@
    "b1": 28009,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Are you sure, Randam? This will be dangerous.",
+   "en": "¿Estás seguro, Randam? Esto será peligroso.",
    "rows": [
-    "Are you sure, Randam? This",
-    "will be dangerous."
+    "¿Estás seguro, Randam? Esto",
+    "será peligroso."
    ],
    "rows_plain": [
-    "Are you sure, Randam? This will be",
-    "dangerous."
+    "¿Estás seguro, Randam? Esto será",
+    "peligroso."
    ],
    "enabled": true
   },
@@ -90,14 +91,15 @@
    "b1": 50193,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A one-in-ten-thousand chance of survival.",
+   "en": "Una probabilidad de sobrevivir de diez entre diez mil.",
    "rows": [
-    "A one-in-ten-thousand chance",
-    "of survival."
+    "Una probabilidad de",
+    "sobrevivir de diez entre",
+    "diez mil."
    ],
    "rows_plain": [
-    "A one-in-ten-thousand chance of",
-    "survival."
+    "Una probabilidad de sobrevivir de",
+    "diez entre diez mil."
    ],
    "enabled": true
   },
@@ -112,13 +114,14 @@
    "b1": 28613,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Then I'll expect a bigger bounty.",
+   "en": "Entonces espero una recompensa más alta.",
    "rows": [
-    "Then I'll expect a bigger",
-    "bounty."
+    "Entonces espero una",
+    "recompensa más alta."
    ],
    "rows_plain": [
-    "Then I'll expect a bigger bounty."
+    "Entonces espero una recompensa más",
+    "alta."
    ],
    "enabled": true
   },
@@ -133,13 +136,13 @@
    "b1": 21895,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You're a strange one, you know that?",
+   "en": "Eres una extraña, ¿lo sabes?",
    "rows": [
-    "You're a strange one, you",
-    "know that?"
+    "Eres una extraña, ¿lo",
+    "sabes?"
    ],
    "rows_plain": [
-    "You're a strange one, you know that?"
+    "Eres una extraña, ¿lo sabes?"
    ],
    "enabled": true
   },
@@ -154,14 +157,14 @@
    "b1": 22523,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, let's start the investigation!",
+   "en": "¡Gillian, empecemos la investigación!",
    "rows": [
-    "Gillian, let's start the",
-    "investigation!"
+    "¡Gillian, empecemos la",
+    "investigación!"
    ],
    "rows_plain": [
-    "Gillian, let's start the",
-    "investigation!"
+    "¡Gillian, empecemos la",
+    "investigación!"
    ],
    "enabled": true
   },
@@ -176,16 +179,16 @@
    "b1": 53406,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Look! There's paper stuck between the drawers. They're empty otherwise.",
+   "en": "Mira, hay papel atascado entre los cajones; de lo contrario, están vacíos.",
    "rows": [
-    "Look! There's paper stuck",
-    "between the drawers. They're",
-    "empty otherwise."
+    "Mira, hay papel atascado",
+    "entre los cajones; de lo",
+    "contrario, están vacíos."
    ],
    "rows_plain": [
-    "Look! There's paper stuck between",
-    "the drawers. They're empty",
-    "otherwise."
+    "Mira, hay papel atascado entre los",
+    "cajones; de lo contrario, están",
+    "vacíos."
    ],
    "enabled": true,
    "face": [
@@ -206,14 +209,14 @@
    "b1": 90629,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Someone seems to have cleared them out in a hurry.",
+   "en": "Alguien parece haberlos vaciado a toda prisa.",
    "rows": [
-    "Someone seems to have",
-    "cleared them out in a hurry."
+    "Alguien parece haberlos",
+    "vaciado a toda prisa."
    ],
    "rows_plain": [
-    "Someone seems to have cleared them",
-    "out in a hurry."
+    "Alguien parece haberlos vaciado a",
+    "toda prisa."
    ],
    "enabled": true,
    "face": [
@@ -234,12 +237,12 @@
    "b1": 7949,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "That paper?",
+   "en": "¿Ese papel?",
    "rows": [
-    "That paper?"
+    "¿Ese papel?"
    ],
    "rows_plain": [
-    "That paper?"
+    "¿Ese papel?"
    ],
    "enabled": true
   },
@@ -254,12 +257,12 @@
    "b1": 5749,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Here it is.",
+   "en": "Ahí está.",
    "rows": [
-    "Here it is."
+    "Ahí está."
    ],
    "rows_plain": [
-    "Here it is."
+    "Ahí está."
    ],
    "enabled": true
   },
@@ -274,38 +277,58 @@
    "b1": 39034,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "What's this? Chinese? Read it for me, Metal.",
+   "en": "¿Qué es esto, chino? Leémoslo, Metal.",
    "rows": [
-    "What's this? Chinese? Read",
-    "it for me, Metal."
+    "¿Qué es esto, chino?",
+    "Leémoslo, Metal."
    ],
    "rows_plain": [
-    "What's this? Chinese? Read it for",
-    "me, Metal."
+    "¿Qué es esto, chino? Leémoslo,",
+    "Metal."
    ],
    "enabled": true
   },
   {
-   "id": "B1E0_f49_0",
+   "id": "B1E0_f49_0_es1",
    "line": 449,
    "act": 2,
    "sector": 3266,
    "offset": 1811,
    "size": 97354,
    "b0": 0,
+   "b1": 60596,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Sí. \"Registro médico, nuevo paciente\". No entiendo los siguientes",
+   "rows": [
+    "Sí. \"Registro médico,",
+    "nuevo paciente\". No",
+    "entiendo los siguientes"
+   ],
+   "rows_plain": [
+    "Sí. \"Registro médico, nuevo",
+    "paciente\". No entiendo los",
+    "siguientes"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1E0_f49_0_es2",
+   "line": 449,
+   "act": 2,
+   "sector": 3266,
+   "offset": 1811,
+   "size": 97354,
+   "b0": 60596,
    "b1": 76948,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Yes. \"Medical record. New patient.\" I don't understand the next five characters.",
+   "en": "cinco caracteres.",
    "rows": [
-    "Yes. \"Medical record. New",
-    "patient.\" I don't understand",
-    "the next five characters."
+    "cinco caracteres."
    ],
    "rows_plain": [
-    "Yes. \"Medical record. New patient.\"",
-    "I don't understand the next five",
-    "characters."
+    "cinco caracteres."
    ],
    "enabled": true
   },
@@ -320,14 +343,13 @@
    "b1": 97354,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I've never seen characters like these.",
+   "en": "Nunca había visto caracteres así.",
    "rows": [
-    "I've never seen characters",
-    "like these."
+    "Nunca había visto caracteres",
+    "así."
    ],
    "rows_plain": [
-    "I've never seen characters like",
-    "these."
+    "Nunca había visto caracteres así."
    ],
    "enabled": true
   },
@@ -342,13 +364,13 @@
    "b1": 27949,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I thought you were good at Chinese, Metal.",
+   "en": "Pensé que eras bueno en chino, Metal.",
    "rows": [
-    "I thought you were good at",
-    "Chinese, Metal."
+    "Pensé que eras bueno en",
+    "chino, Metal."
    ],
    "rows_plain": [
-    "I thought you were good at Chinese,",
+    "Pensé que eras bueno en chino,",
     "Metal."
    ],
    "enabled": true
@@ -364,15 +386,15 @@
    "b1": 48631,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "My specialty is mahjong: riichi, tanyao, pinfu, dora one.",
+   "en": "Mi especialidad es el mahjong: riichi, tanyao, pinfu, dora uno.",
    "rows": [
-    "My specialty is mahjong:",
-    "riichi, tanyao, pinfu, dora",
-    "one."
+    "Mi especialidad es el",
+    "mahjong: riichi, tanyao,",
+    "pinfu, dora uno."
    ],
    "rows_plain": [
-    "My specialty is mahjong: riichi,",
-    "tanyao, pinfu, dora one."
+    "Mi especialidad es el mahjong:",
+    "riichi, tanyao, pinfu, dora uno."
    ],
    "enabled": true
   },
@@ -387,16 +409,16 @@
    "b1": 92796,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Unusual Chinese characters? Or a code? It's definitely part of a medical record.",
+   "en": "Caracteres chinos inusuales o un código? Es parte de un registro médico.",
    "rows": [
-    "Unusual Chinese characters?",
-    "Or a code? It's definitely",
-    "part of a medical record."
+    "Caracteres chinos inusuales",
+    "o un código? Es parte de un",
+    "registro médico."
    ],
    "rows_plain": [
-    "Unusual Chinese characters? Or a",
-    "code? It's definitely part of a",
-    "medical record."
+    "Caracteres chinos inusuales o un",
+    "código? Es parte de un registro",
+    "médico."
    ],
    "enabled": true
   },
@@ -411,15 +433,15 @@
    "b1": 146583,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "This code probably conceals a name. If we crack it, we'll identify a Snatcher.",
+   "en": "El código oculta un nombre. Si lo desciframos, sabremos quién es el Snatcher.",
    "rows": [
-    "This code probably conceals",
-    "a name. If we crack it,",
-    "we'll identify a Snatcher."
+    "El código oculta un nombre.",
+    "Si lo desciframos, sabremos",
+    "quién es el Snatcher."
    ],
    "rows_plain": [
-    "This code probably conceals a name.",
-    "If we crack it, we'll identify a",
+    "El código oculta un nombre. Si lo",
+    "desciframos, sabremos quién es el",
     "Snatcher."
    ],
    "enabled": true
@@ -435,13 +457,13 @@
    "b1": 16542,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "What happened to the other records?",
+   "en": "¿Qué pasó con los demás registros?",
    "rows": [
-    "What happened to the other",
-    "records?"
+    "¿Qué pasó con los demás",
+    "registros?"
    ],
    "rows_plain": [
-    "What happened to the other records?"
+    "¿Qué pasó con los demás registros?"
    ],
    "enabled": true,
    "face": [
@@ -462,14 +484,14 @@
    "b1": 27528,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Someone must have taken them before we got here.",
+   "en": "Alguien debe haberlos robado antes de que llegáramos.",
    "rows": [
-    "Someone must have taken them",
-    "before we got here."
+    "Alguien debe haberlos robado",
+    "antes de que llegáramos."
    ],
    "rows_plain": [
-    "Someone must have taken them before",
-    "we got here."
+    "Alguien debe haberlos robado antes",
+    "de que llegáramos."
    ],
    "enabled": true
   },
@@ -484,14 +506,15 @@
    "b1": 46845,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I feel like the Snatchers know what we're doing.",
+   "en": "Siento que los Snatchers saben lo que estamos haciendo.",
    "rows": [
-    "I feel like the Snatchers",
-    "know what we're doing."
+    "Siento que los Snatchers",
+    "saben lo que estamos",
+    "haciendo."
    ],
    "rows_plain": [
-    "I feel like the Snatchers know what",
-    "we're doing."
+    "Siento que los Snatchers saben lo",
+    "que estamos haciendo."
    ],
    "enabled": true
   },
@@ -506,15 +529,15 @@
    "b1": 39271,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "A Snatcher inside JUNKER? I'd rather not think about it.",
+   "en": "Un Snatcher dentro de JUNKER? Prefiero no pensar en eso.",
    "rows": [
-    "A Snatcher inside JUNKER?",
-    "I'd rather not think about",
-    "it."
+    "Un Snatcher dentro de",
+    "JUNKER? Prefiero no pensar",
+    "en eso."
    ],
    "rows_plain": [
-    "A Snatcher inside JUNKER? I'd rather",
-    "not think about it."
+    "Un Snatcher dentro de JUNKER?",
+    "Prefiero no pensar en eso."
    ],
    "enabled": true
   },
@@ -529,14 +552,14 @@
    "b1": 20178,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I'll keep this piece of the medical record.",
+   "en": "Mantendré esta pieza del expediente médico.",
    "rows": [
-    "I'll keep this piece of the",
-    "medical record."
+    "Mantendré esta pieza del",
+    "expediente médico."
    ],
    "rows_plain": [
-    "I'll keep this piece of the medical",
-    "record."
+    "Mantendré esta pieza del",
+    "expediente médico."
    ],
    "enabled": true
   },
@@ -551,13 +574,13 @@
    "b1": 21850,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "It seems to lead underground.",
+   "en": "Parece que conduce bajo tierra.",
    "rows": [
-    "It seems to lead",
-    "underground."
+    "Parece que conduce bajo",
+    "tierra."
    ],
    "rows_plain": [
-    "It seems to lead underground."
+    "Parece que conduce bajo tierra."
    ],
    "enabled": true,
    "face": [
@@ -578,15 +601,15 @@
    "b1": 43069,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Jamie was right. Queen Hospital has an underground level.",
+   "en": "Jamie tenía razón, el Hospital Queen cuenta con un nivel subterráneo.",
    "rows": [
-    "Jamie was right. Queen",
-    "Hospital has an underground",
-    "level."
+    "Jamie tenía razón, el",
+    "Hospital Queen cuenta con un",
+    "nivel subterráneo."
    ],
    "rows_plain": [
-    "Jamie was right. Queen Hospital has",
-    "an underground level."
+    "Jamie tenía razón, el Hospital Queen",
+    "cuenta con un nivel subterráneo."
    ],
    "enabled": true
   },
@@ -601,14 +624,15 @@
    "b1": 42112,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "And that's the Snatchers' nest. Right beneath us.",
+   "en": "Y ese es el nido de los Snatchers, justo debajo de nosotros.",
    "rows": [
-    "And that's the Snatchers'",
-    "nest. Right beneath us."
+    "Y ese es el nido de los",
+    "Snatchers, justo debajo de",
+    "nosotros."
    ],
    "rows_plain": [
-    "And that's the Snatchers' nest.",
-    "Right beneath us."
+    "Y ese es el nido de los Snatchers,",
+    "justo debajo de nosotros."
    ],
    "enabled": true
   },
@@ -623,16 +647,16 @@
    "b1": 43659,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "We're finally inside the belly of the beast. What will you do, Gillian?",
+   "en": "Finalmente estamos dentro del vientre de la bestia. ¿Qué vas a hacer, Gillian?",
    "rows": [
-    "We're finally inside the",
-    "belly of the beast. What",
-    "will you do, Gillian?"
+    "Finalmente estamos dentro",
+    "del vientre de la bestia.",
+    "¿Qué vas a hacer, Gillian?"
    ],
    "rows_plain": [
-    "We're finally inside the belly of",
-    "the beast. What will you do,",
-    "Gillian?"
+    "Finalmente estamos dentro del",
+    "vientre de la bestia. ¿Qué vas a",
+    "hacer, Gillian?"
    ],
    "enabled": true
   },
@@ -647,14 +671,14 @@
    "b1": 34614,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "The stairs are narrow. Let's go down in single file.",
+   "en": "Las escaleras son estrechas. Bajemos en fila.",
    "rows": [
-    "The stairs are narrow. Let's",
-    "go down in single file."
+    "Las escaleras son estrechas.",
+    "Bajemos en fila."
    ],
    "rows_plain": [
-    "The stairs are narrow. Let's go down",
-    "in single file."
+    "Las escaleras son estrechas. Bajemos",
+    "en fila."
    ],
    "enabled": true,
    "face": [
@@ -675,12 +699,12 @@
    "b1": 11388,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Who's going first?",
+   "en": "¿Quién va primero?",
    "rows": [
-    "Who's going first?"
+    "¿Quién va primero?"
    ],
    "rows_plain": [
-    "Who's going first?"
+    "¿Quién va primero?"
    ],
    "enabled": true
   },
@@ -695,13 +719,13 @@
    "b1": 33546,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Obviously, the one with the light.",
+   "en": "Obviamente, la que tiene la luz.",
    "rows": [
-    "Obviously, the one with the",
-    "light."
+    "Obviamente, la que tiene",
+    "la luz."
    ],
    "rows_plain": [
-    "Obviously, the one with the light."
+    "Obviamente, la que tiene la luz."
    ],
    "enabled": true
   },
@@ -716,12 +740,12 @@
    "b1": 25351,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That's not fair!",
+   "en": "¡Eso no es justo!",
    "rows": [
-    "That's not fair!"
+    "¡Eso no es justo!"
    ],
    "rows_plain": [
-    "That's not fair!"
+    "¡Eso no es justo!"
    ],
    "enabled": true,
    "face": [
@@ -742,14 +766,14 @@
    "b1": 20979,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I know. Let's play rock-paper-scissors.",
+   "en": "Vamos a jugar a piedra, papel, tijeras.",
    "rows": [
-    "I know. Let's play",
-    "rock-paper-scissors."
+    "Vamos a jugar a piedra,",
+    "papel, tijeras."
    ],
    "rows_plain": [
-    "I know. Let's play",
-    "rock-paper-scissors."
+    "Vamos a jugar a piedra, papel,",
+    "tijeras."
    ],
    "enabled": true
   },
@@ -764,37 +788,59 @@
    "b1": 37113,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Fine. Rock-paper-scissors it is. But can you play, Metal?",
+   "en": "Está bien. Al final, piedra-papel-tijera. Pero, ¿puedes jugar, Metal?",
    "rows": [
-    "Fine. Rock-paper-scissors it",
-    "is. But can you play, Metal?"
+    "Está bien. Al final,",
+    "piedra-papel-tijera. Pero,",
+    "¿puedes jugar, Metal?"
    ],
    "rows_plain": [
-    "Fine. Rock-paper-scissors it is. But",
-    "can you play, Metal?"
+    "Está bien. Al final,",
+    "piedra-papel-tijera. Pero, ¿puedes",
+    "jugar, Metal?"
    ],
    "enabled": true
   },
   {
-   "id": "B1E0_f68_0",
+   "id": "B1E0_f68_0_es1",
    "line": 468,
    "act": 2,
    "sector": 3604,
    "offset": 861,
    "size": 35702,
    "b0": 0,
+   "b1": 32726,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Dejé esto a mí, estoy preparado para cualquier cosa en momentos como",
+   "rows": [
+    "Dejé esto a mí, estoy",
+    "preparado para cualquier",
+    "cosa en momentos como"
+   ],
+   "rows_plain": [
+    "Dejé esto a mí, estoy preparado para",
+    "cualquier cosa en momentos como"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1E0_f68_0_es2",
+   "line": 468,
+   "act": 2,
+   "sector": 3604,
+   "offset": 861,
+   "size": 35702,
+   "b0": 32726,
    "b1": 35702,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Leave it to me. I'm prepared for anything at times like this.",
+   "en": "estos.",
    "rows": [
-    "Leave it to me. I'm prepared",
-    "for anything at times like",
-    "this."
+    "estos."
    ],
    "rows_plain": [
-    "Leave it to me. I'm prepared for",
-    "anything at times like this."
+    "estos."
    ],
    "enabled": true
   },
@@ -809,14 +855,14 @@
    "b1": 37279,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "All right, a fair match. No cheating!",
+   "en": "Muy bien, un partido justo. Sin engaños.",
    "rows": [
-    "All right, a fair match. No",
-    "cheating!"
+    "Muy bien, un partido justo.",
+    "Sin engaños."
    ],
    "rows_plain": [
-    "All right, a fair match. No",
-    "cheating!"
+    "Muy bien, un partido justo. Sin",
+    "engaños."
    ],
    "enabled": true
   },
@@ -831,13 +877,14 @@
    "b1": 23496,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I promise. I'm a cop, after all.",
+   "en": "Lo prometo, después de todo soy policía.",
    "rows": [
-    "I promise. I'm a cop, after",
-    "all."
+    "Lo prometo, después de",
+    "todo soy policía."
    ],
    "rows_plain": [
-    "I promise. I'm a cop, after all."
+    "Lo prometo, después de todo soy",
+    "policía."
    ],
    "enabled": true
   },
@@ -852,14 +899,14 @@
    "b1": 33547,
    "speaker": "Randam",
    "colour": 3,
-   "en": "You two are unbelievable. At a time like this!",
+   "en": "Ustedes dos son increíbles en un momento como este.",
    "rows": [
-    "You two are unbelievable. At",
-    "a time like this!"
+    "Ustedes dos son increíbles",
+    "en un momento como este."
    ],
    "rows_plain": [
-    "You two are unbelievable. At a time",
-    "like this!"
+    "Ustedes dos son increíbles en un",
+    "momento como este."
    ],
    "enabled": true
   },
@@ -874,13 +921,12 @@
    "b1": 30743,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "All right. Rock, paper, scissors!",
+   "en": "¡Roca, papel, tijeras!",
    "rows": [
-    "All right. Rock, paper,",
-    "scissors!"
+    "¡Roca, papel, tijeras!"
    ],
    "rows_plain": [
-    "All right. Rock, paper, scissors!"
+    "¡Roca, papel, tijeras!"
    ],
    "enabled": true
   },
@@ -895,12 +941,12 @@
    "b1": 39575,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Ha! I win!",
+   "en": "¡Vicí!",
    "rows": [
-    "Ha! I win!"
+    "¡Vicí!"
    ],
    "rows_plain": [
-    "Ha! I win!"
+    "¡Vicí!"
    ],
    "enabled": true
   },
@@ -915,15 +961,14 @@
    "b1": 58121,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Wait, wait, wait! That round doesn't count. Gillian didn't play.",
+   "en": "Esa ronda no cuenta, Gillian no jugó.",
    "rows": [
-    "Wait, wait, wait! That round",
-    "doesn't count. Gillian",
-    "didn't play."
+    "Esa ronda no cuenta,",
+    "Gillian no jugó."
    ],
    "rows_plain": [
-    "Wait, wait, wait! That round doesn't",
-    "count. Gillian didn't play."
+    "Esa ronda no cuenta, Gillian no",
+    "jugó."
    ],
    "enabled": true
   },
@@ -938,14 +983,15 @@
    "b1": 30874,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Come on, Gillian! What are you doing? Play like a man!",
+   "en": "Vamos, Gillian, ¿qué estás haciendo? ¡Juega como un hombre!",
    "rows": [
-    "Come on, Gillian! What are",
-    "you doing? Play like a man!"
+    "Vamos, Gillian, ¿qué estás",
+    "haciendo? ¡Juega como un",
+    "hombre!"
    ],
    "rows_plain": [
-    "Come on, Gillian! What are you",
-    "doing? Play like a man!"
+    "Vamos, Gillian, ¿qué estás haciendo?",
+    "¡Juega como un hombre!"
    ],
    "enabled": true
   },
@@ -960,12 +1006,12 @@
    "b1": 9969,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Sorry, sorry.",
+   "en": "Lo siento, lo siento.",
    "rows": [
-    "Sorry, sorry."
+    "Lo siento, lo siento."
    ],
    "rows_plain": [
-    "Sorry, sorry."
+    "Lo siento, lo siento."
    ],
    "enabled": true
   },
@@ -980,14 +1026,14 @@
    "b1": 50265,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Once more, a fair match! Rock, paper, scissors!",
+   "en": "¡Una vez más, un partido justo! Roca, papel, tijeras.",
    "rows": [
-    "Once more, a fair match!",
-    "Rock, paper, scissors!"
+    "¡Una vez más, un partido",
+    "justo! Roca, papel, tijeras."
    ],
    "rows_plain": [
-    "Once more, a fair match! Rock,",
-    "paper, scissors!"
+    "¡Una vez más, un partido justo!",
+    "Roca, papel, tijeras."
    ],
    "enabled": true
   }

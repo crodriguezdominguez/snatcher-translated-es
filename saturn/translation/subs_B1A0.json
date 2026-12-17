@@ -21,14 +21,15 @@
    "b1": 51339,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh? The light's on in my apartment. That's odd.",
+   "en": "Huh? La luz está encendida en mi apartamento. Eso es raro.",
    "rows": [
-    "Huh? The light's on in my",
-    "apartment. That's odd."
+    "Huh? La luz está encendida",
+    "en mi apartamento. Eso es",
+    "raro."
    ],
    "rows_plain": [
-    "Huh? The light's on in my apartment.",
-    "That's odd."
+    "Huh? La luz está encendida en mi",
+    "apartamento. Eso es raro."
    ],
    "enabled": true,
    "face": [
@@ -49,14 +50,14 @@
    "b1": 73975,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I'm sure I turned it off when I left.",
+   "en": "Estoy seguro de que la apagué cuando me fui.",
    "rows": [
-    "I'm sure I turned it off",
-    "when I left."
+    "Estoy seguro de que la",
+    "apagué cuando me fui."
    ],
    "rows_plain": [
-    "I'm sure I turned it off when I",
-    "left."
+    "Estoy seguro de que la apagué cuando",
+    "me fui."
    ],
    "enabled": true,
    "face": [
@@ -77,14 +78,15 @@
    "b1": 32639,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Don't tell me a Snatcher got into your apartment too?",
+   "en": "¿No me digas que un Snatcher también entró en tu apartamento?",
    "rows": [
-    "Don't tell me a Snatcher got",
-    "into your apartment too?"
+    "¿No me digas que un",
+    "Snatcher también entró en",
+    "tu apartamento?"
    ],
    "rows_plain": [
-    "Don't tell me a Snatcher got into",
-    "your apartment too?"
+    "¿No me digas que un Snatcher",
+    "también entró en tu apartamento?"
    ],
    "enabled": true
   },
@@ -99,14 +101,15 @@
    "b1": 33808,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Searching my place? I don't keep any evidence at home.",
+   "en": "¿Buscando en mi lugar? No guardo ninguna evidencia en casa.",
    "rows": [
-    "Searching my place? I don't",
-    "keep any evidence at home."
+    "¿Buscando en mi lugar? No",
+    "guardo ninguna evidencia en",
+    "casa."
    ],
    "rows_plain": [
-    "Searching my place? I don't keep any",
-    "evidence at home."
+    "¿Buscando en mi lugar? No guardo",
+    "ninguna evidencia en casa."
    ],
    "enabled": true
   },
@@ -121,12 +124,12 @@
    "b1": 16045,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "I hear something.",
+   "en": "Oigo algo.",
    "rows": [
-    "I hear something."
+    "Oigo algo."
    ],
    "rows_plain": [
-    "I hear something."
+    "Oigo algo."
    ],
    "enabled": true,
    "face": [
@@ -147,12 +150,12 @@
    "b1": 12380,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Now I can hear it too.",
+   "en": "Ahora también puedo oírlo.",
    "rows": [
-    "Now I can hear it too."
+    "Ahora también puedo oírlo."
    ],
    "rows_plain": [
-    "Now I can hear it too."
+    "Ahora también puedo oírlo."
    ],
    "enabled": true
   },
@@ -167,37 +170,57 @@
    "b1": 22167,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Motion detected! Something's in there!",
+   "en": "¡Detecto movimiento! ¡Hay alguien ahí dentro!",
    "rows": [
-    "Motion detected! Something's",
-    "in there!"
+    "¡Detecto movimiento! ¡Hay",
+    "alguien ahí dentro!"
    ],
    "rows_plain": [
-    "Motion detected! Something's in",
-    "there!"
+    "¡Detecto movimiento! ¡Hay alguien",
+    "ahí dentro!"
    ],
    "enabled": true
   },
   {
-   "id": "B1A0_f40_0",
+   "id": "B1A0_f40_0_es1",
    "line": 351,
    "act": 2,
    "sector": 1632,
    "offset": 820,
    "size": 53923,
    "b0": 0,
+   "b1": 47671,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Vale, Metal, estoy cerrando la puerta principal, ahora no puede",
+   "rows": [
+    "Vale, Metal, estoy",
+    "cerrando la puerta",
+    "principal, ahora no puede"
+   ],
+   "rows_plain": [
+    "Vale, Metal, estoy cerrando la",
+    "puerta principal, ahora no puede"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1A0_f40_0_es2",
+   "line": 351,
+   "act": 2,
+   "sector": 1632,
+   "offset": 820,
+   "size": 53923,
+   "b0": 47671,
    "b1": 53923,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Right, Metal. I'm locking the front door. Now it can't get away.",
+   "en": "escapar.",
    "rows": [
-    "Right, Metal. I'm locking",
-    "the front door. Now it can't",
-    "get away."
+    "escapar."
    ],
    "rows_plain": [
-    "Right, Metal. I'm locking the front",
-    "door. Now it can't get away."
+    "escapar."
    ],
    "enabled": true
   },
@@ -212,15 +235,15 @@
    "b1": 35131,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Then I'll put a charge through the blind glass. Ready?",
+   "en": "Entonces pondré una carga a través del vidrio ciego. ¿Listo?",
    "rows": [
-    "Then I'll put a charge",
-    "through the blind glass.",
-    "Ready?"
+    "Entonces pondré una carga",
+    "a través del vidrio ciego.",
+    "¿Listo?"
    ],
    "rows_plain": [
-    "Then I'll put a charge through the",
-    "blind glass. Ready?"
+    "Entonces pondré una carga a través",
+    "del vidrio ciego. ¿Listo?"
    ],
    "enabled": true,
    "face": [
@@ -241,12 +264,12 @@
    "b1": 12384,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Okay, do it!",
+   "en": "¡Está bien, hazlo!",
    "rows": [
-    "Okay, do it!"
+    "¡Está bien, hazlo!"
    ],
    "rows_plain": [
-    "Okay, do it!"
+    "¡Está bien, hazlo!"
    ],
    "enabled": true
   },
@@ -261,14 +284,14 @@
    "b1": 38405,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Oh, and before that, please put what you stuffed",
+   "en": "Oh, y antes de eso, por favor, pon lo que llenaste",
    "rows": [
-    "Oh, and before that, please",
-    "put what you stuffed"
+    "Oh, y antes de eso, por",
+    "favor, pon lo que llenaste"
    ],
    "rows_plain": [
-    "Oh, and before that, please put what",
-    "you stuffed"
+    "Oh, y antes de eso, por favor, pon",
+    "lo que llenaste"
    ],
    "enabled": true
   },
@@ -283,14 +306,13 @@
    "b1": 53685,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "in your pocket back where it belongs.",
+   "en": "en tu bolsillo donde pertenece.",
    "rows": [
-    "in your pocket back where it",
-    "belongs."
+    "en tu bolsillo donde",
+    "pertenece."
    ],
    "rows_plain": [
-    "in your pocket back where it",
-    "belongs."
+    "en tu bolsillo donde pertenece."
    ],
    "enabled": true
   },
@@ -305,13 +327,14 @@
    "b1": 39766,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Fine, I'll put it back. Happy now?",
+   "en": "Está bien, lo pondré de vuelta. ¿Feliz ahora?",
    "rows": [
-    "Fine, I'll put it back.",
-    "Happy now?"
+    "Está bien, lo pondré de",
+    "vuelta. ¿Feliz ahora?"
    ],
    "rows_plain": [
-    "Fine, I'll put it back. Happy now?"
+    "Está bien, lo pondré de vuelta.",
+    "¿Feliz ahora?"
    ],
    "enabled": true
   },
@@ -326,12 +349,13 @@
    "b1": 17291,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Then I'll open the blinds.",
+   "en": "Entonces abriré las persianas.",
    "rows": [
-    "Then I'll open the blinds."
+    "Entonces abriré las",
+    "persianas."
    ],
    "rows_plain": [
-    "Then I'll open the blinds."
+    "Entonces abriré las persianas."
    ],
    "enabled": true
   },
@@ -346,12 +370,12 @@
    "b1": 10750,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Whoaaaaa!",
+   "en": "¿Quién?",
    "rows": [
-    "Whoaaaaa!"
+    "¿Quién?"
    ],
    "rows_plain": [
-    "Whoaaaaa!"
+    "¿Quién?"
    ],
    "enabled": true
   },
@@ -366,14 +390,15 @@
    "b1": 17943,
    "speaker": "Woman",
    "colour": 7,
-   "en": "Eeek! Pervert!",
+   "en": "¡Echo, pervertido!",
    "rows": [
-    "Eeek! Pervert!"
+    "¡Echo, pervertido!"
    ],
    "rows_plain": [
-    "Eeek! Pervert!"
+    "¡Echo, pervertido!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Mujer"
   },
   {
    "id": "B1A0_c5f48_0",
@@ -386,14 +411,15 @@
    "b1": 12980,
    "speaker": "Woman",
    "colour": 7,
-   "en": "Get out of here, now!",
+   "en": "¡Vete de aquí, ahora!",
    "rows": [
-    "Get out of here, now!"
+    "¡Vete de aquí, ahora!"
    ],
    "rows_plain": [
-    "Get out of here, now!"
+    "¡Vete de aquí, ahora!"
    ],
-   "enabled": true
+   "enabled": true,
+   "label": "Mujer"
   },
   {
    "id": "B1A0_c5f49_0",
@@ -406,13 +432,12 @@
    "b1": 22690,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Looks like we got thrown out.",
+   "en": "Parece que nos echaron.",
    "rows": [
-    "Looks like we got thrown",
-    "out."
+    "Parece que nos echaron."
    ],
    "rows_plain": [
-    "Looks like we got thrown out."
+    "Parece que nos echaron."
    ],
    "enabled": true,
    "face": [
@@ -433,12 +458,12 @@
    "b1": 39712,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ngh... aargh...",
+   "en": "¿Qué es eso?",
    "rows": [
-    "Ngh... aargh..."
+    "¿Qué es eso?"
    ],
    "rows_plain": [
-    "Ngh... aargh..."
+    "¿Qué es eso?"
    ],
    "enabled": true
   },
@@ -453,13 +478,13 @@
    "b1": 15316,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "You brought that on yourself.",
+   "en": "Usted se lo hizo a sí mismo.",
    "rows": [
-    "You brought that on",
-    "yourself."
+    "Usted se lo hizo a sí",
+    "mismo."
    ],
    "rows_plain": [
-    "You brought that on yourself."
+    "Usted se lo hizo a sí mismo."
    ],
    "enabled": true,
    "face": [
@@ -480,14 +505,13 @@
    "b1": 40498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Why, you! You were leering just as hard!",
+   "en": "¡Tú estabas mirando tan fuerte!",
    "rows": [
-    "Why, you! You were leering",
-    "just as hard!"
+    "¡Tú estabas mirando tan",
+    "fuerte!"
    ],
    "rows_plain": [
-    "Why, you! You were leering just as",
-    "hard!"
+    "¡Tú estabas mirando tan fuerte!"
    ],
    "enabled": true
   },
@@ -502,14 +526,15 @@
    "b1": 32763,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Sorry to disappoint. I have no face to leer with.",
+   "en": "Siento decepcionar, no tengo cara con la que leer.",
    "rows": [
-    "Sorry to disappoint. I have",
-    "no face to leer with."
+    "Siento decepcionar, no",
+    "tengo cara con la que",
+    "leer."
    ],
    "rows_plain": [
-    "Sorry to disappoint. I have no face",
-    "to leer with."
+    "Siento decepcionar, no tengo cara",
+    "con la que leer."
    ],
    "enabled": true
   },
@@ -524,13 +549,13 @@
    "b1": 14798,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Robot's always got an excuse.",
+   "en": "El robot siempre tiene una excusa.",
    "rows": [
-    "Robot's always got an",
-    "excuse."
+    "El robot siempre tiene una",
+    "excusa."
    ],
    "rows_plain": [
-    "Robot's always got an excuse."
+    "El robot siempre tiene una excusa."
    ],
    "enabled": true
   },
@@ -545,12 +570,12 @@
    "b1": 21632,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Oh, Catherine's come out.",
+   "en": "Oh, Catherine ha salido.",
    "rows": [
-    "Oh, Catherine's come out."
+    "Oh, Catherine ha salido."
    ],
    "rows_plain": [
-    "Oh, Catherine's come out."
+    "Oh, Catherine ha salido."
    ],
    "enabled": true
   },
@@ -565,14 +590,14 @@
    "b1": 29381,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Honestly, Gillian, you're such a pervert.",
+   "en": "Honestamente, Gillian, eres un pervertido.",
    "rows": [
-    "Honestly, Gillian, you're",
-    "such a pervert."
+    "Honestamente, Gillian, eres",
+    "un pervertido."
    ],
    "rows_plain": [
-    "Honestly, Gillian, you're such a",
-    "pervert."
+    "Honestamente, Gillian, eres un",
+    "pervertido."
    ],
    "enabled": true,
    "face": [
@@ -593,12 +618,12 @@
    "b1": 23719,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ah, no, I... that was...",
+   "en": "Ah, no, yo... eso fue...",
    "rows": [
-    "Ah, no, I... that was..."
+    "Ah, no, yo... eso fue..."
    ],
    "rows_plain": [
-    "Ah, no, I... that was..."
+    "Ah, no, yo... eso fue..."
    ],
    "enabled": true
   },
@@ -613,12 +638,12 @@
    "b1": 18152,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "That's not very manly.",
+   "en": "Eso no es muy masculino.",
    "rows": [
-    "That's not very manly."
+    "Eso no es muy masculino."
    ],
    "rows_plain": [
-    "That's not very manly."
+    "Eso no es muy masculino."
    ],
    "enabled": true
   },
@@ -633,14 +658,15 @@
    "b1": 43415,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Why, you...! Well, I'm glad Catherine's safe.",
+   "en": "¿Por qué tú...! Bien, me alegro de que Catherine esté a salvo.",
    "rows": [
-    "Why, you...! Well, I'm glad",
-    "Catherine's safe."
+    "¿Por qué tú...! Bien, me",
+    "alegro de que Catherine esté",
+    "a salvo."
    ],
    "rows_plain": [
-    "Why, you...! Well, I'm glad",
-    "Catherine's safe."
+    "¿Por qué tú...! Bien, me alegro de",
+    "que Catherine esté a salvo."
    ],
    "enabled": true
   },
@@ -655,16 +681,16 @@
    "b1": 70640,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I was scared, so I looked up your address, Gillian, and let myself in. I'm sorry.",
+   "en": "Tenía miedo, así que busqué tu dirección, Gillian, y me dejé entrar. Lo siento.",
    "rows": [
-    "I was scared, so I looked up",
-    "your address, Gillian, and",
-    "let myself in. I'm sorry."
+    "Tenía miedo, así que busqué",
+    "tu dirección, Gillian, y me",
+    "dejé entrar. Lo siento."
    ],
    "rows_plain": [
-    "I was scared, so I looked up your",
-    "address, Gillian, and let myself in.",
-    "I'm sorry."
+    "Tenía miedo, así que busqué tu",
+    "dirección, Gillian, y me dejé",
+    "entrar. Lo siento."
    ],
    "enabled": true
   },
@@ -679,12 +705,12 @@
    "b1": 88040,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Did I startle you?",
+   "en": "¿Te asusté?",
    "rows": [
-    "Did I startle you?"
+    "¿Te asusté?"
    ],
    "rows_plain": [
-    "Did I startle you?"
+    "¿Te asusté?"
    ],
    "enabled": true
   },
@@ -699,12 +725,12 @@
    "b1": 18887,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Startle me? You bet you did!",
+   "en": "¡Apuesto a que sí!",
    "rows": [
-    "Startle me? You bet you did!"
+    "¡Apuesto a que sí!"
    ],
    "rows_plain": [
-    "Startle me? You bet you did!"
+    "¡Apuesto a que sí!"
    ],
    "enabled": true
   },
@@ -719,12 +745,12 @@
    "b1": 10142,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I'm sorry.",
+   "en": "Lo siento mucho.",
    "rows": [
-    "I'm sorry."
+    "Lo siento mucho."
    ],
    "rows_plain": [
-    "I'm sorry."
+    "Lo siento mucho."
    ],
    "enabled": true
   },
@@ -739,14 +765,14 @@
    "b1": 33071,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ha, never mind that. But how did you get in?",
+   "en": "No te preocupes por eso. Pero ¿cómo entraste?",
    "rows": [
-    "Ha, never mind that. But how",
-    "did you get in?"
+    "No te preocupes por eso.",
+    "Pero ¿cómo entraste?"
    ],
    "rows_plain": [
-    "Ha, never mind that. But how did you",
-    "get in?"
+    "No te preocupes por eso. Pero ¿cómo",
+    "entraste?"
    ],
    "enabled": true
   },
@@ -761,38 +787,58 @@
    "b1": 57591,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I'm a JUNKER's daughter, you know. Picking a lock is child's play.",
+   "en": "Soy hija de un JUNKER, escoger una cerradura es un juego infantil.",
    "rows": [
-    "I'm a JUNKER's daughter, you",
-    "know. Picking a lock is",
-    "child's play."
+    "Soy hija de un JUNKER,",
+    "escoger una cerradura es",
+    "un juego infantil."
    ],
    "rows_plain": [
-    "I'm a JUNKER's daughter, you know.",
-    "Picking a lock is child's play."
+    "Soy hija de un JUNKER, escoger una",
+    "cerradura es un juego infantil."
    ],
    "enabled": true
   },
   {
-   "id": "B1A0_c5f65_0",
+   "id": "B1A0_c5f65_0_es1",
    "line": 376,
    "act": 2,
    "sector": 1960,
    "offset": 2208,
    "size": 38850,
    "b0": 0,
+   "b1": 33454,
+   "speaker": "Gillian",
+   "colour": 4,
+   "en": "Ya veo, ni siquiera has desactivado los sensores, tienes un futuro",
+   "rows": [
+    "Ya veo, ni siquiera has",
+    "desactivado los sensores,",
+    "tienes un futuro"
+   ],
+   "rows_plain": [
+    "Ya veo, ni siquiera has desactivado",
+    "los sensores, tienes un futuro"
+   ],
+   "enabled": true
+  },
+  {
+   "id": "B1A0_c5f65_0_es2",
+   "line": 376,
+   "act": 2,
+   "sector": 1960,
+   "offset": 2208,
+   "size": 38850,
+   "b0": 33454,
    "b1": 38850,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "I see. You didn't even trip the sensors. You've got a bright future.",
+   "en": "brillante.",
    "rows": [
-    "I see. You didn't even trip",
-    "the sensors. You've got a",
-    "bright future."
+    "brillante."
    ],
    "rows_plain": [
-    "I see. You didn't even trip the",
-    "sensors. You've got a bright future."
+    "brillante."
    ],
    "enabled": true
   },
@@ -807,12 +853,13 @@
    "b1": 17747,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "And the hospital's address?",
+   "en": "¿Y la dirección del hospital?",
    "rows": [
-    "And the hospital's address?"
+    "¿Y la dirección del",
+    "hospital?"
    ],
    "rows_plain": [
-    "And the hospital's address?"
+    "¿Y la dirección del hospital?"
    ],
    "enabled": true
   },
@@ -827,15 +874,16 @@
    "b1": 76409,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "CX district, PHC-77. The director is Chin Shu Ho, of Chinese descent.",
+   "en": "Distrito CX, PHC-77. El director es Chin Shu Ho, de ascendencia china.",
    "rows": [
-    "CX district, PHC-77. The",
-    "director is Chin Shu Ho, of",
-    "Chinese descent."
+    "Distrito CX, PHC-77. El",
+    "director es Chin Shu Ho,",
+    "de ascendencia china."
    ],
    "rows_plain": [
-    "CX district, PHC-77. The director is",
-    "Chin Shu Ho, of Chinese descent."
+    "Distrito CX, PHC-77. El director",
+    "es Chin Shu Ho, de ascendencia",
+    "china."
    ],
    "enabled": true
   },
@@ -850,15 +898,15 @@
    "b1": 51309,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Chin Shu Ho, huh? He's probably a Snatcher too. This is it, then.",
+   "en": "Chin Shu Ho, ¿eh? Probablemente también sea un Snatcher. Es aquí.",
    "rows": [
-    "Chin Shu Ho, huh? He's",
-    "probably a Snatcher too.",
-    "This is it, then."
+    "Chin Shu Ho, ¿eh?",
+    "Probablemente también sea un",
+    "Snatcher. Es aquí."
    ],
    "rows_plain": [
-    "Chin Shu Ho, huh? He's probably a",
-    "Snatcher too. This is it, then."
+    "Chin Shu Ho, ¿eh? Probablemente",
+    "también sea un Snatcher. Es aquí."
    ],
    "enabled": true
   },
@@ -873,12 +921,12 @@
    "b1": 71311,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "The enemy's stronghold.",
+   "en": "La fortaleza del enemigo.",
    "rows": [
-    "The enemy's stronghold."
+    "La fortaleza del enemigo."
    ],
    "rows_plain": [
-    "The enemy's stronghold."
+    "La fortaleza del enemigo."
    ],
    "enabled": true
   },
@@ -893,12 +941,12 @@
    "b1": 19811,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Gillian, be careful.",
+   "en": "Gillian, ten cuidado.",
    "rows": [
-    "Gillian, be careful."
+    "Gillian, ten cuidado."
    ],
    "rows_plain": [
-    "Gillian, be careful."
+    "Gillian, ten cuidado."
    ],
    "enabled": true
   },
@@ -913,15 +961,15 @@
    "b1": 47852,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Catherine, you're safe now. They shouldn't come after you anymore.",
+   "en": "Catherine, ahora estás a salvo. Ya no deberían venir tras ti.",
    "rows": [
-    "Catherine, you're safe now.",
-    "They shouldn't come after",
-    "you anymore."
+    "Catherine, ahora estás a",
+    "salvo. Ya no deberían venir",
+    "tras ti."
    ],
    "rows_plain": [
-    "Catherine, you're safe now. They",
-    "shouldn't come after you anymore."
+    "Catherine, ahora estás a salvo. Ya",
+    "no deberían venir tras ti."
    ],
    "enabled": true
   },
@@ -936,14 +984,15 @@
    "b1": 26431,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Just to be safe, I'll have the Kobe Police guard her.",
+   "en": "Sólo para estar seguro, haré que la policía de Kobe la vigile.",
    "rows": [
-    "Just to be safe, I'll have",
-    "the Kobe Police guard her."
+    "Sólo para estar seguro, haré",
+    "que la policía de Kobe la",
+    "vigile."
    ],
    "rows_plain": [
-    "Just to be safe, I'll have the Kobe",
-    "Police guard her."
+    "Sólo para estar seguro, haré que la",
+    "policía de Kobe la vigile."
    ],
    "enabled": true
   },
@@ -958,14 +1007,14 @@
    "b1": 45984,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Gillian, I'm not mad at all about earlier.",
+   "en": "Gillian, no estoy enojada en absoluto por lo de antes.",
    "rows": [
-    "Gillian, I'm not mad at all",
-    "about earlier."
+    "Gillian, no estoy enojada en",
+    "absoluto por lo de antes."
    ],
    "rows_plain": [
-    "Gillian, I'm not mad at all about",
-    "earlier."
+    "Gillian, no estoy enojada en",
+    "absoluto por lo de antes."
    ],
    "enabled": true
   },
@@ -980,15 +1029,16 @@
    "b1": 44890,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Catherine, don't worry about us. We won't do anything reckless.",
+   "en": "Catherine, no te preocupes por nosotros, no haremos nada imprudente.",
    "rows": [
-    "Catherine, don't worry about",
-    "us. We won't do anything",
-    "reckless."
+    "Catherine, no te preocupes",
+    "por nosotros, no haremos",
+    "nada imprudente."
    ],
    "rows_plain": [
-    "Catherine, don't worry about us. We",
-    "won't do anything reckless."
+    "Catherine, no te preocupes por",
+    "nosotros, no haremos nada",
+    "imprudente."
    ],
    "enabled": true
   },
@@ -1003,14 +1053,14 @@
    "b1": 52242,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "I just... don't want to lose anyone else.",
+   "en": "Sólo... no quiero perder a nadie más.",
    "rows": [
-    "I just... don't want to lose",
-    "anyone else."
+    "Sólo... no quiero perder a",
+    "nadie más."
    ],
    "rows_plain": [
-    "I just... don't want to lose anyone",
-    "else."
+    "Sólo... no quiero perder a nadie",
+    "más."
    ],
    "enabled": true
   },
@@ -1025,13 +1075,13 @@
    "b1": 18972,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Let's go, Metal! To Queen Hospital!",
+   "en": "Vamos, Metal, al hospital Queen.",
    "rows": [
-    "Let's go, Metal! To Queen",
-    "Hospital!"
+    "Vamos, Metal, al hospital",
+    "Queen."
    ],
    "rows_plain": [
-    "Let's go, Metal! To Queen Hospital!"
+    "Vamos, Metal, al hospital Queen."
    ],
    "enabled": true
   }

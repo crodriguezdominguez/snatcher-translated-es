@@ -1,10 +1,13 @@
-"""Bake the English opening captions and credit roll into the Saturn's sprites.
+"""Bake the opening dedication, captions and credit roll into Saturn sprites.
 
 What plays after New Game, once the SNATCHER logo has gone: "2042.12 / NEO
 KOBE CITY" on black, the cast and staff over the Neo Kobe skyline, and at
 the end "Konami Omni Building / JUNKER HQ" typed out under the tower. None
-of it is text: both are VDP1 sprites (8 bpp) cut from DATA.BIN chunks.
+of it is text: these are VDP1 sprites (8 bpp) cut from DATA.BIN chunks.
 
+  chunk 370  five lines of dedication before the newsreel, each typed on
+             by its own animation. The lines use the original green and
+             red palette. Black sprite pieces mask the unrevealed letters.
   chunk 394  the credit roll, "2042.12 / ネオコウベシティ" included (the PS1's
              CXD_BX30), decoded at 0x06048000 (the second in-place decode
              region), 118,280 B. Konami's sections: palette, sprite index,
@@ -360,7 +363,7 @@ LINE1 = (3, 5, 122)                  # the Japanese line 1: rows 3..12, columns 
 LINE2_TOP = 17                       # JUNKER: rows 17..28 (J 4 .. R 91)
 HQ = (93, 100, 126)                  # 本部 at 94..124; (JUNKER kept below, HQ from, to)
 LINE1_FONT = ("arial.ttf", 11)       # set as wide as the Japanese (tracking fitted)
-HQ_FONT = ("times.ttf", 16)
+HQ_FONT = ("ARIALNB.TTF", 11)
 SNAP = 4                             # a letter ending this far past what a piece had typed still shows
 
 
@@ -544,6 +547,108 @@ def apply_caption():
     print(f"caption: chunk {CAP_CHUNK} -> {p} ({len(dec)} bytes decoded)")
 
 
+# --- the dedication (chunk 370) ---------------------------------------------
+DED_CHUNK = 370
+DED_ROWS = (55, 79, 103, 127, 151)
+DED_HEIGHT = 14
+DED_MAX_WIDTH = 248           # largest multiple of 8 in the list's width byte
+DED_BLACK = 6                 # opaque black in the original palette
+DED_GREEN = (0, 3, 5, 11, 12, 13, 14)
+DED_RED = (0, 7, 7, 8, 9, 9, 10)
+DED_HIGHLIGHT = "CYBERPUNKS"
+
+
+def dedication_line(text):
+    """Render a line in the original palette and record each glyph's start."""
+    import numpy as np
+    from PIL import Image, ImageDraw
+
+    font = _font(("arialbd.ttf", 11))
+    line = np.zeros((DED_HEIGHT, SCREEN_W), dtype=np.uint8)
+    starts = []
+    highlight = text.find(DED_HIGHLIGHT)
+    red_columns = range(highlight, highlight + len(DED_HIGHLIGHT)) if highlight >= 0 else range(0)
+    x = 0
+    for i, char in enumerate(text):
+        if char == " ":
+            x += 8
+            continue
+        left, _, right, _ = font.getbbox(char, anchor="ls")
+        glyph = Image.new("L", (right - left, DED_HEIGHT))
+        ImageDraw.Draw(glyph).text((-left, 10), char, font=font, fill=255, anchor="ls")
+        width = round(glyph.width * 1.2)
+        if x + width > DED_MAX_WIDTH:
+            raise ValueError(f"Dedication line too wide: {text}")
+        shades = DED_RED if i in red_columns else DED_GREEN
+        levels = np.asarray(glyph.resize((width, DED_HEIGHT), Image.Resampling.BILINEAR))
+        line[:, x:x + width] = np.asarray(shades)[(levels.astype(int) * 7) // 256]
+        starts.append(x)
+        x += width + 1
+    return line, starts, x - 1
+
+
+def build_dedication():
+    """Replace the dedication sprites while retaining the original animation timings."""
+    lines = json.load(open(TEXT, encoding="utf-8"))["dedication"]
+    dec = bytearray(satgfx.load(DED_CHUNK))
+    secs = satgfx.parse(dec)
+    index, _ = section(secs, 2)
+    pixels, capacity = section(secs, 3)
+    offsets = list_offsets(dec, index)
+    anims = roll_anims(dec, index)[1:]
+    if len(lines) != len(anims) or len(lines) != len(DED_ROWS):
+        raise ValueError("The dedication must have five lines")
+
+    atlas = bytearray()
+    full_lines = []
+    ctrl, clut = 0x2000, 256
+    for text, y in zip(lines, DED_ROWS):
+        line, starts, ink_width = dedication_line(text)
+        width = (ink_width + 7) & ~7
+        x = (SCREEN_W - ink_width) // 2
+        full_lines.append(((ctrl, width, DED_HEIGHT, clut, len(atlas) // 8, x, y), starts))
+        atlas.extend(line[:, :width].tobytes())
+
+    # Every mask samples the same solid black bytes, with its own width.
+    mask_src = len(atlas) // 8
+    atlas.extend(bytes([DED_BLACK]) * max(rec[1] for rec, _ in full_lines) * DED_HEIGHT)
+    if len(atlas) > capacity:
+        raise ValueError(f"Dedication atlas exceeds chunk {DED_CHUNK}'s sprite space")
+    dec[pixels:pixels + len(atlas)] = atlas
+    dec[pixels + len(atlas):pixels + capacity] = bytes(capacity - len(atlas))
+
+    def replace_list(list_id, records):
+        offset = index + offsets[list_id + 1]
+        old_count = struct.unpack_from(">H", dec, offset)[0]
+        if len(records) > old_count:
+            raise ValueError(f"Dedication sprite list {list_id} has too few slots")
+        struct.pack_into(">H", dec, offset, len(records))
+        for i, (c, w, h, cl, src, x, y) in enumerate(records):
+            struct.pack_into(">6H", dec, offset + 8 + 12 * i, c, (w << 8) | h, cl, src, x, y)
+
+    for row, (anim, (full, starts)) in enumerate(zip(anims, full_lines)):
+        _, width, height, _, _, x, y = full
+        for frame, (list_id, _) in enumerate(anim):
+            if frame == len(anim) - 1:
+                replace_list(list_id, [full])
+            elif frame == 0 and row > 0:
+                replace_list(list_id, [full_lines[row - 1][0]])
+            else:
+                shown = round(frame * len(starts) / (len(anim) - 1))
+                if shown == len(starts):
+                    replace_list(list_id, [full])
+                    continue
+                cut = starts[shown]
+                mask_width = (width - cut + 7) & ~7
+                mask = (ctrl, mask_width, height, clut, mask_src, x + cut, y)
+                replace_list(list_id, [full, mask])
+
+    # When each animation finishes, the engine holds the following list.
+    # For the fifth line, that list is just past the last animation's frames.
+    replace_list(anims[-1][-1][0] + 1, [full_lines[-1][0]])
+    return bytes(dec)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "preview"
     which = sys.argv[2] if len(sys.argv) > 2 else "all"
@@ -553,3 +658,5 @@ if __name__ == "__main__":
         {"preview": preview_roll, "apply": apply_roll}[cmd]()
     if which in ("all", "caption"):
         {"preview": preview_caption, "apply": apply_caption}[cmd]()
+    if cmd == "apply" and which == "all":
+        print(f"dedication: chunk {DED_CHUNK} -> {satgfx.write_chunk(DED_CHUNK, build_dedication())}")

@@ -21,15 +21,14 @@
    "b1": 29323,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "An emergency call from headquarters. I'll put it through.",
+   "en": "Una llamada de emergencia de la sede.",
    "rows": [
-    "An emergency call from",
-    "headquarters. I'll put it",
-    "through."
+    "Una llamada de emergencia",
+    "de la sede."
    ],
    "rows_plain": [
-    "An emergency call from headquarters.",
-    "I'll put it through."
+    "Una llamada de emergencia de la",
+    "sede."
    ],
    "enabled": true,
    "face": [
@@ -50,15 +49,15 @@
    "b1": 44824,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Gillian, I finally reached you! Catherine called a little while ago.",
+   "en": "Gillian, por fin te he localizado. Catherine me llamó hace un rato.",
    "rows": [
-    "Gillian, I finally reached",
-    "you! Catherine called a",
-    "little while ago."
+    "Gillian, por fin te he",
+    "localizado. Catherine me",
+    "llamó hace un rato."
    ],
    "rows_plain": [
-    "Gillian, I finally reached you!",
-    "Catherine called a little while ago."
+    "Gillian, por fin te he localizado.",
+    "Catherine me llamó hace un rato."
    ],
    "enabled": true
   },
@@ -73,14 +72,12 @@
    "b1": 69481,
    "speaker": "Mika",
    "colour": 3,
-   "en": "She said she has something to give you.",
+   "en": "Dijo que tiene algo para ti.",
    "rows": [
-    "She said she has something",
-    "to give you."
+    "Dijo que tiene algo para ti."
    ],
    "rows_plain": [
-    "She said she has something to give",
-    "you."
+    "Dijo que tiene algo para ti."
    ],
    "enabled": true
   },
@@ -95,13 +92,13 @@
    "b1": 25611,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Something for me? What could it be?",
+   "en": "¿Algo para mí? ¿Qué podría ser?",
    "rows": [
-    "Something for me? What could",
-    "it be?"
+    "¿Algo para mí? ¿Qué podría",
+    "ser?"
    ],
    "rows_plain": [
-    "Something for me? What could it be?"
+    "¿Algo para mí? ¿Qué podría ser?"
    ],
    "enabled": true,
    "face": [
@@ -122,14 +119,15 @@
    "b1": 43278,
    "speaker": "Mika",
    "colour": 3,
-   "en": "She sounded terrified. She said Alice was barking.",
+   "en": "Ella parecía aterrorizada. Dijo que Alice estaba ladrando.",
    "rows": [
-    "She sounded terrified. She",
-    "said Alice was barking."
+    "Ella parecía aterrorizada.",
+    "Dijo que Alice estaba",
+    "ladrando."
    ],
    "rows_plain": [
-    "She sounded terrified. She said",
-    "Alice was barking."
+    "Ella parecía aterrorizada. Dijo que",
+    "Alice estaba ladrando."
    ],
    "enabled": true
   },
@@ -144,12 +142,12 @@
    "b1": 7173,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "When was this?!",
+   "en": "¡¿Cuándo fue esto?!",
    "rows": [
-    "When was this?!"
+    "¡¿Cuándo fue esto?!"
    ],
    "rows_plain": [
-    "When was this?!"
+    "¡¿Cuándo fue esto?!"
    ],
    "enabled": true
   },
@@ -164,12 +162,12 @@
    "b1": 23396,
    "speaker": "Mika",
    "colour": 3,
-   "en": "About thirty minutes ago.",
+   "en": "Hace unos 30 minutos.",
    "rows": [
-    "About thirty minutes ago."
+    "Hace unos 30 minutos."
    ],
    "rows_plain": [
-    "About thirty minutes ago."
+    "Hace unos 30 minutos."
    ],
    "enabled": true
   },
@@ -184,12 +182,12 @@
    "b1": 6724,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Damn!",
+   "en": "¡Maldita sea!",
    "rows": [
-    "Damn!"
+    "¡Maldita sea!"
    ],
    "rows_plain": [
-    "Damn!"
+    "¡Maldita sea!"
    ],
    "enabled": true
   },
@@ -204,12 +202,12 @@
    "b1": 14591,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, hurry!",
+   "en": "Gillian, apúrate!",
    "rows": [
-    "Gillian, hurry!"
+    "Gillian, apúrate!"
    ],
    "rows_plain": [
-    "Gillian, hurry!"
+    "Gillian, apúrate!"
    ],
    "enabled": true
   },
@@ -224,12 +222,12 @@
    "b1": 9351,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Catherine's in danger!",
+   "en": "Catherine está en peligro.",
    "rows": [
-    "Catherine's in danger!"
+    "Catherine está en peligro."
    ],
    "rows_plain": [
-    "Catherine's in danger!"
+    "Catherine está en peligro."
    ],
    "enabled": true
   },
@@ -244,12 +242,13 @@
    "size": 1781382,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gillian! ...No good, was it?",
+   "en": "Gillian... no fue bueno, ¿verdad?",
    "rows": [
-    "Gillian! ...No good, was it?"
+    "Gillian... no fue bueno,",
+    "¿verdad?"
    ],
    "rows_plain": [
-    "Gillian! ...No good, was it?"
+    "Gillian... no fue bueno, ¿verdad?"
    ],
    "enabled": true,
    "face_char": 1
@@ -265,12 +264,12 @@
    "size": 1781382,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian! Didn't make it?",
+   "en": "Gillian, ¿no lo logró?",
    "rows": [
-    "Gillian! Didn't make it?"
+    "Gillian, ¿no lo logró?"
    ],
    "rows_plain": [
-    "Gillian! Didn't make it?"
+    "Gillian, ¿no lo logró?"
    ],
    "enabled": true,
    "face_char": 7
@@ -286,13 +285,13 @@
    "size": 1781382,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Don't be ridiculous! I'm right here!",
+   "en": "¡No seas ridículo, estoy aquí!",
    "rows": [
-    "Don't be ridiculous! I'm",
-    "right here!"
+    "¡No seas ridículo, estoy",
+    "aquí!"
    ],
    "rows_plain": [
-    "Don't be ridiculous! I'm right here!"
+    "¡No seas ridículo, estoy aquí!"
    ],
    "enabled": true,
    "face_char": 1
@@ -308,14 +307,14 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, it's not far now to Queen Hospital.",
+   "en": "Gillian, no está lejos ahora del Hospital Queen.",
    "rows": [
-    "Gillian, it's not far now to",
-    "Queen Hospital."
+    "Gillian, no está lejos ahora",
+    "del Hospital Queen."
    ],
    "rows_plain": [
-    "Gillian, it's not far now to Queen",
-    "Hospital."
+    "Gillian, no está lejos ahora del",
+    "Hospital Queen."
    ],
    "enabled": true,
    "face_char": 5
@@ -331,14 +330,14 @@
    "size": 1781382,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Gillian! Don't you know how to ride a bike?",
+   "en": "Gillian, ¿no sabes montar en bicicleta?",
    "rows": [
-    "Gillian! Don't you know how",
-    "to ride a bike?"
+    "Gillian, ¿no sabes montar",
+    "en bicicleta?"
    ],
    "rows_plain": [
-    "Gillian! Don't you know how to ride",
-    "a bike?"
+    "Gillian, ¿no sabes montar en",
+    "bicicleta?"
    ],
    "enabled": true,
    "face_char": 7
@@ -354,16 +353,14 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, we are almost at Queen Hospital. You could use some exercise.",
+   "en": "Gillian, estamos casi en el Hospital Queen.",
    "rows": [
-    "Gillian, we are almost at",
-    "Queen Hospital. You could",
-    "use some exercise."
+    "Gillian, estamos casi en",
+    "el Hospital Queen."
    ],
    "rows_plain": [
-    "Gillian, we are almost at Queen",
-    "Hospital. You could use some",
-    "exercise."
+    "Gillian, estamos casi en el",
+    "Hospital Queen."
    ],
    "enabled": true,
    "face_char": 5
@@ -379,12 +376,12 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let us keep going like this.",
+   "en": "Vamos a seguir así.",
    "rows": [
-    "Let us keep going like this."
+    "Vamos a seguir así."
    ],
    "rows_plain": [
-    "Let us keep going like this."
+    "Vamos a seguir así."
    ],
    "enabled": true,
    "face_char": 5

@@ -92,12 +92,12 @@ STRIDE = 512                             # bitmap 512x256, 8 bpp
 
 # --- the look (PS1 bootcard/bootsplash, fitted to 224 lines) ---------------------
 TEXT = [                                 # (font, size, ink, text); fixed, humanizer-checked on the PS1 (bootsplash.py)
-    ("impact.ttf", 22, (176, 16, 16), "DISCLAIMER"),
-    ("arial.ttf", 12, (0, 0, 0), "This translation was made with the help of AI and"),
-    ("arial.ttf", 12, (0, 0, 0), "reviewed by a fan, not a professional translator."),
-    ("arial.ttf", 12, (0, 0, 0), "If you'd rather not play an AI-assisted translation,"),
-    ("arial.ttf", 12, (0, 0, 0), "stop here. Otherwise, enjoy the game."),
-    ("arial.ttf", 12, (0, 0, 0), "Found a problem? Report it at:"),
+    ("impact.ttf", 22, (176, 16, 16), "AVISO"),
+    ("arial.ttf", 12, (0, 0, 0), "Esta traducción al español se hizo con IA."),
+    ("arial.ttf", 12, (0, 0, 0), "Parte de la versión inglesa de pepa."),
+    ("arial.ttf", 12, (0, 0, 0), "Puede contener errores de traducción."),
+    ("arial.ttf", 12, (0, 0, 0), "Gracias por jugar."),
+    ("arial.ttf", 12, (0, 0, 0), "Proyecto de traducción al inglés"),
     ("arialbd.ttf", 11, (16, 64, 160), "github.com/pepasjc/snatcher-translated"),
 ]
 TEXT_POS = [(16, 8), (16, 38), (16, 52), (16, 66), (16, 80), (16, 102), (16, 118)]   # the PS1's (16, 16/46/60/74/88/110/126) 8 lines up

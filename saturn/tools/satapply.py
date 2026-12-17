@@ -51,6 +51,13 @@ class SatPairFont(PairFont):
         self.free = []
         self.next = 0
 
+    is_pair_char = staticmethod(satglyphs.is_pair_char)
+
+    def encode_pair_or_fallback(self, pair):
+        if pair not in self.table and satglyphs.needs_slot(pair):
+            raise ValueError(f"No hay glifo Saturn para el par {pair!r}")
+        return super().encode_pair_or_fallback(pair)
+
 
 def decode_en(b, rev):
     """A written bank string back to text: pair codes through `rev` (code -> pair),

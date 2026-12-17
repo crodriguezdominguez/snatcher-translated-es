@@ -21,12 +21,13 @@
    "b1": 31011,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "So you're the new JUNKER.",
+   "en": "Así que eres el nuevo JUNKER.",
    "rows": [
-    "So you're the new JUNKER."
+    "Así que eres el nuevo",
+    "JUNKER."
    ],
    "rows_plain": [
-    "So you're the new JUNKER."
+    "Así que eres el nuevo JUNKER."
    ],
    "enabled": true
   },
@@ -41,12 +42,12 @@
    "b1": 12692,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "You're Napoleon?",
+   "en": "¿Usted es Napoleón?",
    "rows": [
-    "You're Napoleon?"
+    "¿Usted es Napoleón?"
    ],
    "rows_plain": [
-    "You're Napoleon?"
+    "¿Usted es Napoleón?"
    ],
    "enabled": true,
    "face": [
@@ -67,16 +68,15 @@
    "b1": 63923,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Make it quick. If the Snatchers see me here, I'll be the next one they kill.",
+   "en": "Si los Snatchers me ven aquí, seré el próximo que maten.",
    "rows": [
-    "Make it quick. If the",
-    "Snatchers see me here, I'll",
-    "be the next one they kill."
+    "Si los Snatchers me ven",
+    "aquí, seré el próximo que",
+    "maten."
    ],
    "rows_plain": [
-    "Make it quick. If the Snatchers see",
-    "me here, I'll be the next one they",
-    "kill."
+    "Si los Snatchers me ven aquí, seré",
+    "el próximo que maten."
    ],
    "enabled": true
   },
@@ -91,13 +91,13 @@
    "b1": 15607,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "All right, I'll get a reading.",
+   "en": "Vale, voy a hacer una lectura.",
    "rows": [
-    "All right, I'll get a",
-    "reading."
+    "Vale, voy a hacer una",
+    "lectura."
    ],
    "rows_plain": [
-    "All right, I'll get a reading."
+    "Vale, voy a hacer una lectura."
    ],
    "enabled": true
   },
@@ -112,12 +112,12 @@
    "b1": 13991,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Let's join the line.",
+   "en": "Juntémonos a la cola.",
    "rows": [
-    "Let's join the line."
+    "Juntémonos a la cola."
    ],
    "rows_plain": [
-    "Let's join the line."
+    "Juntémonos a la cola."
    ],
    "enabled": true,
    "face": [
@@ -138,12 +138,12 @@
    "b1": 16036,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Next, please!",
+   "en": "¡Siguiente, por favor!",
    "rows": [
-    "Next, please!"
+    "¡Siguiente, por favor!"
    ],
    "rows_plain": [
-    "Next, please!"
+    "¡Siguiente, por favor!"
    ],
    "enabled": true,
    "face": [
@@ -164,12 +164,12 @@
    "b1": 6356,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Y-yes.",
+   "en": "S-sí.",
    "rows": [
-    "Y-yes."
+    "S-sí."
    ],
    "rows_plain": [
-    "Y-yes."
+    "S-sí."
    ],
    "enabled": true,
    "face": [
@@ -190,14 +190,14 @@
    "b1": 50527,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Rest your face here and look straight ahead.",
+   "en": "Descansa tu cara aquí y mira hacia adelante.",
    "rows": [
-    "Rest your face here and look",
-    "straight ahead."
+    "Descansa tu cara aquí y",
+    "mira hacia adelante."
    ],
    "rows_plain": [
-    "Rest your face here and look",
-    "straight ahead."
+    "Descansa tu cara aquí y mira hacia",
+    "adelante."
    ],
    "enabled": true,
    "face": [
@@ -218,15 +218,15 @@
    "b1": 133556,
    "speaker": "Teller",
    "colour": 3,
-   "en": "I've recorded your retinal pattern. What would you like to ask about?",
+   "en": "He grabado tu patrón retinal. ¿Qué quieres preguntar?",
    "rows": [
-    "I've recorded your retinal",
-    "pattern. What would you like",
-    "to ask about?"
+    "He grabado tu patrón",
+    "retinal. ¿Qué quieres",
+    "preguntar?"
    ],
    "rows_plain": [
-    "I've recorded your retinal pattern.",
-    "What would you like to ask about?"
+    "He grabado tu patrón retinal. ¿Qué",
+    "quieres preguntar?"
    ],
    "enabled": true,
    "face": [
@@ -247,12 +247,12 @@
    "b1": 25583,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Well, how about marriage?",
+   "en": "¿Qué tal el matrimonio?",
    "rows": [
-    "Well, how about marriage?"
+    "¿Qué tal el matrimonio?"
    ],
    "rows_plain": [
-    "Well, how about marriage?"
+    "¿Qué tal el matrimonio?"
    ],
    "enabled": true,
    "face": [
@@ -273,12 +273,12 @@
    "b1": 17442,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Marriage, Gillian?",
+   "en": "¿El matrimonio, Gillian?",
    "rows": [
-    "Marriage, Gillian?"
+    "¿El matrimonio, Gillian?"
    ],
    "rows_plain": [
-    "Marriage, Gillian?"
+    "¿El matrimonio, Gillian?"
    ],
    "enabled": true,
    "face": [
@@ -299,12 +299,12 @@
    "b1": 18112,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "It's fine! Don't worry!",
+   "en": "¡Está bien! No te preocupes.",
    "rows": [
-    "It's fine! Don't worry!"
+    "¡Está bien! No te preocupes."
    ],
    "rows_plain": [
-    "It's fine! Don't worry!"
+    "¡Está bien! No te preocupes."
    ],
    "enabled": true,
    "face": [
@@ -325,12 +325,13 @@
    "b1": 61135,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Marriage. Let's have a look.",
+   "en": "Matrimonio, echemos un vistazo.",
    "rows": [
-    "Marriage. Let's have a look."
+    "Matrimonio, echemos un",
+    "vistazo."
    ],
    "rows_plain": [
-    "Marriage. Let's have a look."
+    "Matrimonio, echemos un vistazo."
    ],
    "enabled": true,
    "face": [
@@ -351,12 +352,12 @@
    "b1": 44887,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Mmm... There it is!",
+   "en": "¡Ahí está!",
    "rows": [
-    "Mmm... There it is!"
+    "¡Ahí está!"
    ],
    "rows_plain": [
-    "Mmm... There it is!"
+    "¡Ahí está!"
    ],
    "enabled": true,
    "face": [
@@ -377,12 +378,12 @@
    "b1": 9618,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Well?",
+   "en": "¿Y bien?",
    "rows": [
-    "Well?"
+    "¿Y bien?"
    ],
    "rows_plain": [
-    "Well?"
+    "¿Y bien?"
    ],
    "enabled": true,
    "face": [
@@ -403,13 +404,14 @@
    "b1": 24060,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Your marriage line is disturbed.",
+   "en": "Tu línea de matrimonio está perturbada.",
    "rows": [
-    "Your marriage line is",
-    "disturbed."
+    "Tu línea de matrimonio está",
+    "perturbada."
    ],
    "rows_plain": [
-    "Your marriage line is disturbed."
+    "Tu línea de matrimonio está",
+    "perturbada."
    ],
    "enabled": true,
    "face": [
@@ -430,12 +432,12 @@
    "b1": 19685,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ha ha. Disturbed?",
+   "en": "Ja, ja. ¿Te he incomodado?",
    "rows": [
-    "Ha ha. Disturbed?"
+    "Ja, ja. ¿Te he incomodado?"
    ],
    "rows_plain": [
-    "Ha ha. Disturbed?"
+    "Ja, ja. ¿Te he incomodado?"
    ],
    "enabled": true
   },
@@ -450,14 +452,14 @@
    "b1": 57723,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Divorce, separation... Your marriage has gone wrong.",
+   "en": "Divorcio, separación... tu matrimonio ha ido mal.",
    "rows": [
-    "Divorce, separation... Your",
-    "marriage has gone wrong."
+    "Divorcio, separación... tu",
+    "matrimonio ha ido mal."
    ],
    "rows_plain": [
-    "Divorce, separation... Your marriage",
-    "has gone wrong."
+    "Divorcio, separación... tu",
+    "matrimonio ha ido mal."
    ],
    "enabled": true,
    "face": [
@@ -478,13 +480,12 @@
    "b1": 27704,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Really? Maybe it's my imagination.",
+   "en": "Quizá sea mi imaginación.",
    "rows": [
-    "Really? Maybe it's my",
-    "imagination."
+    "Quizá sea mi imaginación."
    ],
    "rows_plain": [
-    "Really? Maybe it's my imagination."
+    "Quizá sea mi imaginación."
    ],
    "enabled": true
   },
@@ -499,12 +500,12 @@
    "b1": 12141,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Gulp!",
+   "en": "¡Gulp!",
    "rows": [
-    "Gulp!"
+    "¡Gulp!"
    ],
    "rows_plain": [
-    "Gulp!"
+    "¡Gulp!"
    ],
    "enabled": true,
    "face": [
@@ -525,14 +526,13 @@
    "b1": 71818,
    "speaker": "Teller",
    "colour": 3,
-   "en": "And you... Yes, you've lost your memory.",
+   "en": "Y tú... sí, has perdido la memoria.",
    "rows": [
-    "And you... Yes, you've lost",
-    "your memory."
+    "Y tú... sí, has perdido la",
+    "memoria."
    ],
    "rows_plain": [
-    "And you... Yes, you've lost your",
-    "memory."
+    "Y tú... sí, has perdido la memoria."
    ],
    "enabled": true,
    "face": [
@@ -553,12 +553,12 @@
    "b1": 9685,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "How did you know?",
+   "en": "¿Cómo lo sabías?",
    "rows": [
-    "How did you know?"
+    "¿Cómo lo sabías?"
    ],
    "rows_plain": [
-    "How did you know?"
+    "¿Cómo lo sabías?"
    ],
    "enabled": true,
    "face": [
@@ -579,13 +579,14 @@
    "b1": 37626,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Retinal readings reveal everything.",
+   "en": "Las lecturas de la retina revelan todo.",
    "rows": [
-    "Retinal readings reveal",
-    "everything."
+    "Las lecturas de la retina",
+    "revelan todo."
    ],
    "rows_plain": [
-    "Retinal readings reveal everything."
+    "Las lecturas de la retina revelan",
+    "todo."
    ],
    "enabled": true,
    "face": [
@@ -606,14 +607,15 @@
    "b1": 25687,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then how can I make things work with her?",
+   "en": "Entonces, ¿cómo puedo hacer que las cosas funcionen con ella?",
    "rows": [
-    "Then how can I make things",
-    "work with her?"
+    "Entonces, ¿cómo puedo",
+    "hacer que las cosas",
+    "funcionen con ella?"
    ],
    "rows_plain": [
-    "Then how can I make things work with",
-    "her?"
+    "Entonces, ¿cómo puedo hacer que",
+    "las cosas funcionen con ella?"
    ],
    "enabled": true
   },
@@ -628,15 +630,14 @@
    "b1": 77140,
    "speaker": "Teller",
    "colour": 3,
-   "en": "That's up to you. If you have no memories, make new ones.",
+   "en": "Si no tienes recuerdos, crea otros nuevos.",
    "rows": [
-    "That's up to you. If you",
-    "have no memories, make new",
-    "ones."
+    "Si no tienes recuerdos, crea",
+    "otros nuevos."
    ],
    "rows_plain": [
-    "That's up to you. If you have no",
-    "memories, make new ones."
+    "Si no tienes recuerdos, crea otros",
+    "nuevos."
    ],
    "enabled": true,
    "face": [
@@ -657,12 +658,12 @@
    "b1": 27174,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Is it that simple?",
+   "en": "¿Es tan sencillo?",
    "rows": [
-    "Is it that simple?"
+    "¿Es tan sencillo?"
    ],
    "rows_plain": [
-    "Is it that simple?"
+    "¿Es tan sencillo?"
    ],
    "enabled": true,
    "face": [
@@ -683,14 +684,14 @@
    "b1": 81541,
    "speaker": "Teller",
    "colour": 3,
-   "en": "You make your own future! Hmm? Next, please!",
+   "en": "¡Crees tu propio futuro! ¡El siguiente, por favor!",
    "rows": [
-    "You make your own future!",
-    "Hmm? Next, please!"
+    "¡Crees tu propio futuro! ¡El",
+    "siguiente, por favor!"
    ],
    "rows_plain": [
-    "You make your own future! Hmm? Next,",
-    "please!"
+    "¡Crees tu propio futuro! ¡El",
+    "siguiente, por favor!"
    ],
    "enabled": true,
    "face": [
@@ -711,12 +712,12 @@
    "b1": 12655,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Thank you.",
+   "en": "Gracias.",
    "rows": [
-    "Thank you."
+    "Gracias."
    ],
    "rows_plain": [
-    "Thank you."
+    "Gracias."
    ],
    "enabled": true,
    "face": [
@@ -737,16 +738,16 @@
    "b1": 47050,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Hear that, Metal? I doubted fortune-telling, but that was impressive.",
+   "en": "Oye, Metal, dudaba de la adivinación, pero eso fue impresionante.",
    "rows": [
-    "Hear that, Metal? I doubted",
-    "fortune-telling, but that",
-    "was impressive."
+    "Oye, Metal, dudaba de la",
+    "adivinación, pero eso fue",
+    "impresionante."
    ],
    "rows_plain": [
-    "Hear that, Metal? I doubted",
-    "fortune-telling, but that was",
-    "impressive."
+    "Oye, Metal, dudaba de la",
+    "adivinación, pero eso fue",
+    "impresionante."
    ],
    "enabled": true
   },
@@ -761,13 +762,13 @@
    "b1": 37839,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, did you really believe her?",
+   "en": "Gillian, ¿de verdad la creías?",
    "rows": [
-    "Gillian, did you really",
-    "believe her?"
+    "Gillian, ¿de verdad la",
+    "creías?"
    ],
    "rows_plain": [
-    "Gillian, did you really believe her?"
+    "Gillian, ¿de verdad la creías?"
    ],
    "enabled": true,
    "face": [
@@ -788,13 +789,13 @@
    "b1": 24092,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Of course. She got so much right.",
+   "en": "Por supuesto, tenía mucha razón.",
    "rows": [
-    "Of course. She got so much",
-    "right."
+    "Por supuesto, tenía mucha",
+    "razón."
    ],
    "rows_plain": [
-    "Of course. She got so much right."
+    "Por supuesto, tenía mucha razón."
    ],
    "enabled": true,
    "face": [
@@ -815,15 +816,15 @@
    "b1": 42613,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Anyone could do that. She read your retinal pattern, didn't she?",
+   "en": "Cualquiera podría hacerlo. ¿Leía el patrón de la retina?",
    "rows": [
-    "Anyone could do that. She",
-    "read your retinal pattern,",
-    "didn't she?"
+    "Cualquiera podría hacerlo.",
+    "¿Leía el patrón de la",
+    "retina?"
    ],
    "rows_plain": [
-    "Anyone could do that. She read your",
-    "retinal pattern, didn't she?"
+    "Cualquiera podría hacerlo. ¿Leía",
+    "el patrón de la retina?"
    ],
    "enabled": true,
    "face": [
@@ -844,12 +845,12 @@
    "b1": 11841,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "So what?",
+   "en": "¿Y entonces qué?",
    "rows": [
-    "So what?"
+    "¿Y entonces qué?"
    ],
    "rows_plain": [
-    "So what?"
+    "¿Y entonces qué?"
    ],
    "enabled": true
   },
@@ -864,16 +865,15 @@
    "b1": 65965,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Everyone's retinal pattern is registered in Alphaville. Yours too, Gillian.",
+   "en": "El patrón de retina de todos está registrado en Alphaville.",
    "rows": [
-    "Everyone's retinal pattern",
-    "is registered in Alphaville.",
-    "Yours too, Gillian."
+    "El patrón de retina de",
+    "todos está registrado en",
+    "Alphaville."
    ],
    "rows_plain": [
-    "Everyone's retinal pattern is",
-    "registered in Alphaville. Yours too,",
-    "Gillian."
+    "El patrón de retina de todos está",
+    "registrado en Alphaville."
    ],
    "enabled": true,
    "face": [
@@ -884,26 +884,51 @@
    "face_src": "own"
   },
   {
-   "id": "B0D0_1050b",
+   "id": "B0D0_1050b_es1",
    "line": 83,
    "act": 1,
    "sector": 1684,
    "offset": 2223,
    "size": 148919,
    "b0": 65965,
+   "b1": 142006,
+   "speaker": "Metal Gear",
+   "colour": 1,
+   "en": "Ella escaneó tu retina y la usó para buscar tus datos en el banco de",
+   "rows": [
+    "Ella escaneó tu retina y la",
+    "usó para buscar tus datos en",
+    "el banco de"
+   ],
+   "rows_plain": [
+    "Ella escaneó tu retina y la usó para",
+    "buscar tus datos en el banco de"
+   ],
+   "enabled": true,
+   "face": [
+    4,
+    4,
+    8
+   ],
+   "face_src": "own"
+  },
+  {
+   "id": "B0D0_1050b_es2",
+   "line": 83,
+   "act": 1,
+   "sector": 1684,
+   "offset": 2223,
+   "size": 148919,
+   "b0": 142006,
    "b1": 148919,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "She scanned your retina and used it to look up your details in the databank.",
+   "en": "datos.",
    "rows": [
-    "She scanned your retina and",
-    "used it to look up your",
-    "details in the databank."
+    "datos."
    ],
    "rows_plain": [
-    "She scanned your retina and used it",
-    "to look up your details in the",
-    "databank."
+    "datos."
    ],
    "enabled": true,
    "face": [
@@ -924,15 +949,15 @@
    "b1": 68722,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No fortune-telling. She checked your records. She's just a hacker.",
+   "en": "No adivina, ha revisado tus registros, es solo una hacker.",
    "rows": [
-    "No fortune-telling. She",
-    "checked your records. She's",
-    "just a hacker."
+    "No adivina, ha revisado tus",
+    "registros, es solo una",
+    "hacker."
    ],
    "rows_plain": [
-    "No fortune-telling. She checked your",
-    "records. She's just a hacker."
+    "No adivina, ha revisado tus",
+    "registros, es solo una hacker."
    ],
    "enabled": true
   },
@@ -947,14 +972,13 @@
    "b1": 28397,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Then what about me? What about Jamie and me?",
+   "en": "¿Y yo? ¿Qué hay de mí y de Jamie?",
    "rows": [
-    "Then what about me? What",
-    "about Jamie and me?"
+    "¿Y yo? ¿Qué hay de mí y de",
+    "Jamie?"
    ],
    "rows_plain": [
-    "Then what about me? What about Jamie",
-    "and me?"
+    "¿Y yo? ¿Qué hay de mí y de Jamie?"
    ],
    "enabled": true
   },
@@ -969,14 +993,14 @@
    "b1": 47630,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "As she said, you make your own future.",
+   "en": "Como dijo, tú te creas tu propio futuro.",
    "rows": [
-    "As she said, you make your",
-    "own future."
+    "Como dijo, tú te creas tu",
+    "propio futuro."
    ],
    "rows_plain": [
-    "As she said, you make your own",
-    "future."
+    "Como dijo, tú te creas tu propio",
+    "futuro."
    ],
    "enabled": true,
    "face": [
@@ -997,14 +1021,15 @@
    "b1": 52145,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ugh, so where's this stand supposed to be, anyway?",
+   "en": "Entonces, ¿dónde se supone que está este puesto, de todos modos?",
    "rows": [
-    "Ugh, so where's this stand",
-    "supposed to be, anyway?"
+    "Entonces, ¿dónde se supone",
+    "que está este puesto, de",
+    "todos modos?"
    ],
    "rows_plain": [
-    "Ugh, so where's this stand supposed",
-    "to be, anyway?"
+    "Entonces, ¿dónde se supone que está",
+    "este puesto, de todos modos?"
    ],
    "enabled": true,
    "face": [
