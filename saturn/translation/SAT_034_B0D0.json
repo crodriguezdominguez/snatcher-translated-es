@@ -2393,7 +2393,8 @@
    "budget": 51,
    "en": "¿\"Busca la casa\"? Ni idea.",
    "src": "B0D0:17336",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿\"Busca en la casa\"? Ni idea."
   },
   {
    "off": 17830,
@@ -2414,7 +2415,8 @@
    "budget": 55,
    "en": "¿\"Busca la casa\"? Un acertijo típico de￥Gibson.",
    "src": "B0D0:17473",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "\"Busca en la casa\". Un acertijo típico￥de Gibson."
   },
   {
    "off": 17971,
@@ -2422,7 +2424,7 @@
    "en": "\"Buscan la casa!\" ¿De quién",
    "src": "B0D0:17528",
    "carry": "exact",
-   "long": "\"Buscan la casa!\" ¿De quién casa?"
+   "long": "\"Busca en la casa\". ¿En casa de quién?"
   },
   {
    "off": 18004,
@@ -2942,7 +2944,8 @@
    "budget": 45,
    "en": "¿Qué significa \"Registra la casa\"?",
    "src": "B0D0:19746",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué significa \"Busca en la casa\"?"
   },
   {
    "off": 20250,

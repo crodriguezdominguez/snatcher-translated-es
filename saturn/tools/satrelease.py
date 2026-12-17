@@ -105,8 +105,11 @@ CRÉDITOS
 Basado en la traducción inglesa de Snatcher de pepa
 https://github.com/pepasjc/snatcher-translated
 
-La traducción para Mega CD de Joxer, david_82 y su equipo sirvió como
-referencia de terminología y tono durante la revisión.
+La traducción al castellano para Mega CD de TraduSquare, de Joxer,
+david_82 y su equipo, sirvió como referencia de terminología y tono.
+
+Proyecto de esta adaptación al castellano:
+https://github.com/crodriguezdominguez/snatcher-translated-es
 
 Adaptación al español asistida por traducción automática. Edición beta.
 Los datos de traducción se distribuyen bajo CC BY-NC-SA 4.0.

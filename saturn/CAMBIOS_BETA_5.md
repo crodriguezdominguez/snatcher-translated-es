@@ -2,6 +2,27 @@
 
 Esta revisión mantiene el número de versión beta 5 y sustituye los parches anteriores de esa beta. Los parches se aplican a las pistas japonesas originales, no a imágenes ya parcheadas.
 
+## Nota de Gibson, imágenes, subtítulos breves y arranque
+
+Esta actualización mantiene **1.0-beta.5**. Añade **53 cambios de texto** (29 entradas de banco y 24 tarjetas de subtítulos), restaura la textura de las seis variantes de la nota y actualiza las pantallas de arranque.
+
+- **Pista de Gibson:** las **19 lecturas o referencias** al mensaje se unifican como **«Busca en la casa»**. El imperativo pide buscar dentro de la casa, no encontrar una casa. Conserva la doble referencia posterior a la vivienda de Gibson y a la casa en miniatura. No se convierte el dibujo del disquete en un signo nuevo ni se altera la explicación del acertijo.
+- **Aspecto del papel:** se sustituye el fondo aplanado por una textura de papel con pliegues, ajustada a la paleta original, en `361_note`–`366_note`. El texto sigue en tres líneas: «Busca / en la / casa». Se comprueba que el contorno y la zona del símbolo, desde x=40, permanecen idénticos al original. El original inglés de las seis imágenes es «Search / the / house».
+- **Otras imágenes y sus lecturas:** se cotejan los rótulos, notas y páginas gráficas con sus menciones en el guion. Se unifica la nota de Harry como **«Face to Face»**, igual que la imagen; al leerla se explica «cara a cara». El juego de letras del letrero conserva **«Great Meals» → «Eat Me»** y se aclara «Cómeme», en lugar de inventar un letrero «Grandes Comidas» que no aparece en la imagen. Se mantienen `OLEEN` y `QUEEN`, necesarios para la pista del neón. Las páginas de Gibson mantienen su contenido y numeración; las explicaciones en diálogo pueden ser paráfrasis, sin alterar los términos de las pistas.
+- **Suelo y agua:** «Pies» pasa a **«Suelo»** en la etiqueta de mirar/investigar de la fábrica. Se revisan las otras menciones: los pies y piernas de Metal, incluido el salto del triciclo, sí son partes del cuerpo. El inglés de la gotera dice **«sprinkler»**: se deja **«Gotea agua del rociador»**, referido al rociador contra incendios, no se lo cambia por una tubería.
+- **Huida y regreso a recepción:** se reduce la secuencia de 19 tarjetas de la bomba de 492 a **404 caracteres** (18 % menos). El regreso, incluida la conversación con Mika y la entrada al despacho del jefe, pasa de 466 a **387 caracteres** en 11 tarjetas (17 % menos). Se conservan el sentido, los tiempos, los identificadores, las voces y los retratos. Dos tarjetas se reparten por frases completas para evitar palabras aisladas al final. Se recupera además «¿Un Snatcher?», que antes repetía por error «¡Vamos a ver!».
+- **Arranque:** se elimina la presentación independiente «PEPA SOFT HOUSE» con la versión. El robot aparece directamente, con crédito a la base inglesa de pepa, **TraduSquare · Snatcher para Mega CD** como referencia para el castellano, y **github.com/crodriguezdominguez/snatcher-translated-es** como proyecto de esta adaptación. Se conserva el aviso de ayuda de IA. La animación queda en 640 fotogramas, sin los 180 de la pantalla eliminada.
+
+### Comprobaciones de esta actualización
+
+Fuente compilada: 1.850 pares y 22.361 textos comprobados, sin incidencias. Se verifican 12.352 cadenas visibles de 39 bancos, 2.064 tarjetas y 366 registros protegidos. No hay desbordamientos ni nuevos avisos de lectura rápida en las tarjetas modificadas. Las seis notas se reconstruyen con su paleta original y se comprueba que no cambian los píxeles del símbolo ni el exterior del área editada.
+
+Las 54 pruebas del sistema de seguimiento de texto pasan. La herramienta de pruebas reconoce ahora las etiquetas de los menús en castellano, sin confundirlas con submenús. El arranque y la conversación inicial se prueban en Beetle Saturn: 12.106 fotogramas, 17 pantallas de texto y 6 menús, sin incidencias detectadas en ese recorrido. Las capturas confirman la ausencia de la tarjeta de versión y los créditos del robot sin solapamientos. También se reproduce la investigación de la fábrica, la nota, el combate, la huida, la explosión y el regreso al cuartel con Mika y el jefe: 48.045 fotogramas adicionales, 189 pantallas de texto en B020 y 12 en B080. Las capturas muestran la nota y su lectura coincidentes y la salida con los subtítulos breves. En el recorrido se registran 17 avisos de filas que llegan a la última celda y 1 aviso de espacio junto al cambio de color, que se conservan para seguimiento; la comprobación con la fuente real no encuentra desbordamientos. Se pulsa A tras el combate para continuar. No se prueban todas las ramas alternativas.
+
+La prueba repetida sobre la imagen final, tras equilibrar los saltos de línea, recorre 9.715 fotogramas desde el combate hasta el regreso: 14 pantallas de texto en B020 y 12 en B080, 3 menús y ninguna incidencia detectada. Se confirma la salida de la explosión y toda la conversación breve de regreso con Mika y el jefe.
+
+Ambos xdelta se aplican al volcado original y reconstruyen las pistas compiladas byte a byte. La partida completa sigue pendiente.
+
 ## Cómo leer el contexto
 
 «Habla / emisor» procede del rótulo de personaje del guion de Saturn o del campo `speaker` de los subtítulos. Las fichas, menús, narraciones y textos sin voz se distinguen de los diálogos. Un texto puede reutilizarse en varias ramas.
@@ -33,7 +54,7 @@ Se conservan los identificadores, tiempos, interlocutores y retratos de las tarj
 
 Las comprobaciones de anchura cubren 12.352 cadenas visibles de 39 bancos y 2.064 tarjetas, sin desbordamientos. No se introducen nuevos avisos de lectura superior a 25 caracteres por segundo en las tarjetas modificadas. La comprobación completa en partida sigue pendiente.
 
-### Verificación de esta imagen
+### Verificación de la auditoría anterior
 
 - Fuente compilada: 1.848 pares gráficos y 22.342 textos comprobados, sin incidencias.
 - 51 pruebas del sistema de seguimiento de texto superadas.
@@ -2258,7 +2279,7 @@ Referencias terminológicas: [estatorreactor, Real Academia de Ingeniería](http
 
    Antes: ¿De cara a cara?
 
-   Ahora: ¿Face to Face?
+   Ahora: ¿"Face to Face"? ¿Cara a cara?
 
 156. `SAT_043_B160.json` · `8600`
 
@@ -5425,7 +5446,7 @@ Referencias terminológicas: [estatorreactor, Real Academia de Ingeniería](http
 
    Antes: Resolver el misterio de "Buscar la casa!"
 
-   Ahora: Resuelve el misterio de "¡Registra la casa!".
+   Ahora: Resuelve el misterio de "Busca en la casa".
 
 140. `SAT_029_B080.json` · `14427`
 
@@ -14320,7 +14341,7 @@ El original procede del guion inglés de Saturn (`ea70e9b`). «Antes» es la bet
 
    Antes: Los datos de Metal Gear me mostraron lo que pasó en la escena.
 
-   Ahora: Los datos de Metal Gear me mostraron lo ocurrido. Lamento lo de Gibson.
+   Ahora: Metal me ha mostrado lo ocurrido. Lamento lo de Gibson.
 
 335. `subs_B0D0.json` · `B0D0_002`
 
@@ -15119,4 +15140,751 @@ El original procede del guion inglés de Saturn (`ea70e9b`). «Antes» es la bet
    Antes: Lucifer Alfa, un arma biológica que allí se desarrollaba en secreto, escapó a la atmósfera.
 
    Ahora: Lucifer Alfa, el arma biológica que allí se desarrollaba en secreto, escapó a la atmósfera. Un desastre biológico.
+
+
+## Registro de cambios de pistas, ritmo y contexto
+
+«Antes» recoge la beta 5 previa a esta actualización; «Ahora» es el texto vigente. El original inglés procede de `ea70e9b`.
+
+1. `SAT_034_B0D0.json` · `17779`
+
+   Habla / emisor: Napoleón (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0D0.
+
+   Original (inglés): "Search the house!"? No idea.
+
+   Antes: ¿"Busca la casa"? Ni idea.
+
+   Ahora: ¿"Busca en la casa"? Ni idea.
+
+2. `SAT_034_B0D0.json` · `17916`
+
+   Habla / emisor: Napoleón (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0D0.
+
+   Original (inglés): "Search the house!" A riddle. Typical Gibson.
+
+   Antes: ¿"Busca la casa"? Un acertijo típico de Gibson.
+
+   Ahora: "Busca en la casa". Un acertijo típico de Gibson.
+
+3. `SAT_034_B0D0.json` · `17971`
+
+   Habla / emisor: Napoleón (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0D0.
+
+   Original (inglés): "Search the house!" Whose house?
+
+   Antes: "Buscan la casa!" ¿De quién casa?
+
+   Ahora: "Busca en la casa". ¿En casa de quién?
+
+4. `SAT_034_B0D0.json` · `20205`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0D0.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+5. `SAT_032_B0B0.json` · `13803`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0B0.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+6. `SAT_038_B110.json` · `20371`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B110.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+7. `SAT_035_B0E0.json` · `19127`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0E0.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+8. `SAT_033_B0C0.json` · `19934`
+
+   Habla / emisor: Gillian Seed (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Texto del banco B0C0.
+
+   Original (inglés): The note said to search the house. It meant Gibson's house.
+
+   Antes: La nota decía que buscáramos la casa. Quería decir la casa de Gibson.
+
+   Ahora: La nota decía "Busca en la casa". Se refería a la casa de Gibson.
+
+9. `SAT_033_B0C0.json` · `29707`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0C0.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+10. `SAT_039_B120.json` · `18959`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B120.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+11. `SAT_047_B1A0.json` · `14145`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B1A0.
+
+   Original (inglés): So this is another thing Gibson meant by 'Search the house!'
+
+   Antes: Así que esto es otra cosa que Gibson quería decir con "Busca la casa".
+
+   Ahora: Así que esto también es lo que Gibson quería decir con "Busca en la casa".
+
+12. `SAT_023_B020.json` · `9660`
+
+   Habla / emisor: Interfaz o etiqueta; sin hablante.
+
+   Se dirige a: Jugador; no es una intervención de un personaje.
+
+   Contexto: Menú, rótulo o mensaje del sistema.
+
+   Original (inglés): Feet
+
+   Antes: Pies
+
+   Ahora: Suelo
+
+13. `SAT_023_B020.json` · `12732`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B020.
+
+   Original (inglés): Water is dripping from the sprinkler.
+
+   Antes: El agua está goteando de la rociadora.
+
+   Ahora: Gotea agua del rociador.
+
+14. `SAT_023_B020.json` · `15397`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B020.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa ¡Busquen la casa!?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+15. `SAT_023_B020.json` · `18551`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B020.
+
+   Original (inglés): "Search the house!" What does that mean?
+
+   Antes: "Buscan la casa". ¿Qué significa eso?
+
+   Ahora: "Busca en la casa". ¿Qué significa eso?
+
+16. `SAT_049_B1C0.json` · `6286`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B1C0.
+
+   Original (inglés): Jean did write, "Search the house."
+
+   Antes: Jean sí escribió: "Búsquese la casa".
+
+   Ahora: Jean escribió: "Busca en la casa".
+
+17. `SAT_036_B0F0.json` · `13480`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B0F0.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+18. `SAT_029_B080.json` · `14291`
+
+   Habla / emisor: Benson Cunningham, jefe de JUNKER (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B080.
+
+   Original (inglés): Solve the mystery of "Search the house!"
+
+   Antes: Resuelve el misterio de "¡Registra la casa!".
+
+   Ahora: Resuelve el misterio de "Busca en la casa".
+
+19. `SAT_029_B080.json` · `40328`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B080.
+
+   Original (inglés): What does "Search the house!" mean?
+
+   Antes: ¿Qué significa "Registra la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+20. `SAT_027_B060.json` · `22419`
+
+   Habla / emisor: Jamie Seed / Lorraine (mujer) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B060.
+
+   Original (inglés): "Search the house!" What could that mean?
+
+   Antes: ¿Qué podría significar eso?
+
+   Ahora: "Busca en la casa". ¿Qué querrá decir?
+
+21. `SAT_037_B100.json` · `31963`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B100.
+
+   Original (inglés): What does 'Search the house!' mean?
+
+   Antes: ¿Qué quiere decir "Buscar la casa"?
+
+   Ahora: ¿Qué significa "Busca en la casa"?
+
+22. `subs_B020.json` · `B020_036`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): A Snatcher?
+
+   Antes: ¡Vamos a ver!
+
+   Ahora: ¿Un Snatcher?
+
+23. `subs_B020.json` · `B020_038a`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Wh-what's this?!
+
+   Antes: ¡¿Qu-qué es esto?!
+
+   Ahora: ¡¿Qu-qué es?!
+
+24. `subs_B020.json` · `B020_038b`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): A time bomb!
+
+   Antes: ¡Una bomba de tiempo!
+
+   Ahora: ¡Bomba de relojería!
+
+25. `subs_B020.json` · `B020_038`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): We have to get out! There's no time!
+
+   Antes: Tenemos que salir, no hay tiempo.
+
+   Ahora: ¡Fuera! ¡No hay tiempo!
+
+26. `subs_B020.json` · `B020_039`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Let's get outside!
+
+   Antes: ¡Vamos afuera!
+
+   Ahora: ¡Salgamos!
+
+27. `subs_B020.json` · `B020_042a`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): What's wrong? Hurry!
+
+   Antes: ¿Qué pasa? ¡Apúrate!
+
+   Ahora: ¿Qué pasa? ¡Corre!
+
+28. `subs_B020.json` · `B020_041`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): My legs have given out.
+
+   Antes: Mis piernas ya no responden.
+
+   Ahora: Me fallan las piernas.
+
+29. `subs_B020.json` · `B020_042`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Stop arguing! Run! It's going to blow!
+
+   Antes: ¡Deja de discutir! ¡Corre! Va a explotar.
+
+   Ahora: ¡No discutas! ¡Corre! ¡Va a estallar!
+
+30. `subs_B020.json` · `B020_043`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): It's no use. I can't move.
+
+   Antes: No sirve de nada, no puedo moverme.
+
+   Ahora: Es inútil. No me muevo.
+
+31. `subs_B020.json` · `B020_044`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): You're a handful! Here!
+
+   Antes: ¡Eres un problema! ¡Toma!
+
+   Ahora: ¡Qué lata das! ¡Toma!
+
+32. `subs_B020.json` · `B020_047a`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): It's no use. I can't move.
+
+   Antes: No sirve de nada, no puedo moverme.
+
+   Ahora: Es inútil. No me muevo.
+
+33. `subs_B020.json` · `B020_045`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Whew, that was a shock! My ears are ringing.
+
+   Antes: Uf, eso fue un susto. Me zumban los oídos.
+
+   Ahora: ¡Uf, qué susto! Me pitan los oídos.
+
+34. `subs_B020.json` · `B020_048`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): It's all right. I've recorded all the evidence at the scene.
+
+   Antes: Está bien, he grabado todas las pruebas en el lugar.
+
+   Ahora: Tranquilo. He grabado todas las pruebas.
+
+35. `subs_B020.json` · `B020_048b`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Let's head back to headquarters.
+
+   Antes: Volvamos al cuartel general.
+
+   Ahora: Volvamos a la sede.
+
+36. `subs_B080.json` · `B080_0_00`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): We're back at JUNKER HQ.
+
+   Antes: Estamos de vuelta en la sede de JUNKER.
+
+   Ahora: Ya estamos en la sede de JUNKER.
+
+37. `subs_B080.json` · `B080_0_02`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Going inside. We're at the front desk.
+
+   Antes: Entramos, estamos en la recepción.
+
+   Ahora: Entramos. Estamos en recepción.
+
+38. `subs_B080.json` · `B080_0_04`
+
+   Habla / emisor: Mika Slayton (mujer) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre) (por el vocativo; interpretación del texto).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): I heard about Jean, Gillian.
+
+   Antes: He oído hablar de Jean, Gillian.
+
+   Ahora: Sé lo de Jean, Gillian.
+
+39. `subs_B080.json` · `B080_0_05`
+
+   Habla / emisor: Gillian Seed (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Mika Slayton (mujer) / Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): I'm sorry. I was too inexperienced.
+
+   Antes: Lo siento, era demasiado inexperto.
+
+   Ahora: Lo siento. Me faltó experiencia.
+
+40. `subs_B080.json` · `B080_0_07`
+
+   Habla / emisor: Mika Slayton (mujer) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre) (por el vocativo; interpretación del texto).
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): That's right, Gillian. It wasn't your fault. The Chief is waiting, Gillian.
+
+   Antes: Es cierto, Gillian, no fue tu culpa, el jefe está esperando.
+
+   Ahora: Sí, Gillian. No fue culpa tuya. El jefe te espera.
+
+41. `subs_B080.json` · `B080_0_09`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): The Chief's office.
+
+   Antes: La oficina del jefe.
+
+   Ahora: El despacho del jefe.
+
+42. `subs_B080.json` · `B080_0_10`
+
+   Habla / emisor: Benson Cunningham, jefe de JUNKER (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): A rough start to your new job, Seed. Well done.
+
+   Antes: Un comienzo difícil para tu nuevo trabajo, Seed. Bien hecho.
+
+   Ahora: Duro comienzo, Seed. Buen trabajo.
+
+43. `subs_B080.json` · `B080_0_10b`
+
+   Habla / emisor: Benson Cunningham, jefe de JUNKER (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Metal Gear's data showed me what happened at the scene. I'm sorry about Gibson.
+
+   Antes: Los datos de Metal Gear me mostraron lo ocurrido. Lamento lo de Gibson.
+
+   Ahora: Metal me ha mostrado lo ocurrido. Lamento lo de Gibson.
+
+44. `subs_B080.json` · `B080_0_10bb`
+
+   Habla / emisor: Benson Cunningham, jefe de JUNKER (hombre) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Carry on for him too, Seed. You're the only one who can fight the Snatchers now.
+
+   Antes: Lucha también por él, Seed. Solo tú puedes combatir ahora a los Snatchers.
+
+   Ahora: Lucha también por él, Seed. Solo tú puedes combatir a los Snatchers.
+
+45. `SAT_042_B150.json` · `28757`
+
+   Habla / emisor: Mika Slayton (mujer) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B150.
+
+   Original (inglés): Face to face? Does it mean a kiss?
+
+   Antes: ¿Cara a cara? ¿Querrá decir un beso?
+
+   Ahora: ¿"Face to Face"? ¿Cara a cara? ¿Querrá decir un beso?
+
+46. `SAT_042_B150.json` · `28817`
+
+   Habla / emisor: Mika Slayton (mujer) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B150.
+
+   Original (inglés): Face to face? I think there's a picture like that somewhere in HQ.
+
+   Antes: ¿Cara a cara? Creo que hay una foto así en alguna parte del cuartel general.
+
+   Ahora: ¿"Face to Face"? Creo que hay una imagen así en algún lugar de la sede.
+
+47. `SAT_043_B160.json` · `3875`
+
+   Habla / emisor: Gillian Seed (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Texto del banco B160.
+
+   Original (inglés): But look at the white space. Face to face!
+
+   Antes: Pero mira el espacio blanco cara a cara.
+
+   Ahora: ¡Pero mira el espacio en blanco! ¡Dos caras frente a frente!
+
+48. `SAT_043_B160.json` · `3922`
+
+   Habla / emisor: Gillian Seed (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Texto del banco B160.
+
+   Original (inglés): Could this be the "Face to Face" from Harry's note?
+
+   Antes: ¿Podría ser la "cara a cara" de la nota de Harry?
+
+   Ahora: ¿Será el "Face to Face" de la nota de Harry?
+
+49. `SAT_043_B160.json` · `6455`
+
+   Habla / emisor: Gillian Seed (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Texto del banco B160.
+
+   Original (inglés): Face to face?
+
+   Antes: ¿Face to Face?
+
+   Ahora: ¿"Face to Face"? ¿Cara a cara?
+
+50. `SAT_043_B160.json` · `6784`
+
+   Habla / emisor: Gillian Seed (hombre) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Metal Gear (robot; masculino) (inferido de las intervenciones próximas; por confirmar).
+
+   Contexto: Texto del banco B160.
+
+   Original (inglés): "Face to face" is the key. We'll have to search wherever that phrase brings to mind.
+
+   Antes: "Cara a cara" es la clave. Tendremos que buscar dondequiera que esa frase nos lleve.
+
+   Ahora: "Face to Face" es la clave. Pensemos qué lugares nos sugiere y busquemos allí.
+
+51. `SAT_043_B160.json` · `6869`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B160.
+
+   Original (inglés): Perhaps it means "Look for face to face," or "Pay attention to face to face."
+
+   Antes: Tal vez signifique "Busca cara a cara" o "Presta atención a cara a cara".
+
+   Ahora: Quizá "Face to Face" nos pida buscar dos caras enfrentadas o fijarnos en ellas.
+
+52. `SAT_046_B190.json` · `5711`
+
+   Habla / emisor: Metal Gear (robot; masculino) (rótulo del hablante en el guion de Saturn).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Texto del banco B190.
+
+   Original (inglés): Oh! The letters Gr and als in that Great Meals sign are out. Now it says Eat Me!
+
+   Antes: ¡Las letras Gr y Als en ese cartel de Grandes Comidas están fuera! Ahora dice: ¡Cómeme!
+
+   Ahora: ¡Se han apagado "Gr" y "als" en "Great Meals"! Ahora pone "Eat Me": "Cómeme".
+
+53. `subs_B210.json` · `B200_c7f61_0`
+
+   Habla / emisor: Metal Gear (robot; masculino) (campo speaker del subtítulo).
+
+   Se dirige a: Gillian Seed (hombre), inferido por el contexto; el destinatario no está codificado.
+
+   Contexto: Subtítulo; se han unido sus tarjetas de una misma frase.
+
+   Original (inglés): Harry must have realized and left the "Face to face" note.
+
+   Antes: Harry debe haberse dado cuenta y dejar la nota "cara a cara".
+
+   Ahora: Harry debió darse cuenta y dejar la nota "Face to Face".
 

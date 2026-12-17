@@ -2279,7 +2279,7 @@
    "en": "\"Buscar la casa\" en el memorándum significaba la casa de",
    "src": "B0C0:19189",
    "carry": "rebroken",
-   "long": "La nota decía que buscáramos la casa.￥Quería decir la casa de Gibson.",
+   "long": "La nota decía \"Busca en la casa\". Se￥refería a la casa de Gibson.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4442,7 +4442,8 @@
    "budget": 45,
    "en": "¿Qué significa \"Registra la casa\"?",
    "src": "B0C0:28848",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué significa \"Busca en la casa\"?"
   },
   {
    "off": 29752,

@@ -503,7 +503,7 @@
    "en": "Los",
    "src": "B020:9518",
    "carry": "exact",
-   "long": "Pies"
+   "long": "Suelo"
   },
   {
    "off": 9665,
@@ -1158,7 +1158,8 @@
    "budget": 41,
    "en": "El agua está goteando de la rociadora.",
    "src": "B020:12578",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gotea agua del rociador."
   },
   {
    "off": 12773,
@@ -1736,7 +1737,7 @@
    "src": "B020:15203",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "¿Qué significa ＠赤¡Busquen la casa!＠白?"
+   "long": "¿Qué significa ＠赤\"Busca en la casa\"＠白?"
   },
   {
    "off": 15454,
@@ -2463,7 +2464,8 @@
    "carry": "candidate_ok",
    "en_candidate": "\"Search the house!\" What does that￥mean?",
    "sim": 0.95,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "\"Busca en la casa\". ¿Qué significa eso?"
   },
   {
    "off": 18600,

@@ -17,7 +17,7 @@ mapped to the RetroPad ids Beetle Saturn expects).
 Pristine boot timeline (Beetle Saturn 0.9.45.1, ~170 fps, 330x240 XRGB8888;
 the English build's two boot screens (saturn/tools/satsplash.py: the PEPA SOFT
 HOUSE card ~685, the Snatcher and the disclaimer ~865-1500) push everything
-from Konami's logo on by `boot_screens(cue)` = 835 frames - SaturnEmu.load
+from Konami's logo on by `boot_screens(cue)` = satsplash.BOOT_DELAY frames - SaturnEmu.load
 sets `emu.boot_screens`, satpilot.presses() adds it):
 Saturn BIOS logo ~300-600, black, Konami logo ~900-1500, black 1600-2000,
 title "PUSH BUTTON" 2100-2800, then the attract movie. A on the title

@@ -4248,7 +4248,8 @@
    "budget": 45,
    "en": "¿Qué quiere decir \"Buscar la casa\"?",
    "src": "B100:30586",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué significa \"Busca en la casa\"?"
   },
   {
    "off": 32008,

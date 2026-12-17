@@ -1848,7 +1848,8 @@
    "src": "B1A0:13808",
    "carry": "candidate_ok",
    "en_candidate": "So this is another thing Gibson￥meant by 'Search the house!'",
-   "sim": 0.96
+   "sim": 0.96,
+   "long": "Así que esto también es lo que Gibson￥quería decir con \"Busca en la casa\"."
   },
   {
    "off": 14226,

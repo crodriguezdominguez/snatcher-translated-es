@@ -1,8 +1,9 @@
-"""The two boot screens of the English build, drawn before Konami's logo.
+"""The robot translation credits, drawn before Konami's logo.
 
 The PS1 build shows them from its exec's entry point (ps1/tools/bootcard.py:
 the PEPA SOFT HOUSE card, 3 s; ps1/tools/bootsplash.py: a Snatcher walks in
-and the disclaimer comes in over it, ~10.7 s). This is the Saturn port of both.
+and the disclaimer comes in over it, ~10.7 s). Saturn now skips the first
+card and shows only the robot, with the Spanish project's credits.
 
 **Where it runs.** The BIOS loads the IP (track 1 sectors 0-15) at
 0x06002000 and the first root file, A.BIN, at 0x06010000; the IP's own
@@ -30,7 +31,7 @@ display on, NBG0 cells; high WRAM 0x06003800..0x06100000 all zero):
      VRAM 0, opaque, CRAM 0-255; NBG1 = the same at 0x40000, index 0
      transparent, CRAM 256-511 via CRAOFA; sprites off; colour offset A on
      both layers), display on;
-  4. holds the card CARD_FRAMES vblanks, wipes it, then plays the timeline:
+  4. plays the robot timeline directly, without the separate version card:
      the robot is composed in WRAM from its parts (only when the pose
      changes) and copied into NBG1; it walks by NBG1's scroll registers
      (x, and the one-pixel bob in y); the eyes flicker by rewriting the head's
@@ -91,16 +92,20 @@ NBG0_VRAM, NBG1_VRAM = VRAM, VRAM + 0x40000
 STRIDE = 512                             # bitmap 512x256, 8 bpp
 
 # --- the look (PS1 bootcard/bootsplash, fitted to 224 lines) ---------------------
-TEXT = [                                 # (font, size, ink, text); fixed, humanizer-checked on the PS1 (bootsplash.py)
-    ("impact.ttf", 22, (176, 16, 16), "AVISO"),
-    ("arial.ttf", 12, (0, 0, 0), "Esta traducción al español se hizo con IA."),
-    ("arial.ttf", 12, (0, 0, 0), "Parte de la versión inglesa de pepa."),
-    ("arial.ttf", 12, (0, 0, 0), "Puede contener errores de traducción."),
-    ("arial.ttf", 12, (0, 0, 0), "Gracias por jugar."),
-    ("arial.ttf", 12, (0, 0, 0), "Proyecto de traducción al inglés"),
-    ("arialbd.ttf", 11, (16, 64, 160), "github.com/pepasjc/snatcher-translated"),
+TEXT = [                                 # (font, size, ink, text); bounded by check_layout()
+    ("impact.ttf", 16, (176, 16, 16), "TRADUCCIÓN AL CASTELLANO"),
+    ("arial.ttf", 11, (0, 0, 0), "Adaptación hecha con ayuda de IA."),
+    ("arial.ttf", 11, (0, 0, 0), "Basada en la versión inglesa de pepa."),
+    ("arial.ttf", 11, (0, 0, 0), "Referencia para el castellano:"),
+    ("arialbd.ttf", 11, (0, 0, 0), "TraduSquare · Snatcher para Mega CD"),
+    ("arial.ttf", 11, (0, 0, 0), "Proyecto y correcciones:"),
+    ("arialbd.ttf", 11, (16, 64, 160), "github.com/crodriguezdominguez/"),
+    ("arialbd.ttf", 11, (16, 64, 160), "snatcher-translated-es"),
+    ("arial.ttf", 11, (0, 0, 0), "Puede contener errores."),
+    ("arial.ttf", 11, (0, 0, 0), "Gracias por jugar."),
 ]
-TEXT_POS = [(16, 8), (16, 38), (16, 52), (16, 66), (16, 80), (16, 102), (16, 118)]   # the PS1's (16, 16/46/60/74/88/110/126) 8 lines up
+TEXT_POS = [(16, 8), (16, 34), (16, 48), (16, 64), (16, 78),
+            (16, 98), (16, 112), (16, 126), (16, 150), (16, 166)]
 INK_LEVELS = 5
 CARD_GREYS = 15                          # card indices 1..15, 0 = white
 TEXT_BASE = 16                           # text indices 16..30 in NBG0's palette
@@ -111,7 +116,7 @@ STOP_X, FLOOR_Y = 238, H - 92            # the hip plate ends on the bottom line
 START_X = W + 24
 
 # timeline, in frames (59.94 Hz) - the PS1's
-CARD_FRAMES = 180                        # bootcard.py HOLD_S 3.0
+CARD_FRAMES = 0                          # the separate version / PEPA card is disabled
 WALK, SETTLE, EYES_AT, JAW_AT, SNARL, TEXT_GAP, HOLD, FADE = 200, 30, 0, 36, 50, 8, 260, 32
 TEXT_AT = 60                             # the lines start coming in 1 s into the walk (bootsplash.py)
 EYE_DARK = (48, 40, 40)
@@ -124,7 +129,7 @@ COMPS = [(0, 0), (0, 1), (1, 2), (1, 1)]  # (arm pose, head) per composite id
 # 1,214 frames of the logo and the title hash-identical to pristine at offsets 833-840,
 # the title's first frame 2122 -> 2955; 953-960 / 955 with the first, 760-frame timeline).
 # The harness adds it through satrun.boot_screens.
-BOOT_DELAY = 835
+BOOT_DELAY = 655                         # robot only: former delay minus the 180-frame card
 
 # VDP2 register file at the IP's jsr into A.BIN (Beetle Saturn 0.9.45.1 + sega_101.bin,
 # RawRegs of a state parked on a `bra .` at the hook - probe_hook.py). Registers not listed
@@ -563,23 +568,8 @@ unp_done:
     mov.l   =EYES_DARK, r4
     bsr     cramload
     nop
-    mov.l   =CARD_RECT, r4
-    mov.l   =0x25E00000, r5
-    bsr     rcopy
-    nop
     mov.l   =REGS_ON, r4            ; no vwait: with the display off TVSTAT's VBLANK reads 1 throughout
     bsr     regs
-    nop
-; the card
-    mov.l   =CARD_FRAMES, r13
-card:
-    bsr     vwait
-    nop
-    dt      r13
-    bf      card
-    mov.l   =CARD_WIPE, r4
-    mov.l   =0x25E00000, r5
-    bsr     rcopy
     nop
 ; the timeline
     mov.l   =TIMELINE, r8

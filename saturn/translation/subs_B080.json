@@ -342,14 +342,13 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Estamos de vuelta en la sede de JUNKER.",
+   "en": "Ya estamos en la sede de JUNKER.",
    "rows": [
-    "Estamos de vuelta en la",
-    "sede de JUNKER."
+    "Ya estamos en la sede de",
+    "JUNKER."
    ],
    "rows_plain": [
-    "Estamos de vuelta en la sede de",
-    "JUNKER."
+    "Ya estamos en la sede de JUNKER."
    ],
    "enabled": true,
    "face_char": 5
@@ -386,13 +385,13 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Entramos, estamos en la recepción.",
+   "en": "Entramos. Estamos en recepción.",
    "rows": [
-    "Entramos, estamos en la",
+    "Entramos. Estamos en",
     "recepción."
    ],
    "rows_plain": [
-    "Entramos, estamos en la recepción."
+    "Entramos. Estamos en recepción."
    ],
    "enabled": true,
    "face_char": 5
@@ -408,13 +407,12 @@
    "size": 3898884,
    "speaker": "Mika",
    "colour": 3,
-   "en": "He oído hablar de Jean, Gillian.",
+   "en": "Sé lo de Jean, Gillian.",
    "rows": [
-    "He oído hablar de Jean,",
-    "Gillian."
+    "Sé lo de Jean, Gillian."
    ],
    "rows_plain": [
-    "He oído hablar de Jean, Gillian."
+    "Sé lo de Jean, Gillian."
    ],
    "enabled": true,
    "face_char": 2
@@ -430,14 +428,13 @@
    "size": 3898884,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Lo siento, era demasiado inexperto.",
+   "en": "Lo siento. Me faltó experiencia.",
    "rows": [
-    "Lo siento, era demasiado",
-    "inexperto."
+    "Lo siento. Me faltó",
+    "experiencia."
    ],
    "rows_plain": [
-    "Lo siento, era demasiado",
-    "inexperto."
+    "Lo siento. Me faltó experiencia."
    ],
    "enabled": true,
    "face_char": 1
@@ -474,15 +471,14 @@
    "size": 3898884,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Es cierto, Gillian, no fue tu culpa, el jefe está esperando.",
+   "en": "Sí, Gillian. No fue culpa tuya. El jefe te espera.",
    "rows": [
-    "Es cierto, Gillian, no fue",
-    "tu culpa, el jefe está",
-    "esperando."
+    "Sí, Gillian. No fue culpa",
+    "tuya. El jefe te espera."
    ],
    "rows_plain": [
-    "Es cierto, Gillian, no fue tu",
-    "culpa, el jefe está esperando."
+    "Sí, Gillian. No fue culpa tuya. El",
+    "jefe te espera."
    ],
    "enabled": true,
    "face_char": 2
@@ -498,12 +494,12 @@
    "size": 3898884,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "La oficina del jefe.",
+   "en": "El despacho del jefe.",
    "rows": [
-    "La oficina del jefe."
+    "El despacho del jefe."
    ],
    "rows_plain": [
-    "La oficina del jefe."
+    "El despacho del jefe."
    ],
    "enabled": true,
    "face_char": 5
@@ -519,15 +515,13 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Un comienzo difícil para tu nuevo trabajo, Seed. Bien hecho.",
+   "en": "Duro comienzo, Seed. Buen trabajo.",
    "rows": [
-    "Un comienzo difícil para tu",
-    "nuevo trabajo, Seed. Bien",
-    "hecho."
+    "Duro comienzo, Seed. Buen",
+    "trabajo."
    ],
    "rows_plain": [
-    "Un comienzo difícil para tu nuevo",
-    "trabajo, Seed. Bien hecho."
+    "Duro comienzo, Seed. Buen trabajo."
    ],
    "enabled": true,
    "face_char": 3,
@@ -544,15 +538,15 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Los datos de Metal Gear me mostraron lo ocurrido. Lamento lo de Gibson.",
+   "en": "Metal me ha mostrado lo ocurrido. Lamento lo de Gibson.",
    "rows": [
-    "Los datos de Metal Gear me",
-    "mostraron lo ocurrido.",
-    "Lamento lo de Gibson."
+    "Metal me ha mostrado lo",
+    "ocurrido. Lamento lo de",
+    "Gibson."
    ],
    "rows_plain": [
-    "Los datos de Metal Gear me mostraron",
-    "lo ocurrido. Lamento lo de Gibson."
+    "Metal me ha mostrado lo ocurrido.",
+    "Lamento lo de Gibson."
    ],
    "enabled": true,
    "face_char": 3,
@@ -569,16 +563,15 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Lucha también por él, Seed. Solo tú puedes combatir ahora a los Snatchers.",
+   "en": "Lucha también por él, Seed. Solo tú puedes combatir a los Snatchers.",
    "rows": [
     "Lucha también por él, Seed.",
-    "Solo tú puedes combatir",
-    "ahora a los Snatchers."
+    "Solo tú puedes combatir a",
+    "los Snatchers."
    ],
    "rows_plain": [
     "Lucha también por él, Seed. Solo tú",
-    "puedes combatir ahora a los",
-    "Snatchers."
+    "puedes combatir a los Snatchers."
    ],
    "enabled": true,
    "face_char": 3,

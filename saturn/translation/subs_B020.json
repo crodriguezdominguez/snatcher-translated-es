@@ -1237,12 +1237,12 @@
    "size": 114438,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Vamos a ver!",
+   "en": "¿Un Snatcher?",
    "rows": [
-    "¡Vamos a ver!"
+    "¿Un Snatcher?"
    ],
    "rows_plain": [
-    "¡Vamos a ver!"
+    "¿Un Snatcher?"
    ],
    "enabled": true,
    "face_char": 1
@@ -1279,12 +1279,12 @@
    "size": 199406,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡¿Qu-qué es esto?!",
+   "en": "¡¿Qu-qué es?!",
    "rows": [
-    "¡¿Qu-qué es esto?!"
+    "¡¿Qu-qué es?!"
    ],
    "rows_plain": [
-    "¡¿Qu-qué es esto?!"
+    "¡¿Qu-qué es?!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1300,12 +1300,12 @@
    "size": 218534,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Una bomba de tiempo!",
+   "en": "¡Bomba de relojería!",
    "rows": [
-    "¡Una bomba de tiempo!"
+    "¡Bomba de relojería!"
    ],
    "rows_plain": [
-    "¡Una bomba de tiempo!"
+    "¡Bomba de relojería!"
    ],
    "enabled": true,
    "face_char": 1,
@@ -1322,13 +1322,12 @@
    "size": 224570,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Tenemos que salir, no hay tiempo.",
+   "en": "¡Fuera! ¡No hay tiempo!",
    "rows": [
-    "Tenemos que salir, no hay",
-    "tiempo."
+    "¡Fuera! ¡No hay tiempo!"
    ],
    "rows_plain": [
-    "Tenemos que salir, no hay tiempo."
+    "¡Fuera! ¡No hay tiempo!"
    ],
    "enabled": true,
    "face_char": 5
@@ -1344,12 +1343,12 @@
    "size": 87778,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Vamos afuera!",
+   "en": "¡Salgamos!",
    "rows": [
-    "¡Vamos afuera!"
+    "¡Salgamos!"
    ],
    "rows_plain": [
-    "¡Vamos afuera!"
+    "¡Salgamos!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1386,12 +1385,12 @@
    "size": 112810,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿Qué pasa? ¡Apúrate!",
+   "en": "¿Qué pasa? ¡Corre!",
    "rows": [
-    "¿Qué pasa? ¡Apúrate!"
+    "¿Qué pasa? ¡Corre!"
    ],
    "rows_plain": [
-    "¿Qué pasa? ¡Apúrate!"
+    "¿Qué pasa? ¡Corre!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1407,12 +1406,12 @@
    "size": 159950,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Mis piernas ya no responden.",
+   "en": "Me fallan las piernas.",
    "rows": [
-    "Mis piernas ya no responden."
+    "Me fallan las piernas."
    ],
    "rows_plain": [
-    "Mis piernas ya no responden."
+    "Me fallan las piernas."
    ],
    "enabled": true,
    "face_char": 5
@@ -1428,14 +1427,14 @@
    "size": 241542,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Deja de discutir! ¡Corre! Va a explotar.",
+   "en": "¡No discutas! ¡Corre! ¡Va a estallar!",
    "rows": [
-    "¡Deja de discutir! ¡Corre!",
-    "Va a explotar."
+    "¡No discutas! ¡Corre!",
+    "¡Va a estallar!"
    ],
    "rows_plain": [
-    "¡Deja de discutir! ¡Corre! Va a",
-    "explotar."
+    "¡No discutas! ¡Corre! ¡Va a",
+    "estallar!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1451,14 +1450,12 @@
    "size": 193386,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No sirve de nada, no puedo moverme.",
+   "en": "Es inútil. No me muevo.",
    "rows": [
-    "No sirve de nada, no puedo",
-    "moverme."
+    "Es inútil. No me muevo."
    ],
    "rows_plain": [
-    "No sirve de nada, no puedo",
-    "moverme."
+    "Es inútil. No me muevo."
    ],
    "enabled": true,
    "face_char": 5
@@ -1474,12 +1471,12 @@
    "size": 230690,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Eres un problema! ¡Toma!",
+   "en": "¡Qué lata das! ¡Toma!",
    "rows": [
-    "¡Eres un problema! ¡Toma!"
+    "¡Qué lata das! ¡Toma!"
    ],
    "rows_plain": [
-    "¡Eres un problema! ¡Toma!"
+    "¡Qué lata das! ¡Toma!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1495,14 +1492,12 @@
    "size": 211482,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No sirve de nada, no puedo moverme.",
+   "en": "Es inútil. No me muevo.",
    "rows": [
-    "No sirve de nada, no puedo",
-    "moverme."
+    "Es inútil. No me muevo."
    ],
    "rows_plain": [
-    "No sirve de nada, no puedo",
-    "moverme."
+    "Es inútil. No me muevo."
    ],
    "enabled": true,
    "face_char": 5
@@ -1518,14 +1513,13 @@
    "size": 280162,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Uf, eso fue un susto. Me zumban los oídos.",
+   "en": "¡Uf, qué susto! Me pitan los oídos.",
    "rows": [
-    "Uf, eso fue un susto. Me",
-    "zumban los oídos."
+    "¡Uf, qué susto!",
+    "Me pitan los oídos."
    ],
    "rows_plain": [
-    "Uf, eso fue un susto. Me zumban los",
-    "oídos."
+    "¡Uf, qué susto! Me pitan los oídos."
    ],
    "enabled": true,
    "face_char": 1
@@ -1583,14 +1577,14 @@
    "size": 557734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Está bien, he grabado todas las pruebas en el lugar.",
+   "en": "Tranquilo. He grabado todas las pruebas.",
    "rows": [
-    "Está bien, he grabado todas",
-    "las pruebas en el lugar."
+    "Tranquilo. He grabado todas",
+    "las pruebas."
    ],
    "rows_plain": [
-    "Está bien, he grabado todas las",
-    "pruebas en el lugar."
+    "Tranquilo. He grabado todas las",
+    "pruebas."
    ],
    "enabled": true,
    "face_char": 5
@@ -1606,13 +1600,12 @@
    "size": 557734,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Volvamos al cuartel general.",
+   "en": "Volvamos a la sede.",
    "rows": [
-    "Volvamos al cuartel",
-    "general."
+    "Volvamos a la sede."
    ],
    "rows_plain": [
-    "Volvamos al cuartel general."
+    "Volvamos a la sede."
    ],
    "enabled": true,
    "face_char": 5

@@ -564,7 +564,7 @@
    "en": "Resolver 'Buscar la casa!'",
    "src": "B080:13651",
    "carry": "exact",
-   "long": "Resuelve el misterio de \"¡Registra la￥casa!\"."
+   "long": "Resuelve el misterio de \"Busca en la￥casa\"."
   },
   {
    "off": 14324,
@@ -5536,7 +5536,8 @@
    "budget": 45,
    "en": "¿Qué significa \"Registra la casa\"?",
    "src": "B080:39390",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué significa \"Busca en la casa\"?"
   },
   {
    "off": 40373,

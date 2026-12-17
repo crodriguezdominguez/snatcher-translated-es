@@ -198,6 +198,19 @@ class PlayerProgressTests(unittest.TestCase):
 
 
 class PolicyTests(unittest.TestCase):
+    def test_spanish_factory_verbs_are_a_root_menu(self):
+        player = SimpleNamespace(top_labels=None)
+        self.assertTrue(satplay.Play.is_top(player, [
+            "Subir al triciclo", "Mirar", "Investigar", "Objeto", "Usar Metal Gear"]))
+
+    def test_spanish_factory_targets_are_not_a_root_menu(self):
+        player = SimpleNamespace(top_labels=None)
+        self.assertFalse(satplay.Play.is_top(player, ["Suelo", "Pared", "Techo", "Alrededores"]))
+
+    def test_spanish_item_actions_are_not_a_root_menu(self):
+        player = SimpleNamespace(top_labels=None)
+        self.assertFalse(satplay.Play.is_top(player, ["Mirar", "Investigar"]))
+
     def test_seed_reproduces_choices_and_excludes_session_controls(self):
         labels = ["Look", "Move", "Save", "Quit game", "Load", "Investigate"]
         runs = []

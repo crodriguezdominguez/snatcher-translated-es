@@ -1461,15 +1461,15 @@
    "b1": 61383,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Harry debe haberse dado cuenta y dejar la nota \"cara a cara\".",
+   "en": "Harry debió darse cuenta y dejar la nota \"Face to Face\".",
    "rows": [
-    "Harry debe haberse dado",
-    "cuenta y dejar la nota \"cara",
-    "a cara\"."
+    "Harry debió darse cuenta y",
+    "dejar la nota \"Face to",
+    "Face\"."
    ],
    "rows_plain": [
-    "Harry debe haberse dado cuenta y",
-    "dejar la nota \"cara a cara\"."
+    "Harry debió darse cuenta y dejar la",
+    "nota \"Face to Face\"."
    ],
    "enabled": true
   },

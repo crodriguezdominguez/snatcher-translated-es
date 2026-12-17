@@ -96,10 +96,15 @@ OK, BACK = "a", "b"
 VERBS = {'look', 'check', 'move', 'item', 'use metal gear', 'enter', 'get in', 'get out', 'hear',
          'talk', 'ask', 'smell', 'sniff', 'eat', 'buy', 'go out', 'use gaudi', 'call', 'knock',
          'investigate', 'go inside', 'listen', 'board tricycle', 'exit tricycle', 'train', 'exit',   # the 2026-09-15 re-carry's labels
+         'mirar', 'investigar', 'moverse', 'objeto', 'usar metal gear', 'entrar', 'salir',
+         'hablar', 'preguntar', 'oler', 'olfatear', 'comer', 'comprar', 'escuchar', 'llamar',
+         'usar gaudi', 'llamar a la puerta', 'subir al triciclo', 'salir del triciclo', 'entrenar',
          '見る', '調べる', '話す', '聞く', '移動', '入る', 'アイテム', '中に入る', '出る'}
-SUBMENU_VERBS = {'look', 'check', 'ask', 'move', 'item', 'use metal gear', 'go out'}
+SUBMENU_VERBS = {'look', 'check', 'ask', 'move', 'item', 'use metal gear', 'go out',
+                 'mirar', 'investigar', 'preguntar', 'moverse', 'objeto', 'usar metal gear', 'salir'}
 AVOID = {'go out', 'get in', 'get out', 'leave', 'exit', 'save', 'videophone', 'home', 'junker hq',
-         'ruins', 'factory ruins', 'load', 'quit'}
+         'ruins', 'factory ruins', 'load', 'quit', 'salir', 'guardar', 'cargar', 'videoteléfono',
+         'casa de gillian', 'cuartel de junker', 'ruinas de la fábrica', 'subir al triciclo'}
 BANK_NAMES = {21 + i: "B%03X" % (i * 0x10) for i in range(39)}     # 22 -> B010 ... 59 -> B260
 BANK_OF = {v: k for k, v in BANK_NAMES.items()}
 FULLW_ASCII = {0x8140: " "}
@@ -1390,6 +1395,9 @@ class Play(satpilot.Pilot):
         stairs_root = {"peek", "investigate", "use metal gear"}.issubset(lower)
         tunnel_root = {"investigate", "move"}.issubset(lower) and lower <= {"investigate", "move", "press button"}
         fork_root = len(lower) >= 2 and lower <= {"go straight", "turn right", "turn left", "back"}
+        stairs_root |= {"asomarse", "investigar", "usar metal gear"}.issubset(lower)
+        tunnel_root |= {"investigar", "moverse"}.issubset(lower) and lower <= {"investigar", "moverse", "pulsar botón"}
+        fork_root |= len(lower) >= 2 and lower <= {"seguir recto", "girar a la derecha", "girar a la izquierda", "volver"}
         return n >= 3 or stairs_root or tunnel_root or fork_root or (bool(labels) and labels == self.top_labels)
 
     def ensure_top(self, hook=None, tries=2):

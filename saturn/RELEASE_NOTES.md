@@ -34,6 +34,14 @@ contiguas para distinguir las continuaciones de las ramas alternativas. Se recup
 entre otras frases, «Estas son las normas». El registro incluye el original inglés,
 la versión anterior, el texto vigente, el hablante y el destinatario inferido.
 
+Esta actualización unifica las 19 lecturas de la nota de Gibson como «Busca en la casa»
+y recupera los pliegues del papel en sus seis variantes, conservando el símbolo del
+acertijo. Unifica también las referencias a «Face to Face» y al letrero «Great Meals / Eat Me».
+«Pies», en el menú de la fábrica, pasa a «Suelo»; el agua gotea del «rociador».
+Se acortan los subtítulos de la huida y del regreso a recepción sin cambiar sus tiempos.
+El arranque muestra directamente el robot, con el repositorio de esta adaptación y
+la referencia a la traducción al castellano de TraduSquare para Mega CD.
+
 ## Archivos
 
 - `Snatcher (Japan) (Track 1) [T-Es v1.0-beta.5].xdelta`
@@ -47,16 +55,16 @@ El ZIP incluye instrucciones y scripts de aplicación.
 
 ```text
 Snatcher (Japan) [T-Es v1.0-beta.5] (Track 1).bin
-Size   479871504
-CRC32  d5409f5c
-MD5    3c20af6de61d71ca2e856c6994ac21af
-SHA1   40e64c13f4d0454a4c85cf56c5a4d003323591e7
+Size   479873856
+CRC32  c39d633e
+MD5    9378c095a574a7f745c7514ee13bdaa8
+SHA1   2f14df26489d10c80ba3290510e48219eb7e157a
 
 Snatcher (Japan) [T-Es v1.0-beta.5] (Track 2).bin
 Size   58576560
-CRC32  b5a7817c
-MD5    729a707e1968a1b99c7ea493f0a90414
-SHA1   57682697b14a886a6751473dfbfbd8092ff74d29
+CRC32  c9e58bca
+MD5    fa4ae4d1cdac0e1bdca2d58d839a3baa
+SHA1   439806c1d2ba9b09051dfdc0a398a3c15b2fdd65
 ```
 
 ## Créditos

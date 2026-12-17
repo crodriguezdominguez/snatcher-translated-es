@@ -279,7 +279,8 @@
    "budget": 47,
    "en": "Pero mira el espacio blanco cara a cara.",
    "src": "B160:3506",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Pero mira el espacio en blanco! ¡Dos￥caras frente a frente!"
   },
   {
    "off": 3922,
@@ -287,7 +288,8 @@
    "en": "¿Podría ser la \"cara a cara\" de la nota￥de Harry?",
    "src": "B160:3553",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Será el \"Face to Face\" de la nota de￥Harry?"
   },
   {
    "off": 4003,
@@ -826,7 +828,8 @@
    "budget": 17,
    "en": "¿Face to Face?",
    "src": "B160:6047",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿\"Face to Face\"? ¿Cara a cara?"
   },
   {
    "off": 6472,
@@ -887,7 +890,7 @@
    "en": "\"Face to face\" es la clave... todo lo que podemos hacer es buscar hacia dónde",
    "src": "B160:6368",
    "carry": "rebroken",
-   "long": "\"Cara a cara\" es la clave. Tendremos que￥buscar dondequiera que esa frase nos￥lleve.",
+   "long": "\"Face to Face\" es la clave. Pensemos qué￥lugares nos sugiere y busquemos allí.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -896,7 +899,8 @@
    "en": "Tal vez signifique \"Busca cara a cara\" o￥\"Presta atención a cara a cara\".",
    "src": "B160:6451",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Quizá \"Face to Face\" nos pida buscar dos￥caras enfrentadas o fijarnos en ellas."
   },
   {
    "off": 6966,
