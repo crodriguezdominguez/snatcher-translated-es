@@ -177,7 +177,7 @@
    "en": "¿Cuál es la idea, de repente?",
    "src": "B1D0:4600",
    "carry": "rebroken",
-   "long": "¿Qué estás haciendo?",
+   "long": "¿Qué haces? ¿Qué te ha dado?",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -251,7 +251,7 @@
    "en": "¿Se arranca la máscara?",
    "src": "B1D0:4957",
    "carry": "rebroken",
-   "long": "Esto es un dolor, solo quitémosle la￥máscara.",
+   "long": "Qué pesadez. Quitémosle la máscara y￥acabemos con esto.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -293,7 +293,7 @@
    "en": "Sí, con la fuerza bruta... usa tu￥cabeza.",
    "src": "B1D0:5146",
    "carry": "exact",
-   "long": "Deja de tirarte el peso y usa tu cabeza."
+   "long": "Eso es. Deja de hacerte el importante y￥usa la cabeza."
   },
   {
    "off": 5528,
@@ -345,7 +345,7 @@
    "en": "¿Qué es esto? ¡No juegues!",
    "src": "B1D0:5431",
    "carry": "rebroken",
-   "long": "Napoleón, ¿qué te ha pasado?",
+   "long": "¡Napoleón! ¿Qué te pasa? ¡Deja de hacer￥el tonto!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -376,7 +376,7 @@
    "en": "Está bien, te garantizo la seguridad,￥así que no temas nada.",
    "src": "B1D0:5553",
    "carry": "exact",
-   "long": "Está bien, te garantizo tu seguridad. No￥hay nada de qué preocuparte."
+   "long": "Tranquilo, te garantizo que no te pasará￥nada. ¡Dime quién eres!"
   },
   {
    "off": 5987,
@@ -470,7 +470,7 @@
    "en": "Sí, la voz es parecida.",
    "src": "B1D0:5993",
    "carry": "exact",
-   "long": "Tu voz suena como la suya."
+   "long": "Eso es. Tu voz se parece a la suya.￥Muchísimo."
   },
   {
    "off": 6389,
@@ -646,7 +646,7 @@
   {
    "off": 7128,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B1D0:6777",
    "carry": "exact"
   },
@@ -786,7 +786,7 @@
    "en": "No hay cifras sospechosas por ahora.",
    "src": "B1D0:7491",
    "carry": "exact",
-   "long": "No hay nadie sospechoso hasta ahora."
+   "long": "Tranquilo. Por ahora no hay nadie￥sospechoso."
   },
   {
    "off": 7883,
@@ -1001,7 +1001,8 @@
    "en": "Vamos, lo aprendiste en el colegio.",
    "src": "B1D0:8699",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "¡Vamos, lo aprendiste en el colegio!￥¡Mira tu libro de texto!"
   },
   {
    "off": 9123,
@@ -1189,7 +1190,7 @@
    "en": "¿Qué estás diciendo?",
    "src": "B1D0:9654",
    "carry": "exact",
-   "long": "¡No es el momento para eso!"
+   "long": "¿De qué hablas? ¡Ahora no es momento￥para eso!"
   },
   {
    "off": 10062,
@@ -1363,7 +1364,7 @@
    "en": "¿Qué pasa con la carta?",
    "src": "B1D0:10195",
    "carry": "exact",
-   "long": "No sé a qué se refiere."
+   "long": "¿Qué pasa con el historial? No sé adónde￥quieres ir a parar."
   },
   {
    "off": 10631,
@@ -1436,7 +1437,8 @@
    "budget": 69,
    "en": "No hay nada que lo respalde, piensa con￥cuidado.",
    "src": "B1D0:10490",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué quieres decir? No hay nada que lo￥demuestre. Piensa bien."
   },
   {
    "off": 10956,
@@ -1539,7 +1541,7 @@
    "src": "B1D0:11076",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Reemplaza los símbolos chinos por los￥estándar, y obtienes＠赤 BENSON＠白."
+   "long": "Sustituye los símbolos chinos por los￥habituales y obtendrás ＠赤BENSON＠白."
   },
   {
    "off": 11571,

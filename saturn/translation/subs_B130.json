@@ -269,16 +269,15 @@
    "size": 17178858,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Las regulaciones requieren su número de registro de cazador de recompensas.",
+   "en": "El reglamento exige tu número de cazarrecompensas. Lo comprobaré.",
    "rows": [
-    "Las regulaciones requieren",
-    "su número de registro de",
-    "cazador de recompensas."
+    "El reglamento exige tu",
+    "número de cazarrecompensas.",
+    "Lo comprobaré."
    ],
    "rows_plain": [
-    "Las regulaciones requieren su",
-    "número de registro de cazador de",
-    "recompensas."
+    "El reglamento exige tu número de",
+    "cazarrecompensas. Lo comprobaré."
    ],
    "enabled": true,
    "face_char": 5
@@ -526,14 +525,15 @@
    "size": 17178858,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Lo entiendo, le robaste la información a Gibson.",
+   "en": "¿Cómo lo sabes? Ya entiendo: le robaste la información a Gibson.",
    "rows": [
-    "Lo entiendo, le robaste la",
-    "información a Gibson."
+    "¿Cómo lo sabes? Ya entiendo:",
+    "le robaste la información a",
+    "Gibson."
    ],
    "rows_plain": [
-    "Lo entiendo, le robaste la",
-    "información a Gibson."
+    "¿Cómo lo sabes? Ya entiendo: le",
+    "robaste la información a Gibson."
    ],
    "enabled": true,
    "face_char": 1
@@ -549,16 +549,15 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Ahora que Gibson se ha ido, necesitaré que hagas el trabajo. Así son las cosas.",
+   "en": "Eso da igual. Sin Gibson, tendrás que trabajar tú. Así son las cosas.",
    "rows": [
-    "Ahora que Gibson se ha ido,",
-    "necesitaré que hagas el",
-    "trabajo. Así son las cosas."
+    "Eso da igual. Sin Gibson,",
+    "tendrás que trabajar tú. Así",
+    "son las cosas."
    ],
    "rows_plain": [
-    "Ahora que Gibson se ha ido,",
-    "necesitaré que hagas el trabajo. Así",
-    "son las cosas."
+    "Eso da igual. Sin Gibson, tendrás",
+    "que trabajar tú. Así son las cosas."
    ],
    "enabled": true,
    "face_char": 7
@@ -574,15 +573,15 @@
    "size": 17178858,
    "speaker": "Randam",
    "colour": 3,
-   "en": "De todos modos, Gibson parece haber encontrado ese hospital.",
+   "en": "Tú eres el JUNKER. En fin, parece que Gibson encontró ese hospital.",
    "rows": [
-    "De todos modos, Gibson",
-    "parece haber encontrado",
+    "Tú eres el JUNKER. En fin,",
+    "parece que Gibson encontró",
     "ese hospital."
    ],
    "rows_plain": [
-    "De todos modos, Gibson parece",
-    "haber encontrado ese hospital."
+    "Tú eres el JUNKER. En fin, parece",
+    "que Gibson encontró ese hospital."
    ],
    "enabled": true,
    "face_char": 7

@@ -179,16 +179,15 @@
    "b1": 53406,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Mira, hay papel atascado entre los cajones; de lo contrario, están vacíos.",
+   "en": "¡Mira! Hay un papel entre los cajones. Por lo demás, están vacíos.",
    "rows": [
-    "Mira, hay papel atascado",
-    "entre los cajones; de lo",
-    "contrario, están vacíos."
+    "¡Mira! Hay un papel entre",
+    "los cajones. Por lo demás,",
+    "están vacíos."
    ],
    "rows_plain": [
-    "Mira, hay papel atascado entre los",
-    "cajones; de lo contrario, están",
-    "vacíos."
+    "¡Mira! Hay un papel entre los",
+    "cajones. Por lo demás, están vacíos."
    ],
    "enabled": true,
    "face": [
@@ -409,16 +408,14 @@
    "b1": 92796,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Caracteres chinos inusuales o un código? Es parte de un registro médico.",
+   "en": "¿Chino raro o una clave? Es de un historial médico.",
    "rows": [
-    "Caracteres chinos inusuales",
-    "o un código? Es parte de un",
-    "registro médico."
+    "¿Chino raro o una clave? Es",
+    "de un historial médico."
    ],
    "rows_plain": [
-    "Caracteres chinos inusuales o un",
-    "código? Es parte de un registro",
-    "médico."
+    "¿Chino raro o una clave? Es de un",
+    "historial médico."
    ],
    "enabled": true
   },
@@ -529,15 +526,14 @@
    "b1": 39271,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Un Snatcher dentro de JUNKER? Prefiero no pensar en eso.",
+   "en": "¿Un Snatcher en JUNKER? Prefiero no pensarlo.",
    "rows": [
-    "Un Snatcher dentro de",
-    "JUNKER? Prefiero no pensar",
-    "en eso."
+    "¿Un Snatcher en JUNKER?",
+    "Prefiero no pensarlo."
    ],
    "rows_plain": [
-    "Un Snatcher dentro de JUNKER?",
-    "Prefiero no pensar en eso."
+    "¿Un Snatcher en JUNKER? Prefiero no",
+    "pensarlo."
    ],
    "enabled": true
   },
@@ -788,16 +784,15 @@
    "b1": 37113,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Está bien. Al final, piedra-papel-tijera. Pero, ¿puedes jugar, Metal?",
+   "en": "Vale, a piedra, papel o tijera. Pero ¿tú sabes jugar, Metal?",
    "rows": [
-    "Está bien. Al final,",
-    "piedra-papel-tijera. Pero,",
-    "¿puedes jugar, Metal?"
+    "Vale, a piedra, papel o",
+    "tijera. Pero ¿tú sabes",
+    "jugar, Metal?"
    ],
    "rows_plain": [
-    "Está bien. Al final,",
-    "piedra-papel-tijera. Pero, ¿puedes",
-    "jugar, Metal?"
+    "Vale, a piedra, papel o tijera. Pero",
+    "¿tú sabes jugar, Metal?"
    ],
    "enabled": true
   },
@@ -812,15 +807,15 @@
    "b1": 32726,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Dejé esto a mí, estoy preparado para cualquier cosa en momentos como",
+   "en": "Déjamelo a mí. Estoy preparado para lo que sea en momentos",
    "rows": [
-    "Dejé esto a mí, estoy",
-    "preparado para cualquier",
-    "cosa en momentos como"
+    "Déjamelo a mí. Estoy",
+    "preparado para lo que sea en",
+    "momentos"
    ],
    "rows_plain": [
-    "Dejé esto a mí, estoy preparado para",
-    "cualquier cosa en momentos como"
+    "Déjamelo a mí. Estoy preparado para",
+    "lo que sea en momentos"
    ],
    "enabled": true
   },
@@ -835,12 +830,12 @@
    "b1": 35702,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "estos.",
+   "en": "así.",
    "rows": [
-    "estos."
+    "así."
    ],
    "rows_plain": [
-    "estos."
+    "así."
    ],
    "enabled": true
   },
@@ -855,14 +850,13 @@
    "b1": 37279,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Muy bien, un partido justo. Sin engaños.",
+   "en": "De acuerdo, pero sin trampas.",
    "rows": [
-    "Muy bien, un partido justo.",
-    "Sin engaños."
+    "De acuerdo, pero sin",
+    "trampas."
    ],
    "rows_plain": [
-    "Muy bien, un partido justo. Sin",
-    "engaños."
+    "De acuerdo, pero sin trampas."
    ],
    "enabled": true
   },
@@ -921,12 +915,12 @@
    "b1": 30743,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "¡Roca, papel, tijeras!",
+   "en": "¡Piedra, papel o tijera!",
    "rows": [
-    "¡Roca, papel, tijeras!"
+    "¡Piedra, papel o tijera!"
    ],
    "rows_plain": [
-    "¡Roca, papel, tijeras!"
+    "¡Piedra, papel o tijera!"
    ],
    "enabled": true
   },
@@ -961,14 +955,15 @@
    "b1": 58121,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Esa ronda no cuenta, Gillian no jugó.",
+   "en": "¡Espera, espera, espera! Esa no cuenta. Gillian no ha jugado.",
    "rows": [
-    "Esa ronda no cuenta,",
-    "Gillian no jugó."
+    "¡Espera, espera, espera! Esa",
+    "no cuenta. Gillian no ha",
+    "jugado."
    ],
    "rows_plain": [
-    "Esa ronda no cuenta, Gillian no",
-    "jugó."
+    "¡Espera, espera, espera! Esa no",
+    "cuenta. Gillian no ha jugado."
    ],
    "enabled": true
   },
@@ -1026,14 +1021,14 @@
    "b1": 50265,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "¡Una vez más, un partido justo! Roca, papel, tijeras.",
+   "en": "¡Otra vez, pero sin trampas! ¡Piedra, papel o tijera!",
    "rows": [
-    "¡Una vez más, un partido",
-    "justo! Roca, papel, tijeras."
+    "¡Otra vez, pero sin trampas!",
+    "¡Piedra, papel o tijera!"
    ],
    "rows_plain": [
-    "¡Una vez más, un partido justo!",
-    "Roca, papel, tijeras."
+    "¡Otra vez, pero sin trampas!",
+    "¡Piedra, papel o tijera!"
    ],
    "enabled": true
   }

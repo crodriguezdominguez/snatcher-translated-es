@@ -21,15 +21,14 @@
    "b1": 51339,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Huh? La luz está encendida en mi apartamento. Eso es raro.",
+   "en": "¿Eh? Hay luz en mi apartamento. Qué raro.",
    "rows": [
-    "Huh? La luz está encendida",
-    "en mi apartamento. Eso es",
-    "raro."
+    "¿Eh? Hay luz en mi",
+    "apartamento. Qué raro."
    ],
    "rows_plain": [
-    "Huh? La luz está encendida en mi",
-    "apartamento. Eso es raro."
+    "¿Eh? Hay luz en mi apartamento. Qué",
+    "raro."
    ],
    "enabled": true,
    "face": [
@@ -458,12 +457,12 @@
    "b1": 39712,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿Qué es eso?",
+   "en": "Ugh... ¡Aaah!",
    "rows": [
-    "¿Qué es eso?"
+    "Ugh... ¡Aaah!"
    ],
    "rows_plain": [
-    "¿Qué es eso?"
+    "Ugh... ¡Aaah!"
    ],
    "enabled": true
   },
@@ -658,14 +657,14 @@
    "b1": 43415,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿Por qué tú...! Bien, me alegro de que Catherine esté a salvo.",
+   "en": "¡Pero serás...! Bueno, me alegro de que Catherine esté a salvo.",
    "rows": [
-    "¿Por qué tú...! Bien, me",
+    "¡Pero serás...! Bueno, me",
     "alegro de que Catherine esté",
     "a salvo."
    ],
    "rows_plain": [
-    "¿Por qué tú...! Bien, me alegro de",
+    "¡Pero serás...! Bueno, me alegro de",
     "que Catherine esté a salvo."
    ],
    "enabled": true
@@ -787,15 +786,15 @@
    "b1": 57591,
    "speaker": "Catherine",
    "colour": 3,
-   "en": "Soy hija de un JUNKER, escoger una cerradura es un juego infantil.",
+   "en": "Soy hija de un JUNKER. Forzar una cerradura es un juego de niños.",
    "rows": [
-    "Soy hija de un JUNKER,",
-    "escoger una cerradura es",
-    "un juego infantil."
+    "Soy hija de un JUNKER.",
+    "Forzar una cerradura es un",
+    "juego de niños."
    ],
    "rows_plain": [
-    "Soy hija de un JUNKER, escoger una",
-    "cerradura es un juego infantil."
+    "Soy hija de un JUNKER. Forzar una",
+    "cerradura es un juego de niños."
    ],
    "enabled": true
   },
@@ -810,15 +809,15 @@
    "b1": 33454,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ya veo, ni siquiera has desactivado los sensores, tienes un futuro",
+   "en": "Ya veo. Ni siquiera has activado los sensores. Tienes un futuro",
    "rows": [
-    "Ya veo, ni siquiera has",
-    "desactivado los sensores,",
-    "tienes un futuro"
+    "Ya veo. Ni siquiera has",
+    "activado los sensores.",
+    "Tienes un futuro"
    ],
    "rows_plain": [
-    "Ya veo, ni siquiera has desactivado",
-    "los sensores, tienes un futuro"
+    "Ya veo. Ni siquiera has activado los",
+    "sensores. Tienes un futuro"
    ],
    "enabled": true
   },
@@ -833,12 +832,12 @@
    "b1": 38850,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "brillante.",
+   "en": "prometedor.",
    "rows": [
-    "brillante."
+    "prometedor."
    ],
    "rows_plain": [
-    "brillante."
+    "prometedor."
    ],
    "enabled": true
   },

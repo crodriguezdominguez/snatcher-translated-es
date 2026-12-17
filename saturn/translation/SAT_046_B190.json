@@ -599,7 +599,7 @@
    "en": "Salvaré nuestro progreso hasta",
    "src": "B190:6900",
    "carry": "exact",
-   "long": "Voy a guardar el progreso hasta ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 7277,
@@ -836,7 +836,7 @@
    "carry": "candidate_ok",
    "en_candidate": "Besides the registered hospitals￥the city has countless black￥ones. Knowing them all is beyond me.",
    "sim": 0.95,
-   "long": "Además de los hospitales registrados, la￥ciudad tiene incontables ilegales."
+   "long": "Además de los hospitales registrados,￥hay incontables clínicas ilegales. Nadie￥puede llevar la cuenta de todas."
   },
   {
    "off": 8487,
@@ -878,7 +878,7 @@
    "en": "¿Kobe Pharmaceutical? ¡Eso es todo,￥Jamie trabaja allí!￥",
    "src": "B190:8389",
    "carry": "exact",
-   "long": "¿El Instituto de Investigación￥Farmacéutica de Kobe? ¡Claro!"
+   "long": "¿El Instituto de Investigación￥Farmacéutica de Kobe? ¡Claro! ¡Jamie￥trabaja allí!"
   },
   {
    "off": 8816,
@@ -1017,7 +1017,7 @@
    "en": "- Eso coincide con los Snatchers.",
    "src": "B190:9286",
    "carry": "exact",
-   "long": "Fue entonces cuando aparecieron los￥Snatchers."
+   "long": "¿Tres años? Fue entonces cuando￥aparecieron los Snatchers."
   },
   {
    "off": 9709,
@@ -1027,7 +1027,7 @@
    "carry": "candidate_ok",
    "en_candidate": "Clear it and it breeds again.￥The breeding grounds are off￥limits, but the wind carries￥it to town.",
    "sim": 0.98,
-   "long": "Las zonas afectadas están prohibidas,￥pero el viento arrastra el polen hasta￥la ciudad."
+   "long": "Vuelve a crecer aunque lo arranquen. Las￥zonas afectadas están cerradas, pero el￥viento lleva el polen hasta la ciudad."
   },
   {
    "off": 9826,
@@ -1153,7 +1153,8 @@
    "budget": 57,
    "en": "¿Qué idioma es ese?",
    "src": "B190:9854",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿HOSPITAL OLEEN? ¿Qué idioma es ese?"
   },
   {
    "off": 10289,
@@ -1175,7 +1176,8 @@
    "budget": 41,
    "en": "¡Avidoso como siempre!",
    "src": "B190:9949",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Tan avaricioso como siempre! ¡Toma!"
   },
   {
    "off": 10368,
@@ -1923,7 +1925,8 @@
    "budget": 57,
    "en": "Es una pieza de ajedrez de madera.",
    "src": "B190:13468",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una pieza de ajedrez de madera: la￥reina."
   },
   {
    "off": 13953,

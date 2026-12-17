@@ -29,7 +29,7 @@
    "en": "Cerca de la casa de Ivan",
    "src": "B110:6534",
    "carry": "exact",
-   "long": "Estamos cerca de la casa de Ivan￥Rodríguez."
+   "long": "Estamos cerca de la casa de Iván￥Rodríguez."
   },
   {
    "off": 6905,
@@ -200,7 +200,7 @@
    "en": "Diarios vagabundos sin hogar se reúnen￥en el fuego.",
    "src": "B110:7191",
    "carry": "rebroken",
-   "long": "Parecen personas sin hogar, que viven de￥día en día.",
+   "long": "Parecen personas sin hogar que viven al￥día. Están reunidas alrededor de una￥hoguera.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -496,14 +496,14 @@
   {
    "off": 8951,
    "budget": 15,
-   "en": "Sobre Ivan",
+   "en": "Sobre Iván",
    "src": "B110:8593",
    "carry": "exact"
   },
   {
    "off": 8966,
    "budget": 33,
-   "en": "¿Dónde vive Ivan?",
+   "en": "¿Dónde vive Iván?",
    "src": "B110:8608",
    "carry": "exact"
   },
@@ -529,7 +529,7 @@
   {
    "off": 9119,
    "budget": 21,
-   "en": "¿Fue ahora...",
+   "en": "Era eso...",
    "src": "B110:8763",
    "carry": "exact"
   },
@@ -560,7 +560,7 @@
   {
    "off": 9239,
    "budget": 27,
-   "en": "¿Has encontrado a Ivan?",
+   "en": "¿Has encontrado a Iván?",
    "src": "B110:8883",
    "carry": "exact"
   },
@@ -570,7 +570,7 @@
    "en": "Por cierto... ¿encontraste a Ivan el￥otro día?",
    "src": "B110:8910",
    "carry": "rebroken",
-   "long": "Por cierto, ¿conseguiste ver a Ivan la￥última vez?",
+   "long": "Por cierto, ¿conseguiste ver a Iván la￥última vez?",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -595,7 +595,7 @@
    "src": "B110:9019",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "¿Puedes hablarme de un hombre llamado￥Ivan Rodríguez?"
+   "long": "¿Puedes hablarme de un hombre llamado￥Iván Rodríguez?"
   },
   {
    "off": 9434,
@@ -813,7 +813,7 @@
    "en": "Ven a ser un hombre libre, cuando te￥cansas de ello, ven.",
    "src": "B110:10065",
    "carry": "exact",
-   "long": "¿Por qué no te unes a nosotros y te￥conviertes en un Freeman?"
+   "long": "¿Por qué no te unes a nosotros y te￥haces Freeman? Ven cuando te hartes de￥todo."
   },
   {
    "off": 10512,
@@ -832,7 +832,8 @@
    "carry": "candidate_ok",
    "en_candidate": "Well, Alphaville has records on us￥developers. Look us up next time you￥access it.",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Alphaville tiene fichas sobre nosotros,￥los desarrolladores. Búscanos la próxima￥vez que lo uses."
   },
   {
    "off": 10652,
@@ -916,7 +917,7 @@
    "en": "No hay horario, no hay grilletes, cada día es una",
    "src": "B110:10723",
    "carry": "exact",
-   "long": "No hay horarios, nada que me atare, cada￥día es una página en blanco."
+   "long": "Sin horarios ni ataduras. Cada día es￥una página en blanco."
   },
   {
    "off": 11158,
@@ -996,7 +997,8 @@
    "en": "Incluso después de lo que hicieron,￥sigue llamando el nombre de su hijo por￥la noche.",
    "src": "B110:11073",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "Nosotros lo cuidamos. Incluso después de￥lo que le hicieron, sigue llamando a su￥hijo por las noches."
   },
   {
    "off": 11554,
@@ -1043,7 +1045,8 @@
    "en": "Tienen sus propias formas de vivir.",
    "src": "B110:11329",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Cada uno vive a su manera. Dejémoslo￥ahí."
   },
   {
    "off": 11790,
@@ -1090,7 +1093,7 @@
    "en": "Pero Ivan es nuestra principal",
    "src": "B110:11557",
    "carry": "exact",
-   "long": "Pero Ivan es nuestra principal￥preocupación."
+   "long": "Pero Iván es nuestra principal￥preocupación."
   },
   {
    "off": 11988,
@@ -1144,7 +1147,7 @@
    "en": "Encuentra",
    "src": "B110:11782",
    "carry": "exact",
-   "long": "Buscar a Ivan"
+   "long": "Buscar a Iván"
   },
   {
    "off": 12193,
@@ -1165,7 +1168,8 @@
    "carry": "candidate_ok",
    "en_candidate": "My records are no use here. Let's￥ask around.",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Mis registros no sirven aquí.￥Preguntemos a la gente."
   },
   {
    "off": 12297,
@@ -1423,7 +1427,7 @@
   {
    "off": 12959,
    "budget": 33,
-   "en": "Es ese idiota Ivan.",
+   "en": "Es ese idiota Iván.",
    "src": "B110:12543",
    "carry": "exact"
   },
@@ -1440,7 +1444,7 @@
    "en": "No se equivoque, es Ivan.",
    "src": "B110:12613",
    "carry": "exact",
-   "long": "No hay duda de ello, es Ivan."
+   "long": "No hay duda de ello, es Iván."
   },
   {
    "off": 13056,
@@ -1468,7 +1472,7 @@
   {
    "off": 13095,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B110:12679",
    "carry": "exact"
   },
@@ -1549,7 +1553,7 @@
    "en": "No hay respuesta de movimiento en￥absoluto.",
    "src": "B110:12943",
    "carry": "exact",
-   "long": "No detecto ningún movimiento, está￥fuera."
+   "long": "No detecto ningún movimiento. No está en￥casa. Volvamos más tarde."
   },
   {
    "off": 13420,
@@ -1638,7 +1642,7 @@
    "en": "¡Toma la",
    "src": "B110:13336",
    "carry": "exact",
-   "long": "¡Llamar a la puerta"
+   "long": "Llamar a la puerta"
   },
   {
    "off": 13769,
@@ -1721,7 +1725,7 @@
    "en": "Un hombre mira desde más allá.",
    "src": "B110:13571",
    "carry": "exact",
-   "long": "Un hombre está mirando por ella. ¿Podría￥ser Ivan?"
+   "long": "Un hombre está mirando por ella. ¿Podría￥ser Iván?"
   },
   {
    "off": 14044,
@@ -1916,7 +1920,7 @@
   {
    "off": 14971,
    "budget": 43,
-   "en": "¡Ivan Rodríguez, JUNKER!",
+   "en": "¡Iván Rodríguez, JUNKER!",
    "src": "B110:14533",
    "carry": "candidate_edit",
    "en_candidate": "Ivan Rodriguez! JUNKER! We have some￥questions. Open the door!",
@@ -1988,7 +1992,7 @@
    "en": "No se equivoque, esta es la habitación de Ivan",
    "src": "B110:14848",
    "carry": "exact",
-   "long": "No cabe duda, este es el apartamento de￥Ivan Rodríguez."
+   "long": "No cabe duda, este es el apartamento de￥Iván Rodríguez."
   },
   {
    "off": 15342,
@@ -2007,7 +2011,7 @@
   {
    "off": 15404,
    "budget": 7,
-   "en": "Ivan",
+   "en": "Iván",
    "src": "B110:14959",
    "carry": "exact"
   },
@@ -2282,7 +2286,7 @@
    "en": "Aún así, inyectemos nanomachines para estar",
    "src": "B110:16438",
    "carry": "rebroken",
-   "long": "Aún así, inyectaré unas cuantas￥nanomáquinas por si acaso.",
+   "long": "Aun así, inyectaré unas cuantas￥nanomáquinas por si acaso.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2483,7 +2487,7 @@
    "en": "¡No soy yo!",
    "src": "B110:17265",
    "carry": "rebroken",
-   "long": "¡No tengo nada que ver con esto!",
+   "long": "¡No tengo nada que ver con esto! ¡Nada!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2529,7 +2533,8 @@
    "budget": 37,
    "en": "¡Por favor, no lo haga!",
    "src": "B110:17401",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Pare! ¡Por favor, no lo haga! ¡Socorro!"
   },
   {
    "off": 17943,
@@ -2552,7 +2557,7 @@
    "en": "El baño de Ivan.",
    "src": "B110:17508",
    "carry": "exact",
-   "long": "Este es el baño de Ivan."
+   "long": "Este es el baño de Iván."
   },
   {
    "off": 18032,
@@ -2560,7 +2565,7 @@
    "en": "¡Tanto sucio como la sala de estar!",
    "src": "B110:17527",
    "carry": "rebroken",
-   "long": "Es tan sucio como la sala de estar.",
+   "long": "Está tan sucio como el salón. ¡Será￥posible!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -3131,7 +3136,7 @@
    "en": "La llave del escritorio de Gibson.",
    "src": "B110:20712",
    "carry": "exact",
-   "long": "Es la llave del escritorio de Gibson en￥la sala de escuadrones."
+   "long": "Es la llave del escritorio de Gibson en￥la sala de agentes."
   },
   {
    "off": 21322,
@@ -3240,7 +3245,7 @@
   {
    "off": 22005,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B110:21422",
    "carry": "exact"
   },
@@ -3259,7 +3264,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B110:21510",
    "carry": "rebroken",
-   "long": "Si lo pienso, no tengo un hogar al que￥volver.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {

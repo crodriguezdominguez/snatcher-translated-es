@@ -446,7 +446,8 @@
    "budget": 61,
    "en": "Gillian Seed, acabo de ser asignada a la￥sede de JUNKER.",
    "src": "B0C0:12037",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Soy Gillian Seed. Acaban de destinarme￥al cuartel general de JUNKER."
   },
   {
    "off": 12616,
@@ -463,7 +464,8 @@
    "carry": "candidate_ok",
    "en_candidate": "Really? You're a JUNKER? Then prove￥it!",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "¿En serio? ¿Eres un JUNKER? ¡Pues￥demuéstralo!"
   },
   {
    "off": 12728,
@@ -610,7 +612,7 @@
    "en": "Pero eso solo... ¡responde a mis",
    "src": "B0C0:12717",
    "carry": "exact",
-   "long": "¡Pero eso no es suficiente!"
+   "long": "¡Pero con eso no basta! ¡Responde a mis￥preguntas!"
   },
   {
    "off": 13296,
@@ -626,7 +628,7 @@
    "en": "¡Qué le estás mostrando!",
    "src": "B0C0:12767",
    "carry": "rebroken",
-   "long": "¿Qué le estás mostrando?",
+   "long": "¿Qué le estás enseñando? ¡Será posible!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -677,7 +679,7 @@
   {
    "off": 13478,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B0C0:12938",
    "carry": "exact"
   },
@@ -1232,7 +1234,8 @@
    "en": "¿Qué tal eso?",
    "src": "B0C0:14533",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿A que he acertado?"
   },
   {
    "off": 15243,
@@ -1455,7 +1458,8 @@
    "en": "Ese detalle en particular falta en mis￥datos.",
    "src": "B0C0:15515",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No tengo ese dato. Lo siento."
   },
   {
    "off": 16250,
@@ -1549,7 +1553,8 @@
    "budget": 45,
    "en": "¿Qué pasa, Gillian?",
    "src": "B0C0:15939",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pasa, Gillian? Me alegro de verte."
   },
   {
    "off": 16652,
@@ -1557,7 +1562,7 @@
    "en": "Bienvenidos, nos vemos de nuevo.",
    "src": "B0C0:15984",
    "carry": "rebroken",
-   "long": "Entra, es bueno verte de nuevo.",
+   "long": "Entra. Me alegro de volver a verte.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1742,7 +1747,7 @@
    "en": "Catherine, debe haber sido un choque... toma este caramelo y toma el",
    "src": "B0C0:16647",
    "carry": "exact",
-   "long": "Catherine, esto debe haber sido un￥terrible choque. Toma un caramelo, puede￥animarte."
+   "long": "Catherine, debes de estar destrozada.￥Toma un caramelo. Quizá te anime un￥poco."
   },
   {
    "off": 17390,
@@ -1750,7 +1755,8 @@
    "en": "¡Este fue mi caramelo favorito cuando￥era pequeña!",
    "src": "B0C0:16720",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Gracias! ¡Eran mis caramelos favoritos￥de pequeña!"
   },
   {
    "off": 17457,
@@ -1764,7 +1770,8 @@
    "budget": 45,
    "en": "No lo hice. ¿Así que esto era tu￥favorito?",
    "src": "B0C0:16806",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No lo sabía. ¿Así que eran tus￥favoritos?"
   },
   {
    "off": 17523,
@@ -1880,7 +1887,7 @@
    "en": "El estudio de mi padre, no se ha tocado￥nada desde ayer, cuando lo dejó.",
    "src": "B0C0:17361",
    "carry": "exact",
-   "long": "Este es el estudio de mi padre. No he￥tocado nada desde ayer."
+   "long": "Este es el estudio de mi padre. No he￥tocado nada desde ayer. Está tal como lo￥dejó."
   },
   {
    "off": 18114,
@@ -2148,7 +2155,7 @@
   {
    "off": 19271,
    "budget": 71,
-   "en": "Dice: \"＠赤Joy Division＠白La tienda que lo￥tiene todo\".",
+   "en": "Dice: \"＠赤Joy Division＠白. La tienda que lo￥tiene todo\".",
    "src": "B0C0:18583",
    "carry": "rebroken"
   },
@@ -2441,7 +2448,7 @@
    "en_candidate": "Motion reading! Something nears!",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "¡Se detectó movimiento! ¡Algo se acerca."
+   "long": "¡Movimiento detectado! ¡Algo se acerca!"
   },
   {
    "off": 20866,
@@ -2474,7 +2481,7 @@
    "en_candidate": "Nothing there! A fly again?",
    "sim": 0.96,
    "note": "differs only in punctuation/spacing",
-   "long": "¿No hay nada ahí?"
+   "long": "¡Ahí no hay nada! ¿Otra mosca?"
   },
   {
    "off": 20959,
@@ -2891,7 +2898,7 @@
    "en": "¡Vamos a",
    "src": "B0C0:21843",
    "carry": "exact",
-   "long": "Vamos, ¿quién lo quita?"
+   "long": "¿Cómo que te la quites?"
   },
   {
    "off": 22629,
@@ -2928,7 +2935,8 @@
    "budget": 37,
    "en": "Estoy orgulloso de mi padre.",
    "src": "B0C0:21980",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Estoy orgullosa de mi padre."
   },
   {
    "off": 22788,
@@ -2981,7 +2989,7 @@
    "en": "¿Por qué no la llamas por video?",
    "src": "B0C0:22339",
    "carry": "exact",
-   "long": "¿Por qué no le haces una llamada por￥vídeo?"
+   "long": "No la has visto, ¿verdad? ¿Por qué no la￥llamas por el videoteléfono?"
   },
   {
    "off": 23173,
@@ -3141,7 +3149,8 @@
    "budget": 35,
    "en": "¿Eres modelo?",
    "src": "B0C0:23143",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Modelo? ¿Tú eres modelo?"
   },
   {
    "off": 23963,
@@ -3442,7 +3451,7 @@
    "carry": "candidate_ok",
    "en_candidate": "That must be the black market Father￥visited. He said there were￥good antiques.",
    "sim": 0.99,
-   "long": "Creo que ese es el mercado negro que￥solía visitar mi padre."
+   "long": "Creo que es el mercado negro al que iba￥mi padre. Decía que allí se encontraban￥antigüedades muy buenas."
   },
   {
    "off": 25439,
@@ -3748,7 +3757,7 @@
    "en": "Catherine, ¿qué tal esta noche?",
    "src": "B0C0:26085",
    "carry": "exact",
-   "long": "Catherine, ¿qué tal esta noche?"
+   "long": "Catherine, ¿qué tal esta noche? ¿Me￥haces compañía?"
   },
   {
    "off": 26941,
@@ -3841,7 +3850,8 @@
    "en": "¡Catherine, ten cuidado, baja!",
    "src": "B0C0:26425",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Catherine, cuidado! ¡Agáchate!"
   },
   {
    "off": 27275,
@@ -3849,7 +3859,7 @@
    "en": "¡Baja, Catherine!",
    "src": "B0C0:26456",
    "carry": "rebroken",
-   "long": "¡Baja, dije! ¡Catherine!",
+   "long": "¡Que te agaches, Catherine!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -3980,7 +3990,7 @@
   {
    "off": 27804,
    "budget": 43,
-   "en": "＠赤FIN DE LA PARTIDA＠白!!!!!",
+   "en": "＠赤¡FIN DE LA PARTIDA!＠白",
    "src": "B0C0:26975",
    "carry": "exact"
   },
@@ -4035,7 +4045,7 @@
    "en": "Si es necesario, puedo ser modelo y￥ganar.",
    "src": "B0C0:27184",
    "carry": "rebroken",
-   "long": "Puedo volver a ser modelo si necesito￥dinero.",
+   "long": "Estaré bien. Si necesito dinero, puedo￥volver a trabajar de modelo.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4704,7 +4714,7 @@
   {
    "off": 31345,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B0C0:30448",
    "carry": "exact"
   },
@@ -4723,7 +4733,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0C0:30536",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4767,7 +4777,7 @@
    "en": "No haga que suene mal, son gastos.",
    "src": "B0C0:30771",
    "carry": "rebroken",
-   "long": "No lo hagas sonar tan mal, fueron gastos￥de investigación necesarios.",
+   "long": "No lo digas así. Eran gastos necesarios￥para la investigación.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4802,7 +4812,7 @@
    "en": "Cuida de ello",
    "src": "B0C0:30935",
    "carry": "exact",
-   "long": "Cuídate bien de él."
+   "long": "Cuídalo bien."
   },
   {
    "off": 31861,

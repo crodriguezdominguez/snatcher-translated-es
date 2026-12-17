@@ -43,15 +43,15 @@
    "b1": 88625,
    "speaker": "Thug",
    "colour": 7,
-   "en": "¿Qué diablos? ¡Son JUNKER! ¡Lárguense, policías! ¡No pertenecen",
+   "en": "¿Qué demonios? ¡Son JUNKER! ¿JUNKER? ¡Largo, polis! ¡Aquí no pintáis",
    "rows": [
-    "¿Qué diablos? ¡Son JUNKER!",
-    "¡Lárguense, policías! ¡No",
-    "pertenecen"
+    "¿Qué demonios? ¡Son JUNKER!",
+    "¿JUNKER? ¡Largo, polis!",
+    "¡Aquí no pintáis"
    ],
    "rows_plain": [
-    "¿Qué diablos? ¡Son JUNKER!",
-    "¡Lárguense, policías! ¡No pertenecen"
+    "¿Qué demonios? ¡Son JUNKER! ¿JUNKER?",
+    "¡Largo, polis! ¡Aquí no pintáis"
    ],
    "enabled": true,
    "label": "Matón"
@@ -67,12 +67,12 @@
    "b1": 96136,
    "speaker": "Thug",
    "colour": 7,
-   "en": "aquí!",
+   "en": "nada!",
    "rows": [
-    "aquí!"
+    "nada!"
    ],
    "rows_plain": [
-    "aquí!"
+    "nada!"
    ],
    "enabled": true,
    "label": "Matón"

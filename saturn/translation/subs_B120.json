@@ -576,13 +576,14 @@
    "b1": 35823,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿Así que este es un Snatcher?",
+   "en": "Qué cabrón más duro. Así que esto es un Snatcher.",
    "rows": [
-    "¿Así que este es un",
-    "Snatcher?"
+    "Qué cabrón más duro. Así que",
+    "esto es un Snatcher."
    ],
    "rows_plain": [
-    "¿Así que este es un Snatcher?"
+    "Qué cabrón más duro. Así que esto es",
+    "un Snatcher."
    ],
    "enabled": true,
    "face": [

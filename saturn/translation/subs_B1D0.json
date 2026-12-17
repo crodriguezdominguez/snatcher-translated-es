@@ -141,13 +141,12 @@
    "b1": 14406,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Aún así, me siento engañado.",
+   "en": "Aun así, me siento engañado.",
    "rows": [
-    "Aún así, me siento",
-    "engañado."
+    "Aun así, me siento engañado."
    ],
    "rows_plain": [
-    "Aún así, me siento engañado."
+    "Aun así, me siento engañado."
    ],
    "enabled": true
   },
@@ -462,14 +461,15 @@
    "b1": 71062,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "¿Quieres saber por qué me llaman Napoleón?",
+   "en": "¿Mi estornudo? ¿Quieres saber por qué me llaman Napoleón?",
    "rows": [
-    "¿Quieres saber por qué me",
-    "llaman Napoleón?"
+    "¿Mi estornudo? ¿Quieres",
+    "saber por qué me llaman",
+    "Napoleón?"
    ],
    "rows_plain": [
-    "¿Quieres saber por qué me llaman",
-    "Napoleón?"
+    "¿Mi estornudo? ¿Quieres saber por",
+    "qué me llaman Napoleón?"
    ],
    "enabled": true
   },
@@ -695,14 +695,15 @@
    "b1": 38914,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Su nombre completo es Harry Benson.",
+   "en": "O nuestro mecánico. Su nombre completo es Harry Benson.",
    "rows": [
-    "Su nombre completo es",
-    "Harry Benson."
+    "O nuestro mecánico. Su",
+    "nombre completo es Harry",
+    "Benson."
    ],
    "rows_plain": [
-    "Su nombre completo es Harry",
-    "Benson."
+    "O nuestro mecánico. Su nombre",
+    "completo es Harry Benson."
    ],
    "enabled": true
   },
@@ -959,16 +960,15 @@
    "b1": 85335,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Hasta luego, JUNKER. La información de hoy es mía. Tenga cuidado, Gillian.",
+   "en": "Hasta luego, JUNKER. La información de hoy es gratis. Cuídate, Gillian.",
    "rows": [
     "Hasta luego, JUNKER. La",
-    "información de hoy es mía.",
-    "Tenga cuidado, Gillian."
+    "información de hoy es",
+    "gratis. Cuídate, Gillian."
    ],
    "rows_plain": [
     "Hasta luego, JUNKER. La información",
-    "de hoy es mía. Tenga cuidado,",
-    "Gillian."
+    "de hoy es gratis. Cuídate, Gillian."
    ],
    "enabled": true
   },
@@ -1028,14 +1028,15 @@
    "b1": 48537,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Tenga cuidado, Napoleón. Los muertos no estornudan.",
+   "en": "Cuídate tú también, Napoleón. Los muertos no estornudan.",
    "rows": [
-    "Tenga cuidado, Napoleón. Los",
-    "muertos no estornudan."
+    "Cuídate tú también,",
+    "Napoleón. Los muertos no",
+    "estornudan."
    ],
    "rows_plain": [
-    "Tenga cuidado, Napoleón. Los muertos",
-    "no estornudan."
+    "Cuídate tú también, Napoleón. Los",
+    "muertos no estornudan."
    ],
    "enabled": true
   },

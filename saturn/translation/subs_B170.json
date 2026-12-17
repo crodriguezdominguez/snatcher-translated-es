@@ -21,14 +21,14 @@
    "b1": 29323,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Una llamada de emergencia de la sede.",
+   "en": "Una llamada de emergencia del cuartel. Te la paso.",
    "rows": [
     "Una llamada de emergencia",
-    "de la sede."
+    "del cuartel. Te la paso."
    ],
    "rows_plain": [
-    "Una llamada de emergencia de la",
-    "sede."
+    "Una llamada de emergencia del",
+    "cuartel. Te la paso."
    ],
    "enabled": true,
    "face": [
@@ -202,12 +202,12 @@
    "b1": 14591,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, apúrate!",
+   "en": "¡Gillian, date prisa!",
    "rows": [
-    "Gillian, apúrate!"
+    "¡Gillian, date prisa!"
    ],
    "rows_plain": [
-    "Gillian, apúrate!"
+    "¡Gillian, date prisa!"
    ],
    "enabled": true
   },
@@ -353,14 +353,16 @@
    "size": 1781382,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, estamos casi en el Hospital Queen.",
+   "en": "Gillian, ya casi estamos en el Hospital Queen. Te vendrá bien hacer ejercicio.",
    "rows": [
-    "Gillian, estamos casi en",
-    "el Hospital Queen."
+    "Gillian, ya casi estamos en",
+    "el Hospital Queen. Te vendrá",
+    "bien hacer ejercicio."
    ],
    "rows_plain": [
-    "Gillian, estamos casi en el",
-    "Hospital Queen."
+    "Gillian, ya casi estamos en el",
+    "Hospital Queen. Te vendrá bien hacer",
+    "ejercicio."
    ],
    "enabled": true,
    "face_char": 5

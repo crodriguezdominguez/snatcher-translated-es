@@ -364,7 +364,7 @@
    "en": "No hay suerte, el escudo está en el",
    "src": "B010:12033",
    "carry": "exact",
-   "long": "Sin suerte, el escudo está en medio."
+   "long": "No hay manera. El escudo estorba."
   },
   {
    "off": 12214,
@@ -1438,7 +1438,8 @@
    "en": "Sobre todo, recuerda la regla (2):￥rompela y perderás tu autoridad JUNKER.",
    "src": "B010:16922",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Sobre todo, recuerda la norma (2). Si la￥incumples, perderás tus atribuciones￥como JUNKER."
   },
   {
    "off": 17241,
@@ -1454,7 +1455,7 @@
    "en": "No importa la razón... dañar a la gente￥está prohibido.",
    "src": "B010:17042",
    "carry": "exact",
-   "long": "Nunca se te permite hacer daño a un￥humano, sea cual sea la razón."
+   "long": "Así es. Nunca debes hacer daño a un ser￥humano, sea cual sea el motivo."
   },
   {
    "off": 17341,
@@ -1845,7 +1846,7 @@
    "en": "Demuestra que eres un Junker.",
    "src": "B010:19025",
    "carry": "exact",
-   "long": "Demuestra que eres un JUNKER. Tómate￥mucho cuidado con él."
+   "long": "Acredita que eres un JUNKER. Cuídalo￥bien."
   },
   {
    "off": 19387,
@@ -1902,7 +1903,7 @@
   {
    "off": 19631,
    "budget": 65,
-   "en": "Semilla, esa tarjeta es especial. Sé muy￥cuidadoso con ella.",
+   "en": "Seed, ese carné es especial. Ten mucho￥cuidado con él.",
    "src": "B010:19322",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1941,7 +1942,7 @@
    "en_candidate": "Gillian, why do you keep looking￥around?",
    "sim": 0.83,
    "note": "re-adapted 2026-09-30: new PS1 wording; Saturn says シード (Seed)",
-   "long": "Semilla, ¿por qué sigues mirando a tu￥alrededor?"
+   "long": "Seed, ¿por qué no dejas de mirar a tu￥alrededor?"
   },
   {
    "off": 19858,
@@ -2038,7 +2039,8 @@
    "carry": "candidate_edit",
    "en_candidate": "They kill people, copy their￥appearance and secretly take their￥places. Their numbers keep growing.",
    "sim": 0.92,
-   "note": "re-adapted 2026-09-30: new PS1 wording + 着実に (steadily)"
+   "note": "re-adapted 2026-09-30: new PS1 wording + 着実に (steadily)",
+   "long": "Matan a la gente, copian su aspecto y la￥suplantan en secreto. Su número no deja￥de crecer."
   },
   {
    "off": 20571,
@@ -2101,7 +2103,7 @@
    "en": "JUNKER tiene poderes especiales que￥ningún oficial normal tiene.",
    "src": "B010:20685",
    "carry": "exact",
-   "long": "Los JUNKER tienen poderes especiales que￥los policías ordinarios no tienen."
+   "long": "Los JUNKER tienen poderes especiales que￥los policías ordinarios no tienen. Estas￥son las normas."
   },
   {
    "off": 21105,
@@ -2175,7 +2177,7 @@
    "en": "Esta vez, usa tu experiencia en el ejército para investigar lo que son realmente los",
    "src": "B010:21415",
    "carry": "exact",
-   "long": "Pero quiero que uses tu experiencia￥militar para averiguar quiénes son￥realmente los Snatchers."
+   "long": "Quiero que uses tu experiencia militar￥para averiguar qué son realmente los￥Snatchers. Aún nadie lo ha descubierto."
   },
   {
    "off": 21842,
@@ -2503,7 +2505,8 @@
    "en": "¿Un cangrejo ermitaño?",
    "src": "B010:23243",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Un cangrejo ermitaño? ¡Qué falta de￥respeto!"
   },
   {
    "off": 23619,
@@ -2671,7 +2674,7 @@
    "en": "Por favor, cargue",
    "src": "B010:24159",
    "carry": "exact",
-   "long": "Por favor, póngame y corre."
+   "long": "Cógeme en brazos y corre."
   },
   {
    "off": 24551,
@@ -2679,7 +2682,7 @@
    "en": "¿Estás hablando en serio?",
    "src": "B010:24184",
    "carry": "exact",
-   "long": "¿Estás hablando en serio? ¡Solo mi￥suerte!"
+   "long": "¿En serio? Lo que me faltaba."
   },
   {
    "off": 24584,
@@ -2754,7 +2757,7 @@
    "en": "El trabajo de un Runner es peligroso.",
    "src": "B010:24635",
    "carry": "exact",
-   "long": "El trabajo de un agente de campo es￥peligroso."
+   "long": "El trabajo de un agente de campo es￥peligroso. Las nanomáquinas son￥imprescindibles."
   },
   {
    "off": 25067,
@@ -2786,7 +2789,7 @@
    "en": "Con las nanomachinas ni siquiera se￥resfriará.",
    "src": "B010:24825",
    "carry": "rebroken",
-   "long": "Con las nanomáquinas, ni siquiera te￥cogerás un resfriado.",
+   "long": "Con las nanomáquinas no pillarás ni un￥resfriado. Siempre estarás sano.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2844,7 +2847,7 @@
    "en_candidate": "He does have a save function. ＠黄Choose￥'Use Metal Gear', then 'Save' to￥save your investigation progress.",
    "sim": 0.98,
    "note": "the PS1 line is part of this one; re-adapted 2026-09-30: new PS1 wording, Saturn row break",
-   "long": "Tiene una función de salvamento.＠黄 Elige￥'Usar Metal Gear', luego 'Salvar' para￥guardar el progreso de tu investigación."
+   "long": "También puede guardar la partida.＠黄 Elige￥'Usar Metal Gear' y después 'Guardar'￥para guardar tus avances."
   },
   {
    "off": 25757,
@@ -2958,7 +2961,7 @@
    "en": "Entrenamiento en el ojo del Junker en el campo de",
    "src": "B010:25969",
    "carry": "exact",
-   "long": "Utiliza el ojo de JUNKER en el campo de￥tiro para practicar."
+   "long": "Usa el simulador JUNKER Eye de la￥galería de tiro para practicar."
   },
   {
    "off": 26433,
@@ -2966,7 +2969,7 @@
    "en": "Esa cabina en el campo,",
    "src": "B010:26022",
    "carry": "exact",
-   "long": "Esa es la cabina que viste en el campo￥de tiro antes."
+   "long": "Es la cabina que viste antes en la￥galería de tiro."
   },
   {
    "off": 26468,
@@ -3026,7 +3029,7 @@
    "en": "Justo, Gillian, nunca lo dibujaste en el￥rango.",
    "src": "B010:26321",
    "carry": "exact",
-   "long": "Así es, Gillian, no lo dibujaste en el￥campo de tiro."
+   "long": "Así es, Gillian. En la galería de tiro￥no llegaste a sacar el bláster."
   },
   {
    "off": 26775,
@@ -3425,7 +3428,7 @@
    "en": "La sala de escuadrones. ¿Qué",
    "src": "B010:28606",
    "carry": "exact",
-   "long": "Esta es la sala de escuadrones. ¿Qué te￥gustaría hacer?"
+   "long": "Esta es la sala de agentes. ¿Qué te￥gustaría hacer?"
   },
   {
    "off": 29074,
@@ -3618,7 +3621,7 @@
   {
    "off": 30089,
    "budget": 97,
-   "en": "sistemas expertos y robótica￥inteligente. Es el sistema AI más￥avanzado disponible.",
+   "en": "sistemas expertos y robótica￥inteligente. Es el sistema IA más￥avanzado disponible.",
    "src": "B010:29640",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -3709,7 +3712,7 @@
    "en": "Los Junkers entrenan para afilar su￥objetivo.",
    "src": "B010:30190",
    "carry": "rebroken",
-   "long": "Los JUNKER entrenan aquí para mejorar su￥tiro.",
+   "long": "Esta es la galería de tiro. Los JUNKER￥entrenan aquí para mejorar su puntería.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -3718,7 +3721,7 @@
    "en": "El rango.",
    "src": "B010:30261",
    "carry": "exact",
-   "long": "Este es el campo de tiro."
+   "long": "Esta es la galería de tiro."
   },
   {
    "off": 30725,
@@ -3734,7 +3737,7 @@
    "en": "Menos alcance de disparo... más como un￥arcade, ¿no?",
    "src": "B010:30327",
    "carry": "exact",
-   "long": "Es más como un salón recreativo que un￥campo de tiro, ¿verdad?"
+   "long": "Es más como un salón recreativo que una￥galería de tiro, ¿verdad?"
   },
   {
    "off": 30837,
@@ -3786,7 +3789,8 @@
    "carry": "candidate_edit",
    "en_candidate": "＠黄Controller: SELECT to draw, ＠赤○＠黄 to￥fire. Mouse: right button draws,￥left fires.",
    "sim": 0.66,
-   "note": "re-adapted 2026-09-30: Saturn's START/A/C, no mouse; new PS1 wording"
+   "note": "re-adapted 2026-09-30: Saturn's START/A/C, no mouse; new PS1 wording",
+   "long": "＠黄Pulsa START en el mando para sacar el￥bláster y ＠赤Ａ＠黄 o ＠赤Ｃ＠黄 para disparar."
   },
   {
    "off": 31165,
@@ -3823,7 +3827,7 @@
   {
    "off": 31321,
    "budget": 91,
-   "en": "Estarás pronto en el campo, así que será￥mejor que te pongas al día.",
+   "en": "Pronto saldrás de misión. Más te vale￥practicar.",
    "src": "B010:30918",
    "carry": "exact"
   },
@@ -3901,7 +3905,7 @@
    "en_candidate": "A perfect run, first try!￥Impressive.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "Una puntuación perfecta en tu primer￥intento. Estoy impresionado."
+   "long": "Puntuación perfecta al primer intento.￥Estoy impresionada."
   },
   {
    "off": 31809,
@@ -3936,7 +3940,8 @@
    "budget": 45,
    "en": "¡Lo has hecho otra vez, Gillian!",
    "src": "B010:31620",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Otra vez! ¡Increíble, Gillian!"
   },
   {
    "off": 31961,
@@ -4043,7 +4048,7 @@
    "en": "Ahora aprenda a distinguir a los civiles￥de Snatcher, con calma.",
    "src": "B010:32251",
    "carry": "exact",
-   "long": "Ahora mantente tranquilo y asegúrate de￥distinguir a los civiles de los￥Snatchers."
+   "long": "Tienes buena puntería. Ahora mantén la￥calma y asegúrate de distinguir a los￥civiles de los Snatchers."
   },
   {
    "off": 32638,
@@ -4051,7 +4056,7 @@
    "en": "Ahora aprende a distinguir a los civiles￥de Snatcher, con calma.",
    "src": "B010:32332",
    "carry": "exact",
-   "long": "Ahora mantente tranquilo y asegúrate de￥distinguir a los civiles de los￥Snatchers."
+   "long": "No tienes mala puntería. Ahora mantén la￥calma y asegúrate de distinguir a los￥civiles de los Snatchers."
   },
   {
    "off": 32715,
@@ -4105,7 +4110,7 @@
    "src": "B010:32644",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Estoy preocupado por todos esos tiros￥desperdiciados. Intenta reducirlos."
+   "long": "Me preocupan todos esos disparos￥fallidos. Intenta reducirlos."
   },
   {
    "off": 33031,
@@ -4238,7 +4243,7 @@
    "en": "Lo dejaría pasar, pero disparar a￥civiles... no.",
    "src": "B010:33578",
    "carry": "rebroken",
-   "long": "Me gustaría ser suave contigo, pero no￥puedo pasar por alto que disparas a￥civiles.",
+   "long": "Me gustaría ser indulgente contigo, pero￥no puedo pasar por alto que dispares a￥civiles.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4249,7 +4254,7 @@
    "carry": "candidate_ok",
    "en_candidate": "No waste, but not impressive.￥Too many civilians hit.",
    "sim": 0.98,
-   "long": "No hay disparos desperdiciados, pero no￥estoy impresionado. Has golpeado a￥demasiados civiles."
+   "long": "No has desperdiciado disparos, pero no￥estoy impresionada. Has disparado a￥demasiados civiles."
   },
   {
    "off": 34026,
@@ -4280,7 +4285,7 @@
    "en": "¡No hay errores de fuego!",
    "src": "B010:33839",
    "carry": "exact",
-   "long": "No golpear a civiles es lo único que has￥hecho bien."
+   "long": "Madre mía. Lo único que has hecho bien￥es no disparar a los civiles."
   },
   {
    "off": 34218,
@@ -4330,7 +4335,8 @@
    "en": "Su puntería no parece mala. Primero￥trabaje en su juicio.",
    "src": "B010:34089",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No tienes mala puntería. Primero aprende￥a distinguir los blancos."
   },
   {
    "off": 34488,
@@ -4490,7 +4496,7 @@
    "en": "¡Todavía tan apasionado, el primer día!",
    "src": "B010:35112",
    "carry": "exact",
-   "long": "Trabajas muy duro, estoy impresionado y￥es tu primer día."
+   "long": "Trabajas muy duro. Estoy impresionada, y￥eso que es tu primer día."
   },
   {
    "off": 35393,
@@ -4559,7 +4565,7 @@
    "en": "(El archivo está bloqueando su",
    "src": "B010:35408",
    "carry": "exact",
-   "long": "(No puedo ver su ombligo con esa carpeta￥en el camino.)"
+   "long": "(Con esa carpeta en medio no puedo verle￥el ombligo.)"
   },
   {
    "off": 35679,
@@ -4667,7 +4673,7 @@
    "en": "¡¿Dónde estás mirando?!",
    "src": "B010:35825",
    "carry": "rebroken",
-   "long": "¿A dónde crees que estás mirando?",
+   "long": "¿Adónde crees que miras? ¡Será posible!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4751,7 +4757,7 @@
   {
    "off": 36516,
    "budget": 87,
-   "en": "Habla con él si te quedas atascado en un￥caso.",
+   "en": "Si te atascas con un caso, habla con él.￥Sabrá orientarte.",
    "src": "B010:36262",
    "carry": "candidate_ok",
    "en_candidate": "Talk to him if you get stuck on a￥case. He'll know what you should do.",
@@ -4779,7 +4785,8 @@
    "src": "B010:36419",
    "carry": "candidate_ok",
    "en_candidate": "He drinks a bit, but he's kind and￥old-fashioned. Everyone calls him￥Pops.",
-   "sim": 0.94
+   "sim": 0.94,
+   "long": "Bebe un poco, pero es amable y de la￥vieja escuela. Todos lo llaman \"el￥Viejo\"."
   },
   {
    "off": 36772,
@@ -4813,7 +4820,7 @@
    "en": "Estaba en Moscú para la Catástrofe y fue￥rescatado milagrosamente.",
    "src": "B010:36759",
    "carry": "rebroken",
-   "long": "He oído que estaba en Moscú durante la￥Catástrofe, y fue un milagro que lo￥rescataran.",
+   "long": "Harry tiene una suerte increíble. Dicen￥que estaba en Moscú durante la￥Catástrofe. Fue un milagro que lo￥rescataran.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4933,7 +4940,8 @@
    "carry": "candidate_edit",
    "en_candidate": "He's out on a case now.￥I'll introduce you when he's back,￥maybe not today. He works hard...",
    "sim": 0.87,
-   "note": "part of the PS1 line; the PS1 line's first part; 'He works hard...' is the next record; re-adapted 2026-09-30: fragment 1/2 of B010:37452 ('He works hard' next)"
+   "note": "part of the PS1 line; the PS1 line's first part; 'He works hard...' is the next record; re-adapted 2026-09-30: fragment 1/2 of B010:37452 ('He works hard' next)",
+   "long": "Parece que está investigando un caso. Te￥lo presentaré cuando vuelva, aunque￥quizá hoy no llegues a verlo."
   },
   {
    "off": 37836,
@@ -5013,7 +5021,7 @@
    "en": "No se sorprenda, la chica de Jean es la￥Catherine Gibson.",
    "src": "B010:37941",
    "carry": "exact",
-   "long": "¡No vas a creerlo! La hija de Jean es la￥Catherine Gibson!"
+   "long": "¡No te lo vas a creer! ¡La hija de Jean￥es la mismísima Catherine Gibson!"
   },
   {
    "off": 38316,
@@ -5028,7 +5036,7 @@
    "en": "¿No sabes? ¡La modelo más sexy de ahí￥fuera. ¡Está en anuncios!",
    "src": "B010:38019",
    "carry": "exact",
-   "long": "¿No la conoces? ¡Es la modelo más￥popular de la zona. ¡Está en anuncios￥todo el tiempo!"
+   "long": "¿No la conoces? ¡Es la modelo más famosa￥de la zona! Sale en anuncios a todas￥horas."
   },
   {
    "off": 38408,
@@ -5048,7 +5056,8 @@
    "carry": "candidate_edit",
    "en_candidate": "Oh dear. The kids'll￥laugh at you.",
    "sim": 0.81,
-   "note": "re-adapted 2026-09-30: new PS1 wording; そんなことじゃ (that won't do)"
+   "note": "re-adapted 2026-09-30: new PS1 wording; そんなことじゃ (that won't do)",
+   "long": "Así no vas a ninguna parte. Los jóvenes￥se reirán de ti."
   },
   {
    "off": 38488,
@@ -5353,7 +5362,7 @@
   {
    "off": 40274,
    "budget": 87,
-   "en": "Es un nuevo interceptor de 1942,￥ajustado específicamente para ti,￥Gillian.",
+   "en": "Es un Interceptor del 42 a estrenar,￥ajustado especialmente para ti, Gillian.",
    "src": "B010:39908",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -5421,7 +5430,7 @@
    "en": "Los neumáticos también tienen sellos de￥inspección.",
    "src": "B010:40310",
    "carry": "exact",
-   "long": "Los neumáticos también tienen un sello￥de inspección de servicio."
+   "long": "Los neumáticos también llevan el sello￥de la revisión. Están en buen estado."
   },
   {
    "off": 40739,
@@ -5480,7 +5489,7 @@
   {
    "off": 40932,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B010:40558",
    "carry": "exact"
   },

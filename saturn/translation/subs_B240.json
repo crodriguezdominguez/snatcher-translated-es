@@ -237,12 +237,13 @@
    "b1": 19049,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿En el siglo XXI?",
+   "en": "¡Qué locura! ¿En pleno siglo XXI?",
    "rows": [
-    "¿En el siglo XXI?"
+    "¡Qué locura! ¿En pleno siglo",
+    "XXI?"
    ],
    "rows_plain": [
-    "¿En el siglo XXI?"
+    "¡Qué locura! ¿En pleno siglo XXI?"
    ],
    "enabled": true,
    "face": [
@@ -1096,15 +1097,15 @@
    "b1": 107386,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "de la zona neutral siberiana por la décimo séptima expedición",
+   "en": "de la zona neutral de Siberia por la decimoséptima expedición",
    "rows": [
-    "de la zona neutral siberiana",
-    "por la décimo séptima",
+    "de la zona neutral de",
+    "Siberia por la decimoséptima",
     "expedición"
    ],
    "rows_plain": [
-    "de la zona neutral siberiana por la",
-    "décimo séptima expedición"
+    "de la zona neutral de Siberia por la",
+    "decimoséptima expedición"
    ],
    "enabled": true
   },
@@ -1428,14 +1429,14 @@
    "b1": 76894,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Sí, Harry es tu hijo, el tuyo y el de Jamie.",
+   "en": "Sí. Harry es hijo tuyo y de Jamie. Lo confirma el ADN.",
    "rows": [
-    "Sí, Harry es tu hijo, el",
-    "tuyo y el de Jamie."
+    "Sí. Harry es hijo tuyo y de",
+    "Jamie. Lo confirma el ADN."
    ],
    "rows_plain": [
-    "Sí, Harry es tu hijo, el tuyo y el",
-    "de Jamie."
+    "Sí. Harry es hijo tuyo y de Jamie.",
+    "Lo confirma el ADN."
    ],
    "enabled": true
   },
@@ -2328,13 +2329,14 @@
    "b1": 51626,
    "speaker": "Mika",
    "colour": 3,
-   "en": "Moscú tiene frío, ¿no es así?",
+   "en": "En Moscú hace frío, ¿no? ¿Nieva allí en invierno?",
    "rows": [
-    "Moscú tiene frío, ¿no es",
-    "así?"
+    "En Moscú hace frío, ¿no?",
+    "¿Nieva allí en invierno?"
    ],
    "rows_plain": [
-    "Moscú tiene frío, ¿no es así?"
+    "En Moscú hace frío, ¿no? ¿Nieva allí",
+    "en invierno?"
    ],
    "enabled": true,
    "face": [
@@ -2375,14 +2377,13 @@
    "b1": 36076,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "No ha neado en Neo Kobe desde hace años.",
+   "en": "Hace años que no nieva en Neo Kobe.",
    "rows": [
-    "No ha neado en Neo Kobe",
-    "desde hace años."
+    "Hace años que no nieva en",
+    "Neo Kobe."
    ],
    "rows_plain": [
-    "No ha neado en Neo Kobe desde hace",
-    "años."
+    "Hace años que no nieva en Neo Kobe."
    ],
    "enabled": true
   },
@@ -2824,15 +2825,15 @@
    "b1": 72372,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Metal, muéstranos dónde Jamie y yo fuimos rescatados.",
+   "en": "Teníamos razón. Metal, muéstranos dónde nos rescataron a Jamie y a mí.",
    "rows": [
-    "Metal, muéstranos dónde",
-    "Jamie y yo fuimos",
-    "rescatados."
+    "Teníamos razón. Metal,",
+    "muéstranos dónde nos",
+    "rescataron a Jamie y a mí."
    ],
    "rows_plain": [
-    "Metal, muéstranos dónde Jamie y yo",
-    "fuimos rescatados."
+    "Teníamos razón. Metal, muéstranos",
+    "dónde nos rescataron a Jamie y a mí."
    ],
    "enabled": true
   },
@@ -2932,14 +2933,15 @@
    "b1": 47114,
    "speaker": "Mika",
    "colour": 3,
-   "en": "¡El Snatcher dijo que iba a llevar a Jamie al Kremlin!",
+   "en": "¿El Kremlin? ¡El Snatcher dijo que iba a llevar a Jamie al Kremlin!",
    "rows": [
-    "¡El Snatcher dijo que iba a",
-    "llevar a Jamie al Kremlin!"
+    "¿El Kremlin? ¡El Snatcher",
+    "dijo que iba a llevar a",
+    "Jamie al Kremlin!"
    ],
    "rows_plain": [
-    "¡El Snatcher dijo que iba a llevar a",
-    "Jamie al Kremlin!"
+    "¿El Kremlin? ¡El Snatcher dijo que",
+    "iba a llevar a Jamie al Kremlin!"
    ],
    "enabled": true
   },
@@ -3175,12 +3177,12 @@
    "size": 4762558,
    "speaker": "Mika",
    "colour": 3,
-   "en": "¡Yo también soy un JUNKER!",
+   "en": "¡Yo también soy una JUNKER!",
    "rows": [
-    "¡Yo también soy un JUNKER!"
+    "¡Yo también soy una JUNKER!"
    ],
    "rows_plain": [
-    "¡Yo también soy un JUNKER!"
+    "¡Yo también soy una JUNKER!"
    ],
    "enabled": true,
    "face_char": 2

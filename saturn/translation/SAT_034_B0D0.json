@@ -501,7 +501,7 @@
    "en_candidate": "Oh, she was handing out samples.￥There's a videophone number here:￥＠黄55-6666＠白.",
    "sim": 0.75,
    "note": "re-adapted 2026-09-30: fragment 2/2 of B0D0:8250, own number kept",
-   "long": "¿Huh? Aquí hay un número de￥videoteléfono.＠黄 55-6677＠白?"
+   "long": "¿Eh? Aquí hay un número de￥videoteléfono. ¿＠黄55-6677＠白?"
   },
   {
    "off": 8681,
@@ -547,7 +547,8 @@
    "en": "¡Sí, el fuego!",
    "src": "B0D0:8500",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Sí! ¡FUEGO! ¡Fuuush!"
   },
   {
    "off": 8861,
@@ -729,7 +730,7 @@
    "en": "¡Eso es un buen trabajo!",
    "src": "B0D0:9422",
    "carry": "exact",
-   "long": "¿De qué estás hablando? ¡Esos son￥calzoncillos largos!"
+   "long": "¿De qué hablas? ¡Son calzoncillos￥largos! ¡Será posible!"
   },
   {
    "off": 9829,
@@ -892,7 +893,7 @@
   {
    "off": 10468,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B0D0:10098",
    "carry": "exact"
   },
@@ -1037,7 +1038,7 @@
    "en": "¿Qué tal recoger a una mujer?",
    "src": "B0D0:10649",
    "carry": "exact",
-   "long": "¿Qué tal si recoges a una mujer?"
+   "long": "¿Por qué no intentas ligar con alguna￥mujer?"
   },
   {
    "off": 11054,
@@ -1119,7 +1120,8 @@
    "budget": 21,
    "en": "¿Qué es eso?",
    "src": "B0D0:10944",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Je, je..."
   },
   {
    "off": 11343,
@@ -1315,7 +1317,7 @@
   {
    "off": 12248,
    "budget": 63,
-   "en": "Me has atrapado, tienes razón, lo￥invento.",
+   "en": "Me has pillado. Tienes razón, me lo he￥inventado.",
    "src": "B0D0:11860",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1325,7 +1327,8 @@
    "budget": 25,
    "en": "¿Se lo inventó?",
    "src": "B0D0:11921",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Se lo ha inventado? ¡Pero será...!"
   },
   {
    "off": 12336,
@@ -1455,12 +1458,13 @@
    "en": "¿Un Snatcher?",
    "src": "B0D0:12476",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Un Snatcher? ¡Aaah!"
   },
   {
    "off": 12909,
    "budget": 39,
-   "en": "＠赤FIN DE LA PARTIDA＠白?",
+   "en": "＠赤¿FIN DE LA PARTIDA?＠白",
    "src": "B0D0:12507",
    "carry": "exact"
   },
@@ -1495,7 +1499,8 @@
    "carry": "candidate_ok",
    "en_candidate": "We're done, right? Can I go now?",
    "sim": 0.97,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Ya hemos terminado, ¿no? ¿Puedo irme?"
   },
   {
    "off": 13086,
@@ -1572,7 +1577,7 @@
    "src": "B0D0:12935",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "¿Ya terminado? ¡Qué patinillo! Soy un￥hombre ocupado."
+   "long": "¿Ya está? ¡Qué tacaño! Soy un hombre muy￥ocupado."
   },
   {
    "off": 13394,
@@ -1604,7 +1609,8 @@
    "carry": "candidate_ok",
    "en_candidate": "Sorry I couldn't help. See you.",
    "sim": 0.93,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Siento no haberte ayudado. Hasta luego."
   },
   {
    "off": 13526,
@@ -1939,7 +1945,7 @@
   {
    "off": 15413,
    "budget": 75,
-   "en": "Esto es un negocio, ya sabes. Tendrás￥que hacerlo valer mi tiempo.",
+   "en": "Esto es un negocio, ¿sabes? Tendrás que￥hacer que me compense.",
    "src": "B0D0:14997",
    "carry": "exact"
   },
@@ -2168,7 +2174,7 @@
    "en": "La droga que gira por la ciudad, una cepa neuro-LSD, un fuerte tripper, se come los",
    "src": "B0D0:16301",
    "carry": "exact",
-   "long": "Es un poderoso alucinógeno, un tipo de￥neuro-LSD que daña el sistema nervioso."
+   "long": "Una droga muy popular en la ciudad. Es￥un potente alucinógeno, un tipo de￥neuro-LSD que daña el sistema nervioso."
   },
   {
    "off": 16820,
@@ -2818,7 +2824,7 @@
    "en": "Una cajera... la gente siempre se aferra￥a algo.",
    "src": "B0D0:19066",
    "carry": "exact",
-   "long": "La gente siempre necesita algo en lo que￥creer."
+   "long": "Una adivina. La gente siempre necesita￥creer en algo."
   },
   {
    "off": 19562,
@@ -2903,7 +2909,8 @@
    "en": "Esta identificación confirma toda su￥autoridad como JUNKER.",
    "src": "B0D0:19528",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien."
   },
   {
    "off": 20050,
@@ -3214,7 +3221,7 @@
   {
    "off": 21831,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B0D0:21342",
    "carry": "exact"
   },
@@ -3233,7 +3240,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0D0:21430",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -3342,7 +3349,7 @@
    "en": "No haga que suene mal, son gastos.",
    "src": "B0D0:21981",
    "carry": "rebroken",
-   "long": "No lo hagas sonar tan mal, fueron gastos￥de investigación necesarios.",
+   "long": "No lo digas así. Eran gastos necesarios￥para la investigación.",
    "note": "Saturn jp has 1 more break"
   },
   {

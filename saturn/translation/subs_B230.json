@@ -21,14 +21,14 @@
    "b1": 48286,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Tenga cuidado, no sabemos lo que hay adentro.",
+   "en": "Cuidado. No sabemos qué hay dentro. Voy a abrir.",
    "rows": [
-    "Tenga cuidado, no sabemos",
-    "lo que hay adentro."
+    "Cuidado. No sabemos qué hay",
+    "dentro. Voy a abrir."
    ],
    "rows_plain": [
-    "Tenga cuidado, no sabemos lo que",
-    "hay adentro."
+    "Cuidado. No sabemos qué hay dentro.",
+    "Voy a abrir."
    ],
    "enabled": true,
    "face": [
@@ -749,14 +749,14 @@
    "b1": 34826,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡No puede salir del cuartel general!",
+   "en": "¡No se escapará! ¡No puede salir del cuartel!",
    "rows": [
-    "¡No puede salir del",
-    "cuartel general!"
+    "¡No se escapará! ¡No puede",
+    "salir del cuartel!"
    ],
    "rows_plain": [
-    "¡No puede salir del cuartel",
-    "general!"
+    "¡No se escapará! ¡No puede salir del",
+    "cuartel!"
    ],
    "enabled": true
   },
@@ -917,12 +917,14 @@
    "b1": 22732,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Se detectó movimiento.",
+   "en": "Detecto movimiento. Está aquí dentro.",
    "rows": [
-    "Se detectó movimiento."
+    "Detecto movimiento. Está",
+    "aquí dentro."
    ],
    "rows_plain": [
-    "Se detectó movimiento."
+    "Detecto movimiento. Está aquí",
+    "dentro."
    ],
    "enabled": true
   },
@@ -1671,15 +1673,14 @@
    "size": 17102138,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Nunca he sido bueno para decirle a la gente lo que siento.",
+   "en": "Nunca he sabido expresar lo que siento. Eso es todo.",
    "rows": [
-    "Nunca he sido bueno para",
-    "decirle a la gente lo que",
-    "siento."
+    "Nunca he sabido expresar lo",
+    "que siento. Eso es todo."
    ],
    "rows_plain": [
-    "Nunca he sido bueno para decirle a",
-    "la gente lo que siento."
+    "Nunca he sabido expresar lo que",
+    "siento. Eso es todo."
    ],
    "enabled": true,
    "face_char": 4
@@ -2522,15 +2523,15 @@
    "size": 7444628,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Ahora comenzaremos la segunda fase. Para eso necesitamos la ayuda del",
+   "en": "Ahora iniciaremos la segunda fase. Para eso necesitamos la ayuda de la",
    "rows": [
-    "Ahora comenzaremos la",
-    "segunda fase. Para eso",
-    "necesitamos la ayuda del"
+    "Ahora iniciaremos la segunda",
+    "fase. Para eso necesitamos",
+    "la ayuda de la"
    ],
    "rows_plain": [
-    "Ahora comenzaremos la segunda fase.",
-    "Para eso necesitamos la ayuda del"
+    "Ahora iniciaremos la segunda fase.",
+    "Para eso necesitamos la ayuda de la"
    ],
    "enabled": true,
    "face_char": 3,
@@ -2547,12 +2548,12 @@
    "size": 7444628,
    "speaker": "Chief",
    "colour": 6,
-   "en": "doctor Lorraine.",
+   "en": "doctora Lorraine.",
    "rows": [
-    "doctor Lorraine."
+    "doctora Lorraine."
    ],
    "rows_plain": [
-    "doctor Lorraine."
+    "doctora Lorraine."
    ],
    "enabled": true,
    "face_char": 3,
@@ -3109,15 +3110,15 @@
    "size": 4754478,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "En nuestro Kremlin. Hasta entonces, se comporte bien, doctor Seed.",
+   "en": "En nuestro Kremlin. Hasta entonces, compórtese, doctor Seed.",
    "rows": [
     "En nuestro Kremlin. Hasta",
-    "entonces, se comporte bien,",
-    "doctor Seed."
+    "entonces, compórtese, doctor",
+    "Seed."
    ],
    "rows_plain": [
     "En nuestro Kremlin. Hasta entonces,",
-    "se comporte bien, doctor Seed."
+    "compórtese, doctor Seed."
    ],
    "enabled": true,
    "face_char": 9

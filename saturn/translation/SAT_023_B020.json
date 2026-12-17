@@ -429,7 +429,7 @@
   {
    "off": 9419,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B020:9279",
    "carry": "exact"
   },
@@ -733,7 +733,7 @@
    "en": "¡No puedo ver nada!",
    "src": "B020:10443",
    "carry": "rebroken",
-   "long": "¡No puedo ver nada!",
+   "long": "¡Es imposible! ¡No veo nada!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -820,7 +820,7 @@
   {
    "off": 11014,
    "budget": 73,
-   "en": "Lo sé, he practicado en el campo de￥tiro.＠Ｃ",
+   "en": "Lo sé, he practicado en la galería de￥tiro.＠Ｃ",
    "src": "B020:10884",
    "carry": "exact"
   },
@@ -1002,7 +1002,8 @@
    "en": "Estoy detectando algo cerca de Little￥John.",
    "src": "B020:11659",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Qué es esto? Detecto algo cerca de￥Little John."
   },
   {
    "off": 11860,
@@ -1010,7 +1011,8 @@
    "en": "Pensé que Little John había cerrado por￥completo.",
    "src": "B020:11722",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Creía que Little John se había apagado￥por completo."
   },
   {
    "off": 11919,
@@ -1059,7 +1061,7 @@
    "en": "Los restos de Little John están por￥todas partes.",
    "src": "B020:11982",
    "carry": "exact",
-   "long": "Los restos de Little John están￥dispersos por todas partes."
+   "long": "Los restos de Little John están￥esparcidos por todas partes. Es￥horrible."
   },
   {
    "off": 12185,
@@ -1109,7 +1111,7 @@
    "src": "B020:12284",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "＠黄Cualquier cosa puede pasar, guarda￥partidas con frecuencia a partir de￥ahora.＠白"
+   "long": "＠黄Puede pasar cualquier cosa. A partir de￥ahora, guarda a menudo.＠白"
   },
   {
    "off": 12519,
@@ -1117,7 +1119,7 @@
    "en": "Si lo pienso, no he ahorrado desde que￥llegamos.",
    "src": "B020:12369",
    "carry": "rebroken",
-   "long": "Si lo pienso, no he guardado ni una sola￥vez desde que llegamos a las ruinas de￥la fábrica.",
+   "long": "Ahora que lo pienso, no he guardado￥desde que llegamos a las ruinas de la￥fábrica.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1228,7 +1230,7 @@
    "en": "Con Gibson desaparecido, ese recuerdo es todo lo",
    "src": "B020:12993",
    "carry": "rebroken",
-   "long": "Con Gibson muerto, esa memoria es todo￥lo que tenemos que seguir.",
+   "long": "Ahora que Gibson ha muerto, esa memoria￥es nuestra única pista.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1334,7 +1336,7 @@
    "en": "Sólo las gotas y los cortocircuitos de￥Little John.",
    "src": "B020:13436",
    "carry": "exact",
-   "long": "Todo lo que oigo es el goteo del agua y￥los circuitos de Little John cortándose."
+   "long": "Solo oigo el goteo del agua y los￥cortocircuitos de Little John."
   },
   {
    "off": 13659,
@@ -1569,7 +1571,7 @@
    "en": "La sombra de Snatcher se fue por el otro￥lado.",
    "src": "B020:14587",
    "carry": "rebroken",
-   "long": "Esa figura que creíamos que era un￥Snatcher se fue por el otro lado.",
+   "long": "¿Adónde vas? La figura que creíamos que￥era un Snatcher se fue por el otro lado.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2412,7 +2414,7 @@
    "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B110:19602",
    "carry": "rebroken",
-   "long": "Esta tarjeta de identidad certifica toda￥su autoridad como JUNKER.",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien.",
    "note": "from B110; Saturn jp has 2 more breaks"
   },
   {
@@ -2661,7 +2663,7 @@
   {
    "off": 19873,
    "budget": 11,
-   "en": "¿El metal?",
+   "en": "¿Metal?",
    "src": "B020:19660",
    "carry": "exact"
   },
@@ -2749,7 +2751,7 @@
    "en": "¿El meta",
    "src": "B020:19897",
    "carry": "exact",
-   "long": "¿El metal?"
+   "long": "¿Metal?"
   },
   {
    "off": 20125,
@@ -2823,7 +2825,7 @@
    "en": "El caso tuvo toda mi atención.",
    "src": "B020:20157",
    "carry": "exact",
-   "long": "Me metí en la investigación."
+   "long": "Me absorbe tanto la investigación que se￥me olvida."
   },
   {
    "off": 20407,

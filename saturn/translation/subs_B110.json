@@ -200,13 +200,13 @@
    "b1": 86049,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Necesitamos pruebas de que Ivan es un Snatcher.",
+   "en": "Necesitamos pruebas de que Iván es un Snatcher.",
    "rows": [
     "Necesitamos pruebas de que",
-    "Ivan es un Snatcher."
+    "Iván es un Snatcher."
    ],
    "rows_plain": [
-    "Necesitamos pruebas de que Ivan es",
+    "Necesitamos pruebas de que Iván es",
     "un Snatcher."
    ],
    "enabled": true,
@@ -228,15 +228,14 @@
    "b1": 123982,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "El tiroteo ahora cuenta como defensa propia, pero...",
+   "en": "Lo de antes se considera defensa propia, pero...",
    "rows": [
-    "El tiroteo ahora cuenta",
-    "como defensa propia,",
-    "pero..."
+    "Lo de antes se considera",
+    "defensa propia, pero..."
    ],
    "rows_plain": [
-    "El tiroteo ahora cuenta como",
-    "defensa propia, pero..."
+    "Lo de antes se considera defensa",
+    "propia, pero..."
    ],
    "enabled": true,
    "face": [
@@ -390,14 +389,14 @@
    "b1": 65990,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Así que Ivan es un traficante de drogas. Eso es lo que ocultaba.",
+   "en": "Así que Iván es un traficante de drogas. Eso es lo que ocultaba.",
    "rows": [
-    "Así que Ivan es un",
+    "Así que Iván es un",
     "traficante de drogas. Eso es",
     "lo que ocultaba."
    ],
    "rows_plain": [
-    "Así que Ivan es un traficante de",
+    "Así que Iván es un traficante de",
     "drogas. Eso es lo que ocultaba."
    ],
    "enabled": true,
@@ -419,14 +418,14 @@
    "b1": 56385,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Ivan estaba usando aceite bronceador, no protector solar, cuando practicaba",
+   "en": "Iván estaba usando aceite bronceador, no protector solar, cuando practicaba",
    "rows": [
-    "Ivan estaba usando aceite",
+    "Iván estaba usando aceite",
     "bronceador, no protector",
     "solar, cuando practicaba"
    ],
    "rows_plain": [
-    "Ivan estaba usando aceite",
+    "Iván estaba usando aceite",
     "bronceador, no protector solar,",
     "cuando practicaba"
    ],
@@ -535,13 +534,13 @@
    "b1": 25285,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Parece que Ivan no es un Snatcher.",
+   "en": "Parece que Iván no es un Snatcher.",
    "rows": [
-    "Parece que Ivan no es un",
+    "Parece que Iván no es un",
     "Snatcher."
    ],
    "rows_plain": [
-    "Parece que Ivan no es un Snatcher."
+    "Parece que Iván no es un Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -582,14 +581,15 @@
    "b1": 64983,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "Sólo soy un traficante, solo manejo Liquid Sky.",
+   "en": "Solo soy un traficante. Vendo Liquid Sky y nada más. ¡Déjame en paz!",
    "rows": [
-    "Sólo soy un traficante,",
-    "solo manejo Liquid Sky."
+    "Solo soy un traficante.",
+    "Vendo Liquid Sky y nada más.",
+    "¡Déjame en paz!"
    ],
    "rows_plain": [
-    "Sólo soy un traficante, solo",
-    "manejo Liquid Sky."
+    "Solo soy un traficante. Vendo Liquid",
+    "Sky y nada más. ¡Déjame en paz!"
    ],
    "enabled": true
   },
@@ -670,14 +670,14 @@
    "b1": 67790,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, la piel de Ivan es normal. Con ese bronceado y sin melanoma,",
+   "en": "Gillian, la piel de Iván es normal. Con ese bronceado y sin melanoma,",
    "rows": [
-    "Gillian, la piel de Ivan es",
+    "Gillian, la piel de Iván es",
     "normal. Con ese bronceado y",
     "sin melanoma,"
    ],
    "rows_plain": [
-    "Gillian, la piel de Ivan es normal.",
+    "Gillian, la piel de Iván es normal.",
     "Con ese bronceado y sin melanoma,"
    ],
    "enabled": true,
@@ -794,12 +794,12 @@
    "b1": 122845,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "escanear a Ivan.",
+   "en": "escanear a Iván.",
    "rows": [
-    "escanear a Ivan."
+    "escanear a Iván."
    ],
    "rows_plain": [
-    "escanear a Ivan."
+    "escanear a Iván."
    ],
    "enabled": true
   },
@@ -814,14 +814,14 @@
    "b1": 57366,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "El escaneo está completo. Ivan Rodríguez es completamente Homo",
+   "en": "El escaneo está completo. Iván Rodríguez es completamente Homo",
    "rows": [
     "El escaneo está completo.",
-    "Ivan Rodríguez es",
+    "Iván Rodríguez es",
     "completamente Homo"
    ],
    "rows_plain": [
-    "El escaneo está completo. Ivan",
+    "El escaneo está completo. Iván",
     "Rodríguez es completamente Homo"
    ],
    "enabled": true,
@@ -979,15 +979,16 @@
    "b1": 38540,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Los buenos hombres de Narcóticos están llegando. Pronto estarán aquí.",
+   "en": "Los simpáticos de Narcóticos llegarán enseguida. Llórales a ellos.",
    "rows": [
-    "Los buenos hombres de",
-    "Narcóticos están llegando.",
-    "Pronto estarán aquí."
+    "Los simpáticos de Narcóticos",
+    "llegarán enseguida. Llórales",
+    "a ellos."
    ],
    "rows_plain": [
-    "Los buenos hombres de Narcóticos",
-    "están llegando. Pronto estarán aquí."
+    "Los simpáticos de Narcóticos",
+    "llegarán enseguida. Llórales a",
+    "ellos."
    ],
    "enabled": true,
    "face": [
@@ -1065,14 +1066,14 @@
    "b1": 47535,
    "speaker": "Ivan",
    "colour": 2,
-   "en": "|Sólo son drogas. ¡Incluso los niños las tienen!",
+   "en": "¡Solo son drogas! ¡Hasta los niños las toman!",
    "rows": [
-    "|Sólo son drogas. ¡Incluso",
-    "los niños las tienen!"
+    "¡Solo son drogas! ¡Hasta los",
+    "niños las toman!"
    ],
    "rows_plain": [
-    "|Sólo son drogas. ¡Incluso los niños",
-    "las tienen!"
+    "¡Solo son drogas! ¡Hasta los niños",
+    "las toman!"
    ],
    "enabled": true
   },
@@ -1087,14 +1088,14 @@
    "b1": 29324,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "|Así que Ivan Rodríguez no era un Snatcher en absoluto.",
+   "en": "Así que Iván Rodríguez no era un Snatcher.",
    "rows": [
-    "|Así que Ivan Rodríguez no",
-    "era un Snatcher en absoluto."
+    "Así que Iván Rodríguez no",
+    "era un Snatcher."
    ],
    "rows_plain": [
-    "|Así que Ivan Rodríguez no era un",
-    "Snatcher en absoluto."
+    "Así que Iván Rodríguez no era un",
+    "Snatcher."
    ],
    "enabled": true,
    "face": [
@@ -1115,16 +1116,16 @@
    "b1": 74754,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "|Mala suerte para él. Su cara simplemente coincidió. Eso deja a Freddy Nielsen.",
+   "en": "Mala suerte. Solo se parecía al retrato robot. Nos queda Freddy Nielsen.",
    "rows": [
-    "|Mala suerte para él. Su",
-    "cara simplemente coincidió.",
-    "Eso deja a Freddy Nielsen."
+    "Mala suerte. Solo se parecía",
+    "al retrato robot. Nos queda",
+    "Freddy Nielsen."
    ],
    "rows_plain": [
-    "|Mala suerte para él. Su cara",
-    "simplemente coincidió. Eso deja a",
-    "Freddy Nielsen."
+    "Mala suerte. Solo se parecía al",
+    "retrato robot. Nos queda Freddy",
+    "Nielsen."
    ],
    "enabled": true,
    "face": [
@@ -1145,12 +1146,12 @@
    "b1": 10635,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "|¡Ay!",
+   "en": "¡Ay!",
    "rows": [
-    "|¡Ay!"
+    "¡Ay!"
    ],
    "rows_plain": [
-    "|¡Ay!"
+    "¡Ay!"
    ],
    "enabled": true,
    "note": "line 254 (Gillian's cry after Ivan's attack) plays here too: found uncarded by the regression (satsubcheck UNCARDED); B120_c4f22 is the same line"

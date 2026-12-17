@@ -120,7 +120,7 @@
    "en": "Los pisos de Gillian, sin equivocarse.",
    "src": "B1A0:6302",
    "carry": "rebroken",
-   "long": "Este es definitivamente tu edificio,￥podemos ver tu ventana desde aquí.",
+   "long": "Este es tu edificio, Gillian. Desde aquí￥se ve la ventana de tu apartamento.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -363,7 +363,7 @@
    "en": "Salvaré nuestro progreso hasta",
    "src": "B1A0:7322",
    "carry": "exact",
-   "long": "Voy a guardar nuestro progreso hasta￥ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 7699,
@@ -609,7 +609,7 @@
    "en": "¿cedro de las",
    "src": "B1A0:8317",
    "carry": "exact",
-   "long": "Cedro de las nieves?"
+   "long": "¿Cedro de las nieves?"
   },
   {
    "off": 8682,
@@ -625,7 +625,7 @@
    "en": "Olor... algo huele. ¿Hay algo ahí?",
    "src": "B1A0:8373",
    "carry": "exact",
-   "long": "Sí, hay un olor. ¡Algo está aquí!"
+   "long": "Snif, snif. Sí, hay un olor. ¡Aquí hay￥algo!"
   },
   {
    "off": 8770,
@@ -648,7 +648,8 @@
    "budget": 47,
    "en": "¡El enemigo no puede escapar!",
    "src": "B1A0:8518",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡El enemigo no tiene escapatoria!￥¡Ánimo!"
   },
   {
    "off": 8913,
@@ -873,13 +874,13 @@
    "en": "La dueña claramente se preocupa por cómo￥se viste, el último arma de una mujer.",
    "src": "B1A0:9512",
    "carry": "rebroken",
-   "long": "Puedo deducir que su dueño es alguien￥que se preocupa mucho por cómo se viste.￥La ropa interior es el arma definitiva￥de una mujer, ya sabes.",
+   "long": "Su dueña debe de cuidar mucho su forma￥de vestir. La ropa interior es el arma￥definitiva de una mujer, ya sabes.",
    "note": "Saturn jp has 1 more break"
   },
   {
    "off": 9957,
    "budget": 93,
-   "en": "Este tipo suele usarse por mujeres￥adineradas o en profesiones como la￥modelaje.",
+   "en": "Este tipo suelen llevarlo mujeres￥adineradas o que trabajan como modelos.",
    "src": "B1A0:9595",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1032,7 +1033,7 @@
    "en_candidate": "Right! Let's sniff.￥Sniff, sniff...￥Mmm! A fine scent.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "¡Vamos a olerla! Oler, oler... ¡qué￥aroma tan delicioso!"
+   "long": "¡Bien! Vamos a olerla... Snif, snif...￥¡Mmm! ¡Qué aroma tan agradable!"
   },
   {
    "off": 10609,
@@ -1428,7 +1429,7 @@
    "en": "Me encantan estos dulces.",
    "src": "B1A0:11957",
    "carry": "exact",
-   "long": "¡Los dulces de antes! Me encantan este￥tipo."
+   "long": "¡Los caramelos de antes! Me encantan los￥de este tipo."
   },
   {
    "off": 12303,
@@ -1551,7 +1552,7 @@
   {
    "off": 12828,
    "budget": 71,
-   "en": "Estoy caliente de la ducha. ¿No puedo￥quedarme así?",
+   "en": "Tengo calor por la ducha. ¿No puedo￥quedarme así?",
    "src": "B1A0:12509",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1945,7 +1946,7 @@
    "carry": "candidate_ok",
    "en_candidate": "The hospital father found is in￥here.",
    "sim": 0.88,
-   "long": "Estoy seguro de que el hospital que￥encontró está aquí."
+   "long": "Estoy segura de que el hospital que￥encontró está en esta lista."
   },
   {
    "off": 14920,
@@ -2137,7 +2138,7 @@
   {
    "off": 15741,
    "budget": 45,
-   "en": "＠赤\"QUEEN\"＠白¿Entendido?",
+   "en": "¿＠赤\"QUEEN\"＠白? Entendido.",
    "src": "B1A0:15372",
    "carry": "exact"
   },
@@ -2349,7 +2350,7 @@
    "en": "¿Hubo alguna vez una canción como esa?",
    "src": "B1A0:16231",
    "carry": "exact",
-   "long": "...Ven a pensar en ello, ¿no había una￥canción como esa, hace mucho tiempo?"
+   "long": "Ahora que lo pienso, ¿no había una￥canción así hace mucho tiempo?"
   },
   {
    "off": 16651,
@@ -2370,7 +2371,7 @@
   {
    "off": 16729,
    "budget": 19,
-   "en": "¿Fue ahora...",
+   "en": "Era eso...",
    "src": "B1A0:16348",
    "carry": "exact"
   },
@@ -2527,7 +2528,8 @@
    "budget": 19,
    "en": "Rey, ¿es que es...",
    "src": "B1A0:16840",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Un rey, entonces..."
   },
   {
    "off": 17242,
@@ -2546,7 +2548,7 @@
    "en_candidate": "Bishop, is it...",
    "sim": 0.6,
    "note": "the Saturn's quiz option is the rook where the PS1 has the bishop",
-   "long": "Rook, ¿es que es..."
+   "long": "Una torre, entonces..."
   },
   {
    "off": 17268,
@@ -2562,7 +2564,7 @@
    "en": "Caballero, ¿es",
    "src": "B1A0:16900",
    "carry": "exact",
-   "long": "Caballero, ¿es que..."
+   "long": "Un caballo, entonces..."
   },
   {
    "off": 17294,
@@ -2720,7 +2722,7 @@
    "en": "Una pista para el hospital, ¿por qué￥otro padre llevaría una pieza de￥ajedrez?",
    "src": "B1A0:17677",
    "carry": "rebroken",
-   "long": "Es extraño que papá llevara por ahí una￥pieza de ajedrez que apreciaba.",
+   "long": "Quizá sea una pista sobre ese hospital.￥Es raro que papá llevara encima una￥pieza de ajedrez que apreciaba tanto.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2794,7 +2796,7 @@
    "en": "¡Mirando allí de nuevo!! Estás pensando pensamientos",
    "src": "B1A0:18098",
    "carry": "exact",
-   "long": "¡Estás mirando de nuevo a ese sitio￥raro!! Apuesto a que estás pensando￥cosas feas!!"
+   "long": "¡Otra vez estás mirando ahí! ¡Seguro que￥estás pensando guarradas!"
   },
   {
    "off": 18558,
@@ -2880,7 +2882,7 @@
    "en": "Si lo pienso, el neón del pachinko en Altamira se rompió, leyendo una palabra",
    "src": "B1A0:18535",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, el neón en ese￥salón de pachinko en Altamira se rompió￥y deletreó algo travieso, ¿no?",
+   "long": "Ahora que lo pienso, el letrero del￥salón de pachinko de Altamira estaba￥averiado y se leía una guarrada, ¿no?",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -3129,7 +3131,7 @@
    "en": "La pieza de ajedrez de Gibson, aludiendo￥al Hospital Queen.",
    "src": "B1A0:19744",
    "carry": "rebroken",
-   "long": "La pieza de ajedrez que llevaba Gibson.",
+   "long": "La pieza de ajedrez que llevaba Gibson.￥Señala al Hospital Queen.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -3317,7 +3319,7 @@
    "en": "Es un juego de 'Outer Heaven', un poco￥dado a los clientes regulares.",
    "src": "B1A0:20599",
    "carry": "rebroken",
-   "long": "Los partidos de \"Outer Heaven\".￥Probablemente un regalo gratis que dan a￥sus clientes habituales.",
+   "long": "Cerillas del Outer Heaven. Seguramente￥las regalan a sus clientes habituales.",
    "note": "Saturn jp has 1 more break"
   },
   {

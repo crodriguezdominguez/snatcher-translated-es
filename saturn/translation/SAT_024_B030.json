@@ -232,7 +232,7 @@
   {
    "off": 5939,
    "budget": 23,
-   "en": "＠緑 \"La Catástrofe",
+   "en": "＠緑\"La Catástrofe\"",
    "src": "B030:6574",
    "carry": "exact"
   },
@@ -250,7 +250,7 @@
    "en": "La arma biológica soviética en desarrollo, Lucifer Alpha, se filtró al aire: el peor peligro biológico de la",
    "src": "B030:6676",
    "carry": "exact",
-   "long": "＠緑Lucifer Alpha, un arma￥biológica en desarrollo por￥el ex ejército soviético,￥escapó a la atmósfera,￥causando el peor desastre￥biológico de la historia.",
+   "long": "＠緑Lucifer Alfa, un arma￥biológica en desarrollo por￥el ex ejército soviético,￥escapó a la atmósfera,￥causando el peor desastre￥biológico de la historia.",
    "note": "row 3,4 re-wrapped at 14"
   },
   {
@@ -267,7 +267,7 @@
    "en": "Seis meses después, cerca de Asia, Lucifer Alpha mutó y se volvió inofensivo.",
    "src": "B030:6864",
    "carry": "exact",
-   "long": "＠緑Seis meses después, Lucifer￥Alpha se acercaba a Asia￥cuando mutó y se volvió￥inofensivo."
+   "long": "＠緑Seis meses después, Lucifer￥Alfa se acercaba a Asia￥cuando mutó y se volvió￥inofensivo."
   },
   {
    "off": 6310,
@@ -371,7 +371,7 @@
    "en": "Los efectos secundarios de Lucifer Alpha no dejaron crecer nada allí durante medio",
    "src": "B030:7763",
    "carry": "exact",
-   "long": "＠緑Los efectos persistentes de￥Lucifer Alpha impedirán que￥las plantas o animales￥crezcan allí durante el￥próximo medio siglo."
+   "long": "＠緑Los efectos persistentes de￥Lucifer Alfa impedirán que￥las plantas o animales￥crezcan allí durante el￥próximo medio siglo."
   },
   {
    "off": 7217,
@@ -468,7 +468,7 @@
    "en": "Las víctimas eran principalmente las vulnerables, el nombre proviene de la caza de brujas medieval.",
    "src": "B030:8635",
    "carry": "exact",
-   "long": "＠緑Las víctimas suelen ser￥personas sin poder social.￥De ahí su parecido con las￥cazas de brujas medievales."
+   "long": "＠緑Las víctimas suelen ser￥personas sin poder social.￥El nombre alude a las cazas￥de brujas medievales."
   },
   {
    "off": 8105,
@@ -816,7 +816,8 @@
    "carry": "candidate_edit",
    "en_candidate": "＠緑Squad room. Computer room,￥housing the Gaudi AI.￥Tricycle parking area.",
    "sim": 0.97,
-   "note": "Saturn-only code ω kept where the jp has it (in place of the PS1's space); re-adapted 2026-09-30: new PS1 wording, ω kept between items"
+   "note": "Saturn-only code ω kept where the jp has it (in place of the PS1's space); re-adapted 2026-09-30: new PS1 wording, ω kept between items",
+   "long": "＠緑Sala de agentes.ω Sala￥informática, donde se aloja￥la IA Gaudi. Aparcamiento de￥triciclos."
   },
   {
    "off": 11292,
@@ -860,7 +861,7 @@
   {
    "off": 11547,
    "budget": 75,
-   "en": "＠緑Videofono: 256-128. Línea de￥emergencia de Snatcher.",
+   "en": "＠緑Videoteléfono: 256-128.￥Línea de emergencia de￥Snatcher.",
    "src": "B030:12182",
    "carry": "exact"
   },
@@ -1073,7 +1074,7 @@
    "en": "＠緑la armadura flexible, que se￥endurece bajo el choque,￥respalda el cuello",
    "src": "B030:13849",
    "carry": "exact",
-   "long": "＠緑Juntas, estas fibras￥proporcionan resistencia al￥calor y durabilidad."
+   "long": "＠緑Estas fibras resisten el￥calor y el desgaste. La￥armadura flexible se￥endurece al recibir presión￥o impactos"
   },
   {
    "off": 13317,
@@ -1159,7 +1160,7 @@
    "en": "El oxígeno pasa, pero el sudor y los desechos no, así que quítalo dentro de las 24 horas.",
    "src": "B030:14478",
    "carry": "exact",
-   "long": "＠緑Permite el intercambio de￥oxígeno pero bloquea la￥sudoración y la eliminación￥de desechos, por lo que debe￥ser retirado dentro de las￥24 horas."
+   "long": "＠緑Permite el intercambio de￥oxígeno, pero impide sudar y￥eliminar residuos. Debe￥retirarse antes de 24 horas."
   },
   {
    "off": 13938,
@@ -1398,7 +1399,7 @@
    "en": "＠緑Atado al control de tráfico￥de la ciudad para conducir￥automáticamente.",
    "src": "B030:16495",
    "carry": "exact",
-   "long": "＠緑Se conecta directamente con￥el sistema de gestión del￥tráfico de la ciudad para￥funcionar automáticamente."
+   "long": "＠緑Se conecta al sistema de￥tráfico de la ciudad para￥circular automáticamente. El￥conductor puede alternar￥entre el control automático￥y el manual."
   },
   {
    "off": 15957,
@@ -1436,7 +1437,7 @@
    "en": "El único arma oficial que puede matar a un Snatcher.",
    "src": "B030:16810",
    "carry": "exact",
-   "long": "＠緑El único arma de fuego￥oficialmente aprobada capaz￥de destruir a los Snatchers."
+   "long": "＠緑La única arma de fuego￥autorizada capaz de destruir￥a los Snatchers."
   },
   {
    "off": 16232,
@@ -1444,7 +1445,8 @@
    "en": "＠緑Su cuerpo está hecho de￥plástico de ingeniería￥avanzada, fibra de carbono y￥cerámica",
    "src": "B030:16867",
    "carry": "exact",
-   "note": "5 rows (box has 4)"
+   "note": "5 rows (box has 4)",
+   "long": "＠緑Está hecho de polímeros de￥alto rendimiento, fibra de￥carbono y cerámica. Es￥extremadamente ligero"
   },
   {
    "off": 16343,
@@ -1452,7 +1454,7 @@
    "en": "el agarre y el gatillo están diseñados ergonómicamente para caber en la mano del usuario.",
    "src": "B030:16978",
    "carry": "exact",
-   "long": "＠緑El agarre y el gatillo están￥diseñados ergonómicamente￥para adaptarse a la mano del￥usuario."
+   "long": "＠緑y no se deforma con los￥cambios de temperatura. La￥empuñadura y el gatillo se￥adaptan ergonómicamente a la￥mano del usuario."
   },
   {
    "off": 16436,
@@ -1498,7 +1500,7 @@
    "en": "＠緑Gira los hilos de sensores￥desde su abdomen y las￥pistolas de aguja lo que les￥toca.",
    "src": "B030:17264",
    "carry": "exact",
-   "long": "＠緑Gira una red de hilos de￥sensores desde atrás y￥dispara con su pistola de￥aguja a cualquiera que los￥toque."
+   "long": "＠緑Teje por detrás una red de￥hilos sensores y dispara￥agujas a quien los toca.￥Tiene propulsión a reacción￥y puede saltar."
   },
   {
    "off": 16746,
@@ -1664,7 +1666,7 @@
    "en": "＠緑▽3 de noviembre de 2042 Un￥anclaje de KBC es expuesto￥como un Snatcher y￥eliminado.",
    "src": "B030:18654",
    "carry": "exact",
-   "long": "＠緑El 3 de noviembre de 2042:￥Un presentador de noticias￥de KBC es expuesto como un￥Snatcher y eliminado."
+   "long": "＠緑3 de noviembre de 2042: se￥descubre que un presentador￥de KBC es un Snatcher y se￥lo elimina. Sus restos se￥autodestruyen."
   },
   {
    "off": 18136,
@@ -1672,7 +1674,7 @@
    "en": "15 de noviembre Un líder de culto es expuesto como un Raptor; se quema en un accidente durante",
    "src": "B030:18761",
    "carry": "exact",
-   "long": "＠緑15 de noviembre: El líder de￥un nuevo grupo religioso￥progresista es expuesto como￥un Snatcher."
+   "long": "＠緑15 de noviembre: se descubre￥que el líder de un nuevo￥grupo religioso progresista￥es un Snatcher. Se incendia￥en un accidente de tráfico￥durante la persecución."
   },
   {
    "off": 18233,
@@ -1680,7 +1682,7 @@
    "en": "＠緑▽20 de noviembre Un ex jefe￥de biotecnología es expuesto￥como un raptor, eliminado.",
    "src": "B030:18858",
    "carry": "exact",
-   "long": "＠緑20 de noviembre: el ex￥presidente de una empresa de￥biotecnología es expuesto￥como un Snatcher y￥eliminado."
+   "long": "＠緑20 de noviembre: el￥expresidente de una empresa￥de biotecnología resulta ser￥un Snatcher y es eliminado.￥Sus restos son robados￥durante el traslado."
   },
   {
    "off": 18334,
@@ -1780,7 +1782,8 @@
    "budget": 89,
    "en": "＠緑7%. Población no registrada￥estimada: 1,2 millones.",
    "src": "B030:19757",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Otros: 7 %. Población no￥registrada estimada: 1,2￥millones."
   },
   {
    "off": 19221,
@@ -1910,7 +1913,7 @@
    "en_candidate": "＠緑a massively parallel neuron￥computer.￥As the hub of information￥control it holds data on￥every...",
    "sim": 0.89,
    "note": "re-adapted 2026-09-30: new PS1 long",
-   "long": "＠緑como una computadora￥neuronal masivamente￥paralela capaz de procesar￥extremadamente rápido."
+   "long": "＠緑como un ordenador neuronal￥de procesamiento masivo en￥paralelo y gran velocidad.￥Como sistema central de￥información de la ciudad,"
   },
   {
    "off": 20311,
@@ -1965,7 +1968,7 @@
    "en": "También daña a la gente: la inhalación pesada causa insuficiencia respiratoria y a veces choque",
    "src": "B030:21368",
    "carry": "exact",
-   "long": "＠緑La inhalación en grandes￥cantidades causa problemas￥respiratorios y, a veces,￥puede llevar a un choque￥fatal.",
+   "long": "＠緑También perjudica a los￥humanos. Inhalarlo en￥grandes cantidades causa￥problemas respiratorios y￥puede provocar un choque￥mortal.",
    "note": "row 1 re-wrapped at 14"
   },
   {
@@ -1982,7 +1985,7 @@
    "en": "Su polen es más grande que el cedro y se parece a la nieve, de ahí su nombre.",
    "src": "B030:21540",
    "carry": "exact",
-   "long": "＠緑Su polen es más grande que￥el polen ordinario de cedro￥y se parece a la nieve, por￥lo que cedro de las nieves￥recibe su nombre."
+   "long": "＠緑Su polen es mayor que el del￥cedro común y parece nieve.￥De ahí el nombre de cedro de￥las nieves."
   },
   {
    "off": 20912,
@@ -2152,7 +2155,7 @@
    "en": "＠緑Se propaga rápidamente entre￥los jóvenes a partir de￥finales de los años 2030",
    "src": "B030:23113",
    "carry": "exact",
-   "long": "＠緑Su uso se ha extendido￥rápidamente entre los￥jóvenes desde finales de los￥años 2030"
+   "long": "＠緑Su consumo se extendió entre￥los jóvenes a finales de la￥década de 2030. Inhibe la￥liberación de sustancias￥químicas cerebrales y su uso￥prolongado"
   },
   {
    "off": 22521,
@@ -2160,7 +2163,7 @@
    "en": "la tolerancia se construye; dejar de fumar puede dejar los nervios",
    "src": "B030:23228",
    "carry": "exact",
-   "long": "＠緑Dejar de usarlo puede causar￥una falla del sistema￥nervioso central."
+   "long": "＠緑genera tolerancia. Dejar de￥consumirlo puede causar un￥fallo del sistema nervioso￥central."
   },
   {
    "off": 22590,
@@ -2265,7 +2268,7 @@
   {
    "off": 23329,
    "budget": 49,
-   "en": "＠緑Un tren de motor￥superconductor.",
+   "en": "＠緑Un tren con motor lineal￥superconductor.",
    "src": "B030:24036",
    "carry": "exact"
   },
@@ -2275,7 +2278,7 @@
    "en": "Llevaron la ciudad cuarenta años, luego cerraron a medida que el Sur se convirtió en barrios pobres y el",
    "src": "B030:24085",
    "carry": "exact",
-   "long": "＠緑Sirvió a la ciudad durante￥cuarenta años después de la￥guerra, pero fue￥descontinuado cuando el Sur￥se convirtió en un barrio￥pobre y el Sistema￥Automático de Tráfico asumió￥el control.",
+   "long": "＠緑Prestó servicio durante￥cuarenta años tras la￥guerra. Dejó de funcionar￥cuando el sur se empobreció￥y se implantó el Sistema￥Automático de Tráfico.",
    "note": "row 1 re-wrapped at 14"
   },
   {
@@ -2381,7 +2384,7 @@
    "en": "\"Taxi\" significa normalmente los vehículos no tripulados y controlados por computadora del sistema automático; sin",
    "src": "B030:24970",
    "carry": "exact",
-   "long": "＠緑Los taxis ordinarios son￥vehículos sin conductor￥controlados por el Sistema￥de Tráfico Automático."
+   "long": "＠緑Los taxis normales circulan￥sin conductor, controlados￥por el Sistema Automático de￥Tráfico. Para viajar hay que￥acreditar la ciudadanía."
   },
   {
    "off": 24378,
@@ -2398,7 +2401,7 @@
    "en": "Así que los inmigrantes e ilegales, se dice que el 25% de la gente, no pueden usar taxis no tripulados.",
    "src": "B030:25184",
    "carry": "exact",
-   "long": "＠緑Se dice que los inmigrantes￥y las personas que entraron￥ilegalmente, suponen más del￥25% de la población de la￥ciudad, por lo tanto no￥pueden usar taxis sin￥conductor.",
+   "long": "＠緑Se calcula que los￥inmigrantes y las personas￥sin permiso de residencia￥superan el 25 % de la￥población. Por eso, no￥pueden usar taxis sin￥conductor.",
    "note": "row 1,2,3,4 re-wrapped at 14"
   },
   {
@@ -2757,7 +2760,7 @@
    "en": "Un dispositivo que graba sueños de las ondas cerebrales, haciendo ver, oír, saborear y",
    "src": "B030:28187",
    "carry": "exact",
-   "long": "＠緑Un dispositivo que registra￥sueños, utiliza señales de￥ondas cerebrales y otros￥datos para reconstruir y￥grabar vistas, sonidos,￥gustos, tacto y otras￥sensaciones."
+   "long": "＠緑Dispositivo que graba￥sueños. Reconstruye￥imágenes, sonidos, sabores y￥otras sensaciones a partir￥de las ondas cerebrales y￥otros datos."
   },
   {
    "off": 27571,
@@ -2884,7 +2887,7 @@
    "en": "Cambiar el software cambia el juego; últimamente el software kabuki y noh también han atraído a multitudes.",
    "src": "B030:29171",
    "carry": "exact",
-   "long": "＠緑Los programas de arte￥tradicional como el kabuki y￥el noh se han vuelto￥populares recientemente."
+   "long": "＠緑Cambiar el programa permite￥representar distintos￥espectáculos. Últimamente se￥han popularizado los de￥artes tradicionales, como el￥kabuki y el noh."
   },
   {
    "off": 28571,
@@ -2938,7 +2941,7 @@
    "en": "Apareció por primera vez en un anuncio con otro propósito; la prensa se apoderó de él y un boom siguió.",
    "src": "B030:29644",
    "carry": "exact",
-   "long": "＠緑Aparecieron por primera vez￥en un comercial con un￥propósito diferente."
+   "long": "＠緑Aparecieron en un anuncio￥con otro propósito. Después,￥la atención de los medios￥desató la fiebre por las￥mascotas-bolso."
   },
   {
    "off": 29048,
@@ -3067,7 +3070,7 @@
    "en_candidate": "＠緑With the sea polluted, a new￥surfing built on￥aerodynamics captured the￥city's surfers.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "＠緑Con los mares de la ciudad￥contaminados, esta nueva￥forma de surf basada en la￥aerodinámica ha excitado a￥una nueva generación de￥surfistas."
+   "long": "＠緑La contaminación del mar ha￥impulsado esta nueva￥modalidad de surf, basada en￥la aerodinámica, que￥entusiasma a una nueva￥generación de surfistas."
   },
   {
    "off": 29888,
@@ -3075,7 +3078,7 @@
    "en": "El surf aéreo solo necesita protectores, una tabla de surf y un simple sistema de ondas de aire para",
    "src": "B030:30599",
    "carry": "exact",
-   "long": "＠緑Todo lo que se necesita es￥equipo de protección, una￥tabla de surf de aire y un￥simple generador de ondas de￥aire, llamado Sistema de￥Ondas de Aire,",
+   "long": "＠緑Solo hacen falta￥protecciones, una tabla de￥surf aéreo y un generador de￥ondas de aire, llamado￥Sistema de Ondas Aéreas,",
    "note": "row 2,3,4 re-wrapped at 14"
   },
   {
@@ -3115,7 +3118,7 @@
    "en": "Un deporte montado en el caballo de dragón alado, creado por la unión de",
    "src": "B030:30916",
    "carry": "exact",
-   "long": "＠緑Un deporte que involucra￥montar caballos con alas￥genéticamente modificadas￥llamados Caballos Dragón."
+   "long": "＠緑Deporte que consiste en￥montar caballos alados￥modificados genéticamente,￥llamados caballos dragón."
   },
   {
    "off": 30282,
@@ -3298,7 +3301,7 @@
    "en": "＠緑En esta era de la￥información, borrar esos￥datos niega tu existencia￥social, y sus números...",
    "src": "B030:32441",
    "carry": "exact",
-   "long": "＠緑En la sociedad altamente￥informática de hoy, borrar￥los registros personales￥significa renunciar a la￥identidad social"
+   "long": "＠緑En la sociedad informatizada￥actual, borrar los datos￥personales supone renunciar￥a la identidad social. El￥número creciente de Freemen"
   },
   {
    "off": 31837,
@@ -3306,7 +3309,7 @@
    "en": "pesa sobre el orden público y el trabajo en los lugares.",
    "src": "B030:32550",
    "carry": "exact",
-   "long": "＠緑la situación de los￥trabajadores en el mercado￥de trabajo ha causado graves￥problemas en algunos￥sectores, en particular en￥lo que se refiere a la￥seguridad pública y el￥empleo."
+   "long": "＠緑ha causado graves problemas￥en varios ámbitos, sobre￥todo en la seguridad pública￥y el empleo."
   },
   {
    "off": 31896,
@@ -3369,7 +3372,7 @@
    "en": "Así que los chinos se convirtieron en los segundos después de los japoneses, pero su nivel de vida era bajo,",
    "src": "B030:33124",
    "carry": "exact",
-   "long": "＠緑Como resultado, los chinos￥se convirtieron en el￥segundo grupo de población￥más grande de la ciudad￥después de los japoneses"
+   "long": "＠緑Así, los chinos se￥convirtieron en el segundo￥grupo de población tras los￥japoneses. Su nivel de vida￥sigue siendo bajo y la￥mayoría"
   },
   {
    "off": 32520,
@@ -3377,7 +3380,7 @@
    "en": "se vieron obligados a vivir en los barrios",
    "src": "B030:33233",
    "carry": "exact",
-   "long": "＠緑no tienen más remedio que￥vivir en los barrios bajos￥del sur."
+   "long": "＠緑no tiene más remedio que￥vivir en los barrios bajos￥del sur."
   },
   {
    "off": 32573,
@@ -3385,7 +3388,7 @@
    "en": "Muchos migrantes chinos se molestan de esto; la mayoría se convirtieron en una fuerza clandestina, más allá del",
    "src": "B030:33286",
    "carry": "exact",
-   "long": "＠緑La mayoría se han unido a￥grupos clandestinos,￥formando una sociedad más￥allá del alcance de las￥autoridades."
+   "long": "＠緑Muchos inmigrantes chinos￥están resentidos por esta￥situación. La mayoría se une￥a grupos clandestinos y￥forma una sociedad fuera del￥alcance de las autoridades."
   },
   {
    "off": 32686,

@@ -799,7 +799,7 @@
    "en": "El viejo de la casa de Ivan, su número￥era...",
    "src": "B060:8335",
    "carry": "rebroken",
-   "long": "¿Cuál era el número de ese anciano fuera￥de la casa de Ivan?",
+   "long": "¿Cuál era el número de ese anciano fuera￥de la casa de Iván?",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1141,7 +1141,7 @@
    "en": "Sólo un eco.",
    "src": "B060:9631",
    "carry": "exact",
-   "long": "Acabas de repetirlo a mí."
+   "long": "Solo has repetido lo que he dicho."
   },
   {
    "off": 11446,
@@ -1180,7 +1180,8 @@
    "budget": 33,
    "en": "Esa es una elección oscura, pero",
    "src": "B060:9680",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una respuesta poco conocida, pero"
   },
   {
    "off": 11513,
@@ -1313,7 +1314,7 @@
    "en": "Cuidado con tu salud.",
    "src": "B060:9929",
    "carry": "exact",
-   "long": "Tenga cuidado de no atraparlo."
+   "long": "Cuidado, no se te vaya a pegar."
   },
   {
    "off": 11752,
@@ -1423,7 +1424,7 @@
    "en": "¡No rompas tu palabra! ¡Ven ahora!!",
    "src": "B060:10265",
    "carry": "rebroken",
-   "long": "¡No me hagas esperar esta vez! Ven aquí!",
+   "long": "¡Esta vez no me dejes plantado! ¡Ven￥aquí!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1476,7 +1477,7 @@
    "src": "B060:10508",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Huh? Bueno, soy un hombre bien leído."
+   "long": "¿Eh? Bueno, soy un hombre culto."
   },
   {
    "off": 12352,
@@ -1664,7 +1665,7 @@
   {
    "off": 13186,
    "budget": 41,
-   "en": "Oh, Jamie? Has contestado.",
+   "en": "¿Jamie? Has contestado.",
    "src": "B060:11365",
    "carry": "exact"
   },
@@ -1733,7 +1734,7 @@
    "en": "Lo siento, estaba tan solo que no podía",
    "src": "B060:11544",
    "carry": "exact",
-   "long": "Lo siento, estaba tan solo que no podía￥soportarlo."
+   "long": "Lo siento. Me sentía tan sola que no￥podía soportarlo."
   },
   {
    "off": 13414,
@@ -1774,7 +1775,8 @@
    "carry": "candidate_ok",
    "en_candidate": "I'm on my way out, Gillian. I have￥to hang up. Sorry.",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Tengo que salir, Gillian. Debo colgar.￥Lo siento."
   },
   {
    "off": 13665,
@@ -1848,7 +1850,7 @@
    "carry": "candidate_ok",
    "en_candidate": "I don't care if my memory never￥comes back, Jamie. I want us to￥start over!",
    "sim": 0.97,
-   "long": "No me importa si mi memoria nunca￥vuelve, Jamie. ¡Quiero que comenzemos de￥nuevo!"
+   "long": "Me da igual no recuperar nunca la￥memoria, Jamie. ¡Volvamos a empezar!"
   },
   {
    "off": 14068,
@@ -1867,7 +1869,8 @@
    "en": "Podemos crear nuevos recuerdos, Jamie.",
    "src": "B060:12354",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Podemos crear nuevos recuerdos, Jamie!￥¡Juntos!"
   },
   {
    "off": 14218,
@@ -2136,7 +2139,7 @@
    "en_candidate": "Jamie, better not go out at night.￥Snatchers are about... it's risky.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "Quédate en casa por la noche, Jamie. Es￥cuando salen los Snatchers."
+   "long": "Quédate en casa por la noche, Jamie. Los￥Snatchers salen a esas horas. Es￥peligroso."
   },
   {
    "off": 15548,
@@ -2144,7 +2147,8 @@
    "en": "No secuestrarían a alguien como yo. Solo￥atacan a VIP, ¿verdad?",
    "src": "B060:13717",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "Estaré bien. No suplantarían a alguien￥como yo. Solo van a por personas￥influyentes, ¿no?"
   },
   {
    "off": 15643,
@@ -2225,7 +2229,8 @@
    "budget": 29,
    "en": "¿Qué pasa?",
    "src": "B060:14191",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pasa? Dímelo."
   },
   {
    "off": 16059,
@@ -2238,7 +2243,7 @@
   {
    "off": 16100,
    "budget": 35,
-   "en": "Altamira? No, nunca.",
+   "en": "¿Altamira? No, nunca.",
    "src": "B060:14261",
    "carry": "exact"
   },
@@ -2696,7 +2701,7 @@
    "en": "Nunca se sabe. Me gustan los hombres mayores",
    "src": "B060:16434",
    "carry": "exact",
-   "long": "Los hombres mayores me atraen ahora."
+   "long": "Nunca se sabe. Últimamente me atraen los￥hombres mayores."
   },
   {
    "off": 18349,
@@ -2720,7 +2725,7 @@
    "en": "Jamie, ¿qué sueñas últimamente?",
    "src": "B060:16547",
    "carry": "exact",
-   "long": "¿De qué has estado soñando, Jamie?"
+   "long": "¿Con qué sueñas, Jamie? ¿Sigues teniendo￥aquel sueño?"
   },
   {
    "off": 18470,
@@ -2942,7 +2947,7 @@
   {
    "off": 19279,
    "budget": 39,
-   "en": "¡Apúrate, Jamie! Vamos.",
+   "en": "¡Date prisa, Jamie! ¡Vamos!",
    "src": "B060:17393",
    "carry": "exact"
   },
@@ -3201,7 +3206,7 @@
    "en": "¡Tú idiota, por supuesto que",
    "src": "B060:18272",
    "carry": "exact",
-   "long": "¡Tú idiota, por supuesto que no!"
+   "long": "¡Idiota! ¡Claro que no!"
   },
   {
    "off": 20197,
@@ -3842,7 +3847,7 @@
    "en": "No es necesario esta temporada.",
    "src": "B060:21117",
    "carry": "exact",
-   "long": "Protector solar? No lo necesitas esta￥época del año."
+   "long": "¿Protector solar? No hace falta en esta￥época del año."
   },
   {
    "off": 23096,

@@ -149,7 +149,7 @@
    "en": "¡Dale del camino! ¡No se interponga en￥el camino!",
    "src": "B0E0:6303",
    "carry": "exact",
-   "long": "¿Por qué estás parado en medio de la￥carretera?"
+   "long": "¡Eh, muévete! ¿Por qué te paras en medio￥de la calle?"
   },
   {
    "off": 6791,
@@ -180,7 +180,8 @@
    "carry": "candidate_edit",
    "en_candidate": "Who's blocking the street? Get￥moving, country boy!",
    "sim": 0.99,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the punctuation as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after 誰や！"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the punctuation as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after 誰や！",
+   "long": "¡Eh, tú!ω ¿Qué haces ahí embobado?￥Estás estorbando. ¡Muévete, paleto!"
   },
   {
    "off": 6925,
@@ -350,7 +351,7 @@
    "en": "¿Qué",
    "src": "B0E0:7095",
    "carry": "exact",
-   "long": "¿Símbolo"
+   "long": "Símbolo"
   },
   {
    "off": 7549,
@@ -723,7 +724,8 @@
    "en": "Una mosca.",
    "src": "B0E0:8991",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Una mosca. Maldita sea."
   },
   {
    "off": 9489,
@@ -744,14 +746,14 @@
   {
    "off": 9589,
    "budget": 25,
-   "en": "Hágalo el último.",
+   "en": "Que sea el último.",
    "src": "B0E0:9112",
    "carry": "exact"
   },
   {
    "off": 9614,
    "budget": 49,
-   "en": "¡Vamos, cucarachas!",
+   "en": "¡Vamos, cucaracha! ¡Gira!",
    "src": "B0E0:9137",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -811,7 +813,8 @@
    "en": "¡Aquí viene!",
    "src": "B0E0:9356",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Ahí viene! ¿Qué tal?"
   },
   {
    "off": 9868,
@@ -904,7 +907,7 @@
    "en": "Las ruinas, y ahora esto... tienes un vínculo con las",
    "src": "B0E0:9777",
    "carry": "exact",
-   "long": "Primero las ruinas de la fábrica, ahora￥esto."
+   "long": "Primero en la fábrica y ahora aquí. Está￥claro que las moscas te siguen, Gillian."
   },
   {
    "off": 10304,
@@ -1012,7 +1015,7 @@
   {
    "off": 10564,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B0E0:10082",
    "carry": "exact"
   },
@@ -1037,7 +1040,8 @@
    "budget": 43,
    "en": "¿Cómo está la máscara?",
    "src": "B0E0:10183",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué tal la máscara? ¿Te alegras de￥haberla comprado?"
   },
   {
    "off": 10710,
@@ -1051,12 +1055,13 @@
    "budget": 95,
    "en": "Gracias por ir de compras con nosotros.",
    "src": "B0E0:10241",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Gracias por comprar en nuestras tiendas.￥Aquí, en Joy Division..."
   },
   {
    "off": 10820,
    "budget": 67,
-   "en": "Anuncio del cliente. ¿Podría el cliente￥de Okamoto...",
+   "en": "Aviso para los clientes. Se ruega al￥cliente de Okamoto...",
    "src": "B0E0:10336",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1296,7 +1301,8 @@
    "carry": "candidate_edit",
    "en_candidate": "Look! Replica Moai and Koitsu masks.￥They're beautifully made.",
    "sim": 0.99,
-   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the punctuation as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after !"
+   "note": "the PS1 line plus the Saturn-only code ω (0x7d2a); Saturn-only code ω kept after the punctuation as in the jp; re-adapted 2026-09-30: new PS1 wording, ω kept after !",
+   "long": "¡Mira!ω Réplicas de las máscaras de￥Moai y Koitsu. Están muy bien hechas."
   },
   {
    "off": 12277,
@@ -1458,7 +1464,7 @@
   {
    "off": 13368,
    "budget": 37,
-   "en": "Oh, eso? Es un video porno.",
+   "en": "¿Eso? Es un vídeo porno.",
    "src": "B0E0:12848",
    "carry": "exact"
   },
@@ -1539,7 +1545,7 @@
   {
    "off": 13858,
    "budget": 105,
-   "en": "Parecía estar observando a alguien.￥Cuando lo pensé, seguía preguntando por￥el protector solar.",
+   "en": "Parecía vigilar a alguien. Ahora que lo￥pienso, no paraba de preguntar por el￥protector solar.",
    "src": "B0E0:13330",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -1657,7 +1663,7 @@
   {
    "off": 14490,
    "budget": 107,
-   "en": "Ya veo, sabes lo que quieres. ＠赤EL Outer￥Heaven＠白 es un popular bar de disfraces.",
+   "en": "Ya veo que sabes del tema. El ＠赤Outer￥Heaven＠白 es un bar de disfraces muy￥popular.",
    "src": "B0E0:13948",
    "carry": "rebroken",
    "note": "Saturn jp has 2 more breaks"
@@ -1920,7 +1926,8 @@
    "budget": 41,
    "en": "¿Una máscara para toda la cara?",
    "src": "B0E0:15467",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Una máscara que cubra toda la cara?￥¿Cuál quieres?"
   },
   {
    "off": 16072,
@@ -2359,7 +2366,7 @@
    "en": "El mejor no es el videofono aquí.... Esta es una tienda de",
    "src": "B0E0:17261",
    "carry": "exact",
-   "long": "Una llamada por videoteléfono aquí sería￥una mala idea."
+   "long": "No conviene hacer una videollamada aquí.￥Estamos en una tienda del mercado negro."
   },
   {
    "off": 17888,
@@ -2426,7 +2433,7 @@
    "en": "¿Se ha vuelto loco el mundo?",
    "src": "B0E0:17609",
    "carry": "rebroken",
-   "long": "¿Se ha vuelto loco el mundo?",
+   "long": "¿Se ha vuelto loco el mundo? ¡Se vende￥de maravilla en pleno invierno!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2435,7 +2442,7 @@
    "en": "A ＠赤Doctor chino＠白 vino el otro día, compró￥todas mis￥acciones.",
    "src": "B0E0:17672",
    "carry": "rebroken",
-   "long": "Un＠赤 doctor chino＠白 vino el otro día y se￥llevó toda nuestra stock.",
+   "long": "Un ＠赤médico chino＠白 vino el otro día y se￥llevó todas las existencias.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2860,7 +2867,7 @@
   {
    "off": 20767,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B0E0:20135",
    "carry": "exact"
   },
@@ -2879,7 +2886,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0E0:20223",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2939,7 +2946,8 @@
    "budget": 39,
    "en": "Lo sé. ¡Por supuesto!",
    "src": "B0E0:20546",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Lo sé. (¡Ni de broma!)"
   },
   {
    "off": 21225,

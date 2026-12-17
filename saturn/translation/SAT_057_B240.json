@@ -26,7 +26,7 @@
    "en": "Fracción en la",
    "carry": "new",
    "note": "quiz answer (list label)",
-   "long": "Abertura frontal"
+   "long": "Ranura en la frente"
   },
   {
    "off": 4292,
@@ -283,7 +283,7 @@
    "en": "Irónico, que el agujero de ozono debería ayudar a la humanidad",
    "src": "B240:5220",
    "carry": "rebroken",
-   "long": "La destrucción de la capa de ozono ayudó￥a la humanidad.",
+   "long": "Qué ironía. La destrucción de la capa de￥ozono acabó ayudando a la humanidad.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -323,7 +323,7 @@
    "en": "Sí. Ellos usaron el ＠赤túnel＠白 de la vieja￥línea de tubos para moverse.",
    "src": "B240:5389",
    "carry": "rebroken",
-   "long": "Correcto, viajaron a través del￥＠赤túneles subterráneos＠白 de la línea de tubo￥abandonada.",
+   "long": "Exacto. Viajaban por los ＠赤túneles￥subterráneos＠白 del antiguo tren tubular.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -737,7 +737,7 @@
    "en": "Sólo la cuenca del río Ina ha confirmado￥que hay cedro de las nieves en la ciudad￥ahora.",
    "src": "B240:6901",
    "carry": "rebroken",
-   "long": "El único crecimiento confirmado de cedro￥de las nieves en la ciudad es a lo largo￥del río Ina.",
+   "long": "En la ciudad solo se ha confirmado la￥presencia de cedro de las nieves junto￥al río Ina. En las demás zonas se￥eliminó por su peligrosidad.",
    "note": "Saturn jp has 1 more break"
   },
   {

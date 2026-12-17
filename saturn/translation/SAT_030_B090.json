@@ -25,7 +25,8 @@
    "budget": 31,
    "en": "- Soy un archivo falso.",
    "src": "B090:20",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Soy un archivo de prueba. ¡Vaya!"
   },
   {
    "off": 53,

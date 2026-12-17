@@ -152,13 +152,14 @@
    "b1": 30471,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Métal, revisa los frenos! ¡Rápido!",
+   "en": "¡Metal, comprueba los frenos! ¡Rápido!",
    "rows": [
-    "¡Métal, revisa los frenos!",
-    "¡Rápido!"
+    "¡Metal, comprueba los",
+    "frenos! ¡Rápido!"
    ],
    "rows_plain": [
-    "¡Métal, revisa los frenos! ¡Rápido!"
+    "¡Metal, comprueba los frenos!",
+    "¡Rápido!"
    ],
    "enabled": true
   },
@@ -218,13 +219,13 @@
    "b1": 39350,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "¡No te preocupes, haz algo, Gillian!",
+   "en": "¡Olvídate de eso! ¡Haz algo, Gillian!",
    "rows": [
-    "¡No te preocupes, haz",
-    "algo, Gillian!"
+    "¡Olvídate de eso! ¡Haz algo,",
+    "Gillian!"
    ],
    "rows_plain": [
-    "¡No te preocupes, haz algo,",
+    "¡Olvídate de eso! ¡Haz algo,",
     "Gillian!"
    ],
    "enabled": true
@@ -240,14 +241,15 @@
    "size": 4539498,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡A la mierda! ¡Métal, pon los pies en mi señal!",
+   "en": "¡A la mierda! ¡Metal, saca los pies cuando te dé la señal!",
    "rows": [
-    "¡A la mierda! ¡Métal, pon",
-    "los pies en mi señal!"
+    "¡A la mierda! ¡Metal, saca",
+    "los pies cuando te dé la",
+    "señal!"
    ],
    "rows_plain": [
-    "¡A la mierda! ¡Métal, pon los pies",
-    "en mi señal!"
+    "¡A la mierda! ¡Metal, saca los pies",
+    "cuando te dé la señal!"
    ],
    "enabled": true,
    "face_char": 1
@@ -480,13 +482,13 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "¡Salta hacia aquí, Gillian!",
+   "en": "¡Salta aquí, Gillian! ¡Deprisa!",
    "rows": [
-    "¡Salta hacia aquí,",
-    "Gillian!"
+    "¡Salta aquí, Gillian!",
+    "¡Deprisa!"
    ],
    "rows_plain": [
-    "¡Salta hacia aquí, Gillian!"
+    "¡Salta aquí, Gillian! ¡Deprisa!"
    ],
    "enabled": true,
    "face_char": 7
@@ -609,14 +611,14 @@
    "size": 4539498,
    "speaker": "Randam",
    "colour": 3,
-   "en": "¡Está bien, Gillian, es tu turno. ¡Mantén el rumbo!",
+   "en": "¡Bien, Gillian! ¡Te toca! ¡Mantén el rumbo!",
    "rows": [
-    "¡Está bien, Gillian, es tu",
-    "turno. ¡Mantén el rumbo!"
+    "¡Bien, Gillian! ¡Te toca!",
+    "¡Mantén el rumbo!"
    ],
    "rows_plain": [
-    "¡Está bien, Gillian, es tu turno.",
-    "¡Mantén el rumbo!"
+    "¡Bien, Gillian! ¡Te toca! ¡Mantén el",
+    "rumbo!"
    ],
    "enabled": true,
    "face_char": 7
@@ -868,14 +870,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "En 2030 para ampliar sus instalaciones subterráneas.",
+   "en": "En 2030, para ampliar las instalaciones subterráneas. Así es.",
    "rows": [
-    "En 2030 para ampliar sus",
-    "instalaciones subterráneas."
+    "En 2030, para ampliar las",
+    "instalaciones subterráneas.",
+    "Así es."
    ],
    "rows_plain": [
-    "En 2030 para ampliar sus",
-    "instalaciones subterráneas."
+    "En 2030, para ampliar las",
+    "instalaciones subterráneas. Así es."
    ],
    "enabled": true,
    "face_char": 13
@@ -914,15 +917,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "La construcción subterránea es inusual en Neo Kobe.",
+   "en": "Construir bajo tierra es raro en Neo Kobe. Por eso quedó registrado.",
    "rows": [
-    "La construcción",
-    "subterránea es inusual en",
-    "Neo Kobe."
+    "Construir bajo tierra es",
+    "raro en Neo Kobe. Por eso",
+    "quedó registrado."
    ],
    "rows_plain": [
-    "La construcción subterránea es",
-    "inusual en Neo Kobe."
+    "Construir bajo tierra es raro en Neo",
+    "Kobe. Por eso quedó registrado."
    ],
    "enabled": true,
    "face_char": 13
@@ -1148,15 +1151,16 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Si alcanzamos este hospital, podemos detener su avance.",
+   "en": "Si acabamos con ese hospital, frenaremos su avance. ¡Es aquí, Metal!",
    "rows": [
-    "Si alcanzamos este",
-    "hospital, podemos detener",
-    "su avance."
+    "Si acabamos con ese",
+    "hospital, frenaremos su",
+    "avance. ¡Es aquí, Metal!"
    ],
    "rows_plain": [
-    "Si alcanzamos este hospital,",
-    "podemos detener su avance."
+    "Si acabamos con ese hospital,",
+    "frenaremos su avance. ¡Es aquí,",
+    "Metal!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1236,13 +1240,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Es un trabajo peligroso, ¿verdad?",
+   "en": "Es un trabajo peligroso, ¿verdad? Quiero que vuelvas sano y salvo.",
    "rows": [
     "Es un trabajo peligroso,",
-    "¿verdad?"
+    "¿verdad? Quiero que vuelvas",
+    "sano y salvo."
    ],
    "rows_plain": [
-    "Es un trabajo peligroso, ¿verdad?"
+    "Es un trabajo peligroso, ¿verdad?",
+    "Quiero que vuelvas sano y salvo."
    ],
    "enabled": true,
    "face_char": 13
@@ -1506,12 +1512,12 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "¿No lo hizo?",
+   "en": "¿Vas a dejarlo así?",
    "rows": [
-    "¿No lo hizo?"
+    "¿Vas a dejarlo así?"
    ],
    "rows_plain": [
-    "¿No lo hizo?"
+    "¿Vas a dejarlo así?"
    ],
    "enabled": true,
    "face_char": 5

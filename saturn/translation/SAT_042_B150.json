@@ -64,7 +64,8 @@
    "en": "Encuentra a Catherine, Gillian.",
    "src": "B150:9661",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Encuentra a Catherine, Gillian. Cueste￥lo que cueste."
   },
   {
    "off": 13356,
@@ -104,7 +105,7 @@
    "en": "Gillian, JUNKER te conviene ahora, tus￥ojos se han afilado.",
    "src": "B150:9756",
    "carry": "rebroken",
-   "long": "Te estás convirtiendo en un verdadero￥JUNKER, Gillian.",
+   "long": "Te estás convirtiendo en todo un JUNKER,￥Gillian. Tienes una mirada más decidida.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -204,7 +205,7 @@
    "en": "¡Cuidado, Gillian, no busques descuidadamente a la",
    "src": "B150:10124",
    "carry": "exact",
-   "long": "Tenga cuidado, Gillian, no vaya a￥examinar a la gente tan descuidadamente."
+   "long": "Ten cuidado, Gillian. No vayas por ahí￥examinando a la gente sin más."
   },
   {
    "off": 13825,
@@ -228,7 +229,8 @@
    "en": "Explotan la confianza de la gente entre￥sí.",
    "src": "B150:10249",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "Se aprovechan de la confianza que￥tenemos en los demás. No lo olvides."
   },
   {
    "off": 13964,
@@ -267,7 +269,7 @@
    "en": "¡Por supuesto, qué piso es este!",
    "src": "B150:10526",
    "carry": "exact",
-   "long": "¿En qué piso crees que estamos?"
+   "long": "¡Claro que no! ¿En qué piso crees que￥estamos?"
   },
   {
    "off": 14219,
@@ -284,7 +286,7 @@
    "en": "¡Esta pintura es especial!",
    "src": "B150:10596",
    "carry": "rebroken",
-   "long": "Esa pintura es especial. ¡No la toques!",
+   "long": "¡Para! Ese cuadro es especial. ¡No lo￥toques!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -323,7 +325,8 @@
    "en": "Ahora eres un JUNKER de pleno derecho,￥Gillian.",
    "src": "B150:10753",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Ya eres un JUNKER de pleno derecho,￥Gillian. No me queda nada que enseñarte."
   },
   {
    "off": 14506,
@@ -383,7 +386,7 @@
    "en": "Las ruedas, eh...",
    "src": "B150:11101",
    "carry": "exact",
-   "long": "No me gusta esa comparación."
+   "long": "¿Ruedines? No me gusta esa comparación."
   },
   {
    "off": 14794,
@@ -546,7 +549,7 @@
    "en": "Tu esposa estrangulada trabaja en \"Kobe￥Pharmaceutical\", ¿no?",
    "src": "B150:11874",
    "carry": "rebroken",
-   "long": "Tu esposa trabaja en el Instituto de￥Investigación Farmacéutica de Kobe,￥¿verdad?",
+   "long": "Tu mujer, de la que estás separado,￥trabaja en el Instituto de Investigación￥Farmacéutica de Kobe, ¿no? Podrías￥preguntarle.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -593,7 +596,7 @@
   {
    "off": 15846,
    "budget": 59,
-   "en": "Sólo investigue ese lugar, el Hospital￥Oleen.",
+   "en": "Limítate a investigar ese sitio, el￥Hospital Oleen.",
    "src": "B150:12273",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -749,7 +752,7 @@
    "en": "Parece que hay algo....Mira bien.",
    "src": "B150:13060",
    "carry": "exact",
-   "long": "Las circunstancias sugieren que hay algo￥ahí."
+   "long": "Todo apunta a que hay algo ahí.￥Investígalo a fondo."
   },
   {
    "off": 16704,
@@ -760,7 +763,7 @@
    "en_candidate": "Not certain, but it's likely￥their hospital... no...￥that it was.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "No puedo estar seguro, pero es probable￥que fuera su hospital."
+   "long": "No puedo asegurarlo, pero parece ser su￥hospital. O lo fue."
   },
   {
    "off": 16777,
@@ -893,7 +896,7 @@
    "carry": "candidate_ok",
    "en_candidate": "But the brass seemed to mean￥something. Oddly tight-lipped.",
    "sim": 0.95,
-   "long": "Pero los superiores parecían tener algo￥en mente."
+   "long": "Pero los de arriba parecían tener algo￥entre manos. Estaban más reservados de￥lo normal."
   },
   {
    "off": 17565,
@@ -924,7 +927,8 @@
    "en": "Oficialmente, usted no existe.",
    "src": "B150:14099",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Oficialmente, usted no existe. Ni debe￥existir."
   },
   {
    "off": 17779,
@@ -940,7 +944,7 @@
    "en": "Tú y tu esposa son un secreto secreto de￥Occidente.",
    "src": "B150:14211",
    "carry": "rebroken",
-   "long": "Tú y tu esposa sois un secreto militar.￥De hecho, uno de los más altos de￥Occidente.",
+   "long": "Tú y tu mujer sois un secreto militar,￥de los mejor guardados de Occidente. Ni￥siquiera a mí me han contado la verdad.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1061,7 +1065,8 @@
    "budget": 25,
    "en": "¿Qué pasa?",
    "src": "B150:14882",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pasa? Dime."
   },
   {
    "off": 18536,
@@ -1220,7 +1225,7 @@
    "en": "Eso es entre ustedes dos. Me quedaré￥fuera.",
    "src": "B150:15389",
    "carry": "rebroken",
-   "long": "Aún así, es entre usted y su esposa.",
+   "long": "Aun así, eso es cosa tuya y de tu mujer.￥No me meteré.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1442,7 +1447,8 @@
    "carry": "candidate_ok",
    "en_candidate": "(The Chief doesn't know? I guess he￥wasn't that close to Gibson.)",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "(¿El jefe no lo sabe? Supongo que no￥tenía mucha confianza con Gibson.)"
   },
   {
    "off": 19944,
@@ -1579,7 +1585,8 @@
    "en": "¿Cin Shu Ho también era un visitante￥habitual?",
    "src": "B150:16899",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Cerillas del Outer Heaven? ¿Chin Shu Ho￥también iba por allí?"
   },
   {
    "off": 20647,
@@ -1653,7 +1660,8 @@
    "carry": "candidate_edit",
    "en_candidate": "What? From the neutral zone￥before the Catastrophe?￥Why such a thing...",
    "sim": 0.8,
-   "note": "part of the PS1 line; the PS1 line's first part; 'Why such a thing...' is the next record; re-adapted 2026-09-30: fragment 1/2 of B150:17352 ('Why would this be here' next)"
+   "note": "part of the PS1 line; the PS1 line's first part; 'Why such a thing...' is the next record; re-adapted 2026-09-30: fragment 1/2 of B150:17352 ('Why would this be here' next)",
+   "long": "¿Qué es esto? ¿No estaba en la zona￥neutral antes de la Catástrofe?"
   },
   {
    "off": 21086,
@@ -1748,7 +1756,8 @@
    "budget": 57,
    "en": "Bienvenida, Gillian. ¿Cómo va la￥investigación?",
    "src": "B150:17833",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Bienvenido, Gillian. ¿Cómo va la￥investigación?"
   },
   {
    "off": 21578,
@@ -1764,7 +1773,7 @@
    "en": "Bienvenida, Gillian. Me alegro de verte a salvo de nuevo.",
    "src": "B150:17933",
    "carry": "exact",
-   "long": "Bienvenida, Gillian. Me alegro de verte￥a salvo de nuevo."
+   "long": "Bienvenido, Gillian. Me alegro de verte￥de nuevo a salvo."
   },
   {
    "off": 21680,
@@ -1896,7 +1905,7 @@
    "en": "Ahora es nuestra oportunidad, mientras están fuera, busquen más en la",
    "src": "B150:18530",
    "carry": "rebroken",
-   "long": "Ahora es nuestra oportunidad. Busquemos￥el cuartel general un poco más mientras￥ambos están fuera.",
+   "long": "Es nuestra oportunidad. Registremos un￥poco más la sede mientras los dos están￥fuera.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2071,7 +2080,7 @@
    "en": "Harry, el Jefe, y yo también.",
    "src": "B150:19463",
    "carry": "exact",
-   "long": "¿No solo Harry y el Jefe, sino también￥yo?"
+   "long": "¿No solo Harry y el jefe, sino yo￥también? Eso duele."
   },
   {
    "off": 23214,
@@ -2221,7 +2230,7 @@
    "en": "Misteriosa, encantadora... pero no tener￥recuerdos es difícil.",
    "src": "B150:20260",
    "carry": "exact",
-   "long": "Misteriosa y atractiva, pero debe ser￥difícil no tener recuerdos."
+   "long": "Misterioso y atractivo. Pero debe de ser￥duro vivir sin recuerdos."
   },
   {
    "off": 24051,
@@ -2353,7 +2362,8 @@
    "en": "Hemos descifrado el código en ese￥registro médico.",
    "src": "B150:21058",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Hemos descifrado el historial médico.￥Sabemos cómo se llama el paciente."
   },
   {
    "off": 24855,
@@ -2592,7 +2602,7 @@
    "en": "En los últimos tiempos ha estado￥inquieto, buscando algo.",
    "src": "B150:22560",
    "carry": "exact",
-   "long": "Parecía un poco inquieto últimamente."
+   "long": "Últimamente parecía algo inquieto. Daba￥la impresión de que estaba investigando￥algo."
   },
   {
    "off": 26365,
@@ -2614,7 +2624,8 @@
    "budget": 57,
    "en": "¿Entonces esos fósforos eran de Harry?",
    "src": "B150:22741",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Un fumador empedernido? ¿Entonces esas￥cerillas eran de Harry?"
   },
   {
    "off": 26540,
@@ -2668,7 +2679,7 @@
   {
    "off": 26704,
    "budget": 71,
-   "en": "Probablemente una reunión sobre el￥＠赤Cumbre de Kioto.＠白",
+   "en": "Seguramente sea una reunión sobre la￥＠赤Cumbre de Kioto.＠白",
    "src": "B150:22962",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -2696,7 +2707,7 @@
    "src": "B150:23065",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Preparativos y reuniones para el＠赤 Cumbre￥de Kioto.＠白"
+   "long": "Preparativos y reuniones para la ＠赤Cumbre￥de Kioto.＠白"
   },
   {
    "off": 26874,
@@ -2898,7 +2909,7 @@
    "src": "B150:24075",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "El dinero no puede hacer felices a la￥gente."
+   "long": "El dinero no puede hacer feliz a la￥gente."
   },
   {
    "off": 27872,
@@ -3558,7 +3569,7 @@
    "en": "¿Pero solo este Blaster puede matar a un￥Snatcher?",
    "src": "B150:27554",
    "carry": "exact",
-   "long": "Pero ¿no es este bláster el único arma￥que puede destruir a los Snatchers?"
+   "long": "Pero ¿no es este bláster la única arma￥capaz de destruir a los Snatchers?"
   },
   {
    "off": 31421,
@@ -3927,7 +3938,7 @@
    "en": "＠黄¿Cinés? ¿El más rápido para preguntarle￥a un chino?＠白",
    "src": "B150:29958",
    "carry": "exact",
-   "long": "＠黄No soy bueno con kanji. ¿Es chino￥preguntar a alguien chino sería más￥rápido.＠白"
+   "long": "＠黄No se me dan bien los kanji. ¿Será￥chino? Lo más rápido sería preguntarle a￥alguien de China.＠白"
   },
   {
    "off": 33871,
@@ -4067,7 +4078,7 @@
    "en": "Puede que sea anticuado, pero confía en￥tu instinto.",
    "src": "B150:30802",
    "carry": "exact",
-   "long": "Puede sonar anticuado, pero confía en￥tus instintos."
+   "long": "Aunque suene anticuado, fíate de tu￥instinto. Un detective lo necesita."
   },
   {
    "off": 34733,
@@ -4121,7 +4132,7 @@
    "en": "Si está herida, no puedo enfrentarme a￥Jean.",
    "src": "B150:31119",
    "carry": "rebroken",
-   "long": "¡Nunca podría enfrentarme a Jean si le￥pasara algo!",
+   "long": "Si le pasara algo, no podría volver a￥mirar a Jean a la cara. ¡Confío en ti!",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -4239,7 +4250,7 @@
    "en": "Recibí su pluma de fuente...",
    "src": "B150:31582",
    "carry": "rebroken",
-   "long": "Obtuve su pluma de tinta cuando￥repartieron sus cosas.",
+   "long": "Me quedé con su pluma estilográfica￥cuando repartieron sus cosas.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4257,7 +4268,7 @@
    "en": "Con el tiempo, mis cosas también pueden￥ser limpiadas.",
    "src": "B150:31676",
    "carry": "rebroken",
-   "long": "Tal vez algún día tendrán que limpiar￥mis cosas también.",
+   "long": "Tal vez algún día les toque recoger mis￥cosas también.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4302,7 +4313,7 @@
   {
    "off": 35756,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B150:31888",
    "carry": "exact"
   },
@@ -4398,7 +4409,8 @@
    "en": "¡Catherine no podría estar ahí dentro!",
    "src": "B150:32236",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "¡Catherine no puede estar ahí dentro!￥¡Será posible!"
   },
   {
    "off": 36177,
@@ -4461,7 +4473,7 @@
    "src": "B150:32632",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Ya estás registrada como JUNKER,￥Gillian. Puedes usarlo en cualquier￥momento."
+   "long": "Ya estás registrado como JUNKER,￥Gillian. Puedes usarlo cuando quieras."
   },
   {
    "off": 36589,
@@ -4477,7 +4489,7 @@
    "en": "Rango de",
    "src": "B150:32722",
    "carry": "exact",
-   "long": "Este es el campo de tiro."
+   "long": "Esta es la galería de tiro."
   },
   {
    "off": 36619,
@@ -4545,7 +4557,7 @@
   {
    "off": 36905,
    "budget": 45,
-   "en": "JUNKER's Eye está en espera.",
+   "en": "El JUNKER Eye está listo.",
    "src": "B150:33021",
    "carry": "exact"
   },
@@ -4643,7 +4655,8 @@
    "en": "Es mejor no ahorrar en esta habitación.",
    "src": "B150:33437",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Es mejor no guardar la partida en esta￥sala."
   },
   {
    "off": 37372,
@@ -4654,7 +4667,7 @@
    "en_candidate": "Running the ＠赤top level＠白￥training program.",
    "sim": 0.91,
    "note": "re-adapted 2026-09-30: Saturn's 超ランナー級 kept; new PS1 long",
-   "long": "Comenzando el ＠赤Nivel de Super agente de￥campo＠白 programa de formación."
+   "long": "Iniciando el programa de entrenamiento￥de ＠赤nivel experto＠白."
   },
   {
    "off": 37431,
@@ -4699,7 +4712,7 @@
   {
    "off": 37582,
    "budget": 73,
-   "en": "Levantemos el ojo de JUNKER al￥＠赤nivel más alto＠白.",
+   "en": "Subamos la dificultad del JUNKER Eye al￥＠赤nivel más alto＠白.",
    "src": "B150:33682",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -4718,7 +4731,7 @@
    "en": "Sí, clase de Supercorredor.",
    "src": "B150:33766",
    "carry": "exact",
-   "long": "Así es, la clase de Super agente de￥campo."
+   "long": "Así es. Nivel experto."
   },
   {
    "off": 37699,
@@ -4730,7 +4743,7 @@
   {
    "off": 37716,
    "budget": 81,
-   "en": "Levantemos el ojo de JUNKER al￥＠赤nivel más alto＠白 de nuevo.",
+   "en": "Volvamos a poner el JUNKER Eye al ＠赤nivel￥más alto＠白.",
    "src": "B150:33814",
    "carry": "exact"
   },
@@ -4740,7 +4753,7 @@
    "en": "Es más de los Snatchers disfrazados, se￥complica bastante.",
    "src": "B150:33895",
    "carry": "rebroken",
-   "long": "Más Snatchers aparecerán disfrazados de￥civiles.",
+   "long": "Aparecerán más Snatchers disfrazados de￥civiles. La cosa se complica bastante.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4770,7 +4783,7 @@
   {
    "off": 37969,
    "budget": 81,
-   "en": "Levantemos el ojo de JUNKER a￥＠赤Intermedio＠白 de nuevo.",
+   "en": "Volvamos a poner el JUNKER Eye en￥＠赤intermedio＠白.",
    "src": "B150:34061",
    "carry": "exact"
   },
@@ -4797,7 +4810,7 @@
    "en": "Aumentemos un poco el nivel del Ojo de￥Junker.",
    "src": "B150:34228",
    "carry": "rebroken",
-   "long": "Aumentemos un poco el nivel de￥entrenamiento en el ojo de JUNKER.",
+   "long": "Subamos un poco la dificultad del JUNKER￥Eye.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4846,7 +4859,7 @@
    "en": "el tasa de impacto por cada tiro disparado, y errores de fuego sobre",
    "src": "B150:34526",
    "carry": "exact",
-   "long": "el＠赤 precisión＠白 de tus disparos, y el￥＠赤número de civiles alcanzados.＠白"
+   "long": "la ＠赤precisión＠白 de tus disparos y el￥＠赤número de civiles alcanzados.＠白"
   },
   {
    "off": 38519,
@@ -4874,7 +4887,7 @@
   {
    "off": 38596,
    "budget": 81,
-   "en": "Bajemos el ojo de JUNKER a ＠赤Principiante＠白￥de nuevo.",
+   "en": "Volvamos a poner el JUNKER Eye en￥＠赤principiante＠白.",
    "src": "B150:34680",
    "carry": "exact"
   },
@@ -5039,7 +5052,7 @@
    "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B150:35413",
    "carry": "rebroken",
-   "long": "Esta tarjeta de identidad certifica toda￥su autoridad como JUNKER.",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -5308,7 +5321,7 @@
    "en": "¡Un perfecto en el nivel de Super￥Runner!",
    "src": "B140:3783",
    "carry": "exact",
-   "long": "¡Una puntuación perfecta en el nivel de￥Super agente de campo!"
+   "long": "¡Una puntuación perfecta en el nivel￥experto!"
   },
   {
    "off": 41048,
@@ -5332,7 +5345,8 @@
    "budget": 53,
    "en": "¿Otra puntuación perfecta?",
    "src": "B140:3896",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Otra puntuación perfecta? ¡Eres￥imbatible!"
   },
   {
    "off": 41169,
@@ -5340,7 +5354,8 @@
    "en": "¡Una puntuación perfecta en￥Intermediate!",
    "src": "B140:3949",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Puntuación perfecta en el nivel￥intermedio! ¡Lo has logrado, Gillian!"
   },
   {
    "off": 41226,
@@ -5424,7 +5439,7 @@
    "en": "Increíble, me quito el sombrero",
    "src": "B140:4455",
    "carry": "exact",
-   "long": "Increíble, me quito el sombrero para ti."
+   "long": "Increíble. Me quito el sombrero ante ti."
   },
   {
    "off": 41716,
@@ -5448,7 +5463,7 @@
    "en": "Este nivel es demasiado fácil para ti￥ahora, ¿no?",
    "src": "B140:4610",
    "carry": "rebroken",
-   "long": "Este nivel de entrenamiento parece￥demasiado fácil para ti ahora.",
+   "long": "¡Excelente! Este nivel de entrenamiento￥ya te resulta demasiado fácil.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -5456,7 +5471,8 @@
    "budget": 45,
    "en": "Ningún disparo desperdiciado.",
    "src": "B140:4669",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Excelente! Y sin desperdiciar ni un￥disparo."
   },
   {
    "off": 41942,
@@ -5496,7 +5512,8 @@
    "budget": 37,
    "en": "¿Ahora piensas un poco más en mí?",
    "src": "B140:4918",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué? ¿Ahora me tienes en mejor￥concepto?"
   },
   {
    "off": 42187,
@@ -5513,7 +5530,7 @@
    "src": "B140:5008",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Manténlo así, desperdicia menos tiros y￥lo harás aún mejor."
+   "long": "Sigue así. Si desperdicias menos￥disparos, lo harás aún mejor."
   },
   {
    "off": 42301,
@@ -5537,7 +5554,7 @@
    "en": "¡Perfecto! ¿No hay quejas?",
    "src": "B140:5137",
    "carry": "rebroken",
-   "long": "¿No hay quejas ahora, verdad?",
+   "long": "¿Qué te parece? ¡Perfecto! Ahora no￥tendrás quejas, ¿no?",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -5817,7 +5834,8 @@
    "en": "No hubo tiros desperdiciados. Más￥entrenamiento te ayudará.",
    "src": "B140:6715",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Ningún tiro desperdiciado. Entrenar más￥te vendrá bien. Parece que tienes buena￥puntería."
   },
   {
    "off": 44070,
@@ -5825,7 +5843,7 @@
    "en": "Pocos disparos desperdiciados, pero la￥tasa de hits tiene mucho por hacer.",
    "src": "B140:6800",
    "carry": "rebroken",
-   "long": "Pocos tiros desperdiciados, pero tu tasa￥de acierto necesita trabajo.",
+   "long": "Has fallado pocos tiros, pero debes￥mejorar la puntería. Eso sí, distingues￥bien a los enemigos.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -6344,7 +6362,7 @@
    "en": "Pero es tu primera vez, viene con la￥práctica.",
    "src": "B140:10232",
    "carry": "exact",
-   "long": "Pero es tu primera vez, mejoras a medida￥que te acostumbras."
+   "long": "Es tu primera vez. Mejorarás a medida￥que te acostumbres."
   },
   {
    "off": 47515,
@@ -6421,7 +6439,7 @@
   {
    "off": 47910,
    "budget": 25,
-   "en": "Aún así...",
+   "en": "Aun así...",
    "src": "B140:10678",
    "carry": "exact"
   },
@@ -6463,7 +6481,7 @@
    "en": "Eres un corredor, tú eres el que se￥deshace de los Snatchers.",
    "src": "B140:10849",
    "carry": "exact",
-   "long": "¡Eres el que tiene que eliminar a los￥Snatchers!"
+   "long": "¡Eres un agente de campo! ¡Te￥corresponde a ti eliminar a los￥Snatchers!"
   },
   {
    "off": 48150,
@@ -6542,7 +6560,8 @@
    "budget": 61,
    "en": "Eres un agente de campo, pobre tiroteo￥te matará.",
    "src": "B140:11255",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eres un agente de campo. Si no sabes￥disparar, no durarás mucho."
   },
   {
    "off": 48558,

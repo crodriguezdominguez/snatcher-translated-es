@@ -45,15 +45,15 @@
    "size": 5872532,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Construyeron una extensión subterránea grande en 2030.",
+   "en": "En 2030 construyeron una gran ampliación subterránea. Así es.",
    "rows": [
-    "Construyeron una extensión",
-    "subterránea grande en",
-    "2030."
+    "En 2030 construyeron una",
+    "gran ampliación subterránea.",
+    "Así es."
    ],
    "rows_plain": [
-    "Construyeron una extensión",
-    "subterránea grande en 2030."
+    "En 2030 construyeron una gran",
+    "ampliación subterránea. Así es."
    ],
    "enabled": true,
    "face_char": 13
@@ -232,16 +232,14 @@
    "size": 5872532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Sin duda, Chin Shu Ho está sirviendo a los Snatchers bajo tierra.",
+   "en": "Sin duda, Chin Shu Ho repara a los Snatchers bajo tierra.",
    "rows": [
-    "Sin duda, Chin Shu Ho está",
-    "sirviendo a los Snatchers",
-    "bajo tierra."
+    "Sin duda, Chin Shu Ho repara",
+    "a los Snatchers bajo tierra."
    ],
    "rows_plain": [
-    "Sin duda, Chin Shu Ho está",
-    "sirviendo a los Snatchers bajo",
-    "tierra."
+    "Sin duda, Chin Shu Ho repara a los",
+    "Snatchers bajo tierra."
    ],
    "enabled": true,
    "face_char": 5
@@ -328,15 +326,16 @@
    "size": 5872532,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Eliminar este hospital detendrá el avance de los Snatchers.",
+   "en": "Si acabamos con ese hospital, frenaremos su avance. ¡Es aquí, Metal!",
    "rows": [
-    "Eliminar este hospital",
-    "detendrá el avance de los",
-    "Snatchers."
+    "Si acabamos con ese",
+    "hospital, frenaremos su",
+    "avance. ¡Es aquí, Metal!"
    ],
    "rows_plain": [
-    "Eliminar este hospital detendrá el",
-    "avance de los Snatchers."
+    "Si acabamos con ese hospital,",
+    "frenaremos su avance. ¡Es aquí,",
+    "Metal!"
    ],
    "enabled": true,
    "face_char": 1

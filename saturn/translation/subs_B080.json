@@ -76,14 +76,15 @@
    "b1": 46010,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Metal Gear me envía todos los datos.",
+   "en": "No te hagas el tonto. Metal Gear me envía todos los datos.",
    "rows": [
-    "Metal Gear me envía todos",
-    "los datos."
+    "No te hagas el tonto. Metal",
+    "Gear me envía todos los",
+    "datos."
    ],
    "rows_plain": [
-    "Metal Gear me envía todos los",
-    "datos."
+    "No te hagas el tonto. Metal Gear me",
+    "envía todos los datos."
    ],
    "enabled": true,
    "face": [
@@ -105,12 +106,12 @@
    "b1": 6277,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿El metal?",
+   "en": "¿Metal?",
    "rows": [
-    "¿El metal?"
+    "¿Metal?"
    ],
    "rows_plain": [
-    "¿El metal?"
+    "¿Metal?"
    ],
    "enabled": true,
    "face": [
@@ -543,16 +544,15 @@
    "size": 3898884,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Los datos de Metal Gear me mostraron lo que pasó en la escena.",
+   "en": "Los datos de Metal Gear me mostraron lo ocurrido. Lamento lo de Gibson.",
    "rows": [
     "Los datos de Metal Gear me",
-    "mostraron lo que pasó en",
-    "la escena."
+    "mostraron lo ocurrido.",
+    "Lamento lo de Gibson."
    ],
    "rows_plain": [
-    "Los datos de Metal Gear me",
-    "mostraron lo que pasó en la",
-    "escena."
+    "Los datos de Metal Gear me mostraron",
+    "lo ocurrido. Lamento lo de Gibson."
    ],
    "enabled": true,
    "face_char": 3,
@@ -639,15 +639,15 @@
    "size": 3632192,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Creí que eras más capaz de esto. ¿A qué sirvió el respaldo?",
+   "en": "Creía que eras más competente. ¿De qué sirvieron los refuerzos?",
    "rows": [
-    "Creí que eras más capaz de",
-    "esto. ¿A qué sirvió el",
-    "respaldo?"
+    "Creía que eras más",
+    "competente. ¿De qué",
+    "sirvieron los refuerzos?"
    ],
    "rows_plain": [
-    "Creí que eras más capaz de esto.",
-    "¿A qué sirvió el respaldo?"
+    "Creía que eras más competente. ¿De",
+    "qué sirvieron los refuerzos?"
    ],
    "enabled": true,
    "face_char": 4

@@ -479,7 +479,7 @@
   {
    "off": 4803,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B160:4411",
    "carry": "exact"
   },
@@ -597,7 +597,7 @@
    "en": "Y los fósforos de Harry. ¿Cuál es?",
    "src": "B160:5026",
    "carry": "exact",
-   "long": "Y los fósforos de Harry. ¿Cuál es el￥suyo?"
+   "long": "Y las cerillas de Harry. ¿Cuál será?"
   },
   {
    "off": 5469,
@@ -776,7 +776,8 @@
    "budget": 49,
    "en": "＠赤Fósforos＠白 y un ＠赤papel.＠白",
    "src": "B160:5827",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠赤Cerillas＠白 y una ＠赤nota.＠白"
   },
   {
    "off": 6282,

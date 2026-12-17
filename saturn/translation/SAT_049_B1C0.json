@@ -79,7 +79,7 @@
   {
    "off": 3712,
    "budget": 21,
-   "en": "Vamos, abrílo.",
+   "en": "Vamos, ábrelo.",
    "src": "B1C0:3472",
    "carry": "exact"
   },
@@ -456,7 +456,7 @@
   {
    "off": 5161,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B1C0:4887",
    "carry": "exact"
   },
@@ -966,7 +966,8 @@
    "en": "Es bueno que revisáramos el disco que￥Gibson nos dejó.",
    "src": "B1C0:7276",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No funciona en absoluto. Menos mal que￥revisamos el disquete que nos dejó￥Gibson."
   },
   {
    "off": 7663,

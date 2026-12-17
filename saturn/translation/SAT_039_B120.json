@@ -374,7 +374,7 @@
   {
    "off": 8929,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B120:8509",
    "carry": "exact"
   },
@@ -384,7 +384,7 @@
    "en": "Muy lejos de la casa de Ivan, también parece más",
    "src": "B120:8546",
    "carry": "exact",
-   "long": "Un cambio bastante grande respecto al￥piso de Ivan. El vecindario también￥parece seguro."
+   "long": "Un cambio bastante grande respecto al￥piso de Iván. El vecindario también￥parece seguro."
   },
   {
    "off": 9017,
@@ -408,7 +408,7 @@
    "en": "Recuerda lo que pasó con Ivan.",
    "src": "B120:8657",
    "carry": "exact",
-   "long": "Recuerden lo que pasó con Ivan. Tengamos￥mucho cuidado."
+   "long": "Recuerden lo que pasó con Iván. Tengamos￥mucho cuidado."
   },
   {
    "off": 9130,
@@ -432,7 +432,7 @@
    "en": "Ivan tampoco estaba en",
    "src": "B120:8792",
    "carry": "exact",
-   "long": "Ivan tampoco estaba en casa."
+   "long": "Iván tampoco estaba en casa."
   },
   {
    "off": 9239,
@@ -496,7 +496,7 @@
   {
    "off": 9510,
    "budget": 51,
-   "en": "Intentemos primero con Ivan Rodríguez.",
+   "en": "Intentemos primero con Iván Rodríguez.",
    "src": "B120:9090",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -523,7 +523,7 @@
    "en": "¡Toma la",
    "src": "B120:9175",
    "carry": "exact",
-   "long": "¡Llamar a la puerta"
+   "long": "Llamar a la puerta"
   },
   {
    "off": 9608,
@@ -661,7 +661,8 @@
    "budget": 51,
    "en": "Este es el apartamento de Nielsen.",
    "src": "B120:9669",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡No hay duda! Este es el apartamento de￥Nielsen."
   },
   {
    "off": 10146,
@@ -1494,7 +1495,8 @@
    "carry": "candidate_edit",
    "en_candidate": "That's not the issue. An unlicensed￥taxi has no records of his working￥hours. We have to rely on people's￥memories to establish his alibi.",
    "sim": 0.65,
-   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B120:13326"
+   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B120:13326",
+   "long": "Ese no es el problema. Los taxis sin￥licencia no registran sus horarios de￥trabajo."
   },
   {
    "off": 13890,
@@ -1513,7 +1515,7 @@
    "en": "¿Qué es",
    "src": "B120:13479",
    "carry": "exact",
-   "long": "¿Coartada"
+   "long": "Coartada"
   },
   {
    "off": 13978,
@@ -1521,7 +1523,8 @@
    "en": "¿Su marido estaba en casa a las ocho del￥jueves por la noche?",
    "src": "B120:13488",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Su marido estaba en casa el jueves￥pasado hacia las ocho de la tarde? ¿O￥estaba trabajando?"
   },
   {
    "off": 14069,
@@ -2285,7 +2288,7 @@
    "en": "No hay comparación con el baño de Ivan.",
    "src": "B120:16778",
    "carry": "exact",
-   "long": "No hay comparación con el baño de Ivan."
+   "long": "No hay comparación con el baño de Iván."
   },
   {
    "off": 17355,
@@ -2498,7 +2501,7 @@
    "en_candidate": "Behind the mirror is a hidden￥cupboard! ...Or rather, no.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "¡Hay un armario escondido detrás del￥espejo!"
+   "long": "¡Hay un armario oculto detrás del￥espejo! Bueno, no, en realidad no lo￥hay."
   },
   {
    "off": 18237,
@@ -2610,7 +2613,7 @@
    "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B120:18176",
    "carry": "rebroken",
-   "long": "Esta tarjeta de identidad certifica toda￥su autoridad como JUNKER.",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -2819,7 +2822,7 @@
    "en": "La llave del escritorio de Gibson.",
    "src": "B120:19259",
    "carry": "exact",
-   "long": "Es la llave del escritorio de Gibson en￥la sala de escuadrones."
+   "long": "Es la llave del escritorio de Gibson en￥la sala de agentes."
   },
   {
    "off": 19876,
@@ -2911,7 +2914,7 @@
   {
    "off": 20453,
    "budget": 33,
-   "en": "Si no es Ivan...",
+   "en": "Si no es Iván...",
    "src": "B120:19865",
    "carry": "exact"
   },
@@ -2942,7 +2945,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B120:19997",
    "carry": "rebroken",
-   "long": "¿Hogar, eh? Si lo pienso, no tengo un￥hogar al que volver.",
+   "long": "¿Hogar, eh? Ahora que lo pienso, no￥tengo un hogar al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2960,7 +2963,8 @@
    "en": "Quizá eso no encaje con un JUNKER.",
    "src": "B120:20111",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Vida en familia? Quizá no encaje con un￥JUNKER."
   },
   {
    "off": 20754,

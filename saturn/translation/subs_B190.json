@@ -88,14 +88,15 @@
    "b1": 73008,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Me voy, este trabajo es demasiado peligroso.",
+   "en": "¿Cómo que qué pasa? Lo dejo. Este trabajo es demasiado peligroso.",
    "rows": [
-    "Me voy, este trabajo es",
-    "demasiado peligroso."
+    "¿Cómo que qué pasa? Lo dejo.",
+    "Este trabajo es demasiado",
+    "peligroso."
    ],
    "rows_plain": [
-    "Me voy, este trabajo es demasiado",
-    "peligroso."
+    "¿Cómo que qué pasa? Lo dejo. Este",
+    "trabajo es demasiado peligroso."
    ],
    "enabled": true
   },
@@ -423,15 +424,13 @@
    "b1": 44298,
    "speaker": "Cook",
    "colour": 7,
-   "en": "¡Los asientos están abiertos! Vamos, entra. Bienvenido.",
+   "en": "¡Hay sitio! ¡Adelante! ¡Bienvenido!",
    "rows": [
-    "¡Los asientos están",
-    "abiertos! Vamos, entra.",
-    "Bienvenido."
+    "¡Hay sitio! ¡Adelante!",
+    "¡Bienvenido!"
    ],
    "rows_plain": [
-    "¡Los asientos están abiertos! Vamos,",
-    "entra. Bienvenido."
+    "¡Hay sitio! ¡Adelante! ¡Bienvenido!"
    ],
    "enabled": true,
    "label": "Cocinero"
@@ -635,14 +634,14 @@
    "b1": 21701,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Gillian, déjate de comer. Tenemos que irnos.",
+   "en": "Gillian, acaba de comer deprisa. Tenemos que irnos.",
    "rows": [
-    "Gillian, déjate de comer.",
-    "Tenemos que irnos."
+    "Gillian, acaba de comer",
+    "deprisa. Tenemos que irnos."
    ],
    "rows_plain": [
-    "Gillian, déjate de comer. Tenemos",
-    "que irnos."
+    "Gillian, acaba de comer deprisa.",
+    "Tenemos que irnos."
    ],
    "enabled": true
   },
@@ -657,12 +656,12 @@
    "b1": 60232,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Vamos, déjame ir.",
+   "en": "Vamos, date prisa. Venga.",
    "rows": [
-    "Vamos, déjame ir."
+    "Vamos, date prisa. Venga."
    ],
    "rows_plain": [
-    "Vamos, déjame ir."
+    "Vamos, date prisa. Venga."
    ],
    "enabled": true
   },
@@ -886,12 +885,13 @@
    "b1": 52402,
    "speaker": "Teller",
    "colour": 3,
-   "en": "¡Quieto, lo tengo!",
+   "en": "¡Silencio! ¡Hnnng! Ya lo tengo.",
    "rows": [
-    "¡Quieto, lo tengo!"
+    "¡Silencio! ¡Hnnng! Ya lo",
+    "tengo."
    ],
    "rows_plain": [
-    "¡Quieto, lo tengo!"
+    "¡Silencio! ¡Hnnng! Ya lo tengo."
    ],
    "enabled": true
   },

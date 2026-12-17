@@ -777,15 +777,15 @@
    "b1": 53111,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Humano o Snatcher? La debilidad humana conduce a errores.",
+   "en": "¿Humano o Snatcher? La debilidad humana nos lleva a cometer errores.",
    "rows": [
-    "Humano o Snatcher? La",
-    "debilidad humana conduce a",
-    "errores."
+    "¿Humano o Snatcher? La",
+    "debilidad humana nos lleva a",
+    "cometer errores."
    ],
    "rows_plain": [
-    "Humano o Snatcher? La debilidad",
-    "humana conduce a errores."
+    "¿Humano o Snatcher? La debilidad",
+    "humana nos lleva a cometer errores."
    ],
    "enabled": true
   },

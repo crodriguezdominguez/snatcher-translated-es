@@ -1054,16 +1054,16 @@
    "size": 1907246,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "a Snatcher posando como una hembra europea con sangre negativa tipo O.",
+   "en": "un Snatcher que suplantaba a una europea con sangre del grupo O negativo.",
    "rows": [
-    "a Snatcher posando como",
-    "una hembra europea con",
-    "sangre negativa tipo O."
+    "un Snatcher que suplantaba a",
+    "una europea con sangre del",
+    "grupo O negativo."
    ],
    "rows_plain": [
-    "a Snatcher posando como una hembra",
-    "europea con sangre negativa tipo",
-    "O."
+    "un Snatcher que suplantaba a una",
+    "europea con sangre del grupo O",
+    "negativo."
    ],
    "enabled": true,
    "face_char": 5

@@ -799,15 +799,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Dos hombres coincidieron y se convirtieron en sospechosos: Ivan",
+   "en": "Dos hombres coincidieron y se convirtieron en sospechosos: Iván",
    "rows": [
     "Dos hombres coincidieron y",
     "se convirtieron en",
-    "sospechosos: Ivan"
+    "sospechosos: Iván"
    ],
    "rows_plain": [
     "Dos hombres coincidieron y se",
-    "convirtieron en sospechosos: Ivan"
+    "convirtieron en sospechosos: Iván"
    ],
    "enabled": true,
    "face_char": 3
@@ -825,8 +825,7 @@
    "colour": 7,
    "en": "Rodríguez y Freddy Nielsen.",
    "rows": [
-    "Rodríguez y Freddy",
-    "Nielsen."
+    "Rodríguez y Freddy Nielsen."
    ],
    "rows_plain": [
     "Rodríguez y Freddy Nielsen."
@@ -845,12 +844,12 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Ivan fue liberado.",
+   "en": "Iván fue liberado.",
    "rows": [
-    "Ivan fue liberado."
+    "Iván fue liberado."
    ],
    "rows_plain": [
-    "Ivan fue liberado."
+    "Iván fue liberado."
    ],
    "enabled": true,
    "face_char": 3
@@ -982,15 +981,15 @@
    "size": 10113264,
    "speaker": "",
    "colour": 7,
-   "en": "Su esposa, Lisa Nielsen, fue expuesta como un Snatcher y eliminada.",
+   "en": "Se descubrió que su esposa, Lisa Nielsen, era un Snatcher y fue eliminada.",
    "rows": [
-    "Su esposa, Lisa Nielsen,",
-    "fue expuesta como un",
-    "Snatcher y eliminada."
+    "Se descubrió que su esposa,",
+    "Lisa Nielsen, era un",
+    "Snatcher y fue eliminada."
    ],
    "rows_plain": [
-    "Su esposa, Lisa Nielsen, fue",
-    "expuesta como un Snatcher y",
+    "Se descubrió que su esposa, Lisa",
+    "Nielsen, era un Snatcher y fue",
     "eliminada."
    ],
    "enabled": true,

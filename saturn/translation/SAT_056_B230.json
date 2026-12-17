@@ -458,7 +458,7 @@
    "en": "Salvaré nuestro progreso hasta",
    "src": "B230:7729",
    "carry": "exact",
-   "long": "Voy a guardar nuestro progreso hasta￥ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 7853,
@@ -965,7 +965,7 @@
    "en": "Rango de",
    "src": "B230:9485",
    "carry": "exact",
-   "long": "Este es el campo de tiro."
+   "long": "Esta es la galería de tiro."
   },
   {
    "off": 9599,
@@ -1005,7 +1005,7 @@
    "en": "¿Lecturas de rango?",
    "src": "B230:9570",
    "carry": "exact",
-   "long": "¿Algún movimiento en el campo de tiro?"
+   "long": "¿Algún movimiento en la galería de tiro?"
   },
   {
    "off": 9692,
@@ -1282,7 +1282,8 @@
    "budget": 33,
    "en": "No hay suerte.",
    "src": "B230:10598",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "No hay suerte. No hay nada ahí."
   },
   {
    "off": 10728,
@@ -1392,7 +1393,8 @@
    "budget": 53,
    "en": "Debe haber sangre en algún lugar.",
    "src": "B230:11070",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Está herido. Tiene que haber sangre en￥alguna parte."
   },
   {
    "off": 11218,
@@ -1508,7 +1510,7 @@
    "en": "Salvaré nuestro progreso hasta ahora.",
    "src": "B230:11681",
    "carry": "exact",
-   "long": "Voy a guardar nuestro progreso hasta￥ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 11819,

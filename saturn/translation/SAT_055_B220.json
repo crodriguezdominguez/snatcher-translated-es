@@ -103,7 +103,7 @@
    "en": "＠水He esperado esto....Entonces, luz en.＠白",
    "src": "B220:10945",
    "carry": "exact",
-   "long": "＠水Esperaba que me lo preguntaras, encendía￥la luz.＠白"
+   "long": "＠水Estaba esperando a que me lo pidieras.￥Voy a encender la luz.＠白"
   },
   {
    "off": 11118,
@@ -115,14 +115,14 @@
   {
    "off": 11129,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B220:11013",
    "carry": "exact"
   },
   {
    "off": 11166,
    "budget": 73,
-   "en": "＠水Es un poco oscuro, pero ahora voy a￥salvar tu progreso.＠白",
+   "en": "＠水Está algo oscuro, pero voy a guardar la￥partida.＠白",
    "src": "B220:11050",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -149,7 +149,7 @@
    "en": "＠水¡Maldita sea, nada!＠白",
    "src": "B220:11215",
    "carry": "rebroken",
-   "long": "＠水No puedo ver nada, es muy negro.＠白",
+   "long": "＠水Maldita sea, no veo nada. Está￥completamente a oscuras.＠白",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -211,7 +211,7 @@
    "en": "Te sirve bien... un buen fuego de fuego,￥Randam...",
    "src": "B220:11433",
    "carry": "exact",
-   "long": "Fue un espectáculo de fuegos￥artificiales, Randam."
+   "long": "Se merecía eso. Menudos fuegos￥artificiales, Randam."
   },
   {
    "off": 11606,
@@ -243,7 +243,8 @@
    "budget": 57,
    "en": "Voy a inyectar algunas nanomáquinas.",
    "src": "B220:11615",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Voy a inyectarte nanomáquinas. Extiende￥el brazo."
   },
   {
    "off": 11790,
@@ -374,7 +375,7 @@
    "en": "Que bueno que lo comprobamos, que no se￥te ocurran y nunca habría dibujado el￥Blaster.",
    "src": "B220:12379",
    "carry": "exact",
-   "long": "Bien que comprobamos. Si nos hubieran￥sorprendido, ni siquiera habría tenido￥tiempo de sacar el bláster."
+   "long": "Menos mal que lo comprobamos. Si nos￥hubieran sorprendido, no habría tenido￥ni tiempo de sacar el bláster."
   },
   {
    "off": 12608,
@@ -867,12 +868,12 @@
    "src": "B220:14848",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Pero puede interferir con mi función de￥salvamento."
+   "long": "Pero puede interferir con mi función de￥guardado."
   },
   {
    "off": 15067,
    "budget": 71,
-   "en": "Voy a activar el escudo como precaución,￥así que ahorra ahora.",
+   "en": "Activaré el blindaje por precaución, así￥que guarda ahora.",
    "src": "B220:14897",
    "carry": "exact"
   },
@@ -1754,7 +1755,7 @@
    "en": "¡Vuelve y el muro nos bloquea!",
    "src": "B220:18511",
    "carry": "exact",
-   "long": "Incluso si volvemos, la pared está￥cerrada."
+   "long": "Aunque volvamos, el muro está cerrado.￥No podemos pasar."
   },
   {
    "off": 18764,
@@ -1913,7 +1914,7 @@
    "en": "¡Malditos Snatchers, qué trampa￥desagradable!",
    "src": "B220:19152",
    "carry": "exact",
-   "long": "¡Malditos Snatchers! ¿Qué trampa más￥desagradable!"
+   "long": "¡Malditos Snatchers! ¡Qué trampa tan￥retorcida!"
   },
   {
    "off": 19413,
@@ -2509,7 +2510,8 @@
    "budget": 63,
    "en": "No hay trampas, como fosas ocultas.",
    "src": "B220:21777",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Lo he escaneado. No hay trampas, como￥fosos ocultos."
   },
   {
    "off": 22065,
@@ -3802,7 +3804,8 @@
    "budget": 23,
    "en": "¡Deje esto a mí!＠Ｃ",
    "src": "B220:28208",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Déjamelo a mí!＠Ｃ"
   },
   {
    "off": 28544,
@@ -4196,7 +4199,7 @@
    "en": "El túnel sigue.",
    "src": "B220:30178",
    "carry": "exact",
-   "long": "El túnel sigue adelante."
+   "long": "Parece que el túnel continúa."
   },
   {
    "off": 30540,
@@ -4386,7 +4389,7 @@
    "en": "Liberando el escudo de rescate.",
    "src": "B220:31044",
    "carry": "exact",
-   "long": "Retiraré el escudo de la función de￥salvamento."
+   "long": "Retiraré el escudo de la función de￥guardado."
   },
   {
    "off": 31414,
@@ -4474,7 +4477,8 @@
    "en": "La policía de Kobe y JUNKER han sellado￥este lugar.",
    "src": "B220:31329",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Nada ha cambiado. La policía de Kobe y￥JUNKER han precintado el lugar."
   },
   {
    "off": 31767,
@@ -4762,7 +4766,8 @@
    "carry": "candidate_edit",
    "en_candidate": "It must mean something.￥They'd hardly admire a 50-year-old￥map.",
    "sim": 0.93,
-   "note": "re-adapted 2026-09-30: new PS1 long + 意味もなく"
+   "note": "re-adapted 2026-09-30: new PS1 long + 意味もなく",
+   "long": "Tiene que significar algo. Dudo que￥consulten un mapa de hace cincuenta años￥porque sí."
   },
   {
    "off": 33338,
@@ -4954,7 +4959,7 @@
    "en": "Está aislado de la infección de￥Snatcher.",
    "src": "B220:33809",
    "carry": "rebroken",
-   "long": "El edificio está en cuarentena para￥evitar la infiltración de Snatcher.",
+   "long": "El edificio está en cuarentena para￥impedir la infiltración de Snatchers. Ya￥no vive nadie aquí.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -5003,7 +5008,7 @@
    "en_candidate": "A black taxi, but never mind.￥Let's get in.",
    "sim": 0.98,
    "note": "differs only in punctuation/spacing",
-   "long": "Es un taxi sin licencia, pero no tenemos￥otra opción."
+   "long": "Es un taxi sin licencia, pero no tenemos￥elección. Subamos."
   },
   {
    "off": 34541,
@@ -5055,7 +5060,7 @@
   {
    "off": 34795,
    "budget": 99,
-   "en": "Esto es un taxi con un conductor humano.",
+   "en": "No bromee. Este taxi tiene conductor￥humano. ¿De verdad quiere que lo lleve￥ahí?",
    "src": "B220:34401",
    "carry": "exact"
   },
@@ -5080,7 +5085,7 @@
    "en": "Dónde vas está arreglado.",
    "src": "B220:34598",
    "carry": "rebroken",
-   "long": "Tu destino ya ha sido decidido.",
+   "long": "Tu destino ya está decidido. Te vas a￥ir...",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -5096,7 +5101,8 @@
    "budget": 15,
    "en": "¡Diablos!＠Ｃ",
    "src": "B220:34656",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Al infierno!＠Ｃ"
   },
   {
    "off": 35069,

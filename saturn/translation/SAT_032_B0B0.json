@@ -330,7 +330,7 @@
   {
    "off": 6157,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B0B0:5685",
    "carry": "exact"
   },
@@ -379,7 +379,7 @@
    "en": "Eres un robot inquieto... sin amigos,￥¿verdad?",
    "src": "B0B0:5885",
    "carry": "rebroken",
-   "long": "Siempre tienes un comentario, ¿no?",
+   "long": "Siempre tienes algo que decir, ¿eh?￥Seguro que no tienes amigos.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -613,7 +613,7 @@
    "en": "Parece que Jamie es joven, pero ¿dónde￥fue tomada?",
    "src": "B0B0:6931",
    "carry": "exact",
-   "long": "Parece a Jamie cuando era joven. ¿Dónde￥fue tomada?"
+   "long": "Parece Jamie de joven. ¿Dónde se hizo￥esta foto? No lo recuerdo en absoluto."
   },
   {
    "off": 7504,
@@ -707,7 +707,7 @@
   {
    "off": 7971,
    "budget": 77,
-   "en": "Cállate. Duele venir de un robot.",
+   "en": "Cállate. Que me lo diga un robot duele￥aún más.",
    "src": "B0B0:7477",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -887,7 +887,8 @@
    "carry": "candidate_ok",
    "en_candidate": "Wait. The Moscow Olympics? The last￥Olympics in Moscow were",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Espera. ¿Los Juegos Olímpicos de Moscú?￥Los últimos se celebraron"
   },
   {
    "off": 9236,
@@ -895,7 +896,7 @@
    "en": "¡Antes de la Catástrofe!",
    "src": "B0B0:8726",
    "carry": "exact",
-   "long": "Antes de la Catástrofe, a finales del￥siglo XX."
+   "long": "antes de la Catástrofe, a finales del￥siglo XX."
   },
   {
    "off": 9267,
@@ -955,7 +956,7 @@
   {
    "off": 9492,
    "budget": 39,
-   "en": "Bueno, cuide bien su foto.",
+   "en": "Bueno, cuida bien su foto.",
    "src": "B0B0:8984",
    "carry": "rebroken",
    "note": "Saturn jp has 1 fewer break"
@@ -1027,7 +1028,7 @@
   {
    "off": 9867,
    "budget": 37,
-   "en": "Es mejor que la de Ivan, ¿verdad?",
+   "en": "Es mejor que la de Iván, ¿verdad?",
    "src": "B0B0:9353",
    "carry": "exact"
   },
@@ -1221,7 +1222,7 @@
    "en": "Es una afeitadora de plumas micro",
    "src": "B0B0:10238",
    "carry": "exact",
-   "long": "Es una afeitadora de plumas micro láser."
+   "long": "Es una afeitadora de microláser de￥apurado impecable."
   },
   {
    "off": 10799,
@@ -1570,7 +1571,8 @@
    "budget": 37,
    "en": "¡Hola, Jamie!",
    "src": "B0B0:11885",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Snif, snif... Mmm, ¡Jamie!"
   },
   {
    "off": 12460,
@@ -1667,7 +1669,8 @@
    "budget": 27,
    "en": "Te ves fresco ahora.",
    "src": "B0B0:12358",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ahora tienes mejor aspecto."
   },
   {
    "off": 12929,
@@ -2191,7 +2194,7 @@
   {
    "off": 15510,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B0B0:14912",
    "carry": "exact"
   },
@@ -2209,7 +2212,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0B0:15000",
    "carry": "rebroken",
-   "long": "Si lo pienso, no tengo un hogar al que￥volver.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2252,7 +2255,7 @@
    "en": "No haga que suene mal, son gastos.",
    "src": "B0B0:15235",
    "carry": "rebroken",
-   "long": "No lo hagas sonar tan mal, fueron gastos￥necesarios.",
+   "long": "No lo digas así. Eran gastos necesarios.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2287,7 +2290,7 @@
    "en": "La tarjeta de identidad que demuestra￥toda la autoridad de JUNKER.",
    "src": "B0B0:13001",
    "carry": "rebroken",
-   "long": "Esta tarjeta de identidad certifica toda￥su autoridad como JUNKER.",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien.",
    "note": "Saturn jp has 2 more breaks"
   },
   {

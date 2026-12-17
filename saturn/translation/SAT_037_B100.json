@@ -317,7 +317,7 @@
   {
    "off": 14301,
    "budget": 13,
-   "en": "2,000?",
+   "en": "¿2.000?",
    "src": "B100:13178",
    "carry": "exact"
   },
@@ -473,7 +473,7 @@
    "en_candidate": "Nothing below the ankles, yet he￥pulls off a pendulum swing.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "No tiene piernas, solo pies, pero aún￥así puede hacer un colgante."
+   "long": "No tiene piernas, solo pies, pero aun￥así se las arregla para hacer el￥péndulo. Qué bueno."
   },
   {
    "off": 15016,
@@ -553,7 +553,7 @@
   {
    "off": 15533,
    "budget": 33,
-   "en": "Esos dos son Luz y Pastel.",
+   "en": "Esos dos son Light y Pastel.",
    "src": "B100:14382",
    "carry": "exact"
   },
@@ -916,7 +916,7 @@
   {
    "off": 17303,
    "budget": 13,
-   "en": "La luz...",
+   "en": "Light...",
    "src": "B100:16138",
    "carry": "exact"
   },
@@ -948,7 +948,8 @@
    "budget": 39,
    "en": "¡Cuidado con esas manos!",
    "src": "B100:16226",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Cuidado con esas manos! ¡Te daré con el￥látigo!"
   },
   {
    "off": 17430,
@@ -1278,7 +1279,8 @@
    "en": "¡Estás de servicio!",
    "src": "B100:17357",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Estás de servicio! ¡Será posible!"
   },
   {
    "off": 18573,
@@ -1471,7 +1473,8 @@
    "budget": 43,
    "en": "¡Golp, golp! ¡Eso es justo!",
    "src": "B100:18071",
-   "carry": "rebroken"
+   "carry": "rebroken",
+   "long": "Glup, glup... ¡Ah! ¡Qué bien sienta!"
   },
   {
    "off": 19321,
@@ -1501,7 +1504,8 @@
    "budget": 37,
    "en": "Ha sido de gran ayuda.",
    "src": "B100:18197",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Me ha ayudado mucho. Gracias."
   },
   {
    "off": 19441,
@@ -1745,7 +1749,7 @@
    "en": "Considérate afortunado de verme de￥cerca.",
    "src": "B100:19349",
    "carry": "rebroken",
-   "long": "Deberías sentirte afortunado por verme￥tan cerca.",
+   "long": "¿No has tenido bastante? Deberías￥sentirte afortunado por verme tan de￥cerca.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1960,7 +1964,7 @@
   {
    "off": 21385,
    "budget": 91,
-   "en": "Sólo lo diré una vez. ＠赤39-6004＠白No llames￥antes de la tarde.",
+   "en": "Solo lo diré una vez: ＠赤39-6004＠白. No￥llames antes de la tarde.",
    "src": "B100:20144",
    "carry": "exact"
   },
@@ -1969,7 +1973,8 @@
    "budget": 35,
    "en": "¡Sí, sí, sí!",
    "src": "B100:20235",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Sí! Je, je, je."
   },
   {
    "off": 21511,
@@ -2482,7 +2487,8 @@
    "en": "Mi película de hologramas comienza a￥rodarse el próximo mes.",
    "src": "B100:22387",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "El rodaje de mi película holográfica￥empieza el mes que viene. Tengo que￥prepararme para el papel."
   },
   {
    "off": 23749,
@@ -2772,7 +2778,7 @@
    "en": "Si no es emocionante, me voy a casa.",
    "src": "B100:23732",
    "carry": "exact",
-   "long": "Será mejor que sea emocionante, o me voy￥a casa."
+   "long": "¿Adónde me llevas? Más vale que sea￥divertido o me vuelvo a casa."
   },
   {
    "off": 25078,
@@ -2803,7 +2809,7 @@
    "en": "¿Es una invitación?",
    "src": "B100:23886",
    "carry": "exact",
-   "long": "¿Es esa tu manera de invitarme a salir?"
+   "long": "¿Así me invitas a salir? Tendrás que￥esforzarte más."
   },
   {
    "off": 25224,
@@ -2833,7 +2839,8 @@
    "en": "Primero Jamie, ahora ella.",
    "src": "B100:24042",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "Otro rechazo. Primero Jamie y ahora￥ella."
   },
   {
    "off": 25360,
@@ -2990,7 +2997,8 @@
    "budget": 77,
    "en": "Parece familiar, pero no me acuerdo.",
    "src": "B100:24574",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Buscas a este hombre? Me suena su cara,￥pero no consigo recordar de qué."
   },
   {
    "off": 25936,
@@ -3083,7 +3091,8 @@
    "en": "No seas tan vulgar, Metal.",
    "src": "B100:25010",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "No seas tan vulgar, Metal. Madura de una￥vez."
   },
   {
    "off": 26358,
@@ -3652,7 +3661,8 @@
    "en": "Me alegro de oírlo, hoy es de la casa.",
    "src": "B100:27155",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¡Sí que conoces los juegos de Konami! Me￥alegro. Hoy invita la casa."
   },
   {
    "off": 28555,
@@ -3811,7 +3821,7 @@
    "en": "Ella baila aquí todo este mes.",
    "src": "B100:28059",
    "carry": "exact",
-   "long": "Ella bailará aquí hasta el final del￥mes."
+   "long": "Baila aquí hasta finales de mes. Mira,￥está actuando ahora mismo."
   },
   {
    "off": 29453,
@@ -3838,7 +3848,8 @@
    "carry": "candidate_edit",
    "en_candidate": "She's great, isn't she? She used to￥dance here before she was famous.￥That's why she still comes back now￥and then.",
    "sim": 0.79,
-   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B100:28268"
+   "note": "part of the PS1 line; the PS1 line's first part; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B100:28268",
+   "long": "Es fantástica, ¿verdad? Bailaba aquí￥antes de hacerse famosa."
   },
   {
    "off": 29684,
@@ -3946,7 +3957,7 @@
    "en": "¿Quieres que traiga algo?",
    "src": "B100:28890",
    "carry": "exact",
-   "long": "¿Quieres que te traiga algo?"
+   "long": "¿Quieres que te traiga un poco? Es todo￥un manjar."
   },
   {
    "off": 30275,
@@ -3992,7 +4003,7 @@
    "en": "Y así el tiempo de cosplay se atrapó con￥esos invitados.",
    "src": "B100:29238",
    "carry": "rebroken",
-   "long": "Así que es por eso que la Hora de la￥Máscara atrapó a esos clientes.",
+   "long": "Con razón la hora de los disfraces tuvo￥tanto éxito entre esos clientes.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4189,7 +4200,7 @@
    "carry": "candidate_ok",
    "en_candidate": "You never learn.￥We'll be thrown out.",
    "sim": 0.92,
-   "long": "Nunca aprendes, ¿verdad?"
+   "long": "Nunca aprendes, ¿eh? Te van a echar."
   },
   {
    "off": 31728,
@@ -4518,7 +4529,7 @@
    "en": "Aún así... se parece mucho a Ivan.",
    "src": "B100:32193",
    "carry": "exact",
-   "long": "Sin embargo, realmente se parece a Ivan."
+   "long": "Sin embargo, realmente se parece a Iván."
   },
   {
    "off": 33635,
@@ -4535,7 +4546,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B100:32281",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -4578,7 +4589,8 @@
    "budget": 39,
    "en": "- ¿Me comí tanto?",
    "src": "B100:32526",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Yo he comido tanto? ¿No habrás sido tú?"
   },
   {
    "off": 33978,
@@ -4623,7 +4635,7 @@
   {
    "off": 34185,
    "budget": 23,
-   "en": "＠赤¡Tú pequeño...!)",
+   "en": "＠赤(¡Serás...!)",
    "src": "B100:32768",
    "carry": "exact"
   },
@@ -4683,7 +4695,7 @@
   {
    "off": 34439,
    "budget": 37,
-   "en": "Salvaré nuestro progreso.",
+   "en": "Voy a guardar la partida.",
    "src": "B100:33020",
    "carry": "exact"
   },

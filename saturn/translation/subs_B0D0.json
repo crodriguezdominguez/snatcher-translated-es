@@ -68,15 +68,15 @@
    "b1": 63923,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "Si los Snatchers me ven aquí, seré el próximo que maten.",
+   "en": "Date prisa. Si los Snatchers me ven aquí, seré el próximo al que maten.",
    "rows": [
-    "Si los Snatchers me ven",
-    "aquí, seré el próximo que",
-    "maten."
+    "Date prisa. Si los Snatchers",
+    "me ven aquí, seré el próximo",
+    "al que maten."
    ],
    "rows_plain": [
-    "Si los Snatchers me ven aquí, seré",
-    "el próximo que maten."
+    "Date prisa. Si los Snatchers me ven",
+    "aquí, seré el próximo al que maten."
    ],
    "enabled": true
   },
@@ -112,12 +112,12 @@
    "b1": 13991,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Juntémonos a la cola.",
+   "en": "Pongámonos a la cola.",
    "rows": [
-    "Juntémonos a la cola."
+    "Pongámonos a la cola."
    ],
    "rows_plain": [
-    "Juntémonos a la cola."
+    "Pongámonos a la cola."
    ],
    "enabled": true,
    "face": [
@@ -630,14 +630,15 @@
    "b1": 77140,
    "speaker": "Teller",
    "colour": 3,
-   "en": "Si no tienes recuerdos, crea otros nuevos.",
+   "en": "Depende de ti. Si no tienes recuerdos, crea otros nuevos.",
    "rows": [
-    "Si no tienes recuerdos, crea",
-    "otros nuevos."
+    "Depende de ti. Si no tienes",
+    "recuerdos, crea otros",
+    "nuevos."
    ],
    "rows_plain": [
-    "Si no tienes recuerdos, crea otros",
-    "nuevos."
+    "Depende de ti. Si no tienes",
+    "recuerdos, crea otros nuevos."
    ],
    "enabled": true,
    "face": [
@@ -684,14 +685,14 @@
    "b1": 81541,
    "speaker": "Teller",
    "colour": 3,
-   "en": "¡Crees tu propio futuro! ¡El siguiente, por favor!",
+   "en": "¡Tú creas tu propio futuro! ¿Eh? ¡El siguiente!",
    "rows": [
-    "¡Crees tu propio futuro! ¡El",
-    "siguiente, por favor!"
+    "¡Tú creas tu propio futuro!",
+    "¿Eh? ¡El siguiente!"
    ],
    "rows_plain": [
-    "¡Crees tu propio futuro! ¡El",
-    "siguiente, por favor!"
+    "¡Tú creas tu propio futuro! ¿Eh? ¡El",
+    "siguiente!"
    ],
    "enabled": true,
    "face": [
@@ -865,15 +866,16 @@
    "b1": 65965,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "El patrón de retina de todos está registrado en Alphaville.",
+   "en": "Alphaville tiene registrada la retina de todos. También la tuya, Gillian.",
    "rows": [
-    "El patrón de retina de",
-    "todos está registrado en",
-    "Alphaville."
+    "Alphaville tiene registrada",
+    "la retina de todos. También",
+    "la tuya, Gillian."
    ],
    "rows_plain": [
-    "El patrón de retina de todos está",
-    "registrado en Alphaville."
+    "Alphaville tiene registrada la",
+    "retina de todos. También la tuya,",
+    "Gillian."
    ],
    "enabled": true,
    "face": [

@@ -72,7 +72,7 @@
    "en": "El de",
    "src": "B0A0:1300",
    "carry": "exact",
-   "long": "Casa de Ivan"
+   "long": "Casa de Iván"
   },
   {
    "off": 1374,
@@ -96,7 +96,7 @@
    "en": "Ivan está limpio, no hay negocio con él",
    "src": "B0A0:1331",
    "carry": "exact",
-   "long": "Ivan está libre, no tenemos más asuntos￥con él."
+   "long": "Iván está libre, no tenemos más asuntos￥con él."
   },
   {
    "off": 1439,
@@ -161,7 +161,7 @@
    "src": "B0A0:1679",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "Estamos en el apartamento de Ivan￥Rodríguez. ¿Y ahora?"
+   "long": "Estamos en el apartamento de Iván￥Rodríguez. ¿Y ahora?"
   },
   {
    "off": 1801,
@@ -228,7 +228,7 @@
    "en": "Nos dirigimos a la casa de Ivan￥Rodríguez.",
    "src": "B0A0:2025",
    "carry": "rebroken",
-   "long": "Nos dirigimos al apartamento de Ivan￥Rodríguez.",
+   "long": "Nos dirigimos al apartamento de Iván￥Rodríguez.",
    "note": "Saturn jp has 1 more break"
   },
   {

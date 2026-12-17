@@ -161,7 +161,7 @@
    "en": "Brillante, nada como el pasillo de￥arriba.",
    "src": "B200:5337",
    "carry": "exact",
-   "long": "Está pulido limpio, muy distinto del￥pasillo de arriba."
+   "long": "Está reluciente. Qué diferencia con el￥pasillo de arriba."
   },
   {
    "off": 5428,
@@ -410,7 +410,7 @@
    "en": "Uno estaba en el teatro. ¿Hay otros?",
    "src": "B200:6408",
    "carry": "rebroken",
-   "long": "Si había uno en la sala de operaciones,￥¿podrían haber otros?",
+   "long": "Si había uno en el quirófano, ¿podría￥haber más?",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -537,7 +537,7 @@
   {
    "off": 6861,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B200:6810",
    "carry": "exact"
   },
@@ -671,7 +671,7 @@
   {
    "off": 7458,
    "budget": 51,
-   "en": "Prepárese para sacar su bláster.",
+   "en": "Prepárate para sacar el bláster.",
    "src": "B200:7419",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break"
@@ -1119,7 +1119,8 @@
    "carry": "candidate_ok",
    "en_candidate": "Shoot! Aim for the head!＠Ｃ",
    "sim": 0.96,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "¡Dispara! ¡Apunta a la cabeza!＠Ｃ"
   },
   {
    "off": 9701,
@@ -1316,7 +1317,7 @@
    "en_candidate": "A stubborn one.￥Tens of thousands of these￥and the Earth is finished.",
    "sim": 0.99,
    "note": "differs only in punctuation/spacing",
-   "long": "Si hubieran decenas de miles, la Tierra￥estaría acabada."
+   "long": "Era duro de pelar. Si hubiera decenas de￥miles, la Tierra estaría acabada."
   },
   {
    "off": 10570,
@@ -1503,7 +1504,7 @@
    "en": "Este equipo y estas muestras están mucho￥más allá del tratamiento del cáncer de￥piel.",
    "src": "B200:11321",
    "carry": "rebroken",
-   "long": "Todo este equipo y estas muestras no￥pueden ser solo para tratar el cáncer de￥piel.",
+   "long": "¿Qué estarán haciendo aquí? Todo este￥equipo y estas muestras no pueden ser￥solo para tratar el cáncer de piel.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1735,7 +1736,7 @@
    "en": "Muestras de muchas criaturas y￥tejidos... desagradables.",
    "src": "B200:12979",
    "carry": "rebroken",
-   "long": "Hay muestras de diversos organismos y￥tejidos.",
+   "long": "Hay muestras de todo tipo de organismos￥y tejidos. Es espeluznante.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2261,7 +2262,7 @@
    "en": "El metal, reconstruye los",
    "src": "B200:15442",
    "carry": "exact",
-   "long": "El metal, reconstruye los cuerpos."
+   "long": "Metal, reconstruye los cuerpos."
   },
   {
    "off": 15595,

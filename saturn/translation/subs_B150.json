@@ -21,14 +21,15 @@
    "b1": 61741,
    "speaker": "Harry",
    "colour": 5,
-   "en": "He restaurado el chip de memoria de Little John.",
+   "en": "Ah, Gillian. He restaurado el chip de memoria de Little John.",
    "rows": [
-    "He restaurado el chip de",
-    "memoria de Little John."
+    "Ah, Gillian. He restaurado",
+    "el chip de memoria de Little",
+    "John."
    ],
    "rows_plain": [
-    "He restaurado el chip de memoria",
-    "de Little John."
+    "Ah, Gillian. He restaurado el chip",
+    "de memoria de Little John."
    ],
    "enabled": true,
    "face": [
@@ -75,14 +76,14 @@
    "b1": 47949,
    "speaker": "Harry",
    "colour": 5,
-   "en": "Espérame, voy a reproducirlo ahora. Observa el monitor.",
+   "en": "Calma. Voy a reproducirlo. Mira el monitor.",
    "rows": [
-    "Espérame, voy a reproducirlo",
-    "ahora. Observa el monitor."
+    "Calma. Voy a reproducirlo.",
+    "Mira el monitor."
    ],
    "rows_plain": [
-    "Espérame, voy a reproducirlo ahora.",
-    "Observa el monitor."
+    "Calma. Voy a reproducirlo. Mira el",
+    "monitor."
    ],
    "enabled": true
   },

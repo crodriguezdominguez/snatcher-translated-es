@@ -1635,15 +1635,15 @@
    "b1": 93218,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Después de la fecha límite, no puedo ayudarte más.",
+   "en": "Pasado el plazo no podré ayudarte. Tendré que detenerte.",
    "rows": [
-    "Después de la fecha",
-    "límite, no puedo ayudarte",
-    "más."
+    "Pasado el plazo no podré",
+    "ayudarte. Tendré que",
+    "detenerte."
    ],
    "rows_plain": [
-    "Después de la fecha límite, no",
-    "puedo ayudarte más."
+    "Pasado el plazo no podré ayudarte.",
+    "Tendré que detenerte."
    ],
    "enabled": true
   },

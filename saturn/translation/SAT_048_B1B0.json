@@ -237,7 +237,8 @@
    "en": "¿Qué? ＠黄Oleen＠白 ¿El hospital?",
    "src": "B1B0:3669",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Qué? ¿El hospital ＠黄Oleen＠白?"
   },
   {
    "off": 3904,
@@ -501,7 +502,7 @@
    "en": "Salvaré nuestro progreso hasta",
    "src": "B1B0:4675",
    "carry": "exact",
-   "long": "Salvaré nuestro progreso hasta ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 4954,
@@ -598,7 +599,7 @@
    "en_candidate": "Hm? They all hold small animals.",
    "sim": 0.97,
    "note": "differs only in punctuation/spacing",
-   "long": "¿Huh? Todo el mundo tiene un pequeño￥animal."
+   "long": "¿Eh? Todos llevan un animalito."
   },
   {
    "off": 5306,
@@ -668,7 +669,7 @@
    "en": "A \"Papaguas de gran capacidad\" con mayor memoria de palabras.",
    "src": "B1B0:5286",
    "carry": "rebroken",
-   "long": "Es una＠黄 Papagayo de gran capacidad＠白,￥criado para recordar más palabras.",
+   "long": "Es un ＠黄loro de gran memoria＠白, criado para￥aprender más palabras.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1087,7 +1088,7 @@
    "en": "¿Algún otro hospital?",
    "src": "B1B0:7666",
    "carry": "exact",
-   "long": "¿Otro hospital, quizá?"
+   "long": "No lo sé. ¿Otro hospital, quizá?"
   },
   {
    "off": 7973,
@@ -1111,7 +1112,7 @@
    "en": "Es un hospital para mascotas, lo siento,￥pero los robots no funcionan.",
    "src": "B1B0:7739",
    "carry": "exact",
-   "long": "Es un hospital de mascotas. Lo siento,￥no creo que traten robots."
+   "long": "¿Has venido sin saberlo? Es un hospital￥para mascotas. Lo siento, no creo que￥atiendan robots."
   },
   {
    "off": 8098,

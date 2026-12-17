@@ -113,7 +113,8 @@
    "budget": 71,
    "en": "Quita la máscara, Gillian, la gente se￥reirá si la llevas afuera.",
    "src": "B0F0:4710",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Quítate la máscara, Gillian. La gente se￥reirá si sales con ella puesta."
   },
   {
    "off": 5100,
@@ -121,7 +122,8 @@
    "en": "Sí, ya está.",
    "src": "B0F0:4781",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Ah, sí. Ya está, me la he quitado."
   },
   {
    "off": 5161,
@@ -136,7 +138,8 @@
    "budget": 33,
    "en": "Ya lo sé, está apagado.",
    "src": "B0F0:4859",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Ya lo sé. Ya está, me la he quitado."
   },
   {
    "off": 5213,
@@ -391,7 +394,8 @@
    "budget": 69,
    "en": "Los porteros se pelean por los clientes.",
    "src": "B0F0:6264",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Qué ambientazo. Los porteros se disputan￥a los clientes."
   },
   {
    "off": 6678,
@@ -767,7 +771,7 @@
    "en": "Isabella bailará hasta la próxima￥semana.",
    "src": "B0F0:8057",
    "carry": "exact",
-   "long": "Isabella bailará la semana que viene.￥Vuelve pronto."
+   "long": "Isabella bailará hasta la semana que￥viene. Vuelve pronto."
   },
   {
    "off": 8469,
@@ -917,7 +921,7 @@
    "en": "(Jugando tonto... después de hablar de la tienda.)",
    "src": "B0F0:8912",
    "carry": "exact",
-   "long": "Estaba hablando de la tienda."
+   "long": "(Se hace el tonto. Si hace un momento￥hablaba de la tienda.)"
   },
   {
    "off": 9342,
@@ -1048,7 +1052,8 @@
    "en": "Ver a una estrella como ella en persona￥es una oportunidad única.",
    "src": "B0F0:9724",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La auténtica Isabella. Ver a una￥estrella así en persona es una￥oportunidad única en la vida."
   },
   {
    "off": 10210,
@@ -1396,7 +1401,8 @@
    "en": "＠赤Isabel Velvet＠白¿La Marilyn Monroe del￥siglo XXI, esa Isabel? ¡Vaya!",
    "src": "B0F0:10856",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿＠赤Isabella Velvet＠白? ¿La Marilyn Monroe￥del siglo XXI? ¿Esa Isabella? ¡Vaya!"
   },
   {
    "off": 11382,
@@ -1481,7 +1487,7 @@
    "en": "Eso fue descuidado. Me quito la máscara.",
    "src": "B0F0:11367",
    "carry": "exact",
-   "long": "Tienes razón, fue descuidado. Me quito￥la máscara."
+   "long": "Tienes razón. Ha sido un descuido. Me￥quitaré la máscara."
   },
   {
    "off": 11857,
@@ -1502,7 +1508,7 @@
   {
    "off": 11927,
    "budget": 31,
-   "en": "¡Ya es suficiente!",
+   "en": "¡Ya basta! ¡Largo de aquí!",
    "src": "B0F0:11492",
    "carry": "exact"
   },
@@ -1620,7 +1626,8 @@
    "en": "Si te quitas la máscara otra vez,￥molestarás a los demás invitados.",
    "src": "B0F0:12141",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Si vuelves a quitarte la máscara,￥molestarás a los demás invitados. Por￥favor, entiéndelo."
   },
   {
    "off": 12673,
@@ -1657,7 +1664,7 @@
   {
    "off": 12803,
    "budget": 41,
-   "en": "Aún así, no puedo ahora.",
+   "en": "Aun así, no puedo ahora.",
    "src": "B0F0:12358",
    "carry": "exact"
   },
@@ -1747,7 +1754,8 @@
    "en": "Esta identificación confirma toda su￥autoridad como JUNKER.",
    "src": "B0F0:12803",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "Este carné acredita tus atribuciones￥como JUNKER. Cuídalo bien."
   },
   {
    "off": 13325,
@@ -2052,7 +2060,7 @@
   {
    "off": 15114,
    "budget": 35,
-   "en": "Realmente se parece a Ivan.",
+   "en": "Realmente se parece a Iván.",
    "src": "B0F0:14621",
    "carry": "exact"
   },
@@ -2071,7 +2079,7 @@
    "en": "Desde que pienso... yo tampoco tengo￥hogar.",
    "src": "B0F0:14709",
    "carry": "rebroken",
-   "long": "Ven a pensar en ello, no tengo un hogar￥al que regresar.",
+   "long": "Ahora que lo pienso, no tengo un hogar￥al que volver.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2114,7 +2122,8 @@
    "budget": 39,
    "en": "- ¿Me comí tanto?",
    "src": "B0F0:14966",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Yo he comido tanto? ¿No habrás sido tú?"
   },
   {
    "off": 15504,
@@ -2161,7 +2170,7 @@
    "en": "(Por qué, usted...!)",
    "src": "B0F0:15208",
    "carry": "exact",
-   "long": "＠赤(Por qué, usted...!)"
+   "long": "＠赤(¡Pero serás...!)"
   },
   {
    "off": 15734,
@@ -2251,7 +2260,7 @@
   {
    "off": 16207,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B0F0:15698",
    "carry": "exact"
   },

@@ -124,7 +124,8 @@
    "off": 7888,
    "budget": 81,
    "en": "Los datos en la memoria RAM interna no￥se pudieron borrar.",
-   "carry": "new"
+   "carry": "new",
+   "long": "No se pudieron borrar los datos de la￥RAM interna. Ha fallado el formateo."
   },
   {
    "off": 7969,
@@ -143,7 +144,8 @@
    "off": 8079,
    "budget": 89,
    "en": "Los datos en la memoria RAM del cartucho￥no se pudieron borrar.",
-   "carry": "new"
+   "carry": "new",
+   "long": "No se pudieron borrar los datos de la￥RAM del cartucho. Ha fallado el￥formateo."
   },
   {
    "off": 8168,
@@ -194,7 +196,7 @@
    "budget": 121,
    "en": "En la pantalla del administrador de memoria de Saturno, borra otros datos o copia a la memoria RAM del cartucho y luego",
    "carry": "new",
-   "long": "En la pantalla del administrador de￥memoria de Saturno, borra otros datos o￥copia a la memoria RAM del cartucho y￥luego reinicia el juego."
+   "long": "En la pantalla del administrador de￥memoria de Saturn, borra otros datos o￥copia a la memoria RAM del cartucho y￥luego reinicia el juego."
   },
   {
    "off": 8680,
@@ -469,14 +471,14 @@
    "budget": 87,
    "en": "En el administrador de memoria de Saturno, borra todos los datos de la memoria RAM de",
    "carry": "new",
-   "long": "En el administrador de memoria de￥Saturno, borra todos los datos de la￥memoria RAM de respaldo."
+   "long": "En el administrador de memoria de￥Saturn, borra todos los datos de la￥memoria RAM de respaldo."
   },
   {
    "off": 9699,
    "budget": 35,
    "en": "No se encontraron datos de",
    "carry": "new",
-   "long": "No se encontraron datos de￥almacenamiento"
+   "long": "No hay partidas guardadas."
   },
   {
    "off": 9734,
@@ -490,7 +492,7 @@
    "budget": 67,
    "en": "Por favor borra estos datos en el administrador de memoria de",
    "carry": "new",
-   "long": "Por favor, borra estos datos en el￥administrador de memoria de Saturno."
+   "long": "Por favor, borra estos datos en el￥administrador de memoria de Saturn."
   },
   {
    "off": 9836,
@@ -595,7 +597,7 @@
    "en": "Auto para la",
    "src": "B000:4006",
    "carry": "exact",
-   "long": "Viaje a la fábrica"
+   "long": "Coche a fábrica"
   },
   {
    "off": 9982,
@@ -1128,7 +1130,7 @@
    "en": "El caso de",
    "src": "B000:4768",
    "carry": "exact",
-   "long": "El caso de Ivan"
+   "long": "El caso de Iván"
   },
   {
    "off": 10701,
@@ -1136,7 +1138,7 @@
    "en": "En la casa",
    "src": "B000:4779",
    "carry": "exact",
-   "long": "En casa de Ivan"
+   "long": "En casa de Iván"
   },
   {
    "off": 10714,
@@ -1144,7 +1146,7 @@
    "en": "La puerta de",
    "src": "B000:4792",
    "carry": "exact",
-   "long": "Puerta de Ivan"
+   "long": "Puerta de Iván"
   },
   {
    "off": 10727,
@@ -1254,7 +1256,7 @@
    "en": "¡Entra",
    "src": "B000:4954",
    "carry": "exact",
-   "long": "¡Entrar"
+   "long": "Entrar"
   },
   {
    "off": 10883,
@@ -1439,7 +1441,7 @@
    "en": "Pre-luz",
    "src": "B000:5257",
    "carry": "exact",
-   "long": "Antes de la luz"
+   "long": "Antes de Light"
   },
   {
    "off": 11209,
@@ -1767,7 +1769,7 @@
    "en": "¿Qué es eso?",
    "src": "B000:5734",
    "carry": "exact",
-   "long": "¿Proceso Snatcher"
+   "long": "Proceso Snatcher"
   },
   {
    "off": 11679,
@@ -1968,7 +1970,7 @@
    "en": "¿Qué hay de la",
    "src": "B000:6058",
    "carry": "exact",
-   "long": "¿Sobre la cumbre"
+   "long": "Sobre la cumbre"
   },
   {
    "off": 12009,
@@ -2020,7 +2022,7 @@
   {
    "off": 12071,
    "budget": 7,
-   "en": "Ivan",
+   "en": "Iván",
    "src": "B000:6139",
    "carry": "exact"
   },

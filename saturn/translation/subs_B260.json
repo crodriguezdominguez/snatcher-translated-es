@@ -112,15 +112,15 @@
    "b1": 152828,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "¿Me recuerdas? Soy Elijah Madnar, el único hijo de Petrovich Madnar.",
+   "en": "¿Me recuerdas? Elijah Madnar, único hijo de Petrovich. El propio Elijah.",
    "rows": [
-    "¿Me recuerdas? Soy Elijah",
-    "Madnar, el único hijo de",
-    "Petrovich Madnar."
+    "¿Me recuerdas? Elijah",
+    "Madnar, único hijo de",
+    "Petrovich. El propio Elijah."
    ],
    "rows_plain": [
-    "¿Me recuerdas? Soy Elijah Madnar, el",
-    "único hijo de Petrovich Madnar."
+    "¿Me recuerdas? Elijah Madnar, único",
+    "hijo de Petrovich. El propio Elijah."
    ],
    "enabled": true
   },
@@ -647,15 +647,16 @@
    "b1": 100238,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "de todo el mundo para desarrollar a los Snatchers.",
+   "en": "de todo el mundo para crear a los Snatchers. A algunos los llevaron a la fuerza.",
    "rows": [
-    "de todo el mundo para",
-    "desarrollar a los",
-    "Snatchers."
+    "de todo el mundo para crear",
+    "a los Snatchers. A algunos",
+    "los llevaron a la fuerza."
    ],
    "rows_plain": [
-    "de todo el mundo para desarrollar",
-    "a los Snatchers."
+    "de todo el mundo para crear a los",
+    "Snatchers. A algunos los llevaron a",
+    "la fuerza."
    ],
    "enabled": true
   },
@@ -1596,15 +1597,15 @@
    "b1": 107377,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Fue entonces cuando supe que eras una agente de la CIA, Gillian.",
+   "en": "Fue entonces cuando supe que eras un agente de la CIA, Gillian.",
    "rows": [
-    "Fue entonces cuando supe",
-    "que eras una agente de la",
-    "CIA, Gillian."
+    "Fue entonces cuando supe que",
+    "eras un agente de la CIA,",
+    "Gillian."
    ],
    "rows_plain": [
-    "Fue entonces cuando supe que eras",
-    "una agente de la CIA, Gillian."
+    "Fue entonces cuando supe que eras un",
+    "agente de la CIA, Gillian."
    ],
    "enabled": true
   },
@@ -1662,14 +1663,15 @@
    "b1": 231114,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Fue un trato en efectivo con su gobierno.",
+   "en": "al ejército de tu país. Era un trato en efectivo con tu gobierno.",
    "rows": [
-    "Fue un trato en efectivo con",
-    "su gobierno."
+    "al ejército de tu país. Era",
+    "un trato en efectivo con tu",
+    "gobierno."
    ],
    "rows_plain": [
-    "Fue un trato en efectivo con su",
-    "gobierno."
+    "al ejército de tu país. Era un trato",
+    "en efectivo con tu gobierno."
    ],
    "enabled": true
   },
@@ -2736,15 +2738,15 @@
    "b1": 183989,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Nos despertaríamos automáticamente cuando Lucifer Alpha se",
+   "en": "Nos despertaríamos automáticamente cuando Lucifer Alfa",
    "rows": [
     "Nos despertaríamos",
     "automáticamente cuando",
-    "Lucifer Alpha se"
+    "Lucifer Alfa"
    ],
    "rows_plain": [
     "Nos despertaríamos automáticamente",
-    "cuando Lucifer Alpha se"
+    "cuando Lucifer Alfa"
    ],
    "enabled": true,
    "face": [
@@ -2765,12 +2767,12 @@
    "b1": 202619,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "convirtiera en inofensivo.",
+   "en": "dejara de ser peligroso.",
    "rows": [
-    "convirtiera en inofensivo."
+    "dejara de ser peligroso."
    ],
    "rows_plain": [
-    "convirtiera en inofensivo."
+    "dejara de ser peligroso."
    ],
    "enabled": true,
    "face": [
@@ -4768,14 +4770,15 @@
    "b1": 89860,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "Suplímelos una vez, y no habrá necesidad",
+   "en": "Basta con que me las proporciones una vez y no hará falta",
    "rows": [
-    "Suplímelos una vez, y no",
-    "habrá necesidad"
+    "Basta con que me las",
+    "proporciones una vez y no",
+    "hará falta"
    ],
    "rows_plain": [
-    "Suplímelos una vez, y no habrá",
-    "necesidad"
+    "Basta con que me las proporciones",
+    "una vez y no hará falta"
    ],
    "enabled": true
   },
@@ -6510,12 +6513,12 @@
    "b1": 24835,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "Lucifer Alpha.",
+   "en": "Lucifer Alfa.",
    "rows": [
-    "Lucifer Alpha."
+    "Lucifer Alfa."
    ],
    "rows_plain": [
-    "Lucifer Alpha."
+    "Lucifer Alfa."
    ],
    "enabled": true
   },
@@ -6961,15 +6964,16 @@
    "b1": 69328,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "¡Detengan esta locura! ¡Destruirán mi investigación!",
+   "en": "¡Para, analizador inferior! ¡Destruirás mi investigación con esta locura!",
    "rows": [
-    "¡Detengan esta locura!",
-    "¡Destruirán mi",
-    "investigación!"
+    "¡Para, analizador inferior!",
+    "¡Destruirás mi investigación",
+    "con esta locura!"
    ],
    "rows_plain": [
-    "¡Detengan esta locura! ¡Destruirán",
-    "mi investigación!"
+    "¡Para, analizador inferior!",
+    "¡Destruirás mi investigación con",
+    "esta locura!"
    ],
    "enabled": true
   },
@@ -7200,12 +7204,12 @@
    "b1": 24835,
    "speaker": "Madnar",
    "colour": 2,
-   "en": "¡Tú insolente robot!",
+   "en": "¡Robot insolente!",
    "rows": [
-    "¡Tú insolente robot!"
+    "¡Robot insolente!"
    ],
    "rows_plain": [
-    "¡Tú insolente robot!"
+    "¡Robot insolente!"
    ],
    "enabled": true
   },
@@ -7628,15 +7632,14 @@
    "b1": 55980,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Cinco minutos, Gillian, el triciclo está esperando afuera.",
+   "en": "Cinco minutos, Gillian. El triciclo espera fuera. Sube.",
    "rows": [
-    "Cinco minutos, Gillian, el",
-    "triciclo está esperando",
-    "afuera."
+    "Cinco minutos, Gillian. El",
+    "triciclo espera fuera. Sube."
    ],
    "rows_plain": [
-    "Cinco minutos, Gillian, el triciclo",
-    "está esperando afuera."
+    "Cinco minutos, Gillian. El triciclo",
+    "espera fuera. Sube."
    ],
    "enabled": true
   },
@@ -7964,15 +7967,15 @@
    "b1": 44162,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Si puedes, recupera mis restos, como el de Little John.",
+   "en": "Si puedes, recupera mis restos, como los de Little John.",
    "rows": [
     "Si puedes, recupera mis",
-    "restos, como el de Little",
+    "restos, como los de Little",
     "John."
    ],
    "rows_plain": [
-    "Si puedes, recupera mis restos,",
-    "como el de Little John."
+    "Si puedes, recupera mis restos, como",
+    "los de Little John."
    ],
    "enabled": true,
    "face": [

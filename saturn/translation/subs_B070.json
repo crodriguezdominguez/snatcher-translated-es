@@ -64,14 +64,15 @@
    "b1": 46010,
    "speaker": "Chief",
    "colour": 6,
-   "en": "Metal Gear me envía todos los datos.",
+   "en": "No te hagas el tonto. Metal Gear me envía todos los datos.",
    "rows": [
-    "Metal Gear me envía todos",
-    "los datos."
+    "No te hagas el tonto. Metal",
+    "Gear me envía todos los",
+    "datos."
    ],
    "rows_plain": [
-    "Metal Gear me envía todos los",
-    "datos."
+    "No te hagas el tonto. Metal Gear me",
+    "envía todos los datos."
    ],
    "enabled": true,
    "label": "Jefe"
@@ -87,12 +88,12 @@
    "b1": 6277,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¿El metal?",
+   "en": "¿Metal?",
    "rows": [
-    "¿El metal?"
+    "¿Metal?"
    ],
    "rows_plain": [
-    "¿El metal?"
+    "¿Metal?"
    ],
    "enabled": true
   },
@@ -192,12 +193,14 @@
    "b1": 32856,
    "speaker": "Napoleon",
    "colour": 6,
-   "en": "¿También eres policía?",
+   "en": "¿También eres policía? No me fío de ti.",
    "rows": [
-    "¿También eres policía?"
+    "¿También eres policía? No me",
+    "fío de ti."
    ],
    "rows_plain": [
-    "¿También eres policía?"
+    "¿También eres policía? No me fío de",
+    "ti."
    ],
    "enabled": true
   },
@@ -273,13 +276,14 @@
    "b1": 44906,
    "speaker": "Jamie",
    "colour": 6,
-   "en": "Hola, soy Jamie. ¿Cómo estás?",
+   "en": "Hola, soy Jamie. Ah, Gillian. ¿Cómo estás?",
    "rows": [
-    "Hola, soy Jamie. ¿Cómo",
-    "estás?"
+    "Hola, soy Jamie. Ah,",
+    "Gillian. ¿Cómo estás?"
    ],
    "rows_plain": [
-    "Hola, soy Jamie. ¿Cómo estás?"
+    "Hola, soy Jamie. Ah, Gillian. ¿Cómo",
+    "estás?"
    ],
    "enabled": true
   },

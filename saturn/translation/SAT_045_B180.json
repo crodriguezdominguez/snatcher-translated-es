@@ -254,7 +254,8 @@
    "src": "B180:7647",
    "carry": "candidate_ok",
    "en_candidate": "When the music stops, you'll be￥connected to a girl. Be nice to her!",
-   "sim": 0.96
+   "sim": 0.96,
+   "long": "Cuando pare la música, te pasaremos con￥una chica. ¡Sé amable con ella!"
   },
   {
    "off": 11605,
@@ -317,12 +318,13 @@
    "en": "Eso lo hace muy emocionante.",
    "src": "B180:7907",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Por eso es superemocionante. ¡Superemo,￥para abreviar!"
   },
   {
    "off": 11849,
    "budget": 21,
-   "en": "¿Es eso lo que...",
+   "en": "Así que era eso...",
    "src": "B180:7962",
    "carry": "exact"
   },
@@ -385,7 +387,8 @@
    "en": "Comprela para mí y te mostraré un buen￥momento.",
    "src": "B180:8262",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Cómpramela y te lo haré pasar superbien.￥¡Superbien!"
   },
   {
    "off": 12236,
@@ -446,7 +449,7 @@
    "en": "El trato está cancelado, en pocas",
    "src": "B180:8556",
    "carry": "exact",
-   "long": "Olvida eso. Las negociaciones han￥terminado."
+   "long": "Olvídalo. Se acabó la negociación. O,￥para abreviar..."
   },
   {
    "off": 12492,
@@ -528,7 +531,7 @@
   {
    "off": 12918,
    "budget": 37,
-   "en": "¡Ahora para el Super Ultra Quiz!",
+   "en": "¡Ahora viene el superconcurso!",
    "src": "B180:9023",
    "carry": "exact"
   },
@@ -556,7 +559,7 @@
    "en": "Un cuestionario... dijeron un magnífico premio,",
    "src": "B180:9120",
    "carry": "rebroken",
-   "long": "Dijeron que podríamos ganar un fabuloso￥premio.",
+   "long": "¿Un concurso? Dijeron que podíamos ganar￥un premio fabuloso.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -879,7 +882,7 @@
    "en": "En lugar del premio, le otorgamos￥entrada al súper ultra quiz.",
    "src": "B180:10103",
    "carry": "rebroken",
-   "long": "¡En lugar de un fabuloso premio, te has￥ganado el derecho de entrar en el Super￥Ultra Quiz!",
+   "long": "¡En lugar de un fabuloso premio, te has￥ganado el derecho a participar en el￥superconcurso!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1457,7 +1460,8 @@
    "en": "La otra noche, llamó a una enfermera.",
    "src": "B180:12391",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "La otra noche llamó a una enfermera. Me￥pareció extraño,"
   },
   {
    "off": 16383,
@@ -1575,7 +1579,7 @@
    "en": "La otra noche, mientras cocinaba la cena￥para uno... ding-dong...",
    "src": "B180:13044",
    "carry": "rebroken",
-   "long": "Una noche, estaba preparando la cena￥para uno cuando sonó la campana de la￥puerta.",
+   "long": "Una noche estaba preparando la cena para￥mí cuando sonó el timbre. ¡Din, don!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1609,7 +1613,8 @@
    "en": "Al principio abrió un folleto y le￥explicó los detalles.",
    "src": "B180:13308",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Era vendedor de coches. Al principio￥abrió un folleto y me explicó los￥detalles."
   },
   {
    "off": 17318,
@@ -1642,7 +1647,7 @@
    "en": "¿Qué es eso? trabajo",
    "src": "B180:13576",
    "carry": "exact",
-   "long": "Oh, qué talentoso ＠赤lenguaje＠白!"
+   "long": "¡Vaya ＠赤lengua＠白 tan hábil!"
   },
   {
    "off": 17534,
@@ -1672,7 +1677,8 @@
    "en": "Hey, Metal, ¿has colgado?",
    "src": "B180:13722",
    "carry": "rebroken",
-   "note": "Saturn jp has 2 more breaks"
+   "note": "Saturn jp has 2 more breaks",
+   "long": "¡Eh, Metal! ¡Le has colgado!"
   },
   {
    "off": 17688,
@@ -1939,7 +1945,8 @@
    "carry": "candidate_ok",
    "en_candidate": "This call is recorded automatically.￥Please remain calm.",
    "sim": 0.99,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "Esta llamada se graba automáticamente.￥Mantenga la calma."
   },
   {
    "off": 19264,
@@ -2085,7 +2092,7 @@
    "en": "¿No sabías que hacer cola toda la noche￥es la rabia?",
    "src": "B180:16690",
    "carry": "rebroken",
-   "long": "Pasar la noche en fila es de moda ahora.",
+   "long": "¿No lo sabías? Ahora está de moda pasar￥la noche haciendo cola.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2154,7 +2161,7 @@
    "en": "Hola, Toyama... es usted otra vez.",
    "src": "B180:17056",
    "carry": "exact",
-   "long": "Hola, la residencia Toyama."
+   "long": "Hola, casa de Toyama. Ah, eres tú otra￥vez."
   },
   {
    "off": 20324,
@@ -2191,7 +2198,7 @@
   {
    "off": 20496,
    "budget": 45,
-   "en": "¿Qué hay de tan avanzado?ω￥¿Metal?)",
+   "en": "(¿Qué tiene eso de avanzado?ω ¿Metal?)",
    "src": "B180:17265",
    "carry": "candidate_edit",
    "en_candidate": "Ugh!￥(Where's the performance, Metal?)",
@@ -2375,7 +2382,8 @@
    "carry": "candidate_edit",
    "en_candidate": "High spirits! Playing with￥Kiyohara, KUNIZO and co!",
    "sim": 0.94,
-   "note": "re-adapted 2026-09-30: Saturn's Nakatani kept; new PS1 long"
+   "note": "re-adapted 2026-09-30: Saturn's Nakatani kept; new PS1 long",
+   "long": "¡Nos lo estamos pasando en grande! Estoy￥con Nakatani, KUNIZO y los demás."
   },
   {
    "off": 21376,
@@ -2643,7 +2651,8 @@
    "carry": "candidate_edit",
    "en_candidate": "This game grows interesting.￥This game grows interesting.￥This game grows interesting.￥This game grows",
    "sim": 0.8,
-   "note": "part of the PS1 line; the PS1 line's first part, shortened to fit three repeats; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B180:19107"
+   "note": "part of the PS1 line; the PS1 line's first part, shortened to fit three repeats; the rest is the next record; re-adapted 2026-09-30: fragment 1/2 of B180:19107",
+   "long": "Este juego será divertido. Este juego￥será divertido. Este juego será￥divertido."
   },
   {
    "off": 22604,
@@ -2756,7 +2765,7 @@
    "en": "Escuchando cosas, no importa.",
    "src": "B180:19585",
    "carry": "rebroken",
-   "long": "Estás escuchando cosas. ¡No importa!",
+   "long": "S-serán imaginaciones tuyas. No hagas￥caso. ¡Ja, ja!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -2910,7 +2919,8 @@
    "budget": 23,
    "en": "Qué mierda...",
    "src": "B180:20266",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Me-menudo idiota..."
   },
   {
    "off": 23762,
@@ -2929,7 +2939,8 @@
    "carry": "candidate_ok",
    "en_candidate": "(Pretending he's out? That must have￥hurt.)",
    "sim": 0.98,
-   "note": "differs only in punctuation/spacing"
+   "note": "differs only in punctuation/spacing",
+   "long": "(¿Finge que no está? Eso debió de￥dolerle.)"
   },
   {
    "off": 23856,
@@ -3120,7 +3131,8 @@
    "budget": 23,
    "en": "¡Grr! ¡Gr! ¡Gr!",
    "src": "B180:20889",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Guau! ¡Grrr! ¡Guau!"
   },
   {
    "off": 24395,
@@ -3288,7 +3300,8 @@
    "en": "Sí, estoy muy bien.",
    "src": "B180:21441",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Ah... Sí, estoy b-bien."
   },
   {
    "off": 24963,
@@ -3630,7 +3643,7 @@
    "en": "(A continuación, una",
    "src": "B180:22521",
    "carry": "exact",
-   "long": "A continuación, una llave de llave"
+   "long": "¡Ahora, una llave de brazo!"
   },
   {
    "off": 26282,
@@ -3646,7 +3659,8 @@
    "en": "¿Todo eso por un cigarrillo?",
    "src": "B180:22561",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 fewer break"
+   "note": "Saturn jp has 1 fewer break",
+   "long": "¿Todo eso por un cigarrillo? Qué mal￥rollo."
   },
   {
    "off": 26330,
@@ -4233,7 +4247,8 @@
    "off": 29398,
    "budget": 61,
    "en": "Gillian, ¿algo que quieras de mí?",
-   "carry": "new"
+   "carry": "new",
+   "long": "Eh, Gillian. ¿Querías algo de mí? Venga,￥suéltalo."
   },
   {
    "off": 29459,
@@ -4381,7 +4396,8 @@
    "off": 30406,
    "budget": 61,
    "en": "Espera... estoy libre por una vez.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Espera... Por una vez estoy libre. De￥acuerdo."
   },
   {
    "off": 30467,
@@ -4481,7 +4497,8 @@
    "off": 31016,
    "budget": 41,
    "en": "Eso va en ambas direcciones.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Lo mismo te digo. Bueno, hasta luego..."
   },
   {
    "off": 31057,
@@ -4708,7 +4725,7 @@
   {
    "off": 32508,
    "budget": 29,
-   "en": "Oh, ¿es eso lo que...",
+   "en": "Ah, ya veo...",
    "carry": "new"
   },
   {
@@ -4721,7 +4738,8 @@
    "off": 32606,
    "budget": 83,
    "en": "La próxima vez, sin falta... me voy.",
-   "carry": "new"
+   "carry": "new",
+   "long": "No se preocupe. La próxima vez, sin￥falta... Me despido."
   },
   {
    "off": 32689,
@@ -4771,7 +4789,8 @@
    "off": 32952,
    "budget": 35,
    "en": "Lo haré de ahora en adelante.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Lo haré a partir de ahora. Hasta luego."
   },
   {
    "off": 32987,
@@ -4796,7 +4815,8 @@
    "off": 33150,
    "budget": 25,
    "en": "Ya lo tengo.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Entendido. Hasta luego."
   },
   {
    "off": 33175,
@@ -4829,7 +4849,8 @@
    "off": 33329,
    "budget": 29,
    "en": "Sí, lo haré.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Sí, lo haré. Hasta luego."
   },
   {
    "off": 33358,
@@ -4853,7 +4874,8 @@
    "off": 33469,
    "budget": 43,
    "en": "Entonces saluda a Yoshio.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Otra vez será, entonces. Saluda a Yoshio￥de mi parte."
   },
   {
    "off": 33512,
@@ -5053,7 +5075,8 @@
    "off": 34601,
    "budget": 57,
    "en": "¡Deja todo lo de los Snatchers a mí!",
-   "carry": "new"
+   "carry": "new",
+   "long": "¿Snatchers? ¡Déjame a mí todo lo￥relacionado con los Snatchers!"
   },
   {
    "off": 34658,
@@ -5200,12 +5223,12 @@
    "budget": 59,
    "en": "Ivan Rodríguez parece limpio, solo un traficante de",
    "carry": "new",
-   "long": "Ivan Rodríguez parece limpio, solo un￥traficante de drogas."
+   "long": "Iván Rodríguez parece limpio, solo un￥traficante de drogas."
   },
   {
    "off": 35577,
    "budget": 79,
-   "en": "Ivan Rodríguez, Freddy Nielsen, uno de￥esos dos es sospechoso.",
+   "en": "Iván Rodríguez, Freddy Nielsen, uno de￥esos dos es sospechoso.",
    "carry": "new"
   },
   {
@@ -5243,14 +5266,15 @@
    "off": 35937,
    "budget": 69,
    "en": "No lo menciones, si hay algo sobre￥Snatchers, déjalo a mí.",
-   "carry": "new"
+   "carry": "new",
+   "long": "No hay de qué. Déjame a mí todo lo￥relacionado con los Snatchers."
   },
   {
    "off": 36006,
    "budget": 69,
    "en": "Gracias por comprar a Snatcher para￥Saturno.",
    "carry": "new",
-   "long": "Gracias por comprar a Snatcher para￥Saturn. Compra también el siguiente."
+   "long": "Gracias por comprar Snatcher para￥Saturn. Compra también el próximo."
   },
   {
    "off": 36075,
@@ -5412,7 +5436,8 @@
    "off": 37355,
    "budget": 91,
    "en": "Pero dado el frecuente uso de \"Griffon\",￥temo la contaminación mental.",
-   "carry": "new"
+   "carry": "new",
+   "long": "Eso parece. Pero, con tanto usar el￥\"Griffon\", me temo que se le esté￥contaminando la mente."
   },
   {
    "off": 37446,
@@ -5564,7 +5589,8 @@
    "off": 38240,
    "budget": 39,
    "en": "¿Qué, Metal?",
-   "carry": "new"
+   "carry": "new",
+   "long": "¿Qué pasa, Metal? Si acababa de empezar."
   },
   {
    "off": 38279,
@@ -5644,7 +5670,7 @@
    "budget": 73,
    "en": "Aparentemente, la tarifa del tren a casa￥es demasiado desperdicio.",
    "carry": "new",
-   "long": "Aparentemente, el precio del tren de￥vuelta a casa es un desperdicio￥demasiado grande."
+   "long": "Por lo visto, le parece un despilfarro￥pagar el tren de vuelta a casa."
   },
   {
    "off": 38725,
@@ -5737,7 +5763,7 @@
    "en": "￥feria de diarios de dev",
    "carry": "new",
    "note": "the diary is all hiragana in the jp: lowercase",
-   "long": "￥Feria de diarios de desarrollo."
+   "long": "Diario de desarrollo. Despejado."
   },
   {
    "off": 39489,
@@ -5750,7 +5776,8 @@
    "off": 39590,
    "budget": 29,
    "en": "￥dev diario lluvia",
-   "carry": "new"
+   "carry": "new",
+   "long": "Diario de desarrollo. Lluvia."
   },
   {
    "off": 39619,
@@ -5795,7 +5822,8 @@
    "off": 39923,
    "budget": 31,
    "en": "￥diario de desarrollo lluvia",
-   "carry": "new"
+   "carry": "new",
+   "long": "Diario de desarrollo. Llovizna."
   },
   {
    "off": 39954,
@@ -5808,14 +5836,14 @@
    "budget": 97,
    "en": "hoy: una reunión de lista de correo. Ver a la gente mucho más interesada que yo fue un poco de",
    "carry": "new",
-   "long": "￥hoy: una reunión de lista de correo. ver￥a la gente mucho más interesada que yo￥fue un alivio"
+   "long": "Hoy: una reunión de la lista de correo.￥Me alivió ver a gente aún más￥entusiasmada que yo."
   },
   {
    "off": 40104,
    "budget": 55,
    "en": "tengo un resfriado. Tengo que transmitirlo rápido para",
    "carry": "new",
-   "long": "￥tengo un resfriado. Tengo que pasármelo￥rápido para sacudirlo"
+   "long": "Me he resfriado. Tengo que pegárselo a￥alguien cuanto antes para quitármelo de￥encima."
   },
   {
    "off": 40159,
@@ -5883,7 +5911,7 @@
   {
    "off": 40574,
    "budget": 25,
-   "en": "estoy fuera. lo siento",
+   "en": "Estoy fuera. Lo siento.",
    "carry": "new"
   },
   {

@@ -555,7 +555,8 @@
    "en": "Guardaré la casa de Jamie como ＠赤01＠白 y Neo￥Kobe Pharmaceutical Lab como ＠赤02＠白.",
    "src": "B070:6747",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "Guardaré la casa de Jamie como ＠赤01＠白 y el￥laboratorio de Neo Kobe Pharma como ＠赤02＠白."
   },
   {
    "off": 8112,
@@ -802,7 +803,7 @@
    "en": "El número del anciano de la casa de￥Ivan.",
    "src": "B070:7980",
    "carry": "rebroken",
-   "long": "Ese es el número del anciano fuera de la￥casa de Ivan.",
+   "long": "Ese es el número del anciano fuera de la￥casa de Iván.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1109,7 +1110,7 @@
    "en": "Cuidado con tu salud.",
    "src": "B070:8645",
    "carry": "exact",
-   "long": "Tenga cuidado de no atraparlo."
+   "long": "Cuidado, no se te vaya a pegar."
   },
   {
    "off": 9944,
@@ -1281,7 +1282,8 @@
    "src": "B070:9304",
    "carry": "candidate_ok",
    "en_candidate": "Huh? What's that symbol?",
-   "sim": 0.88
+   "sim": 0.88,
+   "long": "¿Eh? ¿Qué es ese símbolo?"
   },
   {
    "off": 10611,
@@ -1335,7 +1337,8 @@
    "src": "B070:9606",
    "carry": "candidate_ok",
    "en_candidate": "This must be a message from￥Napoleon, Gillian. I'm sure of it.",
-   "sim": 0.96
+   "sim": 0.96,
+   "long": "Tiene que ser un mensaje de Napoleón,￥Gillian. Estoy seguro."
   },
   {
    "off": 10963,
@@ -2633,7 +2636,8 @@
    "budget": 83,
    "en": "A veces tengo un vistazo fugaz, pero￥desaparece cuando intento recordarlo.",
    "src": "B070:15660",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "A veces me vienen recuerdos fugaces,￥pero se desvanecen cuando intento￥recordar."
   },
   {
    "off": 17079,
@@ -3573,7 +3577,7 @@
   {
    "off": 21678,
    "budget": 73,
-   "en": "OLEEN? Nunca la he oído. ¿Está en esta￥isla?",
+   "en": "¿OLEEN? Nunca he oído ese nombre. ¿Está￥en esta isla?",
    "src": "B070:20266",
    "carry": "exact"
   },

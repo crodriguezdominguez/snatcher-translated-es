@@ -161,7 +161,7 @@
    "en": "¡Vamos a saber de quién es ese gráfico,￥y rápido!!",
    "src": "B170:2334",
    "carry": "rebroken",
-   "long": "¡Debemos averiguar de quién es ese￥historial médico, ahora mismo!",
+   "long": "¿Qué haces? ¡Tenemos que averiguar de￥quién es ese historial médico ahora￥mismo!",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -295,7 +295,8 @@
    "en": "¿Por qué irías a casa en un momento como￥este?",
    "src": "B170:3046",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "¿Cómo puedes pensar en volver a casa￥ahora? ¡Tenemos que encontrar a￥Catherine!"
   },
   {
    "off": 3207,
@@ -408,7 +409,7 @@
    "en": "Apresúrate al Hospital Queen.",
    "src": "B170:3674",
    "carry": "exact",
-   "long": "¿Adónde vas? ¡Tenemos que ir al hospital￥Queen!"
+   "long": "¿Adónde vas? ¡Tenemos que ir deprisa al￥hospital Queen!"
   },
   {
    "off": 3819,

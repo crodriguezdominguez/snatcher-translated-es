@@ -1644,13 +1644,15 @@
    "size": 860044,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Tu juego de detective ha terminado.",
+   "en": "Hasta aquí has llegado, JUNKER. Se acabó tu juego de detectives.",
    "rows": [
-    "Tu juego de detective ha",
-    "terminado."
+    "Hasta aquí has llegado,",
+    "JUNKER. Se acabó tu juego de",
+    "detectives."
    ],
    "rows_plain": [
-    "Tu juego de detective ha terminado."
+    "Hasta aquí has llegado, JUNKER. Se",
+    "acabó tu juego de detectives."
    ],
    "enabled": true,
    "face_char": 12
@@ -1666,12 +1668,14 @@
    "size": 860044,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Son ellos, los Snatcher!",
+   "en": "¡Son ellos! ¡Snatchers! ¡A por ellos!",
    "rows": [
-    "¡Son ellos, los Snatcher!"
+    "¡Son ellos! ¡Snatchers! ¡A",
+    "por ellos!"
    ],
    "rows_plain": [
-    "¡Son ellos, los Snatcher!"
+    "¡Son ellos! ¡Snatchers! ¡A por",
+    "ellos!"
    ],
    "enabled": true,
    "face_char": 1
@@ -1687,14 +1691,14 @@
    "size": 19325392,
    "speaker": "Gillian",
    "colour": 4,
-   "en": "¡Mi brazo, mi bláster, me han alcanzado!",
+   "en": "¡Mi brazo! ¡Mi bláster! ¡Me han dado en la pierna!",
    "rows": [
-    "¡Mi brazo, mi bláster, me",
-    "han alcanzado!"
+    "¡Mi brazo! ¡Mi bláster! ¡Me",
+    "han dado en la pierna!"
    ],
    "rows_plain": [
-    "¡Mi brazo, mi bláster, me han",
-    "alcanzado!"
+    "¡Mi brazo! ¡Mi bláster! ¡Me han dado",
+    "en la pierna!"
    ],
    "enabled": true,
    "face_char": 1
@@ -2496,14 +2500,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "El jefe y todo JUNKER están en nuestras manos.",
+   "en": "El jefe y todo JUNKER están en nuestras manos. La ciudad también.",
    "rows": [
-    "El jefe y todo JUNKER",
-    "están en nuestras manos."
+    "El jefe y todo JUNKER están",
+    "en nuestras manos. La ciudad",
+    "también."
    ],
    "rows_plain": [
     "El jefe y todo JUNKER están en",
-    "nuestras manos."
+    "nuestras manos. La ciudad también."
    ],
    "enabled": true,
    "face_char": 12
@@ -2660,15 +2665,15 @@
    "size": 19325392,
    "speaker": "Chin",
    "colour": 5,
-   "en": "Nuestro objetivo es arrebatar a los VIP del mundo.",
+   "en": "Nuestro objetivo es suplantar a los mandatarios del mundo.",
    "rows": [
     "Nuestro objetivo es",
-    "arrebatar a los VIP del",
-    "mundo."
+    "suplantar a los mandatarios",
+    "del mundo."
    ],
    "rows_plain": [
-    "Nuestro objetivo es arrebatar a",
-    "los VIP del mundo."
+    "Nuestro objetivo es suplantar a los",
+    "mandatarios del mundo."
    ],
    "enabled": true,
    "face_char": 12
@@ -3208,16 +3213,16 @@
    "size": 19325392,
    "speaker": "Randam",
    "colour": 3,
-   "en": "Llámalo un espectáculo de fin de año. Mi cinturón está lleno de TNT-PX.",
+   "en": "Mi función de fin de año: un cinturón lleno de TNT-PX. Potente, ¿eh?",
    "rows": [
-    "Llámalo un espectáculo de",
-    "fin de año. Mi cinturón está",
-    "lleno de TNT-PX."
+    "Mi función de fin de año: un",
+    "cinturón lleno de TNT-PX.",
+    "Potente, ¿eh?"
    ],
    "rows_plain": [
-    "Llámalo un espectáculo de fin de",
-    "año. Mi cinturón está lleno de",
-    "TNT-PX."
+    "Mi función de fin de año: un",
+    "cinturón lleno de TNT-PX. Potente,",
+    "¿eh?"
    ],
    "enabled": true,
    "face_char": 7

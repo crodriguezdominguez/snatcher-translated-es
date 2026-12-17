@@ -481,7 +481,7 @@
   {
    "off": 9751,
    "budget": 37,
-   "en": "Guardo tu progreso ahora.",
+   "en": "Voy a guardar la partida.",
    "src": "B1E0:9360",
    "carry": "exact"
   },
@@ -766,7 +766,7 @@
   {
    "off": 10803,
    "budget": 41,
-   "en": "Ya veo, una disfraz inteligente.",
+   "en": "Ya veo. Una tapadera ingeniosa.",
    "src": "B1E0:10418",
    "carry": "exact"
   },
@@ -1373,7 +1373,7 @@
   {
    "off": 13485,
    "budget": 43,
-   "en": "Aún así, algo me molesta.",
+   "en": "Aun así, algo me molesta.",
    "src": "B1E0:13086",
    "carry": "exact"
   },
@@ -1390,7 +1390,8 @@
    "budget": 65,
    "en": "Una sala de operaciones, ¿verdad? Pero￥no se está utilizando.",
    "src": "B1E0:13154",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es un quirófano, ¿verdad? Pero no se￥usa. Qué raro."
   },
   {
    "off": 13618,
@@ -1601,7 +1602,7 @@
   {
    "off": 14555,
    "budget": 47,
-   "en": "Vamos, muéstranse, me estoy aburriendo.",
+   "en": "¡Vamos, salid! Me estoy aburriendo.",
    "src": "B1E0:14144",
    "carry": "exact"
   },
@@ -1729,7 +1730,8 @@
    "en": "＠水Tengo una luz para situaciones como￥esta.＠白",
    "src": "B1E0:14773",
    "carry": "rebroken",
-   "note": "Saturn jp has 1 more break"
+   "note": "Saturn jp has 1 more break",
+   "long": "＠水Tengo una luz para situaciones así.￥Úsala si la necesitas.＠白"
   },
   {
    "off": 15283,
@@ -1903,7 +1905,7 @@
   {
    "off": 16139,
    "budget": 83,
-   "en": "Ya veo. \"Cara a cara\". Podría haber una￥conexión. Vamos a comprobarlo.",
+   "en": "Ya veo. \"Face to Face\". Podría tener￥relación. Vamos a comprobarlo.",
    "src": "B1E0:15706",
    "carry": "exact"
   },
@@ -2248,7 +2250,7 @@
   {
    "off": 18056,
    "budget": 33,
-   "en": "¿Porque no necesitan luces?",
+   "en": "¿Porque no necesitan luz?",
    "src": "B1E0:17613",
    "carry": "exact"
   },
@@ -2280,7 +2282,7 @@
   {
    "off": 18220,
    "budget": 41,
-   "en": "＠水¿Porque no necesitan luces?＠白",
+   "en": "＠水¿Porque no necesitan luz?＠白",
    "src": "B1E0:17779",
    "carry": "exact"
   },
@@ -2375,7 +2377,8 @@
    "budget": 45,
    "en": "＠水Entendido, encendí la luz.＠白",
    "src": "B1E0:18141",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠水Entendido. Voy a encender la luz.＠白"
   },
   {
    "off": 18625,
@@ -2488,7 +2491,7 @@
   {
    "off": 19222,
    "budget": 47,
-   "en": "¿Otra mosca o otro mosquito?",
+   "en": "¿Otra mosca? ¿O quizá otro mosquito?",
    "src": "B1E0:18858",
    "carry": "exact"
   },
@@ -2701,7 +2704,8 @@
    "budget": 85,
    "en": "＠水Debes haber perdido algo, veamos bien,￥confía en tus instintos.",
    "src": "B1E0:19833",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠水Seguro que se te ha pasado algo por￥alto. Miremos bien. Confía en tu￥instinto."
   },
   {
    "off": 20290,
@@ -2732,7 +2736,8 @@
    "budget": 55,
    "en": "Por favor, cállate, nos encontrarán.",
    "src": "B1E0:20073",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Por favor, baja la voz, Gillian. Nos￥encontrarán."
   },
   {
    "off": 20504,
@@ -2756,14 +2761,15 @@
    "en": "＠水Los enemigos pueden estar en cualquier￥lugar.",
    "src": "B1E0:20228",
    "carry": "exact",
-   "long": "＠水Podrían estar escondidos en cualquier￥lugar."
+   "long": "＠水Podrían estar escondidos en cualquier￥sitio. Hablemos lo menos posible."
   },
   {
    "off": 20675,
    "budget": 59,
    "en": "＠水Por favor, cállate, nos encontrarán.",
    "src": "B1E0:20295",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠水Por favor, baja la voz, Gillian. Nos￥encontrarán."
   },
   {
    "off": 20734,
@@ -2991,7 +2997,7 @@
   {
    "off": 21426,
    "budget": 35,
-   "en": "¡Roca, papel, tijeras!",
+   "en": "¡Piedra, papel o tijera!",
    "src": "B1E0:21034",
    "carry": "exact"
   },
@@ -3399,7 +3405,8 @@
    "budget": 57,
    "en": "Es una pieza de ajedrez de madera.",
    "src": "B1E0:22840",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Es una pieza de ajedrez de madera: la￥reina."
   },
   {
    "off": 23319,

@@ -182,7 +182,7 @@
    "en": "Imposible, estamos a 250 kph... ¡No hay￥supervivencia!",
    "src": "B1F0:2765",
    "carry": "exact",
-   "long": "Vamos a más de 250 kilómetros por hora.￥No podemos sobrevivir."
+   "long": "¡Imposible! ¡Vamos a más de 250￥kilómetros por hora! ¡No sobreviviremos!"
   },
   {
    "off": 2892,
@@ -354,7 +354,7 @@
    "src": "B1F0:3619",
    "carry": "rebroken",
    "note": "Saturn jp has 1 more break",
-   "long": "¿Por qué no trajo las herramientas,＠赤 ?￥¡Qué idiota!"
+   "long": "¿Por qué no has traído las herramientas,￥＠赤idiota?"
   },
   {
    "off": 3736,
@@ -362,7 +362,7 @@
    "en": "¡El que dice que el tonto es un tonto!￥＠赤¡Tonto!",
    "src": "B1F0:3668",
    "carry": "exact",
-   "long": "¡Se necesita uno para conocer uno!￥＠赤¡Idiota, Gillian!"
+   "long": "¡Mira quién habla! ¡El ＠赤idiota eres tú,￥Gillian!"
   },
   {
    "off": 3791,
@@ -504,7 +504,8 @@
    "budget": 49,
    "en": "Intentaré la arena otra vez.",
    "src": "B1F0:4225",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Volveré a probar con la arena! ¡Allá￥voy!"
   },
   {
    "off": 4346,
@@ -586,7 +587,8 @@
    "budget": 75,
    "en": "La temperatura de la cabina está￥aumentando. 24, 25, 26 grados.",
    "src": "B1F0:4583",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¡Climatizador activado! Sube la￥temperatura de la cabina. 24, 25, 26￥grados."
   },
   {
    "off": 4728,

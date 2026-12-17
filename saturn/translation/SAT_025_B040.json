@@ -2127,7 +2127,8 @@
    "budget": 45,
    "en": "Yo también he perdido esos recuerdos.",
    "src": "B040:5870",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Yo también he perdido esos recuerdos.￥Por eso."
   },
   {
    "off": 6761,
@@ -2173,7 +2174,7 @@
    "en": "¡El Jefe te regañará!",
    "src": "B040:6120",
    "carry": "exact",
-   "long": "¡El Jefe te lo dirá otra vez!"
+   "long": "¡El jefe volverá a echarte la bronca!"
   },
   {
    "off": 6993,
@@ -2225,7 +2226,7 @@
    "en": "Nervio de carácter, erupción cutánea Demo de roles",
    "src": "B040:6508",
    "carry": "exact",
-   "long": "＠緑Personalidad: Excitada y￥fuera de control. Rol:￥Escena de corte."
+   "long": "＠緑Carácter: nervioso y￥descontrolado. Función:￥gráficos de las escenas de￥vídeo."
   },
   {
    "off": 7409,
@@ -2308,7 +2309,8 @@
    "budget": 75,
    "en": "＠緑Tacchan, nacido el 4 de￥julio de 1972.",
    "src": "B040:7136",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Tacchan, nacido el 4 de￥julio de 1972. Cáncer. Grupo￥sanguíneo B."
   },
   {
    "off": 8063,
@@ -2329,7 +2331,7 @@
   {
    "off": 8177,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 20-4673.",
+   "en": "＠緑Videoteléfono: 20-4673.",
    "src": "B040:7325",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 59-7274.",
@@ -2364,7 +2366,8 @@
    "budget": 77,
    "en": "＠緑Kazuki Araki, nacido el 14￥de marzo de 1973.",
    "src": "B040:7587",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Kazuki Araki, nacido el 14￥de marzo de 1973. Piscis.￥Grupo sanguíneo AB."
   },
   {
    "off": 8516,
@@ -2384,7 +2387,7 @@
   {
    "off": 8676,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 88-0236.",
+   "en": "＠緑Videoteléfono: 88-0236.",
    "src": "B040:7824",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 77-5014.",
@@ -2396,7 +2399,8 @@
    "budget": 77,
    "en": "＠緑Takayuki Ando, nacido el 21￥de agosto de 1973.",
    "src": "B040:7871",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Takayuki Ando, nacido el 21￥de agosto de 1973. Leo.￥Grupo sanguíneo B."
   },
   {
    "off": 8800,
@@ -2418,7 +2422,7 @@
   {
    "off": 8936,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 76-1234.",
+   "en": "＠緑Videoteléfono: 76-1234.",
    "src": "B040:8096",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 74-8500.",
@@ -2468,14 +2472,14 @@
   {
    "off": 9322,
    "budget": 75,
-   "en": "＠緑Mensaje: ¡Dígale a todo el￥mundo cuánto es genial￥Snatcher!",
+   "en": "＠緑Mensaje: ¡Contadle a todos￥lo bueno que es Snatcher!",
    "src": "B040:8482",
    "carry": "exact"
   },
   {
    "off": 9397,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 49-8946.",
+   "en": "＠緑Videoteléfono: 49-8946.",
    "src": "B040:8557",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 96-7715.",
@@ -2518,21 +2522,23 @@
    "en": "Espero que jugar este juego se quede contigo también, como un preciado recuerdo de tu juventud.",
    "src": "B040:8900",
    "carry": "exact",
-   "long": "＠緑Espero que jugar este juego￥se quede contigo también,￥como un precioso recuerdo de￥tu juventud."
+   "long": "＠緑Espero que jugar a este￥juego también se convierta￥en un recuerdo entrañable de￥vuestra juventud."
   },
   {
    "off": 9839,
    "budget": 79,
    "en": "＠緑Rieko Komatsubara, nacida el￥12 de marzo de 1974.",
    "src": "B040:8999",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Rieko Komatsubara, nacida el￥12 de marzo de 1974. Piscis.￥Grupo sanguíneo A."
   },
   {
    "off": 9918,
    "budget": 71,
    "en": "＠緑Rol: dibujó arte de píxeles.￥Personalidad: jugador de￥pachislot.",
    "src": "B040:9078",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Función: dibujé gráficos de￥píxeles. Afición: jugar al￥pachislot."
   },
   {
    "off": 9989,
@@ -2557,7 +2563,8 @@
    "budget": 83,
    "en": "＠緑Yumiko Takahashi, nacida el￥26 de enero de 1975.",
    "src": "B040:9287",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Yumiko Takahashi, nacida el￥26 de enero de 1975.￥Acuario. Grupo sanguíneo A."
   },
   {
    "off": 10210,
@@ -2573,12 +2580,12 @@
    "en": "＠緑▽No menciones el famoso￥homónimo, alguien me traiga￥nueva música.",
    "src": "B040:9425",
    "carry": "exact",
-   "long": "＠緑Mensaje: Soy nuevo aquí. Por￥favor no menciones a la otra￥persona con mi nombre.￥(Sob.) Alguien me dé música￥fres"
+   "long": "＠緑Mensaje: Soy nueva aquí. No￥me comparéis con mi tocaya.￥(Sollozos). Que alguien me￥dé música nueva."
   },
   {
    "off": 10368,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 15-9360.",
+   "en": "＠緑Videoteléfono: 15-9360.",
    "src": "B040:9528",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 97-5126.",
@@ -2590,7 +2597,8 @@
    "budget": 79,
    "en": "＠緑Makoto Toyama, nacido el 27￥de septiembre de 1970.",
    "src": "B040:9575",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Makoto Toyama, nacido el 27￥de septiembre de 1970.￥Libra. Grupo sanguíneo O."
   },
   {
    "off": 10494,
@@ -2598,7 +2606,7 @@
    "en": "＠緑▽Personaje agotado￥▽Tales de papel, arte,￥píxeles",
    "src": "B040:9654",
    "carry": "exact",
-   "long": "＠緑Personalidad: Cansado.￥Papel: cuadros de cuentos,￥arte original, arte de￥píxeles."
+   "long": "＠緑Personalidad: cansado.￥Función: guion gráfico,￥ilustraciones originales y￥gráficos de píxeles."
   },
   {
    "off": 10561,
@@ -2606,12 +2614,12 @@
    "en": "＠緑▽Quiero un mensaje￥original,￥pero será otro puerto.",
    "src": "B040:9721",
    "carry": "exact",
-   "long": "＠緑Me gustaría trabajar en un￥juego original, pero podría￥ser otro puerto."
+   "long": "＠緑Me gustaría trabajar en un￥juego original, pero puede￥que me toque otra￥adaptación."
   },
   {
    "off": 10638,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 13-0246.",
+   "en": "＠緑Videoteléfono: 13-0246.",
    "src": "B040:9798",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 573-013.",
@@ -2623,7 +2631,8 @@
    "budget": 81,
    "en": "＠緑Naoya Hatsumi, nacido el 7￥de abril de 1969.",
    "src": "B040:9845",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Naoya Hatsumi, nacido el 7￥de abril de 1969. Aries.￥Grupo sanguíneo O."
   },
   {
    "off": 10766,
@@ -2655,7 +2664,8 @@
    "budget": 75,
    "en": "＠緑Atsushi Mizutani, nacido el￥10 de diciembre de 1971.",
    "src": "B040:10357",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Atsushi Mizutani, nacido el￥10 de diciembre de 1971.￥Sagitario. Grupo sanguíneo￥A."
   },
   {
    "off": 10992,
@@ -2663,7 +2673,7 @@
    "en": "＠緑▽¡El carácter es muy bueno!￥▽Mensaje para hacerme￥feliz,",
    "src": "B040:10432",
    "carry": "exact",
-   "long": "＠緑Personalidad: Muy bien.￥Mensaje: Si quieres hacerme￥feliz,"
+   "long": "＠緑Carácter: ¡muy guay!￥Mensaje: Si queréis hacerme￥feliz,"
   },
   {
    "off": 11065,
@@ -2671,7 +2681,7 @@
    "en": "escriba al apoyo de Konami, \"hacer feliz a Mizutani\" escritorio (solo a las damas, pago",
    "src": "B040:10505",
    "carry": "exact",
-   "long": "＠緑escriba al servicio de￥atención al cliente de￥Konami, \"Make Mizutani￥Happy\" escritorio. Sólo para￥mujeres. Por favor, use una￥postal pagada con respuesta."
+   "long": "＠緑escribid al servicio de￥atención al cliente de￥Konami, sección \"Haz feliz a￥Mizutani\". Solo para￥mujeres. Incluid una postal￥de respuesta franqueada."
   },
   {
    "off": 11154,
@@ -2688,12 +2698,13 @@
    "budget": 75,
    "en": "＠緑Kensuke Yoshitomi, nacido el￥29 de junio de 1972.",
    "src": "B040:10836",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Kensuke Yoshitomi, nacido el￥29 de junio de 1972. Cáncer.￥Grupo sanguíneo O."
   },
   {
    "off": 11276,
    "budget": 59,
-   "en": "＠緑Personalidad: depende del￥día.",
+   "en": "＠緑Personalidad: depende del￥día. Función: guion.",
    "src": "B040:10911",
    "carry": "exact"
   },
@@ -2708,7 +2719,7 @@
   {
    "off": 11430,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 53-0216.",
+   "en": "＠緑Videoteléfono: 53-0216.",
    "src": "B040:11065",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 52-7619.",
@@ -2753,12 +2764,13 @@
    "budget": 115,
    "en": "＠緑Recientemente he estado￥montando un Cub y mi casco￥atractivo llama la atención￥de todos.",
    "src": "B040:11396",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Últimamente voy en una Cub.￥Mi casco tan chulo llama la￥atención de todos. Aunque￥sin él también la llamo."
   },
   {
    "off": 11874,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 33-5164.",
+   "en": "＠緑Videoteléfono: 33-5164.",
    "src": "B040:11511",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 51-0606.",
@@ -2796,7 +2808,7 @@
   {
    "off": 12102,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 36-4892.",
+   "en": "＠緑Videoteléfono: 36-4892.",
    "src": "B040:11511",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 51-0606.",
@@ -2808,7 +2820,8 @@
    "budget": 81,
    "en": "＠緑Hiroe Noguchi, nacido el 12￥de octubre de 1972.",
    "src": "B040:11906",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Hiroe Noguchi, nacida el 12￥de octubre de 1972. Libra.￥Grupo sanguíneo O."
   },
   {
    "off": 12230,
@@ -2824,7 +2837,7 @@
    "en": "＠緑▽Mensaje al que solo me uní￥este año, y al principio no￥sabía nada.",
    "src": "B040:12036",
    "carry": "exact",
-   "long": "＠緑Mensaje: Sólo me uní a la￥compañía este año. Cuando￥llegué, no sabía la primera￥cosa sobre nada."
+   "long": "＠緑Mensaje: Entré en la empresa￥este año. Cuando llegué, no￥sabía nada de nada."
   },
   {
    "off": 12374,
@@ -2832,12 +2845,12 @@
    "en": "Pero últimamente he empezado a descubrir cosas y ahora estoy preocupado.",
    "src": "B040:12131",
    "carry": "exact",
-   "long": "＠緑Pero últimamente he empezado￥a descubrir cosas y ahora￥estoy preocupado."
+   "long": "＠緑Pero últimamente voy￥entendiendo cómo funcionan￥las cosas. Y eso me￥preocupa."
   },
   {
    "off": 12451,
    "budget": 47,
-   "en": "＠緑Teléfono de vídeo: 90-9085.",
+   "en": "＠緑Videoteléfono: 90-9085.",
    "src": "B040:12208",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 72-1012.",
@@ -2849,7 +2862,8 @@
    "budget": 89,
    "en": "＠緑Noritada \"NOR\" Matsukawa,￥nacido el 20 de septiembre￥de 1969.",
    "src": "B040:12255",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Noritada \"NOR\" Matsukawa,￥nacido el 20 de septiembre￥de 1969. Virgo. Grupo￥sanguíneo B."
   },
   {
    "off": 12587,
@@ -2894,7 +2908,8 @@
    "off": 12910,
    "budget": 101,
    "en": "＠緑▽¡No me llames 'Yaba'! ¡La￥gente mucho más intensa que￥yo son innumerables.",
-   "carry": "new"
+   "carry": "new",
+   "long": "＠緑▽Mensaje: ¡No me llaméis￥'Yaba'! (Sollozos). Hay￥muchísima gente más intensa￥que yo."
   },
   {
    "off": 13011,
@@ -2973,7 +2988,7 @@
   {
    "off": 13647,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 47-0314.",
+   "en": "＠緑Videoteléfono: 47-0314.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3005,7 +3020,7 @@
   {
    "off": 13897,
    "budget": 47,
-   "en": "＠緑Telefono de vídeo: 13-5953.",
+   "en": "＠緑Videoteléfono: 13-5953.",
    "src": "B040:12482",
    "carry": "candidate_edit",
    "en_candidate": "＠緑Videophone: 56-9926.",
@@ -3150,7 +3165,8 @@
    "off": 14990,
    "budget": 71,
    "en": "＠緑▽Altura de 156 cm￥▽Mediciones B 81cm W 59cm H￥82cm",
-   "carry": "new"
+   "carry": "new",
+   "long": "＠緑▽Altura: 156 cm. ▽Medidas:￥pecho, 81 cm; cintura, 59￥cm; caderas, 82 cm."
   },
   {
    "off": 15061,
@@ -3167,7 +3183,8 @@
    "budget": 77,
    "en": "＠緑Kazuhisa Hashimoto. Nacido￥el 16 de noviembre de 1958.￥Escorpio.",
    "src": "B040:12529",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Kazuhisa Hashimoto. Nacido￥el 16 de noviembre de 1958.￥Escorpio. Grupo sanguíneo B."
   },
   {
    "off": 15187,
@@ -3224,7 +3241,7 @@
    "en": "＠緑Una chica común, pero con￥problemas.",
    "src": "B040:12968",
    "carry": "exact",
-   "long": "＠緑Debería ser una chica￥ordinaria, pero de alguna￥manera se queda atrapada en￥problemas."
+   "long": "＠緑Debería ser una chica￥corriente, pero siempre￥acaba metida en líos."
   },
   {
    "off": 15606,
@@ -3296,7 +3313,7 @@
    "en": "＠緑▽B 87cm W 59cm H 88cm",
    "src": "B040:13541",
    "carry": "exact",
-   "long": "＠緑Bust: 87 centímetros.￥cintura: 59 centímetros.￥caderas: 88 centímetros."
+   "long": "＠緑Pecho: 87 centímetros.￥Cintura: 59 centímetros.￥Caderas: 88 centímetros."
   },
   {
    "off": 16177,
@@ -3329,7 +3346,7 @@
    "en": "La casa fue registrada como un sospechoso de Snatcher;",
    "src": "B040:13811",
    "carry": "exact",
-   "long": "＠緑Su casa fue registrada por￥sospecha de ser un Snatcher￥y fue arrestada por posesión￥ilegal de drogas."
+   "long": "＠緑Registraron su casa por￥sospechar que era un￥Snatcher. Lo detuvieron por￥posesión ilegal de drogas."
   },
   {
    "off": 16433,
@@ -3428,7 +3445,7 @@
    "en": "Registro de marzo 2038: cargado por trabajo ilegal de madre anfitriona; reducción de",
    "src": "B040:14435",
    "carry": "exact",
-   "long": "＠緑Registro: marzo de 2038.￥Enviado a procesamiento por￥operaciones ilegales de la￥Madre Huésped.",
+   "long": "＠緑Historial: marzo de 2038.￥Procesado por operaciones￥ilegales de maternidad￥subrogada. Se le revoca la￥licencia médica superior.",
    "note": "row 2 re-wrapped at 14"
   },
   {
@@ -3437,7 +3454,7 @@
    "en": "Septiembre 2040: arrestado por una clínica sin licencia (Queen); licencia perdida.",
    "src": "B040:14520",
    "carry": "rebroken",
-   "long": "＠緑Septiembre de 2040,￥arrestado por operar una￥clínica sin licencia,￥Hospital Queen.",
+   "long": "＠緑Septiembre de 2040: detenido￥por dirigir una clínica sin￥licencia, el Hospital Queen.￥Se le suspende la licencia￥médica intermedia.",
    "note": "Saturn jp has 2 more breaks"
   },
   {
@@ -3453,7 +3470,8 @@
    "budget": 47,
    "en": "＠緑No hay datos actualizados￥para 2042.",
    "src": "B040:14708",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Familia: ninguna. No hay￥datos actualizados para￥2042."
   },
   {
    "off": 17312,
@@ -3461,7 +3479,7 @@
    "en": "Septiembre 2040: arrestado por una clínica sin licencia (Queen); licencia",
    "src": "B040:14520",
    "carry": "exact",
-   "long": "＠緑Septiembre de 2040,￥arrestado por operar una￥clínica sin licencia,￥Hospital Queen."
+   "long": "＠緑Septiembre de 2040: detenido￥por dirigir una clínica sin￥licencia, el Hospital Queen.￥Se le suspende la licencia￥médica intermedia."
   },
   {
    "off": 17393,
@@ -3678,7 +3696,7 @@
    "en": "Alturas de 167 cm Grupo sanguíneo A",
    "src": "B040:16529",
    "carry": "exact",
-   "long": "＠緑Alto: 167 centímetros. Tipo￥sanguíneo A."
+   "long": "＠緑Altura: 167 centímetros.￥Grupo sanguíneo A."
   },
   {
    "off": 19208,
@@ -3704,7 +3722,7 @@
   {
    "off": 19369,
    "budget": 89,
-   "en": "＠緑Alturas: 980 mm. Longeza:￥310 mm. Ancho: 530 mm,￥incluido el monitor.",
+   "en": "＠緑Altura: 980 mm. Longitud:￥310 mm. Ancho: 530 mm,￥incluido el monitor.",
    "src": "B040:16733",
    "carry": "exact"
   },
@@ -3772,7 +3790,7 @@
    "en": "＠緑Mujer de casa de 25 años￥esposo Freddy",
    "src": "B040:17220",
    "carry": "exact",
-   "long": "＠緑Edad: 25 años, trabajadora￥doméstica, esposo: Freddy,￥de 29 años."
+   "long": "＠緑Edad: 25 años. Ama de casa.￥Marido: Freddy, de 29 años."
   },
   {
    "off": 19901,
@@ -3780,7 +3798,7 @@
    "en": "＠緑Identificado como un￥Snatcher y eliminado por￥JUNKER Gillian Seed.",
    "src": "B040:17265",
    "carry": "exact",
-   "long": "＠緑Identificado como un￥Snatcher durante una￥investigación y eliminado￥por JUNKER Gillian Seed."
+   "long": "＠緑Identificada como un￥Snatcher durante una￥investigación y eliminada￥por el agente de JUNKER￥Gillian Seed."
   },
   {
    "off": 19982,
@@ -3832,7 +3850,8 @@
    "budget": 55,
    "en": "＠緑La única hija de Jean Jack￥Gibson.",
    "src": "B040:17596",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Edad: 14 años. Hija única de￥Jean Jack Gibson."
   },
   {
    "off": 20287,
@@ -3877,7 +3896,8 @@
    "budget": 103,
    "en": "＠緑Edad: ＠赤55＠緑La esposa, Alice,￥fallecida,￥la hija mayor, Catherine, de￥14 años.",
    "src": "B040:17946",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Edad: ＠赤55＠緑. Agente de campo de￥JUNKER. Esposa: Alice,￥fallecida. Hija mayor:￥Catherine, de 14 años."
   },
   {
    "off": 20685,
@@ -3936,53 +3956,56 @@
    "en": "Altura de 165 cm Grupo sanguíneo B",
    "src": "B040:18457",
    "carry": "exact",
-   "long": "＠緑Alto: 165 centímetros. Tipo￥sanguíneo B."
+   "long": "＠緑Altura: 165 centímetros.￥Grupo sanguíneo B."
   },
   {
    "off": 21138,
    "budget": 75,
    "en": "＠緑\"Gabiin\" frases dudosas 1￥Aparentemente expresa un￥fuerte choque.",
-   "carry": "new"
+   "carry": "new",
+   "long": "＠緑\"Gabiin\". Excusas dudosas,￥número 1: al parecer expresa￥una fuerte impresión."
   },
   {
    "off": 21213,
    "budget": 69,
    "en": "＠緑\"No es mi insecto\" frases￥dudosas 2 Es tu insecto,￥amigo.",
-   "carry": "new"
+   "carry": "new",
+   "long": "＠緑\"No es fallo mío\". Excusas￥dudosas, número 2: sí que es￥fallo tuyo, colega. Tuyo."
   },
   {
    "off": 21282,
    "budget": 89,
    "en": "\"Una buena imagen en su lugar\" Dicciones dudosas 3 Dejar de hacer de él un intercambio,",
    "carry": "new",
-   "long": "＠緑\"Una buena imagen en su￥lugar\" frases dudosas 3￥Dejar de tratarlo como un￥intercambio, dije."
+   "long": "＠緑\"Una buena imagen en su￥lugar\". Excusas dudosas,￥número 3: te he dicho que no￥es un trueque."
   },
   {
    "off": 21371,
    "budget": 91,
    "en": "＠緑\"Es el Acto 1\" frases￥dudosas 4 Palabras de￥renuncia del Sr. Así",
-   "carry": "new"
+   "carry": "new",
+   "long": "＠緑\"Es el acto 1\". Excusas￥dudosas, número 4: palabras￥de resignación del señor￥Fulano. Qué triste..."
   },
   {
    "off": 21462,
    "budget": 99,
    "en": "\"Voy a casa hoy\"... Dicimos dudosos 5 Ir al juego en casa si quieres, pero arreglar los insectos",
    "carry": "new",
-   "long": "＠緑\"Voy a casa hoy\"... Dicimos￥dudosos 5 Ir al juego en￥casa si quieres, pero￥arreglar los insectos￥primero."
+   "long": "＠緑\"Hoy me voy a casa...\".￥Excusas dudosas, número 5:￥juega en casa si quieres,￥pero arregla antes los￥fallos."
   },
   {
    "off": 21561,
    "budget": 91,
    "en": "\"Pequeños elfos\" Dicciones dudosas 6 Soy un pequeño elfo, arreglando insectos a",
    "carry": "new",
-   "long": "＠緑\"Pequeños elfos\" Dicciones￥dudosas 6 ♪Soy un pequeño￥elfo,￥arreglando insectos a￥medianoche."
+   "long": "＠緑\"Pequeños elfos\". Excusas￥dudosas, número 6: ♪Soy un￥pequeño elfo que arregla￥fallos a medianoche.￥(Sollozos)."
   },
   {
    "off": 21652,
    "budget": 53,
    "en": "¡'Por diseño' Dicciones dudosas 7 Es un insecto!!!",
    "carry": "new",
-   "long": "＠緑¡'Por diseño' Dicciones￥dudosas 7 Es un insecto!!!"
+   "long": "＠緑\"Era intencionado\". Excusas￥dudosas, número 7: ¡Es un￥fallo!"
   },
   {
    "off": 21705,
@@ -4021,7 +4044,7 @@
    "en": "＠緑Algunos dicen que es una￥ficción construida por el￥sindicato para confundir a￥la policía.",
    "src": "B040:18776",
    "carry": "exact",
-   "long": "＠緑Algunos creen que la￥organización lo inventó para￥confundir las￥investigaciones policiales.",
+   "long": "＠緑Su verdadera identidad sigue￥siendo un misterio. Se cree￥que la organización lo￥inventó para despistar a la￥policía.",
    "note": "row 1 re-wrapped at 14"
   },
   {
@@ -4071,7 +4094,7 @@
    "en_candidate": "＠緑▽October 19, 2042: on a￥case with colleague S.￥Glazer, took a Snatcher￥cannon to the head.￥Left a vegetable.",
    "sim": 0.97,
    "note": "re-adapted 2026-09-30: new PS1 long",
-   "long": "＠緑19 de octubre de 2042:￥Herido críticamente por una￥explosión de un cañón de￥Snatcher en la cabeza￥mientras investigaba con su￥colega S. Glazer."
+   "long": "＠緑19 de octubre de 2042: un￥Snatcher le disparó un￥cañonazo en la cabeza￥mientras investigaba con S.￥Glazer. Sufrió heridas￥críticas y quedó en estado￥vegetativo."
   },
   {
    "off": 22494,
@@ -4103,7 +4126,7 @@
    "en": "＠緑▽22 de octubre de 2042:￥murió￥viniendo de un caso por un￥Snatcher acostado en espera.￥Tenía 47.",
    "src": "B040:19442",
    "carry": "exact",
-   "long": "＠緑22 de octubre de 2042:￥asesinado por un Snatcher￥que se escondía en su casa￥cuando regresó de una￥investigación.",
+   "long": "＠緑22 de octubre de 2042:￥asesinado al volver de una￥investigación por un￥Snatcher oculto en su casa.￥Tenía 47 años.",
    "note": "5 rows (box has 4)"
   },
   {
@@ -4135,7 +4158,8 @@
    "budget": 115,
    "en": "＠緑Esposa de Schultz Deckard.￥22 de octubre de 2042:￥Atacada y asesinada por un￥Snatcher en su casa.",
    "src": "B040:19798",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑Esposa de Schultz Deckard.￥El 22 de octubre de 2042 un￥Snatcher la atacó y asesinó￥en su casa. Tenía 45 años."
   },
   {
    "off": 23112,
@@ -4165,7 +4189,8 @@
    "budget": 87,
    "en": "＠緑El 22 de octubre de 2042 fue￥atacada y asesinada por un￥Snatcher en su casa.",
    "src": "B040:20126",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑22 de octubre de 2042: un￥Snatcher la atacó y asesinó￥en su casa. Tenía 17 años."
   },
   {
    "off": 23412,
@@ -4173,7 +4198,7 @@
    "en": "＠緑Creía que estaba involucrada￥en el asesinato de su padre.",
    "src": "B040:20213",
    "carry": "exact",
-   "long": "＠緑Se cree que fue capturada en￥el ataque dirigido a su￥padre, JUNKER Schultz￥Deckard."
+   "long": "＠緑Se cree que murió en el￥ataque dirigido contra su￥padre, el agente de JUNKER￥Schultz Deckard."
   },
   {
    "off": 23487,
@@ -4195,7 +4220,8 @@
    "budget": 87,
    "en": "＠緑El 22 de octubre de 2042 fue￥atacado y asesinado por un￥Snatcher en su casa.",
    "src": "B040:20398",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "＠緑22 de octubre de 2042: un￥Snatcher lo atacó y asesinó￥en su casa. Tenía 13 años."
   },
   {
    "off": 23684,
@@ -4230,7 +4256,7 @@
    "en": "＠緑▽19 de octubre de 2042:￥muerto por un cañón de￥Snatcher en un caso con el￥colega D. Johnson. Tenía 33.",
    "src": "B040:20716",
    "carry": "exact",
-   "long": "＠緑El 19 de octubre de 2042 fue￥asesinado por un cañón de￥Snatcher mientras￥investigaba con su colega D.￥Johnson."
+   "long": "＠緑19 de octubre de 2042:￥muerto por el cañón de un￥Snatcher mientras￥investigaba con su compañero￥D. Johnson. Tenía 33 años."
   },
   {
    "off": 24024,
@@ -4271,7 +4297,7 @@
    "en": "Su cuerpo fue encontrado en la boca del río Ina; la autopsia mostró doce días muerto.",
    "src": "B040:21125",
    "carry": "exact",
-   "long": "＠緑Su cuerpo fue encontrado en￥la desfile del río Ina y la￥autopsia mostró que había￥estado muerto durante 12￥días."
+   "long": "＠緑Hallaron su cadáver en la￥desembocadura del río Ina.￥La autopsia reveló que￥llevaba unos doce días￥muerto."
   },
   {
    "off": 24413,
@@ -4354,7 +4380,7 @@
    "en": "＠緑El 18 de junio, se rompió￥entre Blucher y Wellington￥en Waterloo ＠赤El reinado de￥cien días.＠緑",
    "src": "B040:21873",
    "carry": "exact",
-   "long": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo ＠赤El reinado de cien￥días.＠緑"
+   "long": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo. A este periodo se￥lo conoce como el ＠赤reinado de￥los Cien Días.＠緑"
   },
   {
    "off": 25181,

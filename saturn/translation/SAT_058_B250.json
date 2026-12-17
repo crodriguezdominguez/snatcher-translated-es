@@ -179,7 +179,7 @@
    "en": "Salvaré nuestro progreso hasta",
    "src": "B250:5386",
    "carry": "exact",
-   "long": "Voy a guardar nuestro progreso hasta￥ahora."
+   "long": "Voy a guardar la partida."
   },
   {
    "off": 5532,
@@ -397,7 +397,7 @@
    "en": "Estos son definitivamente Cedros de Nieve.",
    "src": "B250:6188",
    "carry": "exact",
-   "long": "Estos son sin duda Cedros de Nieve."
+   "long": "Estos son sin duda cedros de las nieves."
   },
   {
    "off": 6340,
@@ -472,7 +472,7 @@
    "budget": 61,
    "en": "Gillian, el nivel de Cedar de Nieve aquí es demasiado alto",
    "carry": "new",
-   "long": "Gillian, el nivel de cedro de las nieves￥aquí es demasiado alto para salvar."
+   "long": "Gillian, hay demasiado polen de cedro de￥las nieves para guardar la partida."
   },
   {
    "off": 6663,
@@ -515,7 +515,8 @@
    "budget": 39,
    "en": "Sé valiente.",
    "src": "B250:6539",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "¿Qué pasa? Ten valor."
   },
   {
    "off": 6827,
@@ -645,7 +646,7 @@
   {
    "off": 7329,
    "budget": 45,
-   "en": "¿No es así? ＠黄Randam＠白?",
+   "en": "¿No es ese ＠黄Randam＠白?",
    "src": "B250:7074",
    "carry": "exact"
   },
@@ -851,7 +852,7 @@
    "en": "¡No lo hagas!",
    "src": "B250:8141",
    "carry": "exact",
-   "long": "¡Deje esto a mí!＠Ｃ"
+   "long": "¡Déjamelo a mí!＠Ｃ"
   },
   {
    "off": 8421,
@@ -935,7 +936,7 @@
    "en": "Cientos, parece, se extienden hacia￥atrás.",
    "src": "B250:8508",
    "carry": "rebroken",
-   "long": "Deben de haber cientos. Llegan hasta el￥fondo.",
+   "long": "Debe de haber cientos. Llegan hasta el￥fondo.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1123,7 +1124,7 @@
    "en": "Equipo de encuestas de",
    "src": "B250:9614",
    "carry": "exact",
-   "long": "El ＠黄Expedición en Siberia?＠白"
+   "long": "¿La ＠黄expedición siberiana＠白?"
   },
   {
    "off": 9940,
@@ -1175,7 +1176,7 @@
    "en": "Aquí esperan su turno para secuestrar,￥permanecen inactivos hasta entonces.",
    "src": "B250:9974",
    "carry": "rebroken",
-   "long": "Al parecer, esperan aquí su turno para￥secuestrar a alguien, se mantienen￥inactivos hasta entonces.",
+   "long": "Al parecer, esperan aquí inactivos hasta￥que les llega el turno de suplantar a￥alguien.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1183,7 +1184,8 @@
    "budget": 57,
    "en": "Eficiente, pero ¿dónde hacen el￥secuestro?",
    "src": "B250:10055",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Eficaz. Pero ¿dónde llevan a cabo las￥suplantaciones?"
   },
   {
    "off": 10417,
@@ -1232,7 +1234,7 @@
    "en": "Un secuestrador en el proceso de secuestro está",
    "src": "B250:10287",
    "carry": "rebroken",
-   "long": "Hay Snatchers dentro, pasando por el￥proceso de extracción.",
+   "long": "Dentro hay Snatchers en pleno proceso de￥suplantación.",
    "note": "Saturn jp has 1 more break"
   },
   {
@@ -1347,7 +1349,7 @@
    "en": "En serio... un corte por encima del Hospital",
    "src": "B250:10905",
    "carry": "rebroken",
-   "long": "El Hospital Queen no tenía nada como￥esto.",
+   "long": "Unas instalaciones impresionantes. El￥Hospital Queen no tenía nada parecido.",
    "note": "Saturn jp has 1 more break"
   },
   {

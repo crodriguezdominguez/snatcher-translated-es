@@ -1216,15 +1216,15 @@
    "b1": 156532,
    "speaker": "Metal Gear",
    "colour": 1,
-   "en": "Para entrar o salir, drenaba todo el agua a un tanque separado.",
+   "en": "Para entrar o salir, vaciaba toda el agua en otro depósito.",
    "rows": [
-    "Para entrar o salir, drenaba",
-    "todo el agua a un tanque",
-    "separado."
+    "Para entrar o salir, vaciaba",
+    "toda el agua en otro",
+    "depósito."
    ],
    "rows_plain": [
-    "Para entrar o salir, drenaba todo el",
-    "agua a un tanque separado."
+    "Para entrar o salir, vaciaba toda el",
+    "agua en otro depósito."
    ],
    "enabled": true
   },
