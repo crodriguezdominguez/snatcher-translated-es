@@ -185,7 +185,8 @@ def main(argv):
         assert tab.get(satfont.code_to_sjis(code)) == slot, pair
     for sjis, g in plan["orig"].items():
         if sjis not in set(plan["freed"]):
-            assert tab.get(sjis) == g + plan["shift"], hex(sjis)
+            assert tab.get(sjis) == plan["glyph_remap"][g + plan["shift"]], hex(sjis)
+            assert satfont.cell_rows(font,tab[sjis]) == satfont.cell_rows(font0,g), hex(sjis)
     # and every pair cell in the built font against satpair's renderer (the full 16x14)
     for pair, (slot, code) in plan["table"].items():
         assert satfont.cell_rows(font, slot) == satglyphs.pair_cell(pair), pair

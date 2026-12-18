@@ -239,6 +239,8 @@ class SubWatch:
                     p.log(f"{f}: card {p._n} (same text, adopted) (cue {pid}, wait=0)")
             self.cur_id, self.cur_since = pid, f
             self.ink_checked = False
+            if pid and p.overlay_mode():
+                p.on_overlay(pc)
         active = (self.inst is not None) or (self.reel is not None)
         if active or not pid:
             self.quiet_since = f
@@ -400,11 +402,16 @@ class SubWatch:
         if not p.emu.frame:
             return
         import satsubs
-        if p.mem.u16(satsubs.BOX_Y) != 0:
-            return
         img = p.emu.image().convert("L")
         w, h = img.size
-        box = img.crop((0, int(h * 150 / 240), w, int(h * 232 / 240)))
+        if p.overlay_mode():
+            cur = p.mem.u32(p.blob_addr() + 16)
+            bottom, height = p.mem.u32(cur + 28), p.mem.u32(cur + 24)
+            box = img.crop((0, bottom - height, min(w, 320), bottom))
+        else:
+            if p.mem.u16(satsubs.BOX_Y) != 0:
+                return
+            box = img.crop((0, int(h * 150 / 240), w, int(h * 232 / 240)))
         bright = sum(1 for v in box.getdata() if v >= 200)
         if bright < 20 and ("ink", cue["id"]) not in self.flagged:
             self.flagged.add(("ink", cue["id"]))

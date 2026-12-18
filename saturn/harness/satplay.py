@@ -471,6 +471,11 @@ class Play(satpilot.Pilot):
         if self.bank is None:
             return
         self.subwatch.step()
+        pending = getattr(self, "_overlay_shot", None)
+        if pending and f >= pending[0]:
+            shot = self.capture(f"overlay{pending[1]['n']:04d}")
+            pending[1]["shot"] = os.path.relpath(shot, ROOT)
+            self._overlay_shot = None
         if f % 30 == 0:
             t = m.u32(TICK)
             if t != self.tick:
@@ -526,7 +531,7 @@ class Play(satpilot.Pilot):
                     self.auto_bookmark(self.auto_pending[0])
         else:
             self.live_since = None
-        if not live or band:
+        if (not live or band) and not (band and self.overlay_mode()):
             self.on_card(cells, stable, waiting, band)
         if self.face_watch and not self.our_card_up():
             self.face_judge()                         # our card ended (the engine's layout is back)
@@ -692,9 +697,46 @@ class Play(satpilot.Pilot):
         self.log(f"{self.f}: PROBLEM {kind} {where}: {detail}")
 
     # ---- cards ------------------------------------------------------------------------
+    def overlay_mode(self):
+        if not hasattr(self, "_overlay_mode"):
+            try:
+                self._overlay_mode = json.load(open(satsubs.LAYOUT_JSON))["renderer"] == "overlay"
+            except (OSError, KeyError, ValueError):
+                self._overlay_mode = False
+        return self._overlay_mode
+
+    def on_overlay(self, cue):
+        """Record the separate caption buffer, never the native dialogue cells."""
+        cur = self.mem.u32(self.blob_addr() + 16)
+        ptr = self.mem.u32(cur + 16)
+        manifest = json.load(open(satsubs.LAYOUT_JSON))
+        alphabet = manifest["scenes"][BANK_NAMES[self.bank]]["alphabet"]
+        rows, line = [], ""
+        for i in range(124):
+            code = self.mem.u8(ptr + i)
+            if code == 0:
+                if line: rows.append(line.rstrip())
+                break
+            if code == 10:
+                rows.append(line.rstrip()); line = ""
+            else:
+                line += alphabet[code]
+        self._n += 1
+        self.bank_cards[self.bank] += 1
+        rec = dict(n=self._n, frame=self.f, bank=BANK_NAMES.get(self.bank),
+                   name=cue.get("label", cue.get("speaker")), rows=rows,
+                   band=False, overlay=True, src="cue " + cue["id"], shot=None, problems=[])
+        self.cards.append(rec)
+        self.last_activity = self.f
+        self.log(f"{self.f}: overlay {self._n} {rows} (cue {cue['id']})")
+        self.subwatch.on_card(rec, cue)
+        self._overlay_shot = (self.f + 6, rec)
+
     def bplain_addr(self):
         """The payload's `bplain` word for the loaded bank (its blob address from
         work/saturn/build/subs_layout.json; 0 when the bank has no blob)."""
+        if self.overlay_mode():
+            return 0
         b = self.bank
         if b not in self._bplain_addr:
             addr = 0
@@ -1114,7 +1156,8 @@ class Play(satpilot.Pilot):
     # ---- closed-loop steps ------------------------------------------------------------
     def menu(self):
         live, idx, cnt, labels = super().menu()
-        if live and self.mem.u16(BAND) == 2:
+        if live and (self.mem.u16(BAND) == 2 or
+                     (self.overlay_mode() and self.mem.u16(satsubs.BOX_Y) >= 128)):
             return False, idx, 0, []           # the band keeps the byte at 1
         return live, idx, cnt, labels
 

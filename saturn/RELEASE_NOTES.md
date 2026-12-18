@@ -42,6 +42,23 @@ Se acortan los subtítulos de la huida y del regreso a recepción sin cambiar su
 El arranque muestra directamente el robot, con el repositorio de esta adaptación y
 la referencia a la traducción al castellano de TraduSquare para Mega CD.
 
+El motor de subtítulos se sustituye globalmente para las 2.064 tarjetas de 32 bancos.
+Una capa independiente conserva los retratos, las ventanas, las animaciones y el control
+originales; el texto ya no fuerza el montaje de las escenas. Se conserva un tiempo de
+lectura cuando hay margen, sin detener el juego ni cambiar las ventanas de las voces.
+La fuente se compacta sin modificar sus dibujos para reservar memoria separada de
+los marcos y las paletas originales. Los detalles y los límites de las pruebas están
+en CAMBIOS_BETA_5.md.
+
+Las contraseñas de Napoleón se pueden deducir y escribir en castellano: se unifican
+las preguntas, las pistas de Gaudi, las ayudas de Metal Gear y las claves aceptadas,
+tanto en la llamada inicial como en su repetición. Se comprueban los límites del
+teclado y ambos juegos de respuestas compilados. Se mantiene la beta 5.
+
+Se recuperan los puntos finales y la coma del aviso inicial de ficción. Estaban en
+el texto, pero el filtro de generación borraba sus píxeles más tenues. El aviso
+conserva sus cinco líneas y sus márgenes; se mantiene la beta 5.
+
 ## Archivos
 
 - `Snatcher (Japan) (Track 1) [T-Es v1.0-beta.5].xdelta`
@@ -55,16 +72,16 @@ El ZIP incluye instrucciones y scripts de aplicación.
 
 ```text
 Snatcher (Japan) [T-Es v1.0-beta.5] (Track 1).bin
-Size   479873856
-CRC32  c39d633e
-MD5    9378c095a574a7f745c7514ee13bdaa8
-SHA1   2f14df26489d10c80ba3290510e48219eb7e157a
+Size   479953824
+CRC32  bbba6053
+MD5    8b56c1545ed7548d64b1b3b79be2acfb
+SHA1   2c8b2c8f88c8406dc952f4039ceb297aca9da07c
 
 Snatcher (Japan) [T-Es v1.0-beta.5] (Track 2).bin
 Size   58576560
-CRC32  c9e58bca
-MD5    fa4ae4d1cdac0e1bdca2d58d839a3baa
-SHA1   439806c1d2ba9b09051dfdc0a398a3c15b2fdd65
+CRC32  96edf3af
+MD5    823196962881e6b8056fcb6de1d49f05
+SHA1   6e8a1a44ebf7c7c3e12cb489cd348848ea44cd39
 ```
 
 ## Créditos

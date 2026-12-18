@@ -2,6 +2,315 @@
 
 Esta revisión mantiene el número de versión beta 5 y sustituye los parches anteriores de esa beta. Los parches se aplican a las pistas japonesas originales, no a imágenes ya parcheadas.
 
+## Puntuación visible en el aviso de ficción
+
+Se mantiene **1.0-beta.5**. Se corrige el renderizado del aviso rojo al comenzar una partida. El texto fuente ya contenía los tres puntos finales y la coma de «personas, empresas»; el filtro de imagen usaba un umbral estrictamente superior a 96, mientras que los píxeles del punto de MS Gothic a 16 px llegan como máximo a 96. Por eso desaparecían al generar la pantalla.
+
+El aviso usa ahora un umbral de 64: el punto conserva sus cuatro píxeles y la coma siete. Se mantienen el texto, las cinco líneas, su altura, el tamaño de letra y los márgenes. La medida y el centrado se calculan con el mismo umbral que el dibujo. El cambio se limita a este aviso, sin variar el renderizado de las páginas del diario ni de las notas.
+
+Texto vigente:
+
+> Esta historia es ficticia.
+> Las personas, empresas y grupos
+> que aparecen en ella son ficticios.
+> Cualquier parecido con la realidad
+> es pura coincidencia.
+
+No cambia la traducción. La referencia inglesa comienza «This story is fiction» y termina «is purely coincidental». Es un aviso del juego dirigido al jugador, sin hablante de la historia. Las cinco filas caben en sus márgenes y los tres puntos finales y la coma permanecen presentes al generar la imagen. Se arranca la imagen final desde cero en Beetle Saturn y se captura el aviso en el fotograma 3.986: la puntuación se ve completa. Ambos xdelta reconstruyen las pistas compiladas byte a byte.
+
+## Contraseñas de Napoleón en castellano
+
+Esta actualización conserva **1.0-beta.5** y corrige **24 entradas** de B040, B060 y B070. Las pistas se habían traducido, pero el comparador seguía exigiendo las palabras inglesas `OVER` y `REIGN`; además, una ayuda mostraba literalmente `@REIGN@`.
+
+| Pregunta | Respuesta que se escribe | Pista de Gaudi |
+| --- | --- | --- |
+| La Revolución ha... | **TERMINADO** | «La Revolución ha terminado», con «terminado» en rojo. |
+| El... de los Cien Días. | **REINADO** | «reinado de los Cien Días», con «reinado» en rojo. |
+
+Se corrigen tanto la llamada inicial como su repetición. Las ayudas de Metal Gear usan las mismas palabras, desaparecen `@REIGN@`, `OVER` y `REIGN` de esas ayudas, y se adaptan tres respuestas aproximadas: `REVOLUCION`, `TERMINO` y `REINO`. Las dos últimas reciben pistas coherentes. Las claves usan letras latinas sin tildes; las respuestas correctas no necesitan ninguna. Los demás acertijos conservan sus claves.
+
+El anexo del parche de Mega CD también adapta las respuestas a palabras españolas —incluido `REINADO`—. Aquí se usa `TERMINADO` para conservar la frase de la ficha histórica y completarla de forma natural con «ha...». No se exige deducir una palabra inglesa a partir de una frase castellana.
+
+### Pruebas y alcance
+
+- Las 24 entradas caben con la fuente real: las dos fichas de Gaudi ocupan cuatro filas y como máximo 14 celdas por fila; los diálogos quedan dentro de las 20 celdas. `TERMINADO` tiene nueve letras y `REINADO` siete, dentro de las diez admitidas por el teclado.
+- El comprobador del teclado valida las claves ya compiladas y sus redirecciones en **ambos bancos**, además del resto de acertijos: cero errores.
+- En Beetle Saturn se ejercitan el **teclado y el comparador nativos** con las claves leídas de los bancos compilados: cuatro casos positivos (`TERMINADO` y `REINADO` en B060 y B070) y dos negativos (`REINO` y `TERMINO` frente a la clave correcta). Los seis devuelven el resultado esperado. Es un **ensayo aislado del teclado y del comparador**, no una reproducción completa de las dos llamadas dentro de la historia. El recorrido completo de ambas llamadas y su inspección visual dentro de la historia quedan pendientes.
+- Pasan **63 pruebas y 4.622 comprobaciones parametrizadas**. La fuente verifica **1.794 pares y 22.373 textos**, sin errores. Se dejan de reservar pares de la fuente de diálogo para los subtítulos, que ya usan sus propios glifos: la fuente actual ocupa **61.488 bytes**, dejando intacta la reserva de memoria de la capa de subtítulos. Los dibujos de los glifos originales retenidos se siguen comprobando píxel a píxel.
+- Los dos xdelta se regeneran con la misma versión y se comprueba su reconstrucción exacta de las pistas japonesas originales. Los apartados siguientes describen las revisiones anteriores de esta beta.
+
+### Entradas modificadas y contexto
+
+El inglés se toma de la referencia enlazada por el campo `src` de cada entrada de Saturn. Las barras separan sus filas; los colores se omiten en esta lista para facilitar la revisión. Las claves del comparador son datos de entrada, no frases pronunciadas.
+
+1. `SAT_025_B040.json` · `24930`
+
+   Contexto: Ficha de Gaudi → Gillian / jugador; texto documental.
+
+   Inglés de referencia (`B040:21739`): The 1799 constitution was / published with the / proclamation "The / Revolution is over."
+
+   Antes: La constitución de 1799 se / publicó con la proclamación / "La Revolución ha / terminado".
+
+   Ahora: La constitución de 1799 se / publicó con la proclama: / "La Revolución ha / terminado".
+
+2. `SAT_025_B040.json` · `25064`
+
+   Contexto: Ficha de Gaudi → Gillian / jugador; texto documental.
+
+   Inglés de referencia (`B040:21873`): On June 18, Blucher and / Wellington defeated him at / Waterloo. This is called / the Hundred Days' Reign.
+
+   Antes: El 18 de junio, Blucher y / Wellington lo derrotaron en / Waterloo. A este periodo se / lo conoce como el reinado de / los Cien Días.
+
+   Ahora: El 18 de junio, Blucher y / Wellington lo derrotaron en / Waterloo. Este fue el / reinado de los Cien Días.
+
+3. `SAT_027_B060.json` · `11312`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B060:9512`): The revolution is?
+
+   Antes: ¿Qué es la revolución?
+
+   Ahora: La Revolución ha...
+
+4. `SAT_027_B060.json` · `11325`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B060:9525`): The Hundred Days?
+
+   Antes: ¿Los cien días?
+
+   Ahora: El... de los Cien Días.
+
+5. `SAT_027_B060.json` · `11422`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B060:9622`): REVOLT
+
+   Antes: REVOLT
+
+   Ahora: REVOLUCION
+
+6. `SAT_027_B060.json` · `11627`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B060:9827`): ENDS
+
+   Antes: ENDS
+
+   Ahora: TERMINO
+
+7. `SAT_027_B060.json` · `11634`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B060:9834`): So close...
+
+   Antes: Tan cerca...
+
+   Ahora: Casi... Completa la frase.
+
+8. `SAT_027_B060.json` · `11649`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B060:9849`): OVER
+
+   Antes: OVER
+
+   Ahora: TERMINADO
+
+9. `SAT_027_B060.json` · `11806`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B060:10006`): REIN
+
+   Antes: REIN
+
+   Ahora: REINO
+
+10. `SAT_027_B060.json` · `11813`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B060:10013`): Look it up in a dictionary.
+
+   Antes: Busca en el diccionario.
+
+   Ahora: No es el reino: es el tiempo que / estuvo en el trono.
+
+11. `SAT_027_B060.json` · `11840`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B060:10040`): REIGN
+
+   Antes: REIGN
+
+   Ahora: REINADO
+
+12. `SAT_027_B060.json` · `11874`
+
+   Contexto: Metal Gear → Gillian; ayuda para recordar la clave.
+
+   Inglés de referencia (`B060:10074`): The Hundred Days' REIGN, remember?
+
+   Antes: Los Cien Días del @REIGN@. La palabra es / REIGN. ¿Recuerdas?
+
+   Ahora: El reinado de los Cien Días. Escribe / REINADO, Gillian.
+
+13. `SAT_027_B060.json` · `11940`
+
+   Contexto: Metal Gear → Gillian; ayuda para recordar la clave.
+
+   Inglés de referencia (`B060:10140`): The revolution is OVER, remember?
+
+   Antes: La revolución es OVER, ¿te acuerdas?
+
+   Ahora: "La Revolución ha terminado". Escribe / TERMINADO, ¿recuerdas?
+
+14. `SAT_028_B070.json` · `9504`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B070:8228`): The revolution is?
+
+   Antes: ¿Qué es la revolución?
+
+   Ahora: La Revolución ha...
+
+15. `SAT_028_B070.json` · `9517`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B070:8241`): The Hundred Days?
+
+   Antes: ¿Los cien días?
+
+   Ahora: El... de los Cien Días.
+
+16. `SAT_028_B070.json` · `9614`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B070:8338`): REVOLT
+
+   Antes: REVOLT
+
+   Ahora: REVOLUCION
+
+17. `SAT_028_B070.json` · `9819`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B070:8543`): ENDS
+
+   Antes: ENDS
+
+   Ahora: TERMINO
+
+18. `SAT_028_B070.json` · `9826`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B070:8550`): So close...
+
+   Antes: Tan cerca...
+
+   Ahora: Casi... Completa la frase.
+
+19. `SAT_028_B070.json` · `9841`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B070:8565`): OVER
+
+   Antes: OVER
+
+   Ahora: TERMINADO
+
+20. `SAT_028_B070.json` · `9998`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B070:8722`): REIN
+
+   Antes: REIN
+
+   Ahora: REINO
+
+21. `SAT_028_B070.json` · `10005`
+
+   Contexto: Napoleón → Gillian; pregunta o reacción a la respuesta.
+
+   Inglés de referencia (`B070:8729`): Look it up in a dictionary.
+
+   Antes: Busca en el diccionario.
+
+   Ahora: No es el reino: es el tiempo que / estuvo en el trono.
+
+22. `SAT_028_B070.json` · `10032`
+
+   Contexto: Entrada de Gillian → comparador de contraseñas; dato interno.
+
+   Inglés de referencia (`B070:8756`): REIGN
+
+   Antes: REIGN
+
+   Ahora: REINADO
+
+23. `SAT_028_B070.json` · `10227`
+
+   Contexto: Metal Gear → Gillian; ayuda para recordar la clave.
+
+   Inglés de referencia (`B070:8949`): The Hundred Days' REIGN, remember?
+
+   Antes: Los Cien Días del @REIGN@. La palabra es / REIGN. ¿Recuerdas?
+
+   Ahora: El reinado de los Cien Días. Escribe / REINADO, Gillian.
+
+24. `SAT_028_B070.json` · `10293`
+
+   Contexto: Metal Gear → Gillian; ayuda para recordar la clave.
+
+   Inglés de referencia (`B070:9015`): The revolution is OVER, remember?
+
+   Antes: La revolución es OVER, ¿te acuerdas?
+
+   Ahora: "La Revolución ha terminado". Escribe / TERMINADO, ¿recuerdas?
+
+## Motor común de subtítulos: revisión tras los vídeos
+
+Se mantiene **1.0-beta.5**. Esta revisión sustituye el método de dibujo de **los 2.064 subtítulos activados de los 32 bancos que los contienen**, incluida la introducción. No es una excepción para la explosión.
+
+Los vídeos mostraron una limitación que las pruebas anteriores no habían detectado: el sistema anterior reutilizaba la ventana de diálogo, desplazaba retratos y ocultaba objetos para insertar cada tarjeta. Eso alteraba escenas diseñadas con sus propias posiciones y animaciones. Se elimina ese sistema.
+
+- **Capa independiente:** texto blanco con contorno negro, centrado en la parte inferior de la imagen principal. Incluye el nombre del hablante cuando la tarjeta lo tiene. En la introducción se usa la parte inferior de la pantalla. Las ventanas originales tienen prioridad.
+- **Animación y control:** no se escriben las celdas del diálogo, las posiciones, los ojos o las bocas de los retratos, las listas de objetos ni las banderas del mando. Los dos retratos y los movimientos especiales quedan a cargo del juego japonés. Los subtítulos no añaden esperas al guion.
+- **Lectura:** una tarjeta puede mantenerse un mínimo de tiempo cuando hay un hueco, sin detener el juego. La siguiente tarjeta la sustituye inmediatamente; una ventana original o un cambio de banco la retiran. Se conservan los textos, los identificadores, las voces y todas las ventanas de audio `b0`/`b1` de esta beta.
+- **Memoria y dibujo:** se compactan los glifos conservando sus píxeles. La fuente pasa de 69.552 a 62.608 bytes; el espacio liberado contiene la textura de subtítulos y su paleta, antes de las paletas originales. No se utilizan los gráficos de los marcos ni las imágenes de personajes. Se guardan y restauran las instrucciones de dibujo prestadas, porque el juego reutiliza algunos campos sin reescribirlos. El texto se prepara antes de la espera de refresco y se copia a vídeo al cambiar de tarjeta.
+- **Layout global:** las 2.064 tarjetas, con sus nombres, caben en un máximo de tres líneas: 38 caracteres por línea en las escenas y 40 en la introducción. Se comprueban los límites de los 32 bancos y la fuente de las tildes, la ñ y los signos de apertura.
+
+### Validación del motor nuevo
+
+Las pruebas anteriores de esta página son históricas; por sí solas no demostraban fidelidad visual respecto al original japonés. Esta actualización añade comprobaciones específicas de esa fidelidad.
+
+Pasan 60 pruebas y 4.595 comprobaciones parametrizadas. Se comparan píxel a píxel los 383 glifos originales que siguen referenciados y los 1.850 pares de la traducción. La imagen compilada verifica 22.361 textos sin errores de fuente. El comprobador de subtítulos usa ahora la geometría de la capa independiente; las reglas del antiguo planificador de ventanas quedan disponibles con `--legacy`. La comprobación de las ventanas de audio es conservadora: avisa de las frases rápidas aunque la tarjeta pueda aprovechar un hueco posterior para permanecer visible.
+
+La imagen final arranca desde cero en Beetle Saturn y recorre 12.093 fotogramas: nueve tarjetas en la introducción, ocho pantallas de diálogo en el cuartel y seis menús, sin incidencias detectadas.
+
+La comparación A/B usa la misma imagen, el mismo estado inicial y las mismas entradas de mando durante **7.523 fotogramas**, con la capa activada y desactivada. Incluye la salida de la fábrica, la explosión y el regreso al cuartel. Los cambios de banco coinciden y el reloj nativo termina con la misma cuenta: **no se observa retraso acumulado**. Hay tres muestras con un fotograma de diferencia transitoria; no se afirma identidad ciclo a ciclo. Se verifican además los mapas de píxeles de **23 tarjetas reproducidas**, byte a byte frente a su composición esperada.
+
+La comparativa visual de 50 segundos contiene 500 parejas de capturas. Los retratos conservan sus posiciones y movimientos, y los marcos permanecen completos. Se observan diferencias puntuales de fase en ojos y bocas y en seis muestras de la imagen principal; no se presenta la prueba como una comparación íntegramente idéntica píxel a píxel. También se corrige un parpadeo del texto: el avance del audio llega por bloques y puede permanecer quieto hasta 18 fotogramas durante una frase; el antiguo umbral de ocho confundía esas pausas con su final. El margen pasa a 30 sin detener el juego.
+
+El comprobador de la capa devuelve **cero errores de texto, fuente, anchura, orden y solapamiento**. Conserva **49 avisos de lectura rápida** calculados con las ventanas de audio estrictas y **dos avisos de estilo** por dos puntos. La permanencia visual puede aprovechar los huecos; las voces y las animaciones no se alargan para resolver esos avisos. Ambos xdelta reconstruyen las pistas compiladas byte a byte a partir del volcado japonés; la tercera pista permanece idéntica al original.
+
+La cobertura estática abarca todos los subtítulos. La reproducción completa de todas las ramas del juego y las pruebas en una Saturn física siguen pendientes.
+
 ## Nota de Gibson, imágenes, subtítulos breves y arranque
 
 Esta actualización mantiene **1.0-beta.5**. Añade **53 cambios de texto** (29 entradas de banco y 24 tarjetas de subtítulos), restaura la textura de las seis variantes de la nota y actualiza las pantallas de arranque.

@@ -4361,10 +4361,10 @@
   {
    "off": 24930,
    "budget": 79,
-   "en": "La constitución del '99 vino con las palabras \"La revolución ha terminado\".",
+   "en": "＠緑La constitución de 1799 se￥publicó con la proclama:￥\"La Revolución ha￥＠赤terminado＠緑\".",
    "src": "B040:21739",
    "carry": "exact",
-   "long": "＠緑La constitución de 1799 se￥publicó con la proclamación￥＠赤\"La Revolución ha￥terminado\".＠緑"
+   "long": "＠緑La constitución de 1799 se￥publicó con la proclama:￥\"La Revolución ha￥＠赤terminado＠緑\"."
   },
   {
    "off": 25009,
@@ -4377,10 +4377,10 @@
   {
    "off": 25064,
    "budget": 117,
-   "en": "＠緑El 18 de junio, se rompió￥entre Blucher y Wellington￥en Waterloo ＠赤El reinado de￥cien días.＠緑",
+   "en": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo. Este fue el￥＠赤reinado＠緑 de los Cien Días.",
    "src": "B040:21873",
    "carry": "exact",
-   "long": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo. A este periodo se￥lo conoce como el ＠赤reinado de￥los Cien Días.＠緑"
+   "long": "＠緑El 18 de junio, Blucher y￥Wellington lo derrotaron en￥Waterloo. Este fue el￥＠赤reinado＠緑 de los Cien Días."
   },
   {
    "off": 25181,

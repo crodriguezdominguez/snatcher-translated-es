@@ -436,7 +436,7 @@ def dial_phone(play, digits, retry_prefix=False):
     start = play.f
     while play.f - start < 3000:
         text = "".join(row for row, _ in satplay.read_cells(play.mem, play.dec))
-        if "What number" in text and play.mem.u8(satmem.BOX_WAIT) == 1:
+        if any(prompt in text.lower() for prompt in ("what number", "qué número")) and play.mem.u8(satmem.BOX_WAIT) == 1:
             break
         play.run(1)
     else:
@@ -477,23 +477,31 @@ def dial_phone(play, digits, retry_prefix=False):
     play.run(600)
 
 
+def napoleon_answer(cards):
+    """Use the most recent question, including when a prior call asked the other."""
+    for card in reversed(cards):
+        prompt=' '.join(card['rows']).lower()
+        if 'revolución ha' in prompt:return 'TERMINADO'
+        if 'cien días' in prompt:return 'REINADO'
+        if 'revolution is' in prompt:return 'OVER'
+        if 'hundred days' in prompt:return 'REIGN'
+    raise ValueError("Napoleon's password question was not recognized")
+
+
 def napoleon_password(play):
     from satstress import StressFailure, PanelOpen, keyboard_open
     got = play.wait_menu(patience=3000)
-    if not got or "Answer" not in got[3]:
+    if not got or play.find(got[3], "Contestar|Answer") is None:
         raise StressFailure("Napoleon did not offer the password answer")
-    prompt = " ".join(" ".join(card["rows"]) for card in play.cards[-12:]).lower()
-    if "revolution is" in prompt:
-        answer = "OVER"
-    elif "hundred days" in prompt:
-        answer = "REIGN"
-    else:
-        raise StressFailure("Napoleon's password question was not recognized")
+    try:
+        answer=napoleon_answer(play.cards[-12:])
+    except ValueError as e:
+        raise StressFailure(str(e)) from e
     def panel(frame):
         if keyboard_open(play.mem):
             raise PanelOpen()
     try:
-        play.pick("Answer", hook=panel)
+        play.pick(play.find(got[3], "Contestar|Answer"), hook=panel)
     except PanelOpen:
         pass
     type_text(play, answer)

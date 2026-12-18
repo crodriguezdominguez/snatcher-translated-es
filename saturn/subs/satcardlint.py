@@ -1,5 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Static lint of the Saturn subtitle cards against Luiz's card rules and the geometry -
+"""Validate complete captions, font coverage, layout bounds and audio windows.
+
+The default uses the shared overlay. --legacy checks the superseded portrait
+cell planner (its GREEDY/CHAIN rules do not describe the overlay).
+
+Legacy lint of the Saturn subtitle cards against Luiz's card rules and the geometry -
 what the shipped JSON says, before any emulator runs. Part of the regression.
 
     python saturn/subs/satcardlint.py [BANK...] [-v]        exit 1 on an error
@@ -47,7 +52,7 @@ def source(c):
     return ("reel", c["reel"]) if "reel" in c else ("line", c.get("line"), c.get("sector"))
 
 
-def on_screen(cues, i):
+def on_screen(cues, i, legacy=True):
     """Seconds the card of enabled cue i stays up, as the payload shows it: its byte window,
     run on through the next cues of the same line / reel that carry the same text (an adopted
     split: the opening's news_16/16b), then held to its reading time (satsubs.hold_frames)
@@ -64,13 +69,16 @@ def on_screen(cues, i):
     while j < len(cues) and source(cues[j]) == source(c) and cues[j]["en"] == c["en"] and cues[j]["b0"] == b1:
         b1, j = cues[j]["b1"], j + 1
     secs = (b1 - c["b0"]) / bps
+    if not legacy:
+        return secs
     nxt = cues[j] if j < len(cues) else None
     if nxt and source(nxt) == source(c) and nxt["b0"] <= b1:
         return secs
     return max(secs, satsubs.hold_frames(c["en"]) / 60)
 
 
-def lint(names=None, verbose=False):
+def lint(names=None, verbose=False, legacy=False):
+    import satoverlay
     pf = G.pair_font()
     import satglyphs
     table = json.load(open(G.SAT_TABLE))
@@ -96,32 +104,50 @@ def lint(names=None, verbose=False):
         for c in cues:
             ids[c["id"]] += 1
         for idx, c in enumerate(en_cues):
-            r = c.get("rows") or []
             en = c.get("en", "")
-            if " ".join(r).split() != en.split():
-                err("TEXT", c, f"rows {r} != en {en!r}")
-            ccols = c.get("cols", cols)
-            try:
-                want = G.wrap(pf, " ".join(r), ccols, 99)
-            except ValueError as e:
-                err("FIT", c, str(e)); continue
-            if [x.strip() for x in r] != want and not c.get("hand_rows"):
-                err("GREEDY", c, f"rows {r} - greedy at {ccols} cells: {want}")
-            if len(r) > rows:
-                err("FIT", c, f"{len(r)} rows, the layout has {rows}")
-            for x in r:
-                if G.cells(pf, x) > ccols:
-                    err("FIT", c, f"row {x!r} is {G.cells(pf, x)} cells > {ccols}")
-            fb = sorted({p for x in r for p in satglyphs.pairs_of(x) if p not in table})
-            if fb:
-                err("FALLBACK", c, f"pairs with no slot: {fb}")
+            if not legacy:
+                # The overlay owns its glyphs and wraps complete captions,
+                # including their speaker. Old portrait-cell rows are metadata.
+                try:
+                    r=satoverlay.caption_rows(c,name=='INTRO')
+                    label=c.get('label',c.get('speaker','')) or ''
+                    label=satoverlay.ALIASES.get(label,label)
+                    expected=(label+': ' if label else '')+' '.join(en.split())
+                    if ' '.join(r)!=expected:
+                        err('TEXT',c,f'caption {r} != {expected!r}')
+                    width=320 if name=='INTRO' else 304
+                    if len(r)>3 or any(len(row)*8>width for row in r):
+                        err('FIT',c,f'caption {r} exceeds {width}px / 3 rows')
+                    for ch in set(''.join(r)):
+                        satoverlay.glyph_tile(ch)
+                except (AssertionError,ValueError,KeyError) as e:
+                    err('FIT',c,str(e))
+            else:
+                r = c.get("rows") or []
+                if " ".join(r).split() != en.split():
+                    err("TEXT", c, f"rows {r} != en {en!r}")
+                ccols = c.get("cols", cols)
+                try:
+                    want = G.wrap(pf, " ".join(r), ccols, 99)
+                except ValueError as e:
+                    err("FIT", c, str(e)); continue
+                if [x.strip() for x in r] != want and not c.get("hand_rows"):
+                    err("GREEDY", c, f"rows {r} - greedy at {ccols} cells: {want}")
+                if len(r) > rows:
+                    err("FIT", c, f"{len(r)} rows, the layout has {rows}")
+                for x in r:
+                    if G.cells(pf, x) > ccols:
+                        err("FIT", c, f"row {x!r} is {G.cells(pf, x)} cells > {ccols}")
+                fb = sorted({p for x in r for p in satglyphs.pairs_of(x) if p not in table})
+                if fb:
+                    err("FALLBACK", c, f"pairs with no slot: {fb}")
             ws = en.split()
             for k, w in enumerate(ws):
                 if k and cardplan.BULLET.match(w) and k > 0 and cardplan.sentence_end(ws[k - 1]):
                     err("BULLET", c, f"item {w!r} inside the card: {en!r}")
             if c["b1"] <= c["b0"]:
                 err("ORDER", c, f"b0 {c['b0']} b1 {c['b1']}")
-            shown = on_screen(en_cues, idx)
+            shown = on_screen(en_cues, idx, legacy=legacy)
             if shown is not None and len(en) / shown > 25:
                 warn("FAST", c, f"{len(en)} chars on screen {shown:.1f}s ({len(en) / shown:.0f}/s)")
             if COLON.search(en):
@@ -137,7 +163,7 @@ def lint(names=None, verbose=False):
                 if b["b0"] < a["b1"] and not (a.get("chain") or b.get("chain")):
                     err("OVERLAP", b, f"{a['id']} {a['b0']}..{a['b1']} overlaps {b['b0']}..{b['b1']}")
         # chains against cardplan (sat_recut's own planner)
-        for ch in sat_recut.chains(cues):
+        for ch in sat_recut.chains(cues) if legacy else []:
             if len(ch) < 2 or not all(c.get("enabled", True) for c in ch) or not ch[0].get("en"):
                 continue
             try:
@@ -161,7 +187,7 @@ def lint(names=None, verbose=False):
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith("-")]
     v = "-v" in sys.argv
-    errors, warns = lint(a or None, v)
+    errors, warns = lint(a or None, v, legacy="--legacy" in sys.argv)
     for w in warns if v else []:
         print("warn " + w)
     for e in errors:

@@ -169,13 +169,14 @@ def exec_codes(exe):
 def extra_pairs():
     """Hook point (2026-09-12): letter pairs drawn outside the bank text -
     the English speaker names (satnames.pairs_used), the `long` labels
-    (satlong.pairs_used) and the subtitle cards (satsubs.pairs_used, since
-    2026-09-16) - join the slot ranking at one count per use, so
+    (satlong.pairs_used) join the slot ranking at one count per use, so
     they get glyph slots like the bank text's. A module that is missing or
     fails is skipped; nothing else in the plan changes."""
+    # Subtitles own pre-rendered glyph tiles; reserving shared pair slots for
+    # them wastes font VRAM and can prevent unrelated dialogue corrections.
     out = []
     sys.path.insert(0, os.path.join(ROOT, "saturn", "subs"))
-    for mod in ("satnames", "satlong", "satsubs"):
+    for mod in ("satnames", "satlong"):
         try:
             out += __import__(mod).pairs_used()
         except Exception as e:
@@ -292,6 +293,12 @@ def plan(items, exe, ext=True, ps1_table=None, log=print):
             recoded += 1
         taken_codes.add(sjis)
         table[pair] = [slot, satfont.sjis_to_code(sjis)]
+    # Pack live glyph planes densely. The released subtitle layer reserves the
+    # tail of the font allocation; native UI textures after 0x15000 stay intact.
+    live={0} | {g+shift for sjis,g in orig.items() if sjis not in set(freed)}
+    live.update(slot for slot,code in table.values())
+    remap={g:i for i,g in enumerate(sorted(live))}
+    table={pair:[remap[slot],code] for pair,(slot,code) in table.items()}
     stats = dict(applied=sum(it.applied for it in items), wanted=sum(it.want for it in items),
                  pairs=len(counts), slots=len(pool), slotted=len(table),
                  unslotted=sorted(set(counts) - set(table)), freed=len(freed),
@@ -300,7 +307,7 @@ def plan(items, exe, ext=True, ps1_table=None, log=print):
                  fallback_uses=sum(1 for it in items if it.applied for p in it.pairs if p not in table),
                  rounds=rnd + 1)
     return dict(applied=[it for it in items if it.applied], table=table, drawn=drawn,
-                freed=freed, shift=shift, orig=orig, stats=stats, ext=ext)
+                freed=freed, shift=shift, orig=orig, stats=stats, ext=ext, glyph_remap=remap)
 
 
 def pair_cell(pair):
@@ -317,9 +324,15 @@ def build_font(font, plan_):
     out = bytearray(nblocks * BLOCK)
     off = NEW_BLOCKS * BLOCK if plan_["ext"] else 0
     out[off:off + len(font)] = font
+    inverse={new:old for old,new in plan_["glyph_remap"].items()}
     for pair, (slot, code) in plan_["table"].items():
-        satpair.set_cell(out, slot, pair_cell(pair))
-    return bytes(out)
+        satpair.set_cell(out, inverse[slot], pair_cell(pair))
+    packed=bytearray(((len(inverse)+3)//4)*BLOCK)
+    for old,new in plan_["glyph_remap"].items():
+        satpair.set_cell(packed,new,satfont.cell_rows(out,old))
+    # 0x13500..0x14F60 is reserved for the subtitle bitmap and its CLUT.
+    assert EXT_BASE+len(packed)<=0x13500, "Live Saturn font overlaps subtitle atlas"
+    return bytes(packed)
 
 
 def sjis_table_bytes(plan_):
@@ -328,7 +341,7 @@ def sjis_table_bytes(plan_):
     freed = set(plan_["freed"])
     for sjis, g in plan_["orig"].items():
         if sjis not in freed:
-            t[sjis - CODE_LO] = g + plan_["shift"]
+            t[sjis - CODE_LO] = plan_["glyph_remap"][g + plan_["shift"]]
     for pair, (slot, code) in plan_["table"].items():
         sjis = satfont.code_to_sjis(code)
         assert t[sjis - CODE_LO] == 0 or sjis in freed, (pair, hex(sjis))

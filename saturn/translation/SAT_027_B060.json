@@ -1067,18 +1067,18 @@
   {
    "off": 11312,
    "budget": 13,
-   "en": "¿La revuelta",
+   "en": "＠赤La Revolución ha...＠白",
    "src": "B060:9512",
    "carry": "exact",
-   "long": "＠赤¿Qué es la revolución?"
+   "long": "＠赤La Revolución ha...＠白"
   },
   {
    "off": 11325,
    "budget": 11,
-   "en": "＠赤¿Días?",
+   "en": "＠赤El... de los Cien Días.＠白",
    "src": "B060:9525",
    "carry": "exact",
-   "long": "＠赤¿Los cien días?"
+   "long": "＠赤El... de los Cien Días.＠白"
   },
   {
    "off": 11336,
@@ -1130,10 +1130,10 @@
   {
    "off": 11422,
    "budget": 9,
-   "en": "",
+   "en": "ＲＥＶＯＬＵＣＩＯＮ",
    "src": "B060:9622",
    "carry": "exact",
-   "long": "ＲＥＶＯＬＴ"
+   "long": "ＲＥＶＯＬＵＣＩＯＮ"
   },
   {
    "off": 11431,
@@ -1250,24 +1250,26 @@
   {
    "off": 11627,
    "budget": 7,
-   "en": "",
+   "en": "ＴＥＲＭＩＮＯ",
    "src": "B060:9827",
    "carry": "exact",
-   "long": "ＥＮＤＳ"
+   "long": "ＴＥＲＭＩＮＯ"
   },
   {
    "off": 11634,
    "budget": 15,
-   "en": "Tan cerca...",
+   "en": "Casi... Completa la frase.",
    "src": "B060:9834",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "Casi... Completa la frase."
   },
   {
    "off": 11649,
    "budget": 9,
-   "en": "ＯＶＥＲ",
+   "en": "ＴＥＲＭＩＮＡＤＯ",
    "src": "B060:9849",
-   "carry": "exact"
+   "carry": "exact",
+   "long": "ＴＥＲＭＩＮＡＤＯ"
   },
   {
    "off": 11658,
@@ -1351,26 +1353,26 @@
   {
    "off": 11806,
    "budget": 7,
-   "en": "",
+   "en": "ＲＥＩＮＯ",
    "src": "B060:10006",
    "carry": "exact",
-   "long": "ＲＥＩＮ"
+   "long": "ＲＥＩＮＯ"
   },
   {
    "off": 11813,
    "budget": 27,
-   "en": "Ve a buscarlo bien.",
+   "en": "No es el reino: es el tiempo que￥estuvo en el trono.",
    "src": "B060:10013",
    "carry": "exact",
-   "long": "Busca en el diccionario."
+   "long": "No es el reino: es el tiempo que￥estuvo en el trono."
   },
   {
    "off": 11840,
    "budget": 7,
-   "en": "",
+   "en": "ＲＥＩＮＡＤＯ",
    "src": "B060:10040",
    "carry": "exact",
-   "long": "ＲＥＩＧＮ"
+   "long": "ＲＥＩＮＡＤＯ"
   },
   {
    "off": 11847,
@@ -1383,10 +1385,10 @@
   {
    "off": 11874,
    "budget": 35,
-   "en": "¿El reinado de los Cien Días?",
+   "en": "El ＠赤reinado＠白 de los Cien Días. Escribe￥＠赤REINADO＠白, Gillian.",
    "src": "B060:10074",
    "carry": "exact",
-   "long": "Los Cien Días del @REIGN@. La palabra es￥＠赤REIGN.＠白 ¿Recuerdas?"
+   "long": "El ＠赤reinado＠白 de los Cien Días. Escribe￥＠赤REINADO＠白, Gillian."
   },
   {
    "off": 11909,
@@ -1398,10 +1400,10 @@
   {
    "off": 11940,
    "budget": 39,
-   "en": "...La revolución es ＠赤MÁS ALLÁ＠白?",
+   "en": "\"La Revolución ha ＠赤terminado＠白\". Escribe￥＠赤TERMINADO＠白, ¿recuerdas?",
    "src": "B060:10140",
    "carry": "exact",
-   "long": "La revolución es ＠赤OVER＠白, ¿te acuerdas?"
+   "long": "\"La Revolución ha ＠赤terminado＠白\". Escribe￥＠赤TERMINADO＠白, ¿recuerdas?"
   },
   {
    "off": 11979,

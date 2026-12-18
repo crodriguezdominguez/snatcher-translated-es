@@ -71,6 +71,10 @@ DISC_LEFT, DISC_TOP, DISC_PITCH, DISC_PX = 18, 68, 20, 16
 DISC_INK, DISC_BG = 6, 2
 DISC_RIGHT = 296
 DISC_SCREEN = (320, 240)
+# At 16 px MS Gothic's period peaks at luminance 96. The general >96
+# mask erased it completely; 64 preserves its 2x2 dot and the comma.
+# Limit the change to this card so diary/memo rasterization stays intact.
+DISC_THRESH = 64
 
 
 class Bitmap:
@@ -177,9 +181,9 @@ def build_disclaimer(lines):
     top = (DISC_SCREEN[1] - ((len(lines) - 1) * DISC_PITCH + DISC_PX)) // 2
     for i, text in enumerate(lines):
         y = top + DISC_PITCH * i
-        wide = bm.draw_line(text, 0, y, DISC_INK, DISC_PX, -1, band=DISC_PITCH)
+        wide = bm.draw_line(text, 0, y, DISC_INK, DISC_PX, -1, thresh=DISC_THRESH, band=DISC_PITCH)
         left = max(DISC_LEFT, (DISC_SCREEN[0] - wide) // 2)
-        bm.draw_line(text, left, y, DISC_INK, DISC_PX, DISC_RIGHT, band=DISC_PITCH)
+        bm.draw_line(text, left, y, DISC_INK, DISC_PX, DISC_RIGHT, thresh=DISC_THRESH, band=DISC_PITCH)
         if left + wide - 1 > DISC_RIGHT:
             over.append((i, left + wide - 1 - DISC_RIGHT, text))
     return bm, over

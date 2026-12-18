@@ -833,6 +833,17 @@ PS1_FILES = {"ISZ_B060.json": "SAT_027_B060", "ISZ_B070.json": "SAT_028_B070",
              "ISZ_B1A0.json": "SAT_047_B1A0", "ISZ_B1D0.json": "SAT_050_B1D0"}
 
 
+# Saturn's Napoleon clues and input matcher use the same Spanish words.
+# Keep PS1's reference table intact: these are Saturn-specific overrides.
+NAPOLEON_ANSWERS = {
+    'ＲＥＶＯＬＴ': 'ＲＥＶＯＬＵＣＩＯＮ',
+    'ＥＮＤＳ': 'ＴＥＲＭＩＮＯ',
+    'ＯＶＥＲ': 'ＴＥＲＭＩＮＡＤＯ',
+    'ＲＥＩＮ': 'ＲＥＩＮＯ',
+    'ＲＥＩＧＮ': 'ＲＥＩＮＡＤＯ',
+}
+
+
 def puzzle_records():
     """(sat json name, record, wanted fullwidth text) for every PUZZLE_TARGETS entry with a Saturn twin."""
     from lock_data_strings import PUZZLE_TARGETS
@@ -847,7 +858,8 @@ def puzzle_records():
         bank = ps1f[4:8]
         for idx, text in PUZZLE_TARGETS[ps1f].items():
             for r in bysrc.get(f"{bank}:{ref[idx]['off']}", []):
-                out.append((satf, sat["entry"], r, text))
+                target=NAPOLEON_ANSWERS.get(text,text) if ps1f in ('ISZ_B060.json','ISZ_B070.json') else text
+                out.append((satf, sat["entry"], r, target))
     return out
 
 
